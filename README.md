@@ -94,7 +94,7 @@ A single-page app with no server: everything is calculated in the browser from v
 
 How the code in `apps/frontend/src` is organised:
 
-- **`physics/`**: pure TypeScript with no React. It covers the standard atmosphere, table interpolation, the turn-performance model (G limits, turn rate and radius, Ps) and a turn-from-the-merge simulation. Everything is in SI units and covered by unit tests with hand-checked values.
+- **`physics/`**: pure TypeScript with no React. It covers the standard atmosphere, table interpolation, the turn-performance model (G limits, turn rate and radius, Ps), a turn-from-the-merge simulation and missile flyouts. Everything is in SI units and covered by unit tests with hand-checked values.
 - **`data/`**: loads and validates every aircraft and missile JSON file. Adding an aircraft means adding one file.
 - **`features/scenario/`**: the sidebar controls (altitude, merge speed, turn duration, and per-side aircraft, own merge speed (optional override), loadout and slot editor, fuel, pilot style and turn plane).
 - **`features/comparison/`**: turns a scenario into a matchup. It works out each side's performance at full pull and as flown, decides who wins each fight, and defines the stats shown.

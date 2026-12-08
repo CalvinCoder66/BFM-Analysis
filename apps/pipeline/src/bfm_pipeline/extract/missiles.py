@@ -76,6 +76,9 @@ class Guidance(BaseModel):
     #: The most the autopilot asks for (`reqAccelMax`), in g.
     maxG: float
     loft: Loft | None = None
+    #: Active radar missiles: the range at which the seeker locks on by itself
+    #: (`guidance.lockDistance`).
+    activeRange_m: float | None = None
 
 
 class LaunchCase(BaseModel):
@@ -252,6 +255,7 @@ def extract_missile(stem: str, rocket: dict[str, Any], name: str) -> Missile:
                 navigationGain=ap['propNavMult'],
                 maxG=ap['reqAccelMax'],
                 loft=loft,
+                activeRange_m=g.get('lockDistance') if _seeker(r) == 'arh' else None,
             ),
             launchTables=_tables(g),
         )

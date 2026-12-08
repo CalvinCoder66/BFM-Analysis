@@ -58,12 +58,13 @@ def test_impulse_motor_and_pressure_thrust() -> None:
 
 def test_guidance_and_loft_in_si() -> None:
     # AIM-120C-5: lofts to 22° and aims 3.5° below the target line; 0.6 s straight, PN gain 6,
-    # 35 g, datalink.
+    # 35 g, datalink, seeker active from 20 km (lockDistance).
     g = extract('us_aim_120c_5')['us_aim_120c_5'].guidance
     assert g.loft is not None
     assert g.loft.elevation_rad == pytest.approx(math.radians(22), abs=1e-6)
     assert g.loft.targetElevation_rad == pytest.approx(math.radians(-3.5), abs=1e-6)
     assert (g.straightFlight_s, g.navigationGain, g.maxG, g.datalink) == (0.6, 6.0, 35.0, True)
+    assert g.activeRange_m == 20000
     assert extract('us_aim9m_sidewinder')['us_aim9m_sidewinder'].guidance.loft is None
 
 

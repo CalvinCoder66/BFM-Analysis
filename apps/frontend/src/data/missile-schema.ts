@@ -104,6 +104,8 @@ export const missileSchema = z
           targetOmegaMax: z.number(),
         })
         .optional(),
+      /** Active radar missiles: the range at which the seeker locks on by itself. */
+      activeRange_m: z.number().positive().optional(),
     }),
     /** The game's launch tables, by altitude; empty for missiles with range-only tables. */
     launchTables: z.array(launchTableSchema),

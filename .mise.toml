@@ -70,6 +70,11 @@ run = "uv run --project apps/pipeline bfm-pipeline roster"
 description = "Extract every roster aircraft and its missiles: data/aircraft/*.json, data/missiles/*.json and data/EXTRACTION.md"
 run = "uv run --project apps/pipeline bfm-pipeline extract"
 
+[tasks."data:fit-missiles"]
+description = "Refit the shared missile model (data/missile-model.json: drag curve, end condition) to the game's launch tables"
+dir = "apps/frontend"
+run = ["bun scripts/fit-missile-model.ts", "bunx biome format --write ../../data/missile-model.json"]
+
 [tasks."data:check"]
 description = "Validate data/aircraft and data/missiles against both schemas (Pydantic and zod); part of mise run test"
 run = [

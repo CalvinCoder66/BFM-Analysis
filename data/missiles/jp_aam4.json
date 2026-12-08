@@ -26,7 +26,8 @@
       "targetElevation_rad": -0.03927,
       "angleToAccelMult": 5.0,
       "targetOmegaMax": 0.95
-    }
+    },
+    "activeRange_m": 20000.0
   },
   "launchTables": [
     {
@@ -73,5 +74,5 @@
     "commit": "95071962947ba68093e0cbdca0dacc743e1ec176",
     "validated": false
   },
-  "notes": "Generated from the War Thunder datamine (2.59.0.65) by apps/pipeline; do not edit by hand. Launch tables are the game's own; the flyout drag model is not yet fitted to them. See docs/plans/missile-flyouts.md."
+  "notes": "Generated from the War Thunder datamine (2.59.0.65) by apps/pipeline; do not edit by hand. Launch tables are the game's own; the shared flyout model (data/missile-model.json) is fitted to them. See docs/plans/missile-flyouts.md."
 }
