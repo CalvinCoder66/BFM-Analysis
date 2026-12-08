@@ -160,7 +160,7 @@ const km = (m: number) => m / 1000;
  * Side view: altitude against ground range for each missile and the target, with time marks on
  * every path so positions at the same moment line up.
  */
-export function sideViewChart(shots: Shots): Figure {
+export function sideViewChart(shots: Shots, { trueScale = false } = {}): Figure {
   const step = tickStep(duration(shots));
   const data: Data[] = shots.shots.flatMap((shot): Data[] => {
     const path = shot.flyout.missile;
@@ -274,11 +274,40 @@ export function sideViewChart(shots: Shots): Figure {
     layout: {
       ...base,
       xaxis: { ...base.xaxis, hoverformat: '.1f', zeroline: false },
-      // Fit the paths rather than the ground, so a high-altitude shot isn't squashed flat.
-      yaxis: { ...base.yaxis, tickformat: ',d' },
+      // Fit the paths rather than the ground, so a high-altitude shot isn't squashed flat. At true
+      // scale a metre of height spans as many pixels as a metre of range (x is in km, y in m).
+      yaxis: {
+        ...base.yaxis,
+        tickformat: ',d',
+        // Grow upwards from the ground, so no height below it shows.
+        ...(trueScale
+          ? {
+              scaleanchor: 'x' as const,
+              scaleratio: 0.001,
+              rangemode: 'tozero' as const,
+              constraintoward: 'bottom' as const,
+            }
+          : {}),
+      },
       hovermode: 'closest',
     },
   };
+}
+
+/** A plotted axis: the data range it shows and its length on screen. */
+export interface AxisExtent {
+  range: [number, number];
+  length_px: number;
+}
+
+/**
+ * How many times the side view stretches heights against ranges: pixels per metre up over
+ * pixels per metre along. Range is in km and height in metres.
+ */
+export function heightStretch(x: AxisExtent, y: AxisExtent): number {
+  const alongPerMetre = x.length_px / (Math.abs(x.range[1] - x.range[0]) * 1000);
+  const upPerMetre = y.length_px / Math.abs(y.range[1] - y.range[0]);
+  return upPerMetre / alongPerMetre;
 }
 
 /** Speed or Mach against time, with the target's for reference. */

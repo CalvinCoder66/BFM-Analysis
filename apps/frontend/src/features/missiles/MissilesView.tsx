@@ -1,4 +1,4 @@
-import { useMemo, useState } from 'react';
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { isa } from '../../physics/atmosphere';
 import { formatDistance, formatSpeed, type SpeedUnit } from '../../shared/format';
 import { Segmented } from '../../shared/ui/Segmented';
@@ -7,6 +7,7 @@ import { PlotlyChart } from '../charts/PlotlyChart';
 import { SIDE_COLOURS } from '../charts/series';
 import {
   gChart,
+  heightStretch,
   type MissileChartId,
   rangeChart,
   type SpeedMode,
@@ -29,7 +30,7 @@ import {
 const CHARTS: Record<MissileChartId, { label: string; help: string }> = {
   side: {
     label: 'Side view',
-    help: 'Altitude against ground range from the launch point; the height scale is stretched. Each missile flies from the launch triangle towards the target (grey dashed). Dots mark every few seconds on every path, labelled on the target, so points with the same time line up. ◆ motor burnout, ▼ end of the loft, ★ an active radar seeker takes over; × a hit, ○ where a miss gives up. An infrared missile launched beyond its seeker\u2019s lock range flies unguided, with no lift, as in the game. Hover for time and Mach.',
+    help: 'Altitude against ground range from the launch point. Each missile flies from the launch triangle towards the target (grey dashed). Dots mark every few seconds on every path, labelled on the target, so points with the same time line up. ◆ motor burnout, ▼ end of the loft, ★ an active radar seeker takes over; × a hit, ○ where a miss gives up. An infrared missile launched beyond its seeker\u2019s lock range flies unguided, with no lift, as in the game. Heights are stretched to fill the chart (the factor shows beside the scale buttons); pick True scale to see the climb as flown, and go full screen to see it large. Hover for time and Mach.',
   },
   speed: {
     label: 'Speed',
@@ -45,6 +46,18 @@ const CHARTS: Record<MissileChartId, { label: string; help: string }> = {
   },
 };
 const CHART_IDS = Object.keys(CHARTS) as MissileChartId[];
+
+const BUTTON =
+  'rounded border border-slate-700 px-2 py-1 text-xs text-slate-400 hover:bg-slate-800';
+
+type HeightScale = 'stretched' | 'true';
+
+/** Plotly's laid-out axes, read after each draw to show how much the side view stretches heights. */
+interface DrawnAxis {
+  range: [number, number];
+  _length: number;
+}
+type DrawnChart = HTMLDivElement & { _fullLayout?: { xaxis?: DrawnAxis; yaxis?: DrawnAxis } };
 
 const km = (m: number) => `${(m / 1000).toFixed(1)} km`;
 const mach = (v: number) => `M${v.toFixed(2)}`;
@@ -268,14 +281,38 @@ export function MissilesView({
   const [chartId, setChartId] = useState<MissileChartId>('side');
   const [speedMode, setSpeedMode] = useState<SpeedMode>('mach');
   const [more, setMore] = useState(false);
+  const [heightScale, setHeightScale] = useState<HeightScale>('stretched');
+  const [stretch, setStretch] = useState<number | null>(null);
   const chart = CHARTS[chartId];
   const figure = useMemo(() => {
     const opts = { unit, speedMode };
     if (chartId === 'speed') return speedChart(shots, opts);
     if (chartId === 'range') return rangeChart(shots, opts);
     if (chartId === 'g') return gChart(shots);
-    return sideViewChart(shots);
-  }, [chartId, shots, unit, speedMode]);
+    return sideViewChart(shots, { trueScale: heightScale === 'true' });
+  }, [chartId, shots, unit, speedMode, heightScale]);
+
+  // After each draw (zoom and resize included), how many times heights are stretched.
+  const measure = useCallback((el: HTMLDivElement) => {
+    const { xaxis, yaxis } = (el as DrawnChart)._fullLayout ?? {};
+    setStretch(
+      xaxis && yaxis
+        ? heightStretch(
+            { range: xaxis.range, length_px: xaxis._length },
+            { range: yaxis.range, length_px: yaxis._length },
+          )
+        : null,
+    );
+  }, []);
+
+  // Full screen holds just the chart, so the loft can be judged large.
+  const section = useRef<HTMLElement>(null);
+  const [fullscreen, setFullscreen] = useState(false);
+  useEffect(() => {
+    const update = () => setFullscreen(document.fullscreenElement === section.current);
+    document.addEventListener('fullscreenchange', update);
+    return () => document.removeEventListener('fullscreenchange', update);
+  }, []);
 
   return (
     <div
@@ -284,7 +321,11 @@ export function MissilesView({
       aria-labelledby="focus-tab-missiles"
       className="grid min-w-0 gap-4 xl:grid-cols-[minmax(0,1fr)_380px]"
     >
-      <section className="hud-panel flex min-w-0 flex-col" aria-label="Chart">
+      <section
+        ref={section}
+        className={`hud-panel flex min-w-0 flex-col ${fullscreen ? 'h-full bg-slate-950' : ''}`}
+        aria-label="Chart"
+      >
         <div className="flex flex-wrap items-center gap-x-4 gap-y-2 border-b border-slate-800 px-3 py-2">
           <div className="w-fit">
             <Segmented
@@ -307,18 +348,56 @@ export function MissilesView({
               />
             </div>
           )}
-          <details className="group ml-auto text-xs text-slate-400">
-            <summary className="cursor-pointer select-none list-none hover:text-slate-200">
-              ⓘ How to read
-            </summary>
-            <p className="absolute right-3 z-10 mt-2 max-w-md rounded border border-slate-700 bg-slate-900 p-3 leading-relaxed text-slate-300 shadow-xl">
-              {chart.help}
-            </p>
-          </details>
+          {chartId === 'side' && (
+            <div className="flex items-center gap-2">
+              <Segmented<HeightScale>
+                legend="Height scale"
+                value={heightScale}
+                options={[
+                  { value: 'stretched', label: 'Stretched' },
+                  { value: 'true', label: 'True scale' },
+                ]}
+                onChange={setHeightScale}
+              />
+              {heightScale === 'stretched' && stretch !== null && (
+                <span className="whitespace-nowrap font-mono text-xs text-slate-400">
+                  heights ×{stretch >= 10 ? Math.round(stretch) : stretch.toFixed(1)}
+                </span>
+              )}
+            </div>
+          )}
+          <div className="ml-auto flex items-center gap-3">
+            {document.fullscreenEnabled && (
+              <button
+                type="button"
+                onClick={() =>
+                  (fullscreen
+                    ? document.exitFullscreen()
+                    : section.current?.requestFullscreen()
+                  )?.catch(() => {})
+                }
+                className={BUTTON}
+              >
+                {fullscreen ? 'Exit full screen' : 'Full screen'}
+              </button>
+            )}
+            <details className="group text-xs text-slate-400">
+              <summary className="cursor-pointer select-none list-none hover:text-slate-200">
+                ⓘ How to read
+              </summary>
+              <p className="absolute right-3 z-10 mt-2 max-w-md rounded border border-slate-700 bg-slate-900 p-3 leading-relaxed text-slate-300 shadow-xl">
+                {chart.help}
+              </p>
+            </details>
+          </div>
         </div>
-        <div className="h-[min(68vh,900px)] min-h-[360px] p-2">
+        <div className={`${fullscreen ? 'flex-1' : 'h-[min(68vh,900px)]'} min-h-[360px] p-2`}>
           {shots.shots.length > 0 ? (
-            <PlotlyChart figure={figure} label={`${chart.label} chart`} />
+            <PlotlyChart
+              figure={figure}
+              label={`${chart.label} chart`}
+              onRender={chartId === 'side' ? measure : undefined}
+            />
           ) : (
             <p className="grid h-full place-items-center text-sm text-slate-400">
               {shots.aircraft.name} carries no air-to-air missiles on this load. Pick another

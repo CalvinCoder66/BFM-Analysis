@@ -1,9 +1,14 @@
 import { fireEvent, render, screen, within } from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
 import { App } from '../../app';
+import type { Figure } from '../charts/series';
 
+const drawn: { figure?: Figure } = {};
 vi.mock('../charts/PlotlyChart', () => ({
-  PlotlyChart: ({ label }: { label: string }) => <div role="img" aria-label={label} />,
+  PlotlyChart: ({ label, figure }: { label: string; figure: Figure }) => {
+    drawn.figure = figure;
+    return <div role="img" aria-label={label} />;
+  },
 }));
 
 const missilesTab = () => screen.getByRole('tab', { name: /^Missiles/ });
@@ -70,6 +75,16 @@ describe('Missiles view', () => {
     expect(
       within(aim9).getByText('Miss: no seeker lock at launch, flies unguided'),
     ).toBeInTheDocument();
+  });
+
+  it('draws the side view stretched or at true scale', async () => {
+    await openWithTomcat();
+    expect(drawn.figure?.layout.yaxis?.scaleanchor).toBeUndefined();
+    await userEvent.click(screen.getByText('True scale', { selector: 'label' }));
+    expect(drawn.figure?.layout.yaxis?.scaleanchor).toBe('x');
+    // The height scale only applies to the side view.
+    await userEvent.click(screen.getByText('Speed', { selector: 'label' }));
+    expect(screen.queryByText('True scale')).toBeNull();
   });
 
   it('switches between the side view and the time charts', async () => {
