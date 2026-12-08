@@ -70,6 +70,11 @@ run = "uv run --project apps/pipeline bfm-pipeline roster"
 description = "Extract every roster aircraft and its missiles: data/aircraft/*.json, data/missiles/*.json and data/EXTRACTION.md"
 run = "uv run --project apps/pipeline bfm-pipeline extract"
 
+[tasks."data:update"]
+description = "Move the data to the newest datamine tag (or -- --ref <tag>): roster, aircraft, index and missile files and a change summary, then refit the missile model"
+run = "uv run --project apps/pipeline bfm-pipeline update"
+depends_post = ["data:fit-missiles"]
+
 [tasks."data:fit-missiles"]
 description = "Refit the shared missile model (data/missile-model.json: drag curve, end condition) to the game's launch tables"
 dir = "apps/frontend"

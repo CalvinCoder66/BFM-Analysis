@@ -1,0 +1,1173 @@
+{
+  "source": "datamine",
+  "gamePatch": "2.59.0.65",
+  "datamineRef": "2.59.0.65",
+  "aircraft": [
+    {
+      "id": "av-8b-plus",
+      "name": "AV-8B Plus Harrier",
+      "nation": "USA",
+      "br": 13.0,
+      "variants": [
+        {"id": "av_8b_plus", "name": "AV-8B Plus Harrier", "nation": "USA", "br": 13.0},
+        {"id": "av_8b_plus_italy", "name": "AV-8B Plus Harrier", "nation": "Italy", "br": 13.0}
+      ],
+      "validated": false
+    },
+    {
+      "id": "ef-2000-aesa",
+      "name": "EF-2000 (AESA)",
+      "nation": "Germany",
+      "br": 14.7,
+      "variants": [{"id": "ef_2000_aesa", "name": "EF-2000 (AESA)", "nation": "Germany", "br": 14.7}],
+      "validated": false
+    },
+    {
+      "id": "ef-2000-block-10",
+      "name": "EF-2000 Typhoon (Block 10 T2)",
+      "nation": "Germany",
+      "br": 14.3,
+      "variants": [
+        {
+          "id": "ef_2000_block_10",
+          "name": "EF-2000 Typhoon (Block 10 T2)",
+          "nation": "Germany",
+          "br": 14.3
+        }
+      ],
+      "validated": false
+    },
+    {
+      "id": "ef-2000-fgr4",
+      "name": "EF-2000 Typhoon FGR.4",
+      "nation": "Britain",
+      "br": 14.3,
+      "variants": [{"id": "ef_2000_fgr4", "name": "EF-2000 Typhoon FGR.4", "nation": "Britain", "br": 14.3}],
+      "validated": true
+    },
+    {
+      "id": "ef-2000-typhoon-aesa",
+      "name": "EF-2000 Typhoon (AESA)",
+      "nation": "Britain",
+      "br": 14.7,
+      "variants": [
+        {
+          "id": "ef_2000_typhoon_aesa",
+          "name": "EF-2000 Typhoon (AESA)",
+          "nation": "Britain",
+          "br": 14.7
+        }
+      ],
+      "validated": false
+    },
+    {
+      "id": "ef-2000a",
+      "name": "F-2000A Typhoon",
+      "nation": "Italy",
+      "br": 14.3,
+      "variants": [{"id": "ef_2000a", "name": "F-2000A Typhoon", "nation": "Italy", "br": 14.3}],
+      "validated": false
+    },
+    {
+      "id": "ef-2000a-aesa",
+      "name": "F-2000A (AESA) Typhoon",
+      "nation": "Italy",
+      "br": 14.7,
+      "variants": [{"id": "ef_2000a_aesa", "name": "F-2000A (AESA) Typhoon", "nation": "Italy", "br": 14.7}],
+      "validated": false
+    },
+    {
+      "id": "f-14a-early",
+      "name": "F-14A Tomcat (Early)",
+      "nation": "USA",
+      "br": 12.7,
+      "variants": [{"id": "f_14a_early", "name": "F-14A Tomcat (Early)", "nation": "USA", "br": 12.7}],
+      "validated": false
+    },
+    {
+      "id": "f-14a-iriaf",
+      "name": "F-14A Tomcat (Early) IRIAF",
+      "nation": "USA",
+      "br": 13.7,
+      "variants": [{"id": "f_14a_iriaf", "name": "F-14A Tomcat (Early) IRIAF", "nation": "USA", "br": 13.7}],
+      "validated": false
+    },
+    {
+      "id": "f-14b",
+      "name": "F-14B Tomcat",
+      "nation": "USA",
+      "br": 13.0,
+      "variants": [{"id": "f_14b", "name": "F-14B Tomcat", "nation": "USA", "br": 13.0}],
+      "validated": false
+    },
+    {
+      "id": "f-14d",
+      "name": "F-14D Super Tomcat",
+      "nation": "USA",
+      "br": 13.0,
+      "variants": [
+        {"id": "f_14d", "name": "F-14D Super Tomcat", "nation": "USA", "br": 13.0},
+        {"id": "f_14d_vf_11", "name": "F-14D (VF-11) Super Tomcat", "nation": "USA", "br": 13.0}
+      ],
+      "validated": false
+    },
+    {
+      "id": "f-15a",
+      "name": "F-15A Eagle",
+      "nation": "USA",
+      "br": 12.7,
+      "variants": [
+        {"id": "f_15a", "name": "F-15A Eagle", "nation": "USA", "br": 12.7},
+        {"id": "f_15a_iaf", "name": "F-15A Baz", "nation": "Israel", "br": 12.7}
+      ],
+      "validated": false
+    },
+    {
+      "id": "f-15c-baz-msip",
+      "name": "F-15C Baz (Improved) Meshupar",
+      "nation": "Israel",
+      "br": 13.7,
+      "variants": [
+        {
+          "id": "f_15c_baz_msip",
+          "name": "F-15C Baz (Improved) Meshupar",
+          "nation": "Israel",
+          "br": 13.7
+        }
+      ],
+      "validated": false
+    },
+    {
+      "id": "f-15c-golden-eagle",
+      "name": "F-15C Golden Eagle",
+      "nation": "USA",
+      "br": 14.3,
+      "variants": [{"id": "f_15c_golden_eagle", "name": "F-15C Golden Eagle", "nation": "USA", "br": 14.3}],
+      "validated": false
+    },
+    {
+      "id": "f-15c-msip2",
+      "name": "F-15C MSIP II Eagle",
+      "nation": "USA",
+      "br": 13.7,
+      "variants": [{"id": "f_15c_msip2", "name": "F-15C MSIP II Eagle", "nation": "USA", "br": 13.7}],
+      "validated": false
+    },
+    {
+      "id": "f-15e",
+      "name": "F-15E Strike Eagle",
+      "nation": "USA",
+      "br": 14.0,
+      "variants": [{"id": "f_15e", "name": "F-15E Strike Eagle", "nation": "USA", "br": 14.0}],
+      "validated": false
+    },
+    {
+      "id": "f-15i-raam",
+      "name": "F-15I Ra’am",
+      "nation": "Israel",
+      "br": 14.0,
+      "variants": [{"id": "f_15i_raam", "name": "F-15I Ra’am", "nation": "Israel", "br": 14.0}],
+      "validated": false
+    },
+    {
+      "id": "f-15j",
+      "name": "F-15J Eagle",
+      "nation": "Japan",
+      "br": 12.7,
+      "variants": [{"id": "f_15j", "name": "F-15J Eagle", "nation": "Japan", "br": 12.7}],
+      "validated": false
+    },
+    {
+      "id": "f-15j-kai",
+      "name": "F-15J(M) Eagle",
+      "nation": "Japan",
+      "br": 13.7,
+      "variants": [{"id": "f_15j_kai", "name": "F-15J(M) Eagle", "nation": "Japan", "br": 13.7}],
+      "validated": false
+    },
+    {
+      "id": "f-16a-block-10",
+      "name": "F-16A Block 10 Fighting Falcon",
+      "nation": "USA",
+      "br": 12.3,
+      "variants": [
+        {
+          "id": "f_16a_block_10",
+          "name": "F-16A Block 10 Fighting Falcon",
+          "nation": "USA",
+          "br": 12.3
+        },
+        {"id": "f_16a_block_10_iaf", "name": "F-16A Block 10 Netz", "nation": "Israel", "br": 12.3}
+      ],
+      "validated": false
+    },
+    {
+      "id": "f-16a-block-10-netz-mod",
+      "name": "F-16A Block 10 Netz (Mod)",
+      "nation": "Israel",
+      "br": 12.3,
+      "variants": [
+        {
+          "id": "f_16a_block_10_netz_mod",
+          "name": "F-16A Block 10 Netz (Mod)",
+          "nation": "Israel",
+          "br": 12.3
+        }
+      ],
+      "validated": false
+    },
+    {
+      "id": "f-16a-block-10-norway",
+      "name": "F-16A Block 10 Fighting Falcon",
+      "nation": "Sweden",
+      "br": 12.3,
+      "variants": [
+        {
+          "id": "f_16a_block_10_norway",
+          "name": "F-16A Block 10 Fighting Falcon",
+          "nation": "Sweden",
+          "br": 12.3
+        }
+      ],
+      "validated": false
+    },
+    {
+      "id": "f-16a-block-15-adf",
+      "name": "F-16A Block 15 ADF Fighting Falcon",
+      "nation": "USA",
+      "br": 13.3,
+      "variants": [
+        {
+          "id": "f_16a_block_15_adf",
+          "name": "F-16A Block 15 ADF Fighting Falcon",
+          "nation": "USA",
+          "br": 13.3
+        }
+      ],
+      "validated": false
+    },
+    {
+      "id": "f-16a-block-15-adf-italy",
+      "name": "F-16A Block 15 ADF Fighting Falcon",
+      "nation": "Italy",
+      "br": 13.3,
+      "variants": [
+        {
+          "id": "f_16a_block_15_adf_italy",
+          "name": "F-16A Block 15 ADF Fighting Falcon",
+          "nation": "Italy",
+          "br": 13.3
+        }
+      ],
+      "validated": false
+    },
+    {
+      "id": "f-16a-block-15-belgium",
+      "name": "F-16A Block 15 Fighting Falcon",
+      "nation": "France",
+      "br": 12.7,
+      "variants": [
+        {
+          "id": "f_16a_block_15_belgium",
+          "name": "F-16A Block 15 Fighting Falcon",
+          "nation": "France",
+          "br": 12.7
+        }
+      ],
+      "validated": false
+    },
+    {
+      "id": "f-16a-block-15-ocu-belgium",
+      "name": "F-16A Block 15 OCU Fighting Falcon",
+      "nation": "France",
+      "br": 12.7,
+      "variants": [
+        {
+          "id": "f_16a_block_15_ocu_belgium",
+          "name": "F-16A Block 15 OCU Fighting Falcon",
+          "nation": "France",
+          "br": 12.7
+        }
+      ],
+      "validated": false
+    },
+    {
+      "id": "f-16a-block-15-ocu-thailand",
+      "name": "F-16A Block 15 OCU Fighting Falcon",
+      "nation": "Japan",
+      "br": 13.7,
+      "variants": [
+        {
+          "id": "f_16a_block_15_ocu_thailand",
+          "name": "F-16A Block 15 OCU Fighting Falcon",
+          "nation": "Japan",
+          "br": 13.7
+        }
+      ],
+      "validated": false
+    },
+    {
+      "id": "f-16a-block-20-mlu",
+      "name": "F-16A Block 20 MLU Fighting Falcon",
+      "nation": "China",
+      "br": 13.3,
+      "variants": [
+        {
+          "id": "f_16a_block_20_mlu",
+          "name": "F-16A Block 20 MLU Fighting Falcon",
+          "nation": "China",
+          "br": 13.3
+        },
+        {
+          "id": "f_16am_block_20_mlu_netherlands",
+          "name": "F-16AM Block 20 MLU Fighting Falcon",
+          "nation": "France",
+          "br": 13.7
+        },
+        {
+          "id": "f_16am_block_20_mlu_norway",
+          "name": "F-16AM Block 20 MLU Fighting Falcon",
+          "nation": "Sweden",
+          "br": 13.7
+        }
+      ],
+      "validated": false
+    },
+    {
+      "id": "f-16a-block-5-netherlands",
+      "name": "F-16A Block 5 Fighting Falcon",
+      "nation": "France",
+      "br": 12.3,
+      "variants": [
+        {
+          "id": "f_16a_block_5_netherlands",
+          "name": "F-16A Block 5 Fighting Falcon",
+          "nation": "France",
+          "br": 12.3
+        }
+      ],
+      "validated": false
+    },
+    {
+      "id": "f-16a-block-72v-china",
+      "name": "F-16V Block 72 Fighting Falcon",
+      "nation": "China",
+      "br": 14.3,
+      "variants": [
+        {
+          "id": "f_16a_block_72v_china",
+          "name": "F-16V Block 72 Fighting Falcon",
+          "nation": "China",
+          "br": 14.3
+        }
+      ],
+      "validated": false
+    },
+    {
+      "id": "f-16aj",
+      "name": "F-16AJ Fighting Falcon",
+      "nation": "Japan",
+      "br": 12.7,
+      "variants": [{"id": "f_16aj", "name": "F-16AJ Fighting Falcon", "nation": "Japan", "br": 12.7}],
+      "validated": false
+    },
+    {
+      "id": "f-16am-block-15-mlu-belgium",
+      "name": "F-16AM Block 15 MLU Fighting Falcon",
+      "nation": "France",
+      "br": 13.7,
+      "variants": [
+        {
+          "id": "f_16am_block_15_mlu_belgium",
+          "name": "F-16AM Block 15 MLU Fighting Falcon",
+          "nation": "France",
+          "br": 13.7
+        }
+      ],
+      "validated": false
+    },
+    {
+      "id": "f-16c-block-40-barak-2",
+      "name": "F-16C Block 40 Barak II",
+      "nation": "Israel",
+      "br": 13.7,
+      "variants": [
+        {
+          "id": "f_16c_block_40_barak_2",
+          "name": "F-16C Block 40 Barak II",
+          "nation": "Israel",
+          "br": 13.7
+        }
+      ],
+      "validated": false
+    },
+    {
+      "id": "f-16c-block-50",
+      "name": "F-16CM Block 50 Fighting Falcon",
+      "nation": "USA",
+      "br": 13.7,
+      "variants": [
+        {
+          "id": "f_16c_block_50",
+          "name": "F-16CM Block 50 Fighting Falcon",
+          "nation": "USA",
+          "br": 13.7
+        }
+      ],
+      "validated": false
+    },
+    {
+      "id": "f-16c-block-52-aesa",
+      "name": "F-16CM Block 52 PoBIT Fighting Falcon",
+      "nation": "USA",
+      "br": 14.3,
+      "variants": [
+        {
+          "id": "f_16c_block_52_aesa",
+          "name": "F-16CM Block 52 PoBIT Fighting Falcon",
+          "nation": "USA",
+          "br": 14.3
+        }
+      ],
+      "validated": false
+    },
+    {
+      "id": "f-16d-block-40-barak-2",
+      "name": "F-16D Block 40 Barak II",
+      "nation": "Israel",
+      "br": 13.3,
+      "variants": [
+        {
+          "id": "f_16d_block_40_barak_2",
+          "name": "F-16D Block 40 Barak II",
+          "nation": "Israel",
+          "br": 13.3
+        }
+      ],
+      "validated": false
+    },
+    {
+      "id": "f-16i-sufa",
+      "name": "F-16I Sufa",
+      "nation": "Israel",
+      "br": 13.7,
+      "variants": [{"id": "f_16i_sufa", "name": "F-16I Sufa", "nation": "Israel", "br": 13.7}],
+      "validated": false
+    },
+    {
+      "id": "f-16xl",
+      "name": "F-16XL-1",
+      "nation": "USA",
+      "br": 13.0,
+      "variants": [{"id": "f_16xl", "name": "F-16XL-1", "nation": "USA", "br": 13.0}],
+      "validated": false
+    },
+    {
+      "id": "f-20a",
+      "name": "F-20A Tigershark",
+      "nation": "USA",
+      "br": 12.3,
+      "variants": [{"id": "f_20a", "name": "F-20A Tigershark", "nation": "USA", "br": 12.3}],
+      "validated": false
+    },
+    {
+      "id": "f-2a",
+      "name": "F-2A Viper Zero",
+      "nation": "Japan",
+      "br": 13.7,
+      "variants": [{"id": "f_2a", "name": "F-2A Viper Zero", "nation": "Japan", "br": 13.7}],
+      "validated": false
+    },
+    {
+      "id": "f-2a-adtw",
+      "name": "F-2A ADTW Viper Zero",
+      "nation": "Japan",
+      "br": 13.0,
+      "variants": [{"id": "f_2a_adtw", "name": "F-2A ADTW Viper Zero", "nation": "Japan", "br": 13.0}],
+      "validated": false
+    },
+    {
+      "id": "f-4e-kurnass-2000",
+      "name": "F-4E Kurnass 2000",
+      "nation": "Israel",
+      "br": 12.3,
+      "variants": [{"id": "f-4e_kurnass_2000", "name": "F-4E Kurnass 2000", "nation": "Israel", "br": 12.3}],
+      "validated": false
+    },
+    {
+      "id": "f-4ej-kai",
+      "name": "F-4EJ Kai Phantom II",
+      "nation": "Japan",
+      "br": 12.3,
+      "variants": [{"id": "f-4ej_kai", "name": "F-4EJ Kai Phantom II", "nation": "Japan", "br": 12.3}],
+      "validated": false
+    },
+    {
+      "id": "f-4f-kws-lv",
+      "name": "F-4F KWS LV (ICE) Phantom II",
+      "nation": "Germany",
+      "br": 13.0,
+      "variants": [
+        {
+          "id": "f-4f_kws_lv",
+          "name": "F-4F KWS LV (ICE) Phantom II",
+          "nation": "Germany",
+          "br": 13.0
+        },
+        {"id": "f_4e_aup_greece", "name": "F-4E AUP Phantom II", "nation": "Israel", "br": 13.0}
+      ],
+      "validated": false
+    },
+    {
+      "id": "f-4j",
+      "name": "F-4J Phantom II",
+      "nation": "USA",
+      "br": 12.0,
+      "variants": [
+        {"id": "f-4j", "name": "F-4J Phantom II", "nation": "USA", "br": 12.0},
+        {"id": "f-4jk", "name": "F-4J(UK) Phantom II", "nation": "Britain", "br": 12.0}
+      ],
+      "validated": false
+    },
+    {
+      "id": "f-4k",
+      "name": "Phantom FG.1",
+      "nation": "Britain",
+      "br": 12.0,
+      "variants": [{"id": "f-4k", "name": "Phantom FG.1", "nation": "Britain", "br": 12.0}],
+      "validated": false
+    },
+    {
+      "id": "f-4m-fgr2",
+      "name": "Phantom FGR.2",
+      "nation": "Britain",
+      "br": 12.0,
+      "variants": [{"id": "f-4m_fgr2", "name": "Phantom FGR.2", "nation": "Britain", "br": 12.0}],
+      "validated": false
+    },
+    {
+      "id": "f-4s",
+      "name": "F-4S Phantom II",
+      "nation": "USA",
+      "br": 12.0,
+      "variants": [{"id": "f-4s", "name": "F-4S Phantom II", "nation": "USA", "br": 12.0}],
+      "validated": false
+    },
+    {
+      "id": "f-5th-thailand",
+      "name": "F-5TH Super Tigris TCU",
+      "nation": "Japan",
+      "br": 13.0,
+      "variants": [{"id": "f-5th_thailand", "name": "F-5TH Super Tigris TCU", "nation": "Japan", "br": 13.0}],
+      "validated": false
+    },
+    {
+      "id": "fa-18a",
+      "name": "F/A-18A Hornet",
+      "nation": "USA",
+      "br": 12.3,
+      "variants": [
+        {"id": "fa_18a", "name": "F/A-18A Hornet", "nation": "USA", "br": 12.3},
+        {"id": "fa_18a_raaf", "name": "F/A-18A Hornet", "nation": "Britain", "br": 12.3},
+        {"id": "cf_188a_canada", "name": "CF-188A Hornet", "nation": "Britain", "br": 12.7}
+      ],
+      "validated": false
+    },
+    {
+      "id": "fa-18a-hug-2-raaf",
+      "name": "AF/A-18A (HUG 2.4) Hornet",
+      "nation": "Britain",
+      "br": 14.0,
+      "variants": [
+        {
+          "id": "fa_18a_hug_2_raaf",
+          "name": "AF/A-18A (HUG 2.4) Hornet",
+          "nation": "Britain",
+          "br": 14.0
+        }
+      ],
+      "validated": false
+    },
+    {
+      "id": "fa-18c-early",
+      "name": "F/A-18C (Early) Hornet",
+      "nation": "USA",
+      "br": 12.7,
+      "variants": [{"id": "fa_18c_early", "name": "F/A-18C (Early) Hornet", "nation": "USA", "br": 12.7}],
+      "validated": false
+    },
+    {
+      "id": "fa-18c-finland",
+      "name": "F-18C Hornet",
+      "nation": "Sweden",
+      "br": 14.0,
+      "variants": [{"id": "fa_18c_finland", "name": "F-18C Hornet", "nation": "Sweden", "br": 14.0}],
+      "validated": false
+    },
+    {
+      "id": "fa-18c-late",
+      "name": "F/A-18C (Late) Hornet",
+      "nation": "USA",
+      "br": 14.0,
+      "variants": [{"id": "fa_18c_late", "name": "F/A-18C (Late) Hornet", "nation": "USA", "br": 14.0}],
+      "validated": false
+    },
+    {
+      "id": "fa-18c-late-switzerland",
+      "name": "F/A-18C (Late) Hornet",
+      "nation": "Germany",
+      "br": 14.0,
+      "variants": [
+        {
+          "id": "fa_18c_late_switzerland",
+          "name": "F/A-18C (Late) Hornet",
+          "nation": "Germany",
+          "br": 14.0
+        },
+        {"id": "fa_18c_switzerland", "name": "F/A-18C Hornet", "nation": "Germany", "br": 12.7}
+      ],
+      "validated": false
+    },
+    {
+      "id": "fa-18c-mlu-2-finland",
+      "name": "F/A-18C MLU 2 Hornet",
+      "nation": "Sweden",
+      "br": 14.0,
+      "variants": [
+        {
+          "id": "fa_18c_mlu_2_finland",
+          "name": "F/A-18C MLU 2 Hornet",
+          "nation": "Sweden",
+          "br": 14.0
+        }
+      ],
+      "validated": false
+    },
+    {
+      "id": "fa-18d-late-malaysia",
+      "name": "F/A-18D (Late) Hornet",
+      "nation": "Japan",
+      "br": 14.0,
+      "variants": [
+        {
+          "id": "fa_18d_late_malaysia",
+          "name": "F/A-18D (Late) Hornet",
+          "nation": "Japan",
+          "br": 14.0
+        }
+      ],
+      "validated": false
+    },
+    {
+      "id": "fa-18e-block-2",
+      "name": "F/A-18E (Block 2) Super Hornet",
+      "nation": "USA",
+      "br": 14.3,
+      "variants": [
+        {
+          "id": "fa_18e_block_2",
+          "name": "F/A-18E (Block 2) Super Hornet",
+          "nation": "USA",
+          "br": 14.3
+        }
+      ],
+      "validated": false
+    },
+    {
+      "id": "fa-18f-block-2-raaf",
+      "name": "F/A-18F (Block 2) Super Hornet",
+      "nation": "Britain",
+      "br": 14.3,
+      "variants": [
+        {
+          "id": "fa_18f_block_2_raaf",
+          "name": "F/A-18F (Block 2) Super Hornet",
+          "nation": "Britain",
+          "br": 14.3
+        }
+      ],
+      "validated": false
+    },
+    {
+      "id": "harrier-gr7",
+      "name": "Harrier GR.7",
+      "nation": "Britain",
+      "br": 12.3,
+      "variants": [{"id": "harrier_gr7", "name": "Harrier GR.7", "nation": "Britain", "br": 12.3}],
+      "validated": false
+    },
+    {
+      "id": "j-10a",
+      "name": "J-10A (Early) Vigorous Dragon",
+      "nation": "China",
+      "br": 13.7,
+      "variants": [{"id": "j_10a", "name": "J-10A (Early) Vigorous Dragon", "nation": "China", "br": 13.7}],
+      "validated": false
+    },
+    {
+      "id": "j-10c",
+      "name": "J-10C Vigorous Dragon",
+      "nation": "China",
+      "br": 14.3,
+      "variants": [{"id": "j_10c", "name": "J-10C Vigorous Dragon", "nation": "China", "br": 14.3}],
+      "validated": false
+    },
+    {
+      "id": "j-11",
+      "name": "J-11 Responsive Dragon",
+      "nation": "China",
+      "br": 13.0,
+      "variants": [{"id": "j_11", "name": "J-11 Responsive Dragon", "nation": "China", "br": 13.0}],
+      "validated": false
+    },
+    {
+      "id": "j-11a",
+      "name": "J-11A Responsive Dragon",
+      "nation": "China",
+      "br": 13.3,
+      "variants": [{"id": "j_11a", "name": "J-11A Responsive Dragon", "nation": "China", "br": 13.3}],
+      "validated": false
+    },
+    {
+      "id": "j-11b",
+      "name": "J-11B Responsive Dragon",
+      "nation": "China",
+      "br": 13.7,
+      "variants": [{"id": "j_11b", "name": "J-11B Responsive Dragon", "nation": "China", "br": 13.7}],
+      "validated": false
+    },
+    {
+      "id": "j-15t",
+      "name": "J-15T Flying Shark",
+      "nation": "China",
+      "br": 14.7,
+      "variants": [{"id": "j_15t", "name": "J-15T Flying Shark", "nation": "China", "br": 14.7}],
+      "validated": false
+    },
+    {
+      "id": "j-16",
+      "name": "J-16 Hidden Dragon",
+      "nation": "China",
+      "br": 14.7,
+      "variants": [{"id": "j_16", "name": "J-16 Hidden Dragon", "nation": "China", "br": 14.7}],
+      "validated": false
+    },
+    {
+      "id": "j-8f",
+      "name": "J-8F",
+      "nation": "China",
+      "br": 13.0,
+      "variants": [{"id": "j_8f", "name": "J-8F", "nation": "China", "br": 13.0}],
+      "validated": false
+    },
+    {
+      "id": "jf-17",
+      "name": "JF-17 Thunder",
+      "nation": "China",
+      "br": 13.3,
+      "variants": [{"id": "jf_17", "name": "JF-17 Thunder", "nation": "China", "br": 13.3}],
+      "validated": false
+    },
+    {
+      "id": "jh-7a",
+      "name": "JH-7A Flying Leopard",
+      "nation": "China",
+      "br": 12.3,
+      "variants": [
+        {"id": "jh_7a", "name": "JH-7A Flying Leopard", "nation": "China", "br": 12.3},
+        {
+          "id": "jh_7a_prototype",
+          "name": "JH-7A (Prototype) Flying Leopard",
+          "nation": "China",
+          "br": 12.3
+        }
+      ],
+      "validated": false
+    },
+    {
+      "id": "jh-7a2",
+      "name": "JH-7A2 Flying Leopard",
+      "nation": "China",
+      "br": 13.0,
+      "variants": [{"id": "jh_7a2", "name": "JH-7A2 Flying Leopard", "nation": "China", "br": 13.0}],
+      "validated": false
+    },
+    {
+      "id": "kfir-c10-colombia",
+      "name": "Kfir C.10 (Block 60)",
+      "nation": "Israel",
+      "br": 13.3,
+      "variants": [{"id": "kfir_c10_colombia", "name": "Kfir C.10 (Block 60)", "nation": "Israel", "br": 13.3}],
+      "validated": false
+    },
+    {
+      "id": "kfir-c7",
+      "name": "Kfir C.7",
+      "nation": "Israel",
+      "br": 12.0,
+      "variants": [{"id": "kfir_c7", "name": "Kfir C.7", "nation": "Israel", "br": 12.0}],
+      "validated": false
+    },
+    {
+      "id": "m-346fa",
+      "name": "M-346FA Master",
+      "nation": "Italy",
+      "br": 13.0,
+      "variants": [{"id": "m_346fa", "name": "M-346FA Master", "nation": "Italy", "br": 13.0}],
+      "validated": false
+    },
+    {
+      "id": "mig-21-bison",
+      "name": "MiG-21 Bison",
+      "nation": "Britain",
+      "br": 12.3,
+      "variants": [{"id": "mig-21_bison", "name": "MiG-21 Bison", "nation": "Britain", "br": 12.3}],
+      "validated": false
+    },
+    {
+      "id": "mig-29-9-12-germany",
+      "name": "MiG-29 (9-12A)",
+      "nation": "Germany",
+      "br": 12.7,
+      "variants": [
+        {"id": "mig_29_9_12_germany", "name": "MiG-29 (9-12A)", "nation": "Germany", "br": 12.7},
+        {"id": "mig_29_9_12", "name": "MiG-29 (9-12)", "nation": "USSR", "br": 12.7},
+        {"id": "mig_29_9_12_sniper", "name": "MiG-29 Sniper", "nation": "Italy", "br": 12.7},
+        {"id": "mig_29_9_12b_hungary", "name": "MiG-29 (9-12B)", "nation": "Italy", "br": 12.7}
+      ],
+      "validated": false
+    },
+    {
+      "id": "mig-29-9-12g",
+      "name": "MiG-29 (9-12G)",
+      "nation": "Germany",
+      "br": 13.0,
+      "variants": [
+        {"id": "mig_29_9_12g", "name": "MiG-29 (9-12G)", "nation": "Germany", "br": 13.0},
+        {"id": "mig_29n", "name": "MiG-29N (9-12SD)", "nation": "Japan", "br": 13.3}
+      ],
+      "validated": false
+    },
+    {
+      "id": "mig-29-9-13",
+      "name": "MiG-29 (9-13)",
+      "nation": "USSR",
+      "br": 13.0,
+      "variants": [{"id": "mig_29_9_13", "name": "MiG-29 (9-13)", "nation": "USSR", "br": 13.0}],
+      "validated": false
+    },
+    {
+      "id": "mig-29kr-9-41r",
+      "name": "MiG-29KR (9-41R)",
+      "nation": "USSR",
+      "br": 13.7,
+      "variants": [{"id": "mig_29kr_9_41r", "name": "MiG-29KR (9-41R)", "nation": "USSR", "br": 13.7}],
+      "validated": false
+    },
+    {
+      "id": "mig-29m-9-15",
+      "name": "MiG-29M (9-15)",
+      "nation": "USSR",
+      "br": 13.7,
+      "variants": [{"id": "mig_29m_9_15", "name": "MiG-29M (9-15)", "nation": "USSR", "br": 13.7}],
+      "validated": false
+    },
+    {
+      "id": "mig-29smt-9-19",
+      "name": "MiG-29SMT (9-19)",
+      "nation": "USSR",
+      "br": 13.3,
+      "variants": [{"id": "mig_29smt_9_19", "name": "MiG-29SMT (9-19)", "nation": "USSR", "br": 13.3}],
+      "validated": false
+    },
+    {
+      "id": "mig-35",
+      "name": "MiG-35",
+      "nation": "USSR",
+      "br": 14.3,
+      "variants": [{"id": "mig_35", "name": "MiG-35", "nation": "USSR", "br": 14.3}],
+      "validated": false
+    },
+    {
+      "id": "mirage-2000-5ei",
+      "name": "Mirage 2000-5Ei",
+      "nation": "China",
+      "br": 14.0,
+      "variants": [{"id": "mirage_2000_5ei", "name": "Mirage 2000-5Ei", "nation": "China", "br": 14.0}],
+      "validated": false
+    },
+    {
+      "id": "mirage-2000-5f",
+      "name": "Mirage 2000-5F",
+      "nation": "France",
+      "br": 14.0,
+      "variants": [
+        {"id": "mirage_2000_5f", "name": "Mirage 2000-5F", "nation": "France", "br": 14.0},
+        {
+          "id": "mirage_2000_5eg_mk2_greece",
+          "name": "Mirage 2000-5EG",
+          "nation": "Israel",
+          "br": 14.0
+        }
+      ],
+      "validated": false
+    },
+    {
+      "id": "mirage-2000c-s5",
+      "name": "Mirage 2000C-S5",
+      "nation": "France",
+      "br": 12.3,
+      "variants": [
+        {"id": "mirage_2000c_s5", "name": "Mirage 2000C-S5", "nation": "France", "br": 12.3},
+        {"id": "mirage_2000c_s4", "name": "Mirage 2000C-S4", "nation": "France", "br": 12.3}
+      ],
+      "validated": false
+    },
+    {
+      "id": "mirage-2000d-r1",
+      "name": "Mirage 2000D-R1",
+      "nation": "France",
+      "br": 12.3,
+      "variants": [{"id": "mirage_2000d_r1", "name": "Mirage 2000D-R1", "nation": "France", "br": 12.3}],
+      "validated": false
+    },
+    {
+      "id": "mirage-2000d-rmv",
+      "name": "Mirage 2000D-RMV",
+      "nation": "France",
+      "br": 12.7,
+      "variants": [{"id": "mirage_2000d_rmv", "name": "Mirage 2000D-RMV", "nation": "France", "br": 12.7}],
+      "validated": false
+    },
+    {
+      "id": "mirage-4000",
+      "name": "Mirage 4000",
+      "nation": "France",
+      "br": 13.0,
+      "variants": [{"id": "mirage_4000", "name": "Mirage 4000", "nation": "France", "br": 13.0}],
+      "validated": false
+    },
+    {
+      "id": "mirage-f1c",
+      "name": "Mirage F1C",
+      "nation": "France",
+      "br": 12.0,
+      "variants": [
+        {"id": "mirage_f1c", "name": "Mirage F1C", "nation": "France", "br": 12.0},
+        {"id": "mirage_f1ct", "name": "Mirage F1CT", "nation": "France", "br": 12.0}
+      ],
+      "validated": false
+    },
+    {
+      "id": "mirage-f1c-200",
+      "name": "Mirage F1C-200",
+      "nation": "France",
+      "br": 12.0,
+      "variants": [{"id": "mirage_f1c_200", "name": "Mirage F1C-200", "nation": "France", "br": 12.0}],
+      "validated": false
+    },
+    {
+      "id": "rafale-c-f3",
+      "name": "Rafale C F3-R",
+      "nation": "France",
+      "br": 14.7,
+      "variants": [
+        {"id": "rafale_c_f3", "name": "Rafale C F3-R", "nation": "France", "br": 14.7},
+        {"id": "rafale_eg_greece", "name": "Rafale EG", "nation": "Israel", "br": 14.7}
+      ],
+      "validated": false
+    },
+    {
+      "id": "rafale-m-f3r",
+      "name": "Rafale M F3-R",
+      "nation": "France",
+      "br": 14.7,
+      "variants": [{"id": "rafale_m_f3r", "name": "Rafale M F3-R", "nation": "France", "br": 14.7}],
+      "validated": false
+    },
+    {
+      "id": "saab-ja37d",
+      "name": "JA37D Viggen",
+      "nation": "Sweden",
+      "br": 12.0,
+      "variants": [
+        {"id": "saab_ja37d", "name": "JA37D Viggen", "nation": "Sweden", "br": 12.0},
+        {"id": "saab_ja37di", "name": "JA37DI Viggen", "nation": "Sweden", "br": 13.0},
+        {"id": "saab_ja37di_f21", "name": "JA37DI Viggen F21", "nation": "Sweden", "br": 13.0}
+      ],
+      "validated": false
+    },
+    {
+      "id": "saab-jas39a",
+      "name": "JAS39A Gripen",
+      "nation": "Sweden",
+      "br": 13.0,
+      "variants": [{"id": "saab_jas39a", "name": "JAS39A Gripen", "nation": "Sweden", "br": 13.0}],
+      "validated": false
+    },
+    {
+      "id": "saab-jas39c",
+      "name": "JAS39C Gripen",
+      "nation": "Sweden",
+      "br": 13.7,
+      "variants": [
+        {"id": "saab_jas39c", "name": "JAS39C Gripen", "nation": "Sweden", "br": 13.7},
+        {"id": "saab_jas39c_hungary", "name": "JAS39EBS HU C Gripen", "nation": "Italy", "br": 13.7},
+        {"id": "saab_jas39c_south_africa", "name": "JAS39C Gripen", "nation": "Britain", "br": 13.7},
+        {"id": "saab_jas39c_thailand", "name": "JAS39C Gripen", "nation": "Japan", "br": 13.7}
+      ],
+      "validated": false
+    },
+    {
+      "id": "saab-jas39d",
+      "name": "JAS39D Gripen",
+      "nation": "Sweden",
+      "br": 13.7,
+      "variants": [{"id": "saab_jas39d", "name": "JAS39D Gripen", "nation": "Sweden", "br": 13.7}],
+      "validated": false
+    },
+    {
+      "id": "saab-jas39e",
+      "name": "JAS39E Gripen",
+      "nation": "Sweden",
+      "br": 14.3,
+      "variants": [{"id": "saab_jas39e", "name": "JAS39E Gripen", "nation": "Sweden", "br": 14.3}],
+      "validated": false
+    },
+    {
+      "id": "sea-harrier-fa2",
+      "name": "Sea Harrier FA 2",
+      "nation": "Britain",
+      "br": 13.0,
+      "variants": [{"id": "sea_harrier_fa2", "name": "Sea Harrier FA 2", "nation": "Britain", "br": 13.0}],
+      "validated": false
+    },
+    {
+      "id": "su-27",
+      "name": "Su-27",
+      "nation": "USSR",
+      "br": 13.0,
+      "variants": [{"id": "su_27", "name": "Su-27", "nation": "USSR", "br": 13.0}],
+      "validated": false
+    },
+    {
+      "id": "su-27sm",
+      "name": "Su-27SM",
+      "nation": "USSR",
+      "br": 13.7,
+      "variants": [{"id": "su_27sm", "name": "Su-27SM", "nation": "USSR", "br": 13.7}],
+      "validated": false
+    },
+    {
+      "id": "su-30mk2v-venezuela",
+      "name": "Su-30MK2 AMV",
+      "nation": "USSR",
+      "br": 13.3,
+      "variants": [{"id": "su_30mk2v_venezuela", "name": "Su-30MK2 AMV", "nation": "USSR", "br": 13.3}],
+      "validated": false
+    },
+    {
+      "id": "su-30mkk",
+      "name": "Su-30MKK",
+      "nation": "China",
+      "br": 13.3,
+      "variants": [{"id": "su_30mkk", "name": "Su-30MKK", "nation": "China", "br": 13.3}],
+      "validated": false
+    },
+    {
+      "id": "su-30mkm",
+      "name": "Su-30MKM",
+      "nation": "Japan",
+      "br": 14.3,
+      "variants": [{"id": "su_30mkm", "name": "Su-30MKM", "nation": "Japan", "br": 14.3}],
+      "validated": false
+    },
+    {
+      "id": "su-30sm",
+      "name": "Su-30SM",
+      "nation": "USSR",
+      "br": 14.3,
+      "variants": [{"id": "su_30sm", "name": "Su-30SM", "nation": "USSR", "br": 14.3}],
+      "validated": false
+    },
+    {
+      "id": "su-30sm2",
+      "name": "Su-30SM2",
+      "nation": "USSR",
+      "br": 14.7,
+      "variants": [{"id": "su_30sm2", "name": "Su-30SM2", "nation": "USSR", "br": 14.7}],
+      "validated": false
+    },
+    {
+      "id": "su-33",
+      "name": "Su-33",
+      "nation": "USSR",
+      "br": 13.0,
+      "variants": [{"id": "su_33", "name": "Su-33", "nation": "USSR", "br": 13.0}],
+      "validated": false
+    },
+    {
+      "id": "su-34",
+      "name": "Su-34",
+      "nation": "USSR",
+      "br": 13.7,
+      "variants": [{"id": "su_34", "name": "Su-34", "nation": "USSR", "br": 13.7}],
+      "validated": false
+    },
+    {
+      "id": "tornado-adv",
+      "name": "Tornado ADV",
+      "nation": "Italy",
+      "br": 12.0,
+      "variants": [{"id": "tornado_adv", "name": "Tornado ADV", "nation": "Italy", "br": 12.0}],
+      "validated": false
+    },
+    {
+      "id": "tornado-f3",
+      "name": "Tornado F.3",
+      "nation": "Britain",
+      "br": 12.0,
+      "variants": [{"id": "tornado_f3", "name": "Tornado F.3", "nation": "Britain", "br": 12.0}],
+      "validated": false
+    },
+    {
+      "id": "tornado-f3-late",
+      "name": "Tornado F.3 Late",
+      "nation": "Britain",
+      "br": 13.0,
+      "variants": [{"id": "tornado_f3_late", "name": "Tornado F.3 Late", "nation": "Britain", "br": 13.0}],
+      "validated": false
+    },
+    {
+      "id": "tornado-gr4",
+      "name": "Tornado GR.4",
+      "nation": "Britain",
+      "br": 12.3,
+      "variants": [{"id": "tornado_gr4", "name": "Tornado GR.4", "nation": "Britain", "br": 12.3}],
+      "validated": false
+    },
+    {
+      "id": "tornado-ids-de-assta3-sle",
+      "name": "Tornado IDS SLE",
+      "nation": "Germany",
+      "br": 12.3,
+      "variants": [
+        {
+          "id": "tornado_ids_de_assta3_sle",
+          "name": "Tornado IDS SLE",
+          "nation": "Germany",
+          "br": 12.3
+        }
+      ],
+      "validated": false
+    },
+    {
+      "id": "yak-141",
+      "name": "Yak-141",
+      "nation": "USSR",
+      "br": 12.7,
+      "variants": [{"id": "yak_141", "name": "Yak-141", "nation": "USSR", "br": 12.7}],
+      "validated": false
+    }
+  ]
+}

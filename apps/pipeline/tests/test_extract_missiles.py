@@ -13,6 +13,7 @@ import pytest
 from bfm_pipeline.extract.missiles import Missile, extract_missiles
 
 FIXTURE = json.loads((Path(__file__).parent / 'fixtures/missiles.json').read_text())
+AIM9M = 'gamedata/weapons/rocketguns/us_aim9m_sidewinder.blk'
 
 
 def files(blk: str) -> dict[str, Any]:
@@ -98,3 +99,33 @@ def test_only_air_to_air_rockets_are_missiles() -> None:
     # AGM-122 is an `aam` whose radar seeker cannot target aircraft; a drop tank has no
     # rocket file at all.
     assert extract('us_agm_122', 'fr_500l_m4000_drop_tank_1') == {}
+
+
+def test_reads_the_2_62_layout() -> None:
+    # 2.62 renamed `guidanceAutopilot` to `selfHomingAutopilot` and dropped `finsLatAccel` from
+    # some missiles (R-73, R-60): their fin G is then the G cap, `loadFactorMax` (AIM-9M: 30).
+    rocket = json.loads(json.dumps(FIXTURE['files'][AIM9M]['rocket']))
+    rocket['guidance']['selfHomingAutopilot'] = rocket['guidance'].pop('guidanceAutopilot')
+    del rocket['finsLatAccel']
+    missiles, failures = extract_missiles(
+        ['us_aim9m_sidewinder'], lambda _: {'rocket': rocket}, FIXTURE['names']
+    )
+    assert failures == []
+    old = extract('us_aim9m_sidewinder')['us_aim9m_sidewinder']
+    (new,) = missiles
+    assert new.guidance == old.guidance
+    assert (old.aero.finsLatAccel, old.aero.liftEstimated) == (37.5, None)
+    assert (new.aero.finsLatAccel, new.aero.liftEstimated) == (30, True)
+
+    # And `radarSeeker.active: true` became `semiActive: false` (AIM-120C-5) or true (AIM-7M).
+    def relaid(stem: str, semi_active: bool) -> Missile:
+        rocket = json.loads(json.dumps(FIXTURE['files'][f'gamedata/weapons/rocketguns/{stem}.blk']))
+        seeker = rocket['rocket']['guidance']['radarSeeker']
+        seeker.pop('active', None)
+        seeker['semiActive'] = semi_active
+        missiles, failures = extract_missiles([stem], lambda _: rocket, FIXTURE['names'])
+        assert failures == []
+        return missiles[0]
+
+    assert relaid('us_aim_120c_5', semi_active=False).guidance.seeker == 'arh'
+    assert relaid('us_aim7m_sparrow', semi_active=True).guidance.seeker == 'sarh'

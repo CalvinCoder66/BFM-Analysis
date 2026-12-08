@@ -259,6 +259,12 @@ in the turn timeline. Any change there is a frontend physics fix and doesn't aff
    opens a PR with the change and roster summary. The pipeline also writes a small
    `data/aircraft-index.json` (id, name, nation, BR, variants, source, patch, validated) so the
    dashboard can list every aircraft up front and load each full file only when it's picked.
+   Built: `mise run data:update` (newest tag, or `-- --ref <tag>`) rebuilds `data/`, re-pins
+   `pipeline.toml`, prints the change summary and refits the missile model; it writes nothing if
+   the new tag fails to extract. `.github/workflows/data-update.yml` runs it every Monday and
+   opens a `data/update-<tag>` PR. Opening PRs needs the repository setting "Allow GitHub Actions
+   to create and approve pull requests", and PRs opened with the workflow's token don't start CI
+   by themselves, so the workflow runs `mise run test` first and reports the result in the PR.
 
 Milestones 1–4 are fairly mechanical. Milestone 5 is the risky one, and its pace depends on flight
 data from milestone 3.

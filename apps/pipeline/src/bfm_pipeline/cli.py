@@ -10,20 +10,23 @@ from .blkx import get_path
 from .config import (
     AIRCRAFT_DIR,
     CACHE_DIR,
+    CONFIG_PATH,
     DATA_DIR,
     FLIGHTS_DIR,
+    INDEX_PATH,
     MISSILES_DIR,
     SCRATCH_DIR,
     load_config,
 )
 from .datamine import Datamine
-from .extract import extract_all
+from .extract import Extraction, extract_all
 from .fetch import Checkout, DatamineError, fetch, open_checkout
-from .output import write_aircraft, write_missiles
+from .output import write_aircraft, write_index, write_missiles
 from .report import write_extraction, write_roster
 from .roster import build_roster
 from .telemetry.analysis import analyse_run, load_run, summarise
 from .telemetry.recorder import DEFAULT_URL, RunMetadata, TelemetryUnavailable, record
+from .update import change_summary, newest_tag, pin_ref, remote_tags, snapshot
 
 app = typer.Typer(no_args_is_help=True, help='War Thunder datamine pipeline for BFM Analysis.')
 
@@ -81,30 +84,77 @@ def extract(
     scratch: Annotated[Path, typer.Option(help='Folder for extraction.json.')] = SCRATCH_DIR,
     aircraft: Annotated[Path, typer.Option(help='Folder for the aircraft files.')] = AIRCRAFT_DIR,
     missiles: Annotated[Path, typer.Option(help='Folder for the missile files.')] = MISSILES_DIR,
+    index: Annotated[Path, typer.Option(help='Path of the aircraft index.')] = INDEX_PATH,
 ) -> None:
-    """Extract every roster aircraft and the missiles they carry: EXTRACTION.md and the
-    dashboard's aircraft and missile files."""
+    """Extract every roster aircraft and the missiles they carry: EXTRACTION.md, the
+    dashboard's aircraft and missile files, and the aircraft index."""
     checkout = _checkout(ref, datamine)
     dm = Datamine(checkout.path)
     config = load_config()
     result = extract_all(dm, build_roster(dm, config.roster, checkout.provenance))
     report = write_extraction(result, out, scratch)
-    files = write_aircraft(result, aircraft, set(config.validation.validated))
+    validated = set(config.validation.validated)
+    files = write_aircraft(result, aircraft, validated)
+    write_index(result, index, validated)
     missile_files = write_missiles(result, missiles)
+    _report_extraction(result)
+    typer.echo(
+        f'wrote {report}, {scratch / "extraction.json"}, {len(files)} files in {aircraft}, '
+        f'{index} and {len(missile_files)} files in {missiles}'
+    )
+    if result.failures or result.missile_failures:
+        raise typer.Exit(1)
+
+
+def _report_extraction(result: Extraction) -> None:
     typer.echo(
         f'{len(result.aircraft)} aircraft extracted, {len(result.failures)} failed; '
         f'{len(result.missiles)} missiles, {len(result.missile_failures)} failed'
-    )
-    typer.echo(
-        f'wrote {report}, {scratch / "extraction.json"}, {len(files)} files in {aircraft} and '
-        f'{len(missile_files)} in {missiles}'
     )
     for failure in result.failures:
         typer.secho(f'  {failure.entry_id}: {failure.error}', fg='red', err=True)
     for failure in result.missile_failures:
         typer.secho(f'  {failure.id}: {failure.error}', fg='red', err=True)
+
+
+@app.command()
+def update(
+    ref: Annotated[
+        str | None, typer.Option(help='Datamine tag to move to (default: the newest).')
+    ] = None,
+    summary: Annotated[
+        Path | None, typer.Option(help='Also write the change summary (Markdown) here.')
+    ] = None,
+) -> None:
+    """Move the data to a datamine tag: rebuild the roster, aircraft, index and missile files,
+    pin the tag in pipeline.toml and print what changed. Writes nothing if extraction fails."""
+    config = load_config()
+    try:
+        target = ref or newest_tag(remote_tags(config.source.repo))
+    except DatamineError as error:
+        typer.secho(f'error: {error}', fg='red', err=True)
+        raise typer.Exit(1) from error
+    checkout = _checkout(target, None)
+    dm = Datamine(checkout.path)
+    roster_result = build_roster(dm, config.roster, checkout.provenance)
+    result = extract_all(dm, roster_result)
+    _report_extraction(result)
     if result.failures or result.missile_failures:
+        typer.secho(f'nothing written: {target} needs pipeline changes', fg='red', err=True)
         raise typer.Exit(1)
+    before = {'aircraft': snapshot(AIRCRAFT_DIR), 'missiles': snapshot(MISSILES_DIR)}
+    validated = set(config.validation.validated)
+    write_roster(roster_result, DATA_DIR)
+    write_extraction(result, DATA_DIR, SCRATCH_DIR)
+    write_aircraft(result, AIRCRAFT_DIR, validated)
+    write_index(result, INDEX_PATH, validated)
+    write_missiles(result, MISSILES_DIR)
+    pin_ref(CONFIG_PATH, target)
+    after = {'aircraft': snapshot(AIRCRAFT_DIR), 'missiles': snapshot(MISSILES_DIR)}
+    text = change_summary(config.source.ref, target, before, after)
+    typer.echo(text)
+    if summary is not None:
+        summary.write_text(text, encoding='utf-8')
 
 
 @app.command()

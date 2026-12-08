@@ -28,6 +28,7 @@
         "fireDelay": 0.0,
         "timeLife": 120.0,
         "maxDistance": 120000.0,
+        "loadFactorMax": 35.0,
         "guidanceType": "radar",
         "bulletType": "aam",
         "guidance": {
@@ -99,6 +100,7 @@
         "fireDelay": 0.0,
         "timeLife": 120.0,
         "maxDistance": 120000.0,
+        "loadFactorMax": 35.0,
         "guidanceType": "radar",
         "bulletType": "aam",
         "guidance": {
@@ -175,6 +177,7 @@
         "maxDistance": 70000.0,
         "extPressureToThrustMult": [101300.0, 1.0, 26500.0, 1.075],
         "CyK": 3.5,
+        "loadFactorMax": 25.0,
         "guidanceType": "radar",
         "bulletType": "aam",
         "CyMachMult": {
@@ -247,6 +250,7 @@
         "maxDistance": 70000.0,
         "extPressureToThrustMult": [101300.0, 1.0, 26500.0, 1.075],
         "CyK": 3.5,
+        "loadFactorMax": 25.0,
         "guidanceType": "radar",
         "bulletType": "aam",
         "CyMachMult": {
@@ -311,6 +315,7 @@
         "extPressureToThrustMult": [101300.0, 1.0, 16284.3, 1.223456],
         "timeLife": 160.0,
         "maxDistance": 185000.0,
+        "loadFactorMax": 25.0,
         "guidanceType": "radar",
         "bulletType": "aam",
         "propulsion0": {
@@ -389,6 +394,7 @@
         "fireDelay": 0.0,
         "timeLife": 60.0,
         "maxDistance": 18000.0,
+        "loadFactorMax": 30.0,
         "guidanceType": "optical",
         "bulletType": "aam",
         "guidance": {
@@ -451,6 +457,7 @@
         "fireDelay": 0.0,
         "timeLife": 60.0,
         "maxDistance": 18000.0,
+        "loadFactorMax": 30.0,
         "guidanceType": "optical",
         "bulletType": "aam",
         "guidance": {
@@ -513,6 +520,7 @@
         "fireDelay": 0.0,
         "timeLife": 60.0,
         "maxDistance": 18000.0,
+        "loadFactorMax": 18.0,
         "guidanceType": "radar",
         "bulletType": "aam",
         "guidance": {
@@ -562,6 +570,7 @@
         "fireDelay": 0.0,
         "timeLife": 60.0,
         "maxDistance": 18000.0,
+        "loadFactorMax": 18.0,
         "guidanceType": "optical",
         "bulletType": "aam",
         "guidance": {

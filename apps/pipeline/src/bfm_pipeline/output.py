@@ -1,5 +1,6 @@
-"""Write the files the dashboard loads: `data/aircraft/<id>.json` (milestone 7) and
-`data/missiles/<id>.json` (missiles milestone M1).
+"""Write the files the dashboard loads: `data/aircraft/<id>.json` (milestone 7), the
+`data/aircraft-index.json` that lists them (milestone 8) and `data/missiles/<id>.json` (missiles
+milestone M1).
 
 `AircraftFile` and `MissileFile` mirror the frontend's zod schemas
 (apps/frontend/src/data/aircraft-schema.ts and missile-schema.ts), so their field names follow
@@ -238,6 +239,48 @@ def write_aircraft(extraction: Extraction, out_dir: Path, validated: set[str]) -
             for a in extraction.aircraft
         },
     )
+
+
+class IndexEntry(BaseModel):
+    id: str
+    name: str
+    nation: str
+    br: float
+    variants: list[Variant]
+    validated: bool
+
+
+class AircraftIndex(BaseModel):
+    """Every aircraft file in one small file, so the dashboard can list them all up front and
+    load each full file only when it is picked."""
+
+    source: Literal['datamine'] = 'datamine'
+    gamePatch: str
+    datamineRef: str
+    aircraft: list[IndexEntry]
+
+
+def write_index(extraction: Extraction, path: Path, validated: set[str]) -> Path:
+    files = [
+        build_file(a, extraction.provenance, a.entry.id in validated) for a in extraction.aircraft
+    ]
+    index = AircraftIndex(
+        gamePatch=extraction.provenance.game_version,
+        datamineRef=extraction.provenance.ref,
+        aircraft=[
+            IndexEntry(
+                id=f.id,
+                name=f.name,
+                nation=f.nation,
+                br=f.br,
+                variants=f.variants,
+                validated=f.provenance.validated,
+            )
+            for f in sorted(files, key=lambda f: f.id)
+        ],
+    )
+    path.write_text(_dumps(index.model_dump()) + '\n', encoding='utf-8', newline='\n')
+    return path
 
 
 def build_missile_file(missile: Missile, provenance: Provenance) -> MissileFile:

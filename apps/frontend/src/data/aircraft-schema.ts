@@ -242,6 +242,33 @@ export const aircraftSchema = z
     }
   });
 
+/**
+ * data/aircraft-index.json: every generated aircraft file in one small file, so the picker can
+ * list them all without loading each one.
+ */
+export const aircraftIndexSchema = z.object({
+  source: z.literal('datamine'),
+  gamePatch: z.string().min(1),
+  datamineRef: z.string().min(1),
+  aircraft: z.array(
+    z.object({
+      id: idSchema,
+      name: z.string().min(1),
+      nation: z.string().min(1),
+      br: z.number().positive(),
+      variants: z.array(
+        z.object({
+          id: z.string().min(1),
+          name: z.string().min(1),
+          nation: z.string().min(1),
+          br: z.number().positive(),
+        }),
+      ),
+      validated: z.boolean(),
+    }),
+  ),
+});
+
 export type Aircraft = z.infer<typeof aircraftSchema>;
 export type Loadout = z.infer<typeof loadoutSchema>;
 export type Stores = z.infer<typeof storesSchema>;
