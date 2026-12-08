@@ -52,8 +52,15 @@ describe('missile data files', () => {
     expect(percentile(errors, 0.9)).toBeLessThan(0.15);
   });
 
-  it('reproduces the game’s maximum range at 5 km', () => {
-    const errors = shipped.flatMap((m) =>
+  it('reproduces the game’s maximum range at 5 km', { timeout: 20_000 }, () => {
+    // Each maxRange flies about 60 shots; missiles that differ only in name are checked once.
+    const distinct = new Map(
+      shipped.map((m) => {
+        const { id, name, aliases, notes, ...physics } = m;
+        return [JSON.stringify(physics), m] as const;
+      }),
+    );
+    const errors = [...distinct.values()].flatMap((m) =>
       launchTableShots(m)
         .filter((shot) => shot.launch.altitude_m === 5000)
         .map((shot) => {
