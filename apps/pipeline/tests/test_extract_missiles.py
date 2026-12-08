@@ -64,8 +64,10 @@ def test_guidance_and_loft_in_si() -> None:
     assert g.loft.elevation_rad == pytest.approx(math.radians(22), abs=1e-6)
     assert g.loft.targetElevation_rad == pytest.approx(math.radians(-3.5), abs=1e-6)
     assert (g.straightFlight_s, g.navigationGain, g.maxG, g.datalink) == (0.6, 6.0, 35.0, True)
-    assert g.activeRange_m == 20000
-    assert extract('us_aim9m_sidewinder')['us_aim9m_sidewinder'].guidance.loft is None
+    assert (g.activeRange_m, g.lockRange_m) == (20000, None)
+    # AIM-9M: an infrared seeker locks from rangeMax, 11 km (not rangeBand1, 3 km).
+    aim9m = extract('us_aim9m_sidewinder')['us_aim9m_sidewinder'].guidance
+    assert (aim9m.loft, aim9m.activeRange_m, aim9m.lockRange_m) == (None, None, 11000)
 
 
 def test_launch_tables_spell_out_each_shot_and_skip_range_only_tables() -> None:

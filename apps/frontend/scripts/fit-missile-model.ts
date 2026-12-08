@@ -63,6 +63,7 @@ function timeErrors(m: MissileModel): number[] {
     const flyout = simulateFlyout(missile, shot.launch, shot.target, {
       model: m,
       ignoreLimits: true,
+      ignoreLock: true,
     });
     if (flyout.outcome.kind === 'hit') return Math.log(flyout.outcome.time_s / shot.time_s);
     // A miss: the time of closest approach plus the time to fly the miss distance, which joins
@@ -184,7 +185,10 @@ console.log('time of flight, fitted', timeFit);
 const closing = { headOn: [] as number[], goingAway: [] as number[] };
 for (const { missile, shot } of shots) {
   if (shot.time_s >= 0.98 * missile.timeLife_s) continue;
-  const flyout = simulateFlyout(missile, shot.launch, shot.target, { model: fitted });
+  const flyout = simulateFlyout(missile, shot.launch, shot.target, {
+    model: fitted,
+    ignoreLock: true,
+  });
   const last = flyout.missile.at(-1);
   if (flyout.outcome.kind !== 'hit' || last === undefined) continue;
   closing[shot.target.aspect === 'head-on' ? 'headOn' : 'goingAway'].push(last.closing_ms);
@@ -196,7 +200,7 @@ console.log('end condition, closing speed (m/s)', end);
 // 3. Maximum range against the tables.
 const rangeErrors = shots.map(({ missile, shot }) => {
   const { range_m, ...target } = shot.target;
-  const r = maxRange(missile, shot.launch, target, full);
+  const r = maxRange(missile, shot.launch, target, full, { ignoreLock: true });
   return r === null ? Math.log(3) : Math.log(r.range_m / range_m);
 });
 const rangeFit = summary(rangeErrors);

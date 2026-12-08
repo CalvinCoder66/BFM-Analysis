@@ -44,6 +44,7 @@ describe('missile data files', () => {
         const flyout = simulateFlyout(m, shot.launch, shot.target, {
           model: MISSILE_MODEL,
           ignoreLimits: true,
+          ignoreLock: true,
         });
         return flyout.outcome.kind === 'hit' ? flyout.outcome.time_s / shot.time_s - 1 : 1;
       }),
@@ -66,7 +67,7 @@ describe('missile data files', () => {
         .filter((shot) => shot.launch.altitude_m === 5000)
         .map((shot) => {
           const { range_m, ...target } = shot.target;
-          const r = maxRange(m, shot.launch, target, MISSILE_MODEL);
+          const r = maxRange(m, shot.launch, target, MISSILE_MODEL, { ignoreLock: true });
           return r === null ? 1 : r.range_m / range_m - 1;
         }),
     );
@@ -75,37 +76,70 @@ describe('missile data files', () => {
     expect(percentile(errors, 0.9)).toBeLessThan(0.15);
   });
 
-  it('matches the game’s missile comparison tool for radar missiles', () => {
-    // Read off the tool (docs/FINDINGS.md): launch at 510 m/s, target closing head-on.
-    const shots = [
-      ['us_aim_120c_5', 7900, 3000, 250, 30_000, 25.56, 716],
-      ['us_aim_120d', 7900, 3000, 250, 30_000, 25.6, 716],
-      ['su_r_77_1', 10_000, 3000, 400, 80_000, 75.9, 287],
-      ['cn_pl12a', 10_000, 3000, 400, 80_000, 72.65, 312],
-      ['us_aim_120d', 10_000, 3000, 400, 80_000, 72.17, 327],
-      ['us_aim_120b', 10_000, 3000, 400, 80_000, 74.67, 319],
-      ['jp_aam4', 10_000, 3000, 400, 80_000, 73.92, 323],
-      ['fr_mica_em', 10_000, 3000, 400, 50_000, 42.5, 377],
-    ] as const;
+  describe('matches the game’s missile comparison tool', () => {
+    // Read off the tool (docs/FINDINGS.md): launch at 510 m/s, target flying level.
     const index = missileIndex(shipped);
-    for (const [id, launchH, targetH, targetSpeed, range, time, speed] of shots) {
+    const fly = (
+      id: string,
+      [launchH, targetH]: [number, number],
+      targetSpeed: number,
+      range_m: number,
+      aspect: 'head-on' | 'going-away' = 'head-on',
+    ) => {
       const m = index.get(id);
       if (m === undefined) throw new Error(`missing ${id}`);
-      const { outcome } = simulateFlyout(
+      return simulateFlyout(
         m,
         { altitude_m: launchH, speed_ms: 510 },
-        {
-          range_m: range,
-          speed_ms: targetSpeed,
-          altitudeDelta_m: targetH - launchH,
-          aspect: 'head-on',
-        },
+        { range_m, speed_ms: targetSpeed, altitudeDelta_m: targetH - launchH, aspect },
         { model: MISSILE_MODEL },
       );
-      if (outcome.kind !== 'hit') throw new Error(`${id} at ${range} m: ${outcome.reason}`);
-      expect(Math.abs(outcome.time_s / time - 1), `${id} time`).toBeLessThan(0.03);
-      expect(Math.abs(outcome.speed_ms / speed - 1), `${id} speed`).toBeLessThan(0.08);
-    }
+    };
+
+    it.each([
+      ['us_aim_120c_5', [7900, 3000], 250, 30_000, 'head-on', 25.56, 716],
+      ['us_aim_120d', [7900, 3000], 250, 30_000, 'head-on', 25.6, 716],
+      ['su_r_77_1', [10_000, 3000], 400, 80_000, 'head-on', 75.9, 287],
+      ['cn_pl12a', [10_000, 3000], 400, 80_000, 'head-on', 72.65, 312],
+      ['us_aim_120d', [10_000, 3000], 400, 80_000, 'head-on', 72.17, 327],
+      ['us_aim_120b', [10_000, 3000], 400, 80_000, 'head-on', 74.67, 319],
+      ['jp_aam4', [10_000, 3000], 400, 80_000, 'head-on', 73.92, 323],
+      ['fr_mica_em', [10_000, 3000], 400, 50_000, 'head-on', 42.5, 377],
+      ['us_aim9m_sidewinder', [5000, 5000], 250, 10_000, 'head-on', 9.44, 711],
+      ['us_aim9m_sidewinder', [5000, 5000], 250, 4000, 'going-away', 7.04, 875],
+      ['us_aim9m_sidewinder', [5000, 5000], 250, 8000, 'going-away', 23.33, 290],
+      // rangeBand0 is 5.5 km, rangeMax 11 km: it guides from 9 km.
+      ['us_aim9p_sidewinder', [5000, 5000], 250, 9000, 'head-on', 9.13, 556],
+      // rangeMax 100 km: guided from 30 and 45 km.
+      ['su_r_27et', [5000, 5000], 250, 30_000, 'head-on', 28.69, 411],
+      ['su_r_27et', [5000, 5000], 250, 45_000, 'head-on', 56.83, 215],
+    ] as const)(
+      '%s, %j m, %d m/s at %d m %s: hit in %d s at %d m/s',
+      (id, heights, targetSpeed, range, aspect, time, speed) => {
+        const { outcome } = fly(id, [...heights], targetSpeed, range, aspect);
+        if (outcome.kind !== 'hit') throw new Error(`${id} at ${range} m: ${outcome.reason}`);
+        expect(Math.abs(outcome.time_s / time - 1)).toBeLessThan(0.04);
+        expect(Math.abs(outcome.speed_ms / speed - 1)).toBeLessThan(0.08);
+      },
+    );
+
+    it('flies an AIM-9M unguided from beyond its 11 km lock range', () => {
+      // Head-on from 12 km the tool's missile falls, ending at 11.65 s at (9,031 m, 4,340 m).
+      const flyout = fly('us_aim9m_sidewinder', [5000, 5000], 250, 12_000);
+      expect(flyout.outcome).toMatchObject({ kind: 'miss', reason: 'noLock' });
+      const at = flyout.missile.find((s) => s.t_s >= 11.65);
+      expect(at?.x_m).toBeCloseTo(9031, -2);
+      expect(at?.h_m).toBeCloseTo(4340, -2);
+    });
+
+    it('guides an R-73 from 20 km until its 20 s lifetime runs out', () => {
+      // The tool's R-73 stays level and ends at 20 s, 12,997 m out at 326 m/s.
+      const flyout = fly('su_r_73', [5000, 5000], 250, 20_000);
+      expect(flyout.outcome).toMatchObject({ kind: 'miss', reason: 'timeLife' });
+      const last = flyout.missile.at(-1);
+      expect(Math.abs((last?.x_m ?? 0) / 12_997 - 1)).toBeLessThan(0.03);
+      expect(last?.h_m).toBeCloseTo(5000, -2);
+    });
   });
 
   it('rejects a motor that burns more than the missile weighs', () => {

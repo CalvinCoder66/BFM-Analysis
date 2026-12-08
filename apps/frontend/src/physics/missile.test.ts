@@ -95,6 +95,32 @@ describe('simulateFlyout', () => {
     expect(f.outcome).toMatchObject({ kind: 'miss', reason: 'cannotClose' });
   });
 
+  it('flies an infrared missile unguided when launched beyond its seeker’s lock range', () => {
+    const missile = testMissile({ motor: COAST, guidance: { lockRange_m: 5000 } });
+    const launch = { altitude_m: 5000, speed_ms: 300 };
+    const shot = (range_m: number, ignoreLock = false) =>
+      simulateFlyout(
+        missile,
+        launch,
+        { range_m, speed_ms: 300, altitudeDelta_m: 0, aspect: 'head-on' },
+        { model: NO_DRAG, ignoreLock },
+      );
+    expect(shot(4000).outcome.kind).toBe('hit');
+    expect(shot(6000, true).outcome.kind).toBe('hit');
+    // From 6 km it pulls nothing and falls, ½·g·t²: 397 m by 9 s. With no drag its 300 m/s
+    // across the ground holds, so it passes the target after 6,000 / 600 = 10 s, 490 m below. The
+    // closest straight line is a little less, across the relative path (600 m/s across, 98 m/s
+    // down): 484 m.
+    const unguided = shot(6000);
+    expect(unguided.missile.every((s) => s.gPulled === 0)).toBe(true);
+    expect(unguided.missile[at(9)]?.h_m).toBeCloseTo(5000 - 397.2, -1);
+    expect(unguided.outcome).toEqual({
+      kind: 'miss',
+      reason: 'noLock',
+      closest_m: expect.closeTo(484, -1),
+    });
+  });
+
   it('marks the motor and guidance phases in time order, and only those it reaches', () => {
     // AIM-7M-like two-stage motor: lights at 0.25 s, second stage at 4.75 s, out at 15.75 s.
     const twoStage = testMissile({
@@ -195,6 +221,18 @@ describe('maxRange', () => {
     );
     expect(away?.range_m).toBeGreaterThan(2020 * 0.995);
     expect(away?.range_m).toBeLessThanOrEqual(2020);
+  });
+
+  it('stops at an infrared seeker’s lock range', () => {
+    // The coaster reaches 12,020 m head-on (above), but locks only from 5 km.
+    const ir = { ...coaster, guidance: { ...coaster.guidance, lockRange_m: 5000 } };
+    const target = { speed_ms: 300, altitudeDelta_m: 0, aspect: 'head-on' as const };
+    const r = maxRange(ir, launch, target, NO_DRAG);
+    expect(r?.range_m).toBeGreaterThan(5000 * 0.995);
+    expect(r?.range_m).toBeLessThanOrEqual(5000);
+    expect(maxRange(ir, launch, target, NO_DRAG, { ignoreLock: true })?.range_m).toBeGreaterThan(
+      12020 * 0.995,
+    );
   });
 
   it('needs the closing speed the end condition asks for', () => {

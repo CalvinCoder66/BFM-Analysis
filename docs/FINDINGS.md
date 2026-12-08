@@ -360,10 +360,33 @@ flyout is `simulateFlyout` with the shipped model, under the same conditions.
   both points (AIM-9M: 17,797 m, 4,895 m, 291 m/s; AAM-3: 13,916 m, 8,798 m, 806 m/s). So the
   drag holds for infrared missiles too, and the tool simply never locks them at these ranges.
   The AIM-9M's 60 s is its `timeLife`; its guidance runs for `workTime` 20 s.
-- **What that means for the flyouts.** Ours assumes the seeker tracks from launch, so it shows
-  infrared hits the game could not get: the AIM-9M hits at 40 s in the shot above. The infrared
-  seeker files have lock ranges per band (AIM-9M: `rangeBand0` 11 km, `rangeBand1` 3 km,
-  `rangeBand7` 6 km); which band applies to which aspect is not settled yet.
+- **The infrared lock range is `rangeMax`, decided at launch.** AIM-9M shots with both
+  aircraft at 5 km, launched at 510 m/s at a 250 m/s target, from the F/A-18F:
+
+  | Aspect, range | Game | Ours |
+  | --- | --- | --- |
+  | Tail chase, 2 km | Hit, 4.23 s, 930 m/s | Hit, 4.18 s, 926 m/s |
+  | Tail chase, 4 km | Hit, 7.04 s, 875 m/s | Hit, 6.99 s, 879 m/s |
+  | Tail chase, 6 km | Hit, 11.15 s, 619 m/s | Hit, 11.09 s, 622 m/s |
+  | Tail chase, 8 km | Hit, 23.33 s, 290 m/s | Hit, 24.02 s, 280 m/s |
+  | Head-on, 8 km | Hit, 7.48 s, 841 m/s | Hit, 7.45 s, 844 m/s |
+  | Head-on, 10 km | Hit, 9.44 s, 711 m/s | Hit, 9.40 s, 713 m/s |
+  | Head-on, 12 km | Unguided: at 11.65 s, 587 m/s, 9,031 m, 4,340 m | Unguided: 586 m/s, 9,031 m, 4,315 m |
+  | AIM-9P (F-14A IRIAF), head-on, 6 km | Hit, 5.73 s, 719 m/s | Hit, 5.71 s, 719 m/s |
+  | AIM-9P, head-on, 9 km | Hit, 9.13 s, 556 m/s | Hit, 9.11 s, 555 m/s |
+  | R-73 (Su-30SM2), head-on, 20 km | Guided, `timeLife` at 20 s: 12,997 m, 326 m/s | Guided, `timeLife` at 20 s: 12,820 m, 315 m/s |
+  | R-27ET, head-on, 30 km | Hit, 28.69 s, 411 m/s | Hit, 28.24 s, 426 m/s |
+  | R-27ET, head-on, 45 km | Hit, 56.83 s, 215 m/s | Hit, 56.11 s, 227 m/s |
+
+  The AIM-9M guides at 10 km head-on and not at 12 km. Its bands 0, 2 and 3 and `rangeMax` are
+  all 11 km, so the AIM-9P told them apart: its `rangeBand0` is 5.5 km and bands 2 and 3 are
+  8 km, yet it guides from 9 km. Only `rangeMax` (11 km on the AIM-9M, AIM-9P and AAM-3) fits
+  every shot; the per-band ranges don't limit the tool. The tool uses the same range head-on as
+  from behind; in a real fight a head-on lock may be shorter. The lock is settled at launch: the
+  30 km shot above passed within 5 km of the target and never guided. The flyouts now read
+  `rangeMax` as `lockRange_m` and fly the missile unguided from beyond it. The R-73, R-27T and
+  R-27ET families and the PL-8B have `rangeMax` 100 km, and the tool guides them like it: the
+  R-73 flies level from 20 km until its 20 s `timeLife`, and the R-27ET hits from 45 km.
 
 ## Telemetry lessons
 

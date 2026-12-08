@@ -17,6 +17,8 @@
  * - Guidance: straight flight (holding the flight path) for `straightFlight_s`, then a loft if
  *   the missile has one, then proportional navigation with gravity compensation, for the whole
  *   flight: the game's tables have AIM-54 shots lasting 160 s against a 100 s `workTime_s`.
+ * - Infrared missiles launched beyond their seeker's lock range (`lockRange_m`) fly unguided,
+ *   with no lift, from launch: the game's comparison tool does the same, and never locks later.
  * - It flies until it hits, its `timeLife_s` runs out, it can no longer close on the target, or
  *   it reaches the ground. `maxDistance_m` is not a limit: the game's own launch tables run
  *   well past it (AIM-9M: 18 km, yet 52 km shots at 15 km altitude).
@@ -96,7 +98,8 @@ export type FlyoutOutcome =
   | { kind: 'hit'; time_s: number; speed_ms: number; mach: number }
   | {
       kind: 'miss';
-      reason: 'timeLife' | 'cannotClose' | 'ground';
+      /** `noLock`: an unguided infrared missile, launched beyond its seeker's lock range. */
+      reason: 'timeLife' | 'cannotClose' | 'ground' | 'noLock';
       closest_m: number;
     };
 
@@ -111,6 +114,11 @@ export interface FlyoutOptions {
   model: MissileModel;
   /** Fly on past `timeLife_s` (for fitting the drag curve). Default false. */
   ignoreLimits?: boolean;
+  /**
+   * Guide infrared missiles from any range, as the game's launch tables do (AIM-9M: 52 km
+   * against an 11 km lock range). Default false.
+   */
+  ignoreLock?: boolean;
   /** Give up after this long even without limits, s. Default 400. */
   maxTime_s?: number;
 }
@@ -142,13 +150,17 @@ export function simulateFlyout(
   target: Target,
   options: FlyoutOptions,
 ): Flyout {
-  const { model, ignoreLimits = false, maxTime_s = 400 } = options;
+  const { model, ignoreLimits = false, ignoreLock = false, maxTime_s = 400 } = options;
   const g = missile.guidance;
   const area = referenceArea(missile);
   const lastBurn = Math.max(...missile.motor.map((s) => s.start_s + s.duration_s));
   const tEnd = ignoreLimits ? maxTime_s : Math.min(missile.timeLife_s, maxTime_s);
   const targetVx = target.aspect === 'head-on' ? -target.speed_ms : target.speed_ms;
   const targetH = launch.altitude_m + target.altitudeDelta_m;
+  const locked =
+    ignoreLock ||
+    g.lockRange_m === undefined ||
+    Math.hypot(target.range_m, target.altitudeDelta_m) <= g.lockRange_m;
 
   let x = 0;
   let h = launch.altitude_m;
@@ -193,8 +205,8 @@ export function simulateFlyout(
     const gAvailable = Math.min(g.maxG, (missile.aero.finsLatAccel * q) / REF_Q);
 
     // Guidance: the normal load factor the autopilot asks for (positive pulls the nose up).
-    let nCmd = Math.cos(gamma); // hold the flight path
-    if (t >= g.straightFlight_s) {
+    let nCmd = locked ? Math.cos(gamma) : 0; // hold the flight path, or no lift unguided
+    if (locked && t >= g.straightFlight_s) {
       mark(g.straightFlight_s, 'guidanceStart');
       const los = Math.atan2(dh, dx);
       if (lofting && g.loft) {
@@ -259,7 +271,11 @@ export function simulateFlyout(
     }
 
     const missed = (reason: 'timeLife' | 'cannotClose' | 'ground') =>
-      finish(t, { kind: 'miss', reason, closest_m: Math.min(closest, range) });
+      finish(t, {
+        kind: 'miss',
+        reason: locked ? reason : 'noLock',
+        closest_m: Math.min(closest, range),
+      });
     if (h < 0) return missed('ground');
     if (t >= tEnd) return missed('timeLife');
     // Burnt out, past the loft, and losing ground: it will never get closer.
@@ -299,17 +315,19 @@ export function isValidShot(flyout: Flyout, target: Target, model: MissileModel)
  * missile's lifetime, and that shot's time of flight. Null if no range
  * works. Short shots can fail where longer ones work (a lofting missile overflies a close
  * target), so it scans ranges from 500 m to 400 km in 10% steps, then bisects above the longest
- * valid one to within 0.5%.
+ * valid one to within 0.5%. An infrared missile's range stops at its seeker's lock range unless
+ * `ignoreLock` is set.
  */
 export function maxRange(
   missile: Missile,
   launch: Launch,
   target: Omit<Target, 'range_m'>,
   model: MissileModel,
+  { ignoreLock = false }: { ignoreLock?: boolean } = {},
 ): { range_m: number; time_s: number } | null {
   const fly = (range_m: number) => {
     const t = { ...target, range_m };
-    const flyout = simulateFlyout(missile, launch, t, { model });
+    const flyout = simulateFlyout(missile, launch, t, { model, ignoreLock });
     return isValidShot(flyout, t, model) && flyout.outcome.kind === 'hit'
       ? flyout.outcome.time_s
       : null;

@@ -425,6 +425,11 @@
             "rangeMaxDogfightAltDiff": [500.0, 50.0],
             "timeMax": [15.9791, 33.9378, 16.6458, 34.6735],
             "timeMaxAltDiff": [500.0, 0.5]
+          },
+          "opticalSeeker": {
+            "rangeBand0": 11000.0,
+            "rangeBand1": 3000.0,
+            "rangeMax": 11000.0
           }
         }
       }
@@ -482,6 +487,11 @@
             "rangeMaxDogfightAltDiff": [500.0, 50.0],
             "timeMax": [15.9791, 33.9378, 16.6458, 34.6735],
             "timeMaxAltDiff": [500.0, 0.5]
+          },
+          "opticalSeeker": {
+            "rangeBand0": 11000.0,
+            "rangeBand1": 3000.0,
+            "rangeMax": 11000.0
           }
         }
       }
@@ -576,6 +586,10 @@
             "rangeMin": [600.0, 3000.0, 500.0, 2100.0],
             "rangeMax": [5400.0, 8500.0, 4800.0, 6400.0],
             "altDiff": [500.0, 1000.0]
+          },
+          "opticalSeeker": {
+            "rangeBand0": 5500.0,
+            "rangeMax": 11000.0
           }
         }
       }

@@ -20,7 +20,8 @@
     "straightFlight_s": 0.5,
     "workTime_s": 20.0,
     "navigationGain": 4.0,
-    "maxG": 40.0
+    "maxG": 40.0,
+    "lockRange_m": 11000.0
   },
   "launchTables": [],
   "source": "datamine",
