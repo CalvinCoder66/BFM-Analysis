@@ -49,7 +49,7 @@ BFM-Analysis/
 │   │   │   │   └── charts/     # series.ts (Plotly figures), circles.ts (3D merge tracks), camera.ts (orbit, zoom, pan), box.ts + SceneBox (3D box), labels.ts (label placement), ChartArea
 │   │   │   ├── physics/       # Pure TS: ISA atmosphere, interpolation, performance model, turn timeline
 │   │   │   ├── shared/        # format.ts (display units), ui/ (Slider, Segmented)
-│   │   │   └── test/          # Vitest setup + shared scenario fixtures (sideConfig, testScenario)
+│   │   │   └── test/          # Vitest setup, scenario fixtures (sideConfig, testScenario), aircraft/ (fixture jets)
 │   │   └── vite.config.ts     # Vite + Vitest config
 │   ├── e2e/                   # Playwright tests against the production build
 │   └── pipeline/              # Python 3.14 (uv) datamine pipeline: fetch, roster, extraction
@@ -169,8 +169,13 @@ schema rejects malformed tables.
   assert visible behaviour, not implementation details. Plotly does not run in jsdom: mock
   `PlotlyChart` and assert on the figure it receives; chart logic belongs in pure builders in
   `features/charts/series.ts`, which are unit-tested directly.
-- **E2E tests** (`apps/e2e/tests/`) — Playwright against the production build; cover the main
-  user flows and fail on console errors.
+- **Fixture aircraft** — unit and component tests read `src/test/aircraft/` (frozen copies of the
+  original mock jets), not the generated `data/aircraft/`, so regenerating data never breaks them.
+  Only the data checks in `data/aircraft.test.ts` read the shipped files. The opening matchup lives
+  in `data/aircraft-files.ts` next to the file glob, and tests swap both.
+- **E2E tests** (`apps/e2e/tests/`) — Playwright against the production build and the real data;
+  cover the main user flows and fail on console errors. Don't assert on data-specific values
+  (names, masses, G) beyond what any plausible aircraft file gives.
 
 ## Domain Glossary
 

@@ -1,10 +1,7 @@
+import { files } from './aircraft-files';
 import { type Aircraft, aircraftSchema } from './aircraft-schema';
 
-// Every JSON file in /data/aircraft is validated at load time so a bad edit fails loudly.
-const files = import.meta.glob<unknown>('../../../../data/aircraft/*.json', {
-  eager: true,
-  import: 'default',
-});
+// Every aircraft file is validated at load time so a bad edit fails loudly.
 
 export function parseAircraftFiles(entries: Record<string, unknown>): Aircraft[] {
   return Object.entries(entries)

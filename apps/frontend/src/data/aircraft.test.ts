@@ -1,6 +1,5 @@
 import { resolveCondition, summarise } from '../physics/performance';
 import {
-  AIRCRAFT,
   dataStatus,
   getAircraft,
   groupByBr,
@@ -8,30 +7,38 @@ import {
   parseAircraftFiles,
   patchLabel,
 } from './aircraft';
+import type { Aircraft } from './aircraft-schema';
 import { aircraftSchema } from './aircraft-schema';
 import { evaluate } from './stores';
 
 const valid = getAircraft('f-16c');
 
+// The rest of the tests use fixtures (see test/setup.ts); these check the shipped files.
+const shipped: Aircraft[] = parseAircraftFiles(
+  (await vi.importActual<typeof import('./aircraft-files')>('./aircraft-files')).files,
+);
+
 describe('aircraft data files', () => {
   it('loads every aircraft with a unique id', () => {
-    expect(AIRCRAFT.length).toBeGreaterThanOrEqual(3);
-    const ids = AIRCRAFT.map((a) => a.id);
+    expect(shipped.length).toBeGreaterThanOrEqual(3);
+    const ids = shipped.map((a) => a.id);
     expect(new Set(ids).size).toBe(ids.length);
   });
 
   it('marks mock data as unpatched so it cannot pass for real data', () => {
-    for (const a of AIRCRAFT.filter((x) => x.source === 'mock')) expect(a.gamePatch).toBeNull();
+    for (const a of shipped.filter((x) => x.source === 'mock')) expect(a.gamePatch).toBeNull();
   });
 
-  it.each(AIRCRAFT.map((a) => [a.name, a] as const))(
+  it.each(shipped.map((a) => [a.name, a] as const))(
     '%s has plausible clean sea-level turn figures',
     (_, aircraft) => {
       const s = summarise(
         resolveCondition(aircraft, { altitude_m: 0, fuelFraction: 0.5, loadoutId: 'clean' }),
       );
       expect(s.maxItr.value).toBeGreaterThan(18);
-      expect(s.maxItr.value).toBeLessThan(35);
+      // Light jets reach 13–15 g at 50% fuel, as the RB instructor allows about the wing-break
+      // load, so the best ITR tops out near 40°/s (MiG-35).
+      expect(s.maxItr.value).toBeLessThan(45);
       expect(s.maxStr.value).toBeGreaterThan(12);
       expect(s.maxStr.value).toBeLessThan(s.maxItr.value);
       expect(s.limits.cornerTas).not.toBeNull();
@@ -53,7 +60,7 @@ describe('aircraft data files', () => {
 });
 
 describe('loadouts with slot picks', () => {
-  const withStores = AIRCRAFT.filter((a) => a.stores);
+  const withStores = shipped.filter((a) => a.stores);
 
   it('includes at least one aircraft with pylon slots', () => {
     expect(withStores.length).toBeGreaterThan(0);

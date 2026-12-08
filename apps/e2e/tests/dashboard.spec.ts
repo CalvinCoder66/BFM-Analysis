@@ -160,7 +160,7 @@ test('updates the comparison when the scenario changes', async ({ page }) => {
   await expect.poll(() => statNumber(page, 'Best STR')).toBeLessThan(before);
 
   await page.getByLabel('Defender aircraft', { exact: true }).selectOption('su-27');
-  await expect(page.getByRole('columnheader', { name: 'Su-27S' })).toBeVisible();
+  await expect(page.getByRole('columnheader', { name: /^Su-27/ })).toBeVisible();
 
   // The attacker can merge at its own speed, over the scenario's.
   await page.getByLabel(/Attacker Own merge speed/).check();
@@ -171,12 +171,16 @@ test('updates the comparison when the scenario changes', async ({ page }) => {
 test('models the RB instructor and pilot style', async ({ page }) => {
   await page.goto('/');
   await focusTab(page, /^Energy/).click();
-  // The smooth 7 g F-16C pilot keeps more speed than when yanking to the limiter.
+  // The smooth 7 g pilot keeps more speed than when yanking to the limiter.
   const smoothSpeed = await statNumber(page, 'Airspeed left');
 
   await openPilotAndLimits(page, 'Attacker');
   await page.getByRole('group', { name: 'Attacker pilot' }).getByText('Yanks to limit').click();
-  await expect(page.getByText(/Instructor 10\.0 g · yanks/)).toBeVisible();
+  await expect(
+    page
+      .getByRole('group', { name: 'Attacker', exact: true })
+      .getByText(/Instructor [\d.]+ g · yanks/),
+  ).toBeVisible();
   await expect.poll(() => statNumber(page, 'Airspeed left')).toBeLessThan(smoothSpeed);
 
   // Realistic Battles only: there is no instructor-off option.
@@ -191,10 +195,13 @@ test('customises a loadout slot by slot and credits the data source', async ({ p
   await expect(page.getByText(/vs F-14D Super Tomcat/)).toBeVisible();
 
   const defender = page.getByRole('group', { name: 'Defender', exact: true });
+  await page.getByLabel('Defender loadout').selectOption('clean');
   await defender.getByText('Customise').click();
-  await page.getByLabel('Defender front fuselage').selectOption('aim_54c_x2_fuse');
-  await page.getByLabel('Defender rear fuselage').selectOption('aim_54c_x2');
-  await expect(defender.getByText('4× AIM-54C · 1,852 kg')).toBeVisible();
+  // Two Phoenix pairs under the fuselage, found by preset so slot names don't matter.
+  const slotWith = (preset: string) => defender.locator(`select:has(option[value="${preset}"])`);
+  await slotWith('aim_54c_x2_fuse').selectOption('aim_54c_x2_fuse');
+  await slotWith('aim_54c_x2').selectOption('aim_54c_x2');
+  await expect(defender.getByText(/4× AIM-54C\+? · [\d,]+ kg/)).toBeVisible();
   await expect(page.getByLabel('Defender loadout')).toHaveValue('__custom');
   // A heavier load costs turn performance in the stats straight away.
   await focusTab(page, /^1-circle/).click();
