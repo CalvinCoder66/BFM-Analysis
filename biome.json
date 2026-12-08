@@ -11,6 +11,7 @@
       "!**/dist",
       "!bun.lock",
       "!data/roster.json",
+      "!data/aircraft",
       "!AGENTS.md",
       "!CLAUDE.md",
       "!.amp/plugins/rulesync-hooks.ts",

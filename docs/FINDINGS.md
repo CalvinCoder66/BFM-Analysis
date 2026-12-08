@@ -111,8 +111,9 @@ fuel out, every one of the roster's 2,293 game loadouts fits except two: the F-2
 loadouts are 8 kg over a side limit. So the game counts stores without tank fuel, and the pipeline
 reports tank fuel separately (`fuel_kg`) so limits can leave it out while the physics keeps it.
 Two aircraft have game loadouts that break a ban or a dependency as written (Tornado GR.4,
-F-16D Barak II), and 8 aircraft name dependencies on presets that aren't in the slot given (usually
-a targeting pod in another slot); `data/EXTRACTION.md` lists them.
+F-16D Barak II); those and the two F-2A loadouts are left out of the quick picks. 8 aircraft
+name dependencies on presets that aren't in the slot given (usually a targeting pod in another
+slot); `data/EXTRACTION.md` lists them.
 
 ### Store drag (`dragCx`): unvalidated
 

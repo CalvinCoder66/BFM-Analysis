@@ -6,4 +6,4 @@ export const files = import.meta.glob<unknown>('../../../../data/aircraft/*.json
 });
 
 /** Aircraft ids of the opening matchup; each side starts on its first quick pick. */
-export const defaultMatchup = { attacker: 'f-16c', defender: 'mig-29' } as const;
+export const defaultMatchup = { attacker: 'f-16c-block-50', defender: 'mig-29-9-13' } as const;

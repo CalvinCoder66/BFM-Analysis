@@ -395,7 +395,7 @@ Pylon slots and presets from the unit's `WeaponSlots`, and the game's named load
 | 12.3 | MiG-21 Bison | 5 | 39 | 1,300 | 95 | 18 | 1,904 | 0.0017 |
 | 12.3 | Mirage 2000C-S5 | 9 | 29 | 6,200 | 79 | 9 | 1,145 | 0.0000 |
 | 12.3 | Mirage 2000D-R1 | 9 | 57 | 6,300 | 176 | 16 | 1,145 | 0.0000 |
-| 12.3 | Tornado GR.4 | 13 | 128 | 7,257 | 47 | 28 | 6,629 | 0.0069 |
+| 12.3 | Tornado GR.4 | 13 | 128 | 7,257 | 47 | 26 | 6,629 | 0.0069 |
 | 12.3 | Tornado IDS SLE | 11 | 61 | 7,257 | 94 | 15 | 2,857 | 0.0013 |
 | 12.7 | F-14A Tomcat (Early) | 8 | 39 | 6,580 | 73 | 15 | 1,907 | 0.0000 |
 | 12.7 | F-15A Eagle | 11 | 36 | 7,711 | 165 | 10 | 5,809 | 0.0015 |
@@ -412,7 +412,7 @@ Pylon slots and presets from the unit's `WeaponSlots`, and the game's named load
 | 13.0 | F-14B Tomcat | 8 | 61 | 6,580 | 73 | 22 | 1,907 | 0.0000 |
 | 13.0 | F-14D Super Tomcat | 8 | 61 | 6,580 | 73 | 24 | 4,836 | 0.0028 |
 | 13.0 | F-16XL-1 | 13 | 26 | 6,804 | 56 | 7 | 2,954 | 0.0014 |
-| 13.0 | F-2A ADTW Viper Zero | 12 | 88 | 5,900 | 62 | 23 | 6,489 | 0.0080 |
+| 13.0 | F-2A ADTW Viper Zero | 12 | 88 | 5,900 | 62 | 21 | 6,489 | 0.0080 |
 | 13.0 | F-4F KWS LV (ICE) Phantom II | 11 | 72 | 7,257 | 99 | 20 | 1,988 | 0.0000 |
 | 13.0 | F-5TH Super Tigris TCU | 7 | 42 | 7,257 | 46 | 13 | 709 | 0.0021 |
 | 13.0 | J-11 Responsive Dragon | 10 | 106 | 8,040 | 155 | 16 | 716 | 0.0011 |
@@ -430,7 +430,7 @@ Pylon slots and presets from the unit's `WeaponSlots`, and the game's named load
 | 13.3 | F-16A Block 15 ADF Fighting Falcon | 9 | 17 | 5,420 | 69 | 5 | 3,388 | 0.0001 |
 | 13.3 | F-16A Block 15 ADF Fighting Falcon | 9 | 17 | 5,420 | 69 | 5 | 3,388 | 0.0001 |
 | 13.3–13.7 | F-16A Block 20 MLU Fighting Falcon | 10 | 56 | 5,420 | 84 | 15 | 3,388 | 0.0001 |
-| 13.3 | F-16D Block 40 Barak II | 10 | 93 | 5,420 | 80 | 24 | 3,388 | 0.0001 |
+| 13.3 | F-16D Block 40 Barak II | 10 | 93 | 5,420 | 80 | 23 | 3,388 | 0.0001 |
 | 13.3 | J-11A Responsive Dragon | 10 | 112 | 8,040 | 155 | 17 | 560 | 0.0011 |
 | 13.3 | JF-17 Thunder | 7 | 75 | 3,400 | 99 | 19 | 2,634 | 0.0001 |
 | 13.3 | Kfir C.10 (Block 60) | 9 | 58 | 5,500 | 77 | 15 | 1,311 | 0.0021 |
@@ -491,24 +491,24 @@ References to presets that do not exist in the slot they name are left out, and 
 | Aircraft | Note |
 | --- | --- |
 | F-16A Block 10 Netz (Mod) | Left out: 4:ptb_slot4 listed twice (kept the first) |
-| Tornado GR.4 | Game loadout breaks a rule: tornado_gr4_mk82_tsc: 7:500lbs_mk82_slot7 bans 5:500lbs_mk82_x2_slot5 |
-| Tornado GR.4 | Game loadout breaks a rule: tornado_gr4_mk82_tsc: 7:500lbs_mk82_slot7 bans 9:500lbs_mk82_x2_slot9 |
-| Tornado GR.4 | Game loadout breaks a rule: tornado_gr4_mk82_snakeye_tsc: 7:500lbs_mk82_snakeye_slot7 bans 5:500lbs_mk82_snakeye_x2_slot5 |
-| Tornado GR.4 | Game loadout breaks a rule: tornado_gr4_mk82_snakeye_tsc: 7:500lbs_mk82_snakeye_slot7 bans 9:500lbs_mk82_snakeye_x2_slot9 |
+| Tornado GR.4 | Game loadout left out, it breaks a rule: tornado_gr4_mk82_tsc: 7:500lbs_mk82_slot7 bans 5:500lbs_mk82_x2_slot5 |
+| Tornado GR.4 | Game loadout left out, it breaks a rule: tornado_gr4_mk82_tsc: 7:500lbs_mk82_slot7 bans 9:500lbs_mk82_x2_slot9 |
+| Tornado GR.4 | Game loadout left out, it breaks a rule: tornado_gr4_mk82_snakeye_tsc: 7:500lbs_mk82_snakeye_slot7 bans 5:500lbs_mk82_snakeye_x2_slot5 |
+| Tornado GR.4 | Game loadout left out, it breaks a rule: tornado_gr4_mk82_snakeye_tsc: 7:500lbs_mk82_snakeye_slot7 bans 9:500lbs_mk82_snakeye_x2_slot9 |
 | Mirage 2000D-RMV | Left out: 2:aasm_250_sbu_54_slot2 needs 5:damocles |
 | Mirage 2000D-RMV | Left out: 3:aasm_250_sbu_54_slot3 needs 5:damocles |
 | Mirage 2000D-RMV | Left out: 4:aasm_250_sbu_54_slot4 needs 5:damocles |
 | Mirage 2000D-RMV | Left out: 5:aasm_250_sbu_54_x2_slot5 needs 5:damocles |
 | Mirage 2000D-RMV | Left out: 7:aasm_250_sbu_54_slot7 needs 5:damocles |
 | Mirage 2000D-RMV | Left out: 8:aasm_250_sbu_54_slot8 needs 5:damocles |
-| F-2A ADTW Viper Zero | Game loadout breaks a rule: f_2a_adtw_mk84: right 3008 kg over its 3000 kg limit |
-| F-2A ADTW Viper Zero | Game loadout breaks a rule: f_2a_adtw_mk84_air: right 3008 kg over its 3000 kg limit |
+| F-2A ADTW Viper Zero | Game loadout left out, it breaks a rule: f_2a_adtw_mk84: right 3008 kg over its 3000 kg limit |
+| F-2A ADTW Viper Zero | Game loadout left out, it breaks a rule: f_2a_adtw_mk84_air: right 3008 kg over its 3000 kg limit |
 | Sea Harrier FA 2 | Left out: 1:aim9l_x2_left_wing misspelt banedBannedWeaponPreset (ignored) |
 | Sea Harrier FA 2 | Left out: 1:aim9m_x2_left_wing misspelt banedBannedWeaponPreset (ignored) |
 | Sea Harrier FA 2 | Left out: 7:aim9l_x2_right_wing misspelt banedBannedWeaponPreset (ignored) |
 | Sea Harrier FA 2 | Left out: 7:aim9m_x2_right_wing misspelt banedBannedWeaponPreset (ignored) |
-| F-16D Block 40 Barak II | Game loadout breaks a rule: f_16d_block_40_barak_2_gbu_15v1: 3:gbu15v1 needs 5:is_asw_55_pod |
-| F-16D Block 40 Barak II | Game loadout breaks a rule: f_16d_block_40_barak_2_gbu_15v1: 8:gbu15v1 needs 5:is_asw_55_pod |
+| F-16D Block 40 Barak II | Game loadout left out, it breaks a rule: f_16d_block_40_barak_2_gbu_15v1: 3:gbu15v1 needs 5:is_asw_55_pod |
+| F-16D Block 40 Barak II | Game loadout left out, it breaks a rule: f_16d_block_40_barak_2_gbu_15v1: 8:gbu15v1 needs 5:is_asw_55_pod |
 | F-16AM Block 15 MLU Fighting Falcon | Left out: 4:gbu12 needs 6:litening_pod |
 | F-16AM Block 15 MLU Fighting Falcon | Left out: 4:us_gbu_54 needs 6:litening_pod |
 | F-16AM Block 15 MLU Fighting Falcon | Left out: 4:us_gbu_62_laser needs 6:litening_pod |

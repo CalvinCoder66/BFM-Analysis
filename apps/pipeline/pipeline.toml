@@ -16,3 +16,8 @@ unit_classes = ["exp_fighter", "exp_assault", "exp_bomber"]
 deny = []
 # Units to keep as their own entry even if they share a flight model and fingerprint with others.
 force_separate = []
+
+[validation]
+# Aircraft whose data has passed the in-game flight checks in docs/FINDINGS.md; the dashboard
+# shows the rest as unvalidated. The Gripen C is not listed: its lift is 22% above the model.
+validated = ["ef-2000-fgr4"]

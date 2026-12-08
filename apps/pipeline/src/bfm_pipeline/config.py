@@ -12,6 +12,8 @@ CACHE_DIR = REPO_ROOT / '.cache' / 'datamine'
 #: Intermediate output that is useful to look at but not committed.
 SCRATCH_DIR = REPO_ROOT / '.cache' / 'out'
 DATA_DIR = REPO_ROOT / 'data'
+#: The aircraft files the dashboard loads.
+AIRCRAFT_DIR = DATA_DIR / 'aircraft'
 #: Committed in-game validation flights (raw telemetry logs and their metadata).
 FLIGHTS_DIR = PIPELINE_DIR / 'validation' / 'flights'
 
@@ -30,9 +32,15 @@ class RosterRules(BaseModel):
     force_separate: list[str] = Field(default_factory=list)
 
 
+class ValidationConfig(BaseModel):
+    #: Roster ids whose data has passed the in-game flight checks (docs/FINDINGS.md).
+    validated: list[str] = Field(default_factory=list)
+
+
 class PipelineConfig(BaseModel):
     source: SourceConfig
     roster: RosterRules
+    validation: ValidationConfig = Field(default_factory=ValidationConfig)
 
 
 def load_config(path: Path = CONFIG_PATH) -> PipelineConfig:

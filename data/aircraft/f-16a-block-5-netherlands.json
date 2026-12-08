@@ -1,0 +1,627 @@
+{
+  "id": "f-16a-block-5-netherlands",
+  "name": "F-16A Block 5 Fighting Falcon",
+  "nation": "France",
+  "br": 12.3,
+  "variants": [
+    {
+      "id": "f_16a_block_5_netherlands",
+      "name": "F-16A Block 5 Fighting Falcon",
+      "nation": "France",
+      "br": 12.3
+    }
+  ],
+  "source": "datamine",
+  "gamePatch": "2.59.0.65",
+  "provenance": {
+    "datamineRef": "2.59.0.65",
+    "commit": "95071962947ba68093e0cbdca0dacc743e1ec176",
+    "validated": false
+  },
+  "notes": "Generated from the War Thunder datamine (2.59.0.65) by apps/pipeline; do not edit by hand. Lift and drag follow the polar reduction fitted to the Typhoon FGR.4 (the Gripen C makes about 22% more lift than it predicts); store drag is unvalidated. See docs/FINDINGS.md.",
+  "wingArea_m2": 27.9,
+  "emptyMass_kg": 7758.8,
+  "internalFuel_kg": 3305.0,
+  "gLimits": {"wingBreakLoad_N": 1480000.0, "fcs": 10.0, "instructorFraction": 1.0},
+  "maxIas_kmh": 1555.0,
+  "maxMach": 2.2,
+  "aero": {
+    "mach": [0.0, 0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9, 1.0, 1.1, 1.2, 1.3, 1.4, 1.5, 1.6, 1.7, 1.8, 1.9, 2.0, 2.1, 2.2, 2.3, 2.4],
+    "clMax": [1.6305, 1.6305, 1.6305, 1.6305, 1.6305, 1.6305, 1.6305, 1.6305, 1.6301, 1.6245, 1.6089, 1.5821, 1.5453, 1.5011, 1.4532, 1.4046, 1.3556, 1.3064, 1.2572, 1.208, 1.1588, 1.1096, 1.0604, 1.0112, 0.962],
+    "cd0": [0.0164, 0.0164, 0.0164, 0.0164, 0.0164, 0.0164, 0.0164, 0.0164, 0.0164, 0.01913, 0.03916, 0.04522, 0.04538, 0.045, 0.04461, 0.04423, 0.04385, 0.04346, 0.04308, 0.04269, 0.04231, 0.04193, 0.04154, 0.04116, 0.04077],
+    "k": [0.1557, 0.1557, 0.1557, 0.1557, 0.1557, 0.1557, 0.1557, 0.1557, 0.1614, 0.1712, 0.1751, 0.177, 0.1789, 0.1808, 0.1826, 0.1845, 0.1864, 0.1882, 0.1901, 0.192, 0.1938, 0.1957, 0.1976, 0.1994, 0.2013]
+  },
+  "thrust": {
+    "altitude_m": [0.0, 1000.0, 2000.0, 3000.0, 4000.0, 5000.0, 6000.0, 7000.0, 8000.0, 9000.0, 10000.0, 11000.0, 12000.0, 13000.0, 14000.0, 15000.0],
+    "mach": [0.0, 0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9, 1.0, 1.1, 1.2, 1.3, 1.4, 1.5, 1.6, 1.7, 1.8, 1.9, 2.0, 2.1, 2.2, 2.3, 2.4],
+    "afterburner_N": [
+      [88212, 90748, 93768, 98065, 102444, 107094, 113679, 122739, 134740, 140698, 145168, 148283, 143419, 132545, 131877, 130800, 127288, 121809, 115520, 109396, 105855, 105855, 105855, 105855, 105855],
+      [81449, 84304, 87508, 91716, 96143, 100763, 106716, 114000, 123354, 128901, 133222, 138472, 139295, 134380, 133534, 133317, 130154, 126054, 121015, 116078, 112127, 112127, 112127, 112127, 112127],
+      [74686, 77851, 81242, 85339, 89760, 94392, 99716, 105589, 112562, 117354, 120949, 127426, 132029, 131870, 132165, 132731, 130576, 127942, 124409, 120918, 117468, 117303, 117303, 117303, 117303],
+      [67923, 71388, 74971, 78937, 83301, 87961, 92683, 97466, 102312, 106089, 108964, 115463, 122032, 125479, 127743, 128661, 128241, 127303, 125520, 123722, 121908, 121380, 121380, 121380, 121380],
+      [60572, 63566, 66833, 70901, 75343, 80114, 84956, 89868, 94850, 99417, 103430, 110028, 117610, 122583, 127153, 130716, 132272, 132412, 130108, 127486, 124863, 123448, 123448, 123448, 123448],
+      [53221, 55754, 58647, 62674, 67046, 71781, 76594, 81486, 86455, 91397, 96202, 102765, 110564, 116864, 122919, 128481, 132193, 133033, 131018, 127609, 124224, 121537, 121537, 121537, 121537],
+      [45870, 47952, 50426, 54270, 58430, 62987, 67629, 72357, 77171, 82132, 87393, 93780, 101479, 108511, 115332, 122267, 128157, 129413, 128249, 124083, 119974, 115922, 115646, 115646, 115646],
+      [41460, 43354, 45660, 49578, 53749, 58294, 62670, 66998, 71053, 75239, 80389, 86070, 92768, 99686, 106811, 113062, 119114, 121347, 122305, 118602, 114946, 111337, 110089, 110089, 110089],
+      [37049, 38759, 40872, 44781, 48893, 53346, 57485, 61422, 64874, 68238, 73188, 78371, 84155, 90514, 97771, 103829, 108985, 112300, 115025, 111999, 108807, 105652, 103649, 103649, 103649],
+      [32639, 34169, 36067, 39889, 43874, 48159, 52076, 55629, 58611, 61351, 65815, 70661, 75613, 81074, 88299, 94526, 98888, 102519, 105399, 104255, 101537, 98846, 96328, 96328, 96328],
+      [27934, 29189, 30661, 33573, 36678, 40250, 43683, 46900, 50266, 53771, 58639, 64110, 70921, 78062, 84792, 91235, 95480, 99087, 101089, 100851, 97977, 95135, 92325, 91594, 91594],
+      [23229, 24216, 25314, 27425, 29717, 32598, 35471, 38271, 41560, 45433, 50289, 55877, 63192, 71354, 77774, 83901, 87580, 90924, 92072, 92450, 89586, 86759, 83969, 82331, 82331],
+      [18525, 19262, 20061, 21501, 23125, 25375, 27675, 30025, 33089, 37028, 41770, 47092, 54436, 62751, 68505, 73767, 76174, 78131, 78427, 78124, 75401, 72721, 70085, 68541, 68541],
+      [16466, 17094, 17751, 18793, 20071, 22191, 24544, 27268, 30472, 34263, 38366, 42698, 48607, 55285, 60756, 66046, 68340, 70150, 69444, 68392, 65955, 63559, 61205, 59827, 59827],
+      [14408, 14927, 15445, 16127, 17089, 19078, 21430, 24383, 27611, 31167, 34662, 38123, 42768, 48004, 53132, 58333, 60506, 62180, 60653, 58999, 56830, 54701, 52611, 51389, 51389],
+      [12350, 12759, 13143, 13503, 14181, 16035, 18334, 21370, 24506, 27741, 30660, 33365, 36920, 40908, 45632, 50627, 52672, 54219, 52054, 49947, 48028, 46146, 44301, 43224, 43224]
+    ],
+    "military_N": [
+      [63645, 61696, 60391, 60196, 60288, 60543, 61322, 62285, 63455, 65277, 67465, 70584, 72365, 73145, 73192, 72594, 70645, 68695, 66746, 64797, 63645, 63645, 63645, 63645, 63645],
+      [58766, 57352, 56387, 56259, 56399, 56674, 57316, 58060, 58959, 60241, 61725, 63909, 65413, 66056, 66292, 66261, 65233, 64112, 62891, 61671, 60675, 60675, 60675, 60675, 60675],
+      [53886, 52997, 52380, 52317, 52504, 52822, 53327, 53875, 54510, 55310, 56198, 57459, 58496, 59004, 59351, 59605, 59492, 59253, 58745, 58237, 57730, 57705, 57705, 57705, 57705],
+      [49007, 48630, 48370, 48370, 48603, 48980, 49356, 49732, 50109, 50485, 50862, 51238, 51614, 51991, 52367, 52744, 53415, 54116, 54304, 54492, 54680, 54735, 54735, 54735, 54735],
+      [43703, 43331, 43067, 43067, 43281, 43653, 44025, 44397, 44768, 45140, 45512, 45884, 46256, 46628, 46999, 47371, 47891, 48510, 48582, 48582, 48582, 48582, 48582, 48582, 48582],
+      [38399, 38032, 37763, 37763, 37959, 38326, 38693, 39060, 39428, 39795, 40162, 40529, 40896, 41264, 41631, 41998, 42414, 42904, 42944, 42760, 42577, 42430, 42430, 42430, 42430],
+      [33095, 32733, 32459, 32459, 32636, 32999, 33361, 33724, 34086, 34449, 34811, 35174, 35536, 35899, 36261, 36624, 36986, 37349, 37390, 37028, 36665, 36303, 36278, 36278, 36278],
+      [29913, 29615, 29396, 29456, 29647, 30005, 30362, 30720, 31078, 31436, 31793, 32151, 32509, 32867, 33224, 33582, 33940, 34062, 34094, 33796, 33498, 33199, 33095, 33095, 33095],
+      [26731, 26496, 26330, 26447, 26658, 27011, 27363, 27716, 28069, 28422, 28775, 29128, 29481, 29834, 30187, 30540, 30893, 30883, 30766, 30535, 30299, 30064, 29913, 29913, 29913],
+      [23549, 23375, 23260, 23434, 23668, 24016, 24364, 24712, 25060, 25408, 25756, 26104, 26452, 26800, 27148, 27496, 27844, 27815, 27467, 27243, 27069, 26895, 26731, 26731, 26731],
+      [20154, 19983, 19853, 19967, 20131, 20417, 20703, 20989, 21308, 21651, 21952, 22238, 22524, 22810, 23096, 23355, 23469, 23445, 23102, 22835, 22664, 22492, 22321, 22276, 22276],
+      [16760, 16591, 16448, 16505, 16601, 16826, 17051, 17277, 17555, 17893, 18165, 18390, 18616, 18841, 19066, 19292, 19200, 19075, 18737, 18428, 18259, 18090, 17921, 17821, 17821],
+      [13365, 13196, 13047, 13047, 13087, 13256, 13425, 13594, 13842, 14180, 14419, 14588, 14757, 14926, 15095, 15264, 14958, 14620, 14282, 13973, 13804, 13635, 13466, 13365, 13365],
+      [11880, 11711, 11556, 11499, 11509, 11734, 11940, 12109, 12331, 12612, 12828, 12997, 13166, 13335, 13504, 13673, 13420, 13135, 12797, 12488, 12319, 12150, 11981, 11880, 11880],
+      [10395, 10226, 10064, 9951, 9931, 10213, 10455, 10624, 10819, 11045, 11237, 11406, 11575, 11744, 11913, 12082, 11881, 11650, 11312, 11003, 10834, 10665, 10496, 10395, 10395],
+      [8910, 8741, 8572, 8403, 8353, 8691, 8970, 9139, 9308, 9477, 9646, 9815, 9984, 10153, 10322, 10491, 10343, 10165, 9827, 9518, 9349, 9180, 9011, 8910, 8910]
+    ]
+  },
+  "loadouts": [
+    {
+      "id": "f_16a_block_10_aim_9p_default",
+      "name": "2× AIM-9P, 2× AIM-9L",
+      "mass_kg": 322.8,
+      "cd0Delta": 0.00258,
+      "selection": {"1": "aim_9p_default", "2": "aim_9l_default", "8": "aim_9l_default", "9": "aim_9p_default"}
+    },
+    {"id": "clean", "name": "Clean", "mass_kg": 0.0, "cd0Delta": 0.0, "selection": {}},
+    {
+      "id": "f_16a_block_10_default",
+      "name": "3× Drop tank",
+      "mass_kg": 3388.0,
+      "cd0Delta": 0.000108,
+      "selection": {"4": "ptb_slot4", "5": "ptb", "6": "ptb_slot6"}
+    },
+    {
+      "id": "f_16a_block_10_aim_9p",
+      "name": "6× AIM-9P",
+      "mass_kg": 461.4,
+      "cd0Delta": 0.00387,
+      "selection": {
+        "1": "aim_9p_default",
+        "2": "aim_9p",
+        "3": "aim_9p",
+        "7": "aim_9p",
+        "8": "aim_9p",
+        "9": "aim_9p_default"
+      }
+    },
+    {
+      "id": "f_16a_block_10_aim_9l",
+      "name": "6× AIM-9L",
+      "mass_kg": 507.0,
+      "cd0Delta": 0.00387,
+      "selection": {
+        "1": "aim_9l_wingtip",
+        "2": "aim_9l_default",
+        "3": "aim_9l",
+        "7": "aim_9l",
+        "8": "aim_9l_default",
+        "9": "aim_9l_wingtip"
+      }
+    },
+    {
+      "id": "f_16a_block_10_mk82",
+      "name": "19× MK82 500 lb",
+      "mass_kg": 4577.1,
+      "cd0Delta": 0.017501,
+      "selection": {"3": "ter_mk82", "4": "mer_mk82_x6", "5": "mer_mk82_x1", "6": "mer_mk82_x6", "7": "ter_mk82"}
+    },
+    {
+      "id": "f_16a_block_10_mk82_snakeye",
+      "name": "19× Mk 82 Snakeye",
+      "mass_kg": 4826.0,
+      "cd0Delta": 0.017501,
+      "selection": {
+        "3": "ter_mk82_snakeye",
+        "4": "mer_mk82_snakeye_x6",
+        "5": "mer_mk82_snakeye_x1",
+        "6": "mer_mk82_snakeye_x6",
+        "7": "ter_mk82_snakeye"
+      }
+    },
+    {
+      "id": "f_16a_block_10_mk84",
+      "name": "4× MK84 2000 lb",
+      "mass_kg": 3574.4,
+      "cd0Delta": 0.011368,
+      "selection": {"3": "us_mk84", "4": "us_mk84", "6": "us_mk84", "7": "us_mk84"}
+    },
+    {
+      "id": "f_16a_block_10_mk84_air",
+      "name": "4× Mk 84 Air",
+      "mass_kg": 3574.4,
+      "cd0Delta": 0.011368,
+      "selection": {"3": "us_mk84_air", "4": "us_mk84_air", "6": "us_mk84_air", "7": "us_mk84_air"}
+    },
+    {
+      "id": "f_16a_block_10_blu_27",
+      "name": "4× BLU-27/B",
+      "mass_kg": 1605.6,
+      "cd0Delta": 0.010036,
+      "selection": {"3": "blu_27", "4": "blu_27", "6": "blu_27", "7": "blu_27"}
+    },
+    {
+      "id": "f_16a_lau3a",
+      "name": "114× FFAR",
+      "mass_kg": 1377.8,
+      "cd0Delta": 0.001076,
+      "selection": {"3": "ter_lau_3a", "7": "ter_lau_3a"}
+    },
+    {
+      "id": "f_16a_block_10_agm_65b",
+      "name": "6× AGM-65B",
+      "mass_kg": 1262.8,
+      "cd0Delta": 0.000752,
+      "selection": {"3": "agm_65b_x3", "7": "agm_65b_x3"}
+    }
+  ],
+  "stores": {
+    "maxLoad_kg": 5420.0,
+    "maxLoadLeft_kg": 3000.0,
+    "maxLoadRight_kg": 3000.0,
+    "maxDisbalance_kg": 2000.0,
+    "dragValidated": false,
+    "slots": [
+      {
+        "index": 1,
+        "order": 1,
+        "side": "left",
+        "presets": [
+          {
+            "id": "aim_9p_default",
+            "name": "AIM-9P",
+            "roles": ["aam"],
+            "weapons": [{"id": "us_aim9p_sidewinder_default", "name": "AIM-9P", "count": 1}],
+            "mass_kg": 76.9,
+            "cd0Delta": 0.000645
+          },
+          {
+            "id": "aim_9l_wingtip",
+            "name": "AIM-9L",
+            "roles": ["aam"],
+            "weapons": [{"id": "us_aim9l_sidewinder", "name": "AIM-9L", "count": 1}],
+            "mass_kg": 84.5,
+            "cd0Delta": 0.000645
+          }
+        ]
+      },
+      {
+        "index": 2,
+        "order": 3,
+        "side": "left",
+        "presets": [
+          {
+            "id": "aim_9p",
+            "name": "AIM-9P",
+            "roles": ["aam"],
+            "weapons": [{"id": "us_aim9p_sidewinder", "name": "AIM-9P", "count": 1}],
+            "mass_kg": 76.9,
+            "cd0Delta": 0.000645
+          },
+          {
+            "id": "aim_9l_default",
+            "name": "AIM-9L",
+            "roles": ["aam"],
+            "weapons": [{"id": "us_aim9l_sidewinder_default", "name": "AIM-9L", "count": 1}],
+            "mass_kg": 84.5,
+            "cd0Delta": 0.000645
+          }
+        ]
+      },
+      {
+        "index": 3,
+        "order": 5,
+        "side": "left",
+        "presets": [
+          {
+            "id": "aim_9p",
+            "name": "AIM-9P",
+            "roles": ["aam"],
+            "weapons": [{"id": "us_aim9p_sidewinder", "name": "AIM-9P", "count": 1}],
+            "mass_kg": 76.9,
+            "cd0Delta": 0.000645
+          },
+          {
+            "id": "aim_9l",
+            "name": "AIM-9L",
+            "roles": ["aam"],
+            "weapons": [{"id": "us_aim9l_sidewinder", "name": "AIM-9L", "count": 1}],
+            "mass_kg": 84.5,
+            "cd0Delta": 0.000645
+          },
+          {
+            "id": "agm_65b",
+            "name": "AGM-65B",
+            "roles": ["agm"],
+            "weapons": [{"id": "us_agm_65b", "name": "AGM-65B", "count": 1}],
+            "mass_kg": 210.5,
+            "cd0Delta": 0.000125
+          },
+          {
+            "id": "agm_65b_x3",
+            "name": "3× AGM-65B",
+            "roles": ["agm"],
+            "weapons": [{"id": "us_agm_65b", "name": "AGM-65B", "count": 3}],
+            "mass_kg": 631.4,
+            "cd0Delta": 0.000376
+          },
+          {
+            "id": "ter_lau_3a",
+            "name": "57× FFAR",
+            "roles": ["rocket"],
+            "weapons": [{"id": "us_2_75_in_ffar_mighty_mouse", "name": "FFAR", "count": 57}],
+            "mass_kg": 688.9,
+            "cd0Delta": 0.000538
+          },
+          {
+            "id": "blu_27",
+            "name": "BLU-27/B",
+            "roles": ["bomb"],
+            "weapons": [{"id": "us_blu27b", "name": "BLU-27/B", "count": 1}],
+            "mass_kg": 401.4,
+            "cd0Delta": 0.002509
+          },
+          {
+            "id": "ter_mk82",
+            "name": "3× MK82 500 lb",
+            "roles": ["bomb"],
+            "weapons": [{"id": "us_500lb_mk_82_ldgp", "name": "MK82 500 lb", "count": 3}],
+            "mass_kg": 722.7,
+            "cd0Delta": 0.002763
+          },
+          {
+            "id": "ter_mk82_snakeye",
+            "name": "3× Mk 82 Snakeye",
+            "roles": ["bomb"],
+            "weapons": [{"id": "us_500lb_mk_82_ldgp_snakeye", "name": "Mk 82 Snakeye", "count": 3}],
+            "mass_kg": 762.0,
+            "cd0Delta": 0.002763
+          },
+          {
+            "id": "us_mk84",
+            "name": "MK84 2000 lb",
+            "roles": ["bomb"],
+            "weapons": [{"id": "us_2000lb_mk_84_ldgp", "name": "MK84 2000 lb", "count": 1}],
+            "mass_kg": 893.6,
+            "cd0Delta": 0.002842
+          },
+          {
+            "id": "us_mk84_air",
+            "name": "Mk 84 Air",
+            "roles": ["bomb"],
+            "weapons": [{"id": "us_2000lb_mk_84_ldgp_air", "name": "Mk 84 Air", "count": 1}],
+            "mass_kg": 893.6,
+            "cd0Delta": 0.002842
+          }
+        ]
+      },
+      {
+        "index": 4,
+        "order": 7,
+        "side": "left",
+        "presets": [
+          {
+            "id": "blu_27",
+            "name": "BLU-27/B",
+            "roles": ["bomb"],
+            "weapons": [{"id": "us_blu27b", "name": "BLU-27/B", "count": 1}],
+            "mass_kg": 401.4,
+            "cd0Delta": 0.002509
+          },
+          {
+            "id": "ter_mk82",
+            "name": "3× MK82 500 lb",
+            "roles": ["bomb"],
+            "weapons": [{"id": "us_500lb_mk_82_ldgp", "name": "MK82 500 lb", "count": 3}],
+            "mass_kg": 722.7,
+            "cd0Delta": 0.002763
+          },
+          {
+            "id": "ter_mk82_snakeye",
+            "name": "3× Mk 82 Snakeye",
+            "roles": ["bomb"],
+            "weapons": [{"id": "us_500lb_mk_82_ldgp_snakeye", "name": "Mk 82 Snakeye", "count": 3}],
+            "mass_kg": 762.0,
+            "cd0Delta": 0.002763
+          },
+          {
+            "id": "mer_mk82_x6",
+            "name": "6× MK82 500 lb",
+            "roles": ["bomb"],
+            "weapons": [{"id": "us_500lb_mk_82_ldgp", "name": "MK82 500 lb", "count": 6}],
+            "mass_kg": 1445.4,
+            "cd0Delta": 0.005527
+          },
+          {
+            "id": "mer_mk82_snakeye_x6",
+            "name": "6× Mk 82 Snakeye",
+            "roles": ["bomb"],
+            "weapons": [{"id": "us_500lb_mk_82_ldgp_snakeye", "name": "Mk 82 Snakeye", "count": 6}],
+            "mass_kg": 1524.0,
+            "cd0Delta": 0.005527
+          },
+          {
+            "id": "us_mk84",
+            "name": "MK84 2000 lb",
+            "roles": ["bomb"],
+            "weapons": [{"id": "us_2000lb_mk_84_ldgp", "name": "MK84 2000 lb", "count": 1}],
+            "mass_kg": 893.6,
+            "cd0Delta": 0.002842
+          },
+          {
+            "id": "us_mk84_air",
+            "name": "Mk 84 Air",
+            "roles": ["bomb"],
+            "weapons": [{"id": "us_2000lb_mk_84_ldgp_air", "name": "Mk 84 Air", "count": 1}],
+            "mass_kg": 893.6,
+            "cd0Delta": 0.002842
+          },
+          {
+            "id": "ptb_slot4",
+            "name": "Drop tank",
+            "roles": ["fuel"],
+            "weapons": [{"id": "us_370_gal_wing_f_16", "name": "Drop tank", "count": 1}],
+            "mass_kg": 1236.0,
+            "fuel_kg": 1136.0,
+            "cd0Delta": 3.6e-05,
+            "requires": [{"slot": 6, "preset": "ptb_slot6"}]
+          }
+        ]
+      },
+      {
+        "index": 5,
+        "order": 9,
+        "side": "centre",
+        "presets": [
+          {
+            "id": "mer_mk82_x1",
+            "name": "MK82 500 lb",
+            "roles": ["bomb"],
+            "weapons": [{"id": "us_500lb_mk_82_ldgp", "name": "MK82 500 lb", "count": 1}],
+            "mass_kg": 240.9,
+            "cd0Delta": 0.000921
+          },
+          {
+            "id": "mer_mk82_snakeye_x1",
+            "name": "Mk 82 Snakeye",
+            "roles": ["bomb"],
+            "weapons": [{"id": "us_500lb_mk_82_ldgp_snakeye", "name": "Mk 82 Snakeye", "count": 1}],
+            "mass_kg": 254.0,
+            "cd0Delta": 0.000921
+          },
+          {
+            "id": "ptb",
+            "name": "Drop tank",
+            "roles": ["fuel"],
+            "weapons": [{"id": "us_300_gal_fuse_f_16_blok_10", "name": "Drop tank", "count": 1}],
+            "mass_kg": 916.0,
+            "fuel_kg": 816.0,
+            "cd0Delta": 3.6e-05
+          }
+        ]
+      },
+      {
+        "index": 6,
+        "order": 8,
+        "side": "right",
+        "presets": [
+          {
+            "id": "blu_27",
+            "name": "BLU-27/B",
+            "roles": ["bomb"],
+            "weapons": [{"id": "us_blu27b", "name": "BLU-27/B", "count": 1}],
+            "mass_kg": 401.4,
+            "cd0Delta": 0.002509
+          },
+          {
+            "id": "ter_mk82",
+            "name": "3× MK82 500 lb",
+            "roles": ["bomb"],
+            "weapons": [{"id": "us_500lb_mk_82_ldgp", "name": "MK82 500 lb", "count": 3}],
+            "mass_kg": 722.7,
+            "cd0Delta": 0.002763
+          },
+          {
+            "id": "ter_mk82_snakeye",
+            "name": "3× Mk 82 Snakeye",
+            "roles": ["bomb"],
+            "weapons": [{"id": "us_500lb_mk_82_ldgp_snakeye", "name": "Mk 82 Snakeye", "count": 3}],
+            "mass_kg": 762.0,
+            "cd0Delta": 0.002763
+          },
+          {
+            "id": "mer_mk82_x6",
+            "name": "6× MK82 500 lb",
+            "roles": ["bomb"],
+            "weapons": [{"id": "us_500lb_mk_82_ldgp", "name": "MK82 500 lb", "count": 6}],
+            "mass_kg": 1445.4,
+            "cd0Delta": 0.005527
+          },
+          {
+            "id": "mer_mk82_snakeye_x6",
+            "name": "6× Mk 82 Snakeye",
+            "roles": ["bomb"],
+            "weapons": [{"id": "us_500lb_mk_82_ldgp_snakeye", "name": "Mk 82 Snakeye", "count": 6}],
+            "mass_kg": 1524.0,
+            "cd0Delta": 0.005527
+          },
+          {
+            "id": "us_mk84",
+            "name": "MK84 2000 lb",
+            "roles": ["bomb"],
+            "weapons": [{"id": "us_2000lb_mk_84_ldgp", "name": "MK84 2000 lb", "count": 1}],
+            "mass_kg": 893.6,
+            "cd0Delta": 0.002842
+          },
+          {
+            "id": "us_mk84_air",
+            "name": "Mk 84 Air",
+            "roles": ["bomb"],
+            "weapons": [{"id": "us_2000lb_mk_84_ldgp_air", "name": "Mk 84 Air", "count": 1}],
+            "mass_kg": 893.6,
+            "cd0Delta": 0.002842
+          },
+          {
+            "id": "ptb_slot6",
+            "name": "Drop tank",
+            "roles": ["fuel"],
+            "weapons": [{"id": "us_370_gal_wing_f_16_1", "name": "Drop tank", "count": 1}],
+            "mass_kg": 1236.0,
+            "fuel_kg": 1136.0,
+            "cd0Delta": 3.6e-05,
+            "requires": [{"slot": 4, "preset": "ptb_slot4"}]
+          }
+        ]
+      },
+      {
+        "index": 7,
+        "order": 6,
+        "side": "right",
+        "presets": [
+          {
+            "id": "aim_9p",
+            "name": "AIM-9P",
+            "roles": ["aam"],
+            "weapons": [{"id": "us_aim9p_sidewinder", "name": "AIM-9P", "count": 1}],
+            "mass_kg": 76.9,
+            "cd0Delta": 0.000645
+          },
+          {
+            "id": "aim_9l",
+            "name": "AIM-9L",
+            "roles": ["aam"],
+            "weapons": [{"id": "us_aim9l_sidewinder", "name": "AIM-9L", "count": 1}],
+            "mass_kg": 84.5,
+            "cd0Delta": 0.000645
+          },
+          {
+            "id": "agm_65b",
+            "name": "AGM-65B",
+            "roles": ["agm"],
+            "weapons": [{"id": "us_agm_65b", "name": "AGM-65B", "count": 1}],
+            "mass_kg": 210.5,
+            "cd0Delta": 0.000125
+          },
+          {
+            "id": "agm_65b_x3",
+            "name": "3× AGM-65B",
+            "roles": ["agm"],
+            "weapons": [{"id": "us_agm_65b", "name": "AGM-65B", "count": 3}],
+            "mass_kg": 631.4,
+            "cd0Delta": 0.000376
+          },
+          {
+            "id": "ter_lau_3a",
+            "name": "57× FFAR",
+            "roles": ["rocket"],
+            "weapons": [{"id": "us_2_75_in_ffar_mighty_mouse", "name": "FFAR", "count": 57}],
+            "mass_kg": 688.9,
+            "cd0Delta": 0.000538
+          },
+          {
+            "id": "blu_27",
+            "name": "BLU-27/B",
+            "roles": ["bomb"],
+            "weapons": [{"id": "us_blu27b", "name": "BLU-27/B", "count": 1}],
+            "mass_kg": 401.4,
+            "cd0Delta": 0.002509
+          },
+          {
+            "id": "ter_mk82",
+            "name": "3× MK82 500 lb",
+            "roles": ["bomb"],
+            "weapons": [{"id": "us_500lb_mk_82_ldgp", "name": "MK82 500 lb", "count": 3}],
+            "mass_kg": 722.7,
+            "cd0Delta": 0.002763
+          },
+          {
+            "id": "ter_mk82_snakeye",
+            "name": "3× Mk 82 Snakeye",
+            "roles": ["bomb"],
+            "weapons": [{"id": "us_500lb_mk_82_ldgp_snakeye", "name": "Mk 82 Snakeye", "count": 3}],
+            "mass_kg": 762.0,
+            "cd0Delta": 0.002763
+          },
+          {
+            "id": "us_mk84",
+            "name": "MK84 2000 lb",
+            "roles": ["bomb"],
+            "weapons": [{"id": "us_2000lb_mk_84_ldgp", "name": "MK84 2000 lb", "count": 1}],
+            "mass_kg": 893.6,
+            "cd0Delta": 0.002842
+          },
+          {
+            "id": "us_mk84_air",
+            "name": "Mk 84 Air",
+            "roles": ["bomb"],
+            "weapons": [{"id": "us_2000lb_mk_84_ldgp_air", "name": "Mk 84 Air", "count": 1}],
+            "mass_kg": 893.6,
+            "cd0Delta": 0.002842
+          }
+        ]
+      },
+      {
+        "index": 8,
+        "order": 4,
+        "side": "right",
+        "presets": [
+          {
+            "id": "aim_9p",
+            "name": "AIM-9P",
+            "roles": ["aam"],
+            "weapons": [{"id": "us_aim9p_sidewinder", "name": "AIM-9P", "count": 1}],
+            "mass_kg": 76.9,
+            "cd0Delta": 0.000645
+          },
+          {
+            "id": "aim_9l_default",
+            "name": "AIM-9L",
+            "roles": ["aam"],
+            "weapons": [{"id": "us_aim9l_sidewinder_default", "name": "AIM-9L", "count": 1}],
+            "mass_kg": 84.5,
+            "cd0Delta": 0.000645
+          }
+        ]
+      },
+      {
+        "index": 9,
+        "order": 2,
+        "side": "right",
+        "presets": [
+          {
+            "id": "aim_9p_default",
+            "name": "AIM-9P",
+            "roles": ["aam"],
+            "weapons": [{"id": "us_aim9p_sidewinder_default", "name": "AIM-9P", "count": 1}],
+            "mass_kg": 76.9,
+            "cd0Delta": 0.000645
+          },
+          {
+            "id": "aim_9l_wingtip",
+            "name": "AIM-9L",
+            "roles": ["aam"],
+            "weapons": [{"id": "us_aim9l_sidewinder", "name": "AIM-9L", "count": 1}],
+            "mass_kg": 84.5,
+            "cd0Delta": 0.000645
+          }
+        ]
+      }
+    ]
+  }
+}

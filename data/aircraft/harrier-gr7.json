@@ -1,0 +1,1159 @@
+{
+  "id": "harrier-gr7",
+  "name": "Harrier GR.7",
+  "nation": "Britain",
+  "br": 12.3,
+  "variants": [{"id": "harrier_gr7", "name": "Harrier GR.7", "nation": "Britain", "br": 12.3}],
+  "source": "datamine",
+  "gamePatch": "2.59.0.65",
+  "provenance": {
+    "datamineRef": "2.59.0.65",
+    "commit": "95071962947ba68093e0cbdca0dacc743e1ec176",
+    "validated": false
+  },
+  "notes": "Generated from the War Thunder datamine (2.59.0.65) by apps/pipeline; do not edit by hand. Lift and drag follow the polar reduction fitted to the Typhoon FGR.4 (the Gripen C makes about 22% more lift than it predicts); store drag is unvalidated. See docs/FINDINGS.md.",
+  "wingArea_m2": 21.6,
+  "emptyMass_kg": 6062.4,
+  "internalFuel_kg": 3520.0,
+  "gLimits": {"wingBreakLoad_N": 1120000.0, "fcs": null, "instructorFraction": 1.0},
+  "maxIas_kmh": 1137.0,
+  "maxMach": 1.1,
+  "aero": {
+    "mach": [0.0, 0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9, 1.0, 1.1, 1.2, 1.3, 1.4, 1.5, 1.6, 1.7, 1.8, 1.9, 2.0, 2.1, 2.2, 2.3, 2.4],
+    "clMax": [1.25, 1.25, 1.25, 1.25, 1.25, 1.25, 1.25, 1.2367, 1.2051, 1.1678, 1.137, 1.1219, 1.1097, 1.0975, 1.0853, 1.0731, 1.0609, 1.0487, 1.0365, 1.0243, 1.0121, 0.9999, 0.9877, 0.9755, 0.9633],
+    "cd0": [0.02136, 0.02136, 0.02136, 0.02136, 0.02136, 0.02136, 0.02136, 0.02136, 0.02136, 0.03159, 0.08038, 0.079, 0.07507, 0.07033, 0.06558, 0.06083, 0.05609, 0.05134, 0.04659, 0.04184, 0.0371, 0.03395, 0.03251, 0.03243, 0.03236],
+    "k": [0.1187, 0.1187, 0.1187, 0.1187, 0.1187, 0.1187, 0.1187, 0.1187, 0.1187, 0.1222, 0.1283, 0.1306, 0.1305, 0.1303, 0.1302, 0.1301, 0.13, 0.1299, 0.1297, 0.1296, 0.1295, 0.1294, 0.1293, 0.1292, 0.129]
+  },
+  "thrust": {
+    "altitude_m": [0.0, 1000.0, 2000.0, 3000.0, 4000.0, 5000.0, 6000.0, 7000.0, 8000.0, 9000.0, 10000.0, 11000.0, 12000.0, 13000.0, 14000.0, 15000.0],
+    "mach": [0.0, 0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9, 1.0, 1.1, 1.2, 1.3, 1.4, 1.5, 1.6, 1.7, 1.8, 1.9, 2.0, 2.1, 2.2, 2.3, 2.4],
+    "afterburner_N": [
+      [97526, 93600, 82847, 74728, 68755, 63086, 60100, 57113, 54126, 52139, 50469, 49274, 48080, 46885, 45690, 44862, 44862, 44862, 44862, 44862, 44862, 44862, 44862, 44862, 44862],
+      [91767, 88350, 78107, 70267, 64620, 59123, 56751, 54380, 52008, 50370, 49023, 48035, 47048, 46060, 45073, 44222, 44222, 44222, 44222, 44222, 44222, 44222, 44222, 44222, 44222],
+      [86007, 83093, 73351, 65791, 60464, 55137, 53324, 51555, 49785, 48523, 47538, 46748, 45964, 45179, 44395, 43611, 43582, 43582, 43582, 43582, 43582, 43582, 43582, 43582, 43582],
+      [80248, 77827, 68580, 61298, 56287, 51276, 49818, 48637, 47456, 46595, 46000, 45413, 44827, 44241, 43655, 43069, 42942, 42942, 42942, 42942, 42942, 42942, 42942, 42942, 42942],
+      [74184, 71997, 63592, 56943, 52598, 48253, 46682, 45569, 44608, 43819, 43249, 42485, 41655, 41174, 40693, 40212, 40018, 40018, 40018, 40018, 40018, 40018, 40018, 40018, 40018],
+      [68104, 66121, 58559, 52553, 48877, 45202, 43567, 42466, 41701, 41003, 40441, 39553, 38450, 37972, 37590, 37207, 36978, 36978, 36978, 36978, 36978, 36978, 36978, 36978, 36978],
+      [62025, 60227, 53491, 48117, 45096, 42075, 40454, 39343, 38758, 38189, 37633, 36702, 35339, 34741, 34454, 34168, 33938, 33938, 33938, 33938, 33938, 33938, 33938, 33938, 33938],
+      [55946, 54333, 48568, 43852, 41254, 38655, 37052, 35956, 35344, 34796, 34248, 33538, 32492, 31824, 31469, 31176, 30902, 30899, 30899, 30899, 30899, 30899, 30899, 30899, 30899],
+      [49866, 48419, 43619, 39583, 37374, 35165, 33622, 32540, 31884, 31343, 30802, 30237, 29561, 28973, 28534, 28192, 27921, 27859, 27859, 27859, 27859, 27859, 27859, 27859, 27859],
+      [43787, 42481, 38622, 35285, 33457, 31629, 30192, 29125, 28424, 27891, 27357, 26830, 26513, 26155, 25635, 25208, 24941, 24819, 24819, 24819, 24819, 24819, 24819, 24819, 24819],
+      [38533, 37477, 34460, 31762, 30206, 28650, 27314, 26262, 25515, 24990, 24464, 23938, 23705, 23513, 23135, 22787, 22598, 22466, 22466, 22466, 22466, 22466, 22466, 22466, 22466],
+      [33419, 32611, 30403, 28354, 27047, 25741, 24529, 23493, 22700, 22182, 21664, 21146, 20921, 20820, 20635, 20432, 20324, 20229, 20229, 20229, 20229, 20229, 20229, 20229, 20229],
+      [28305, 27701, 26257, 24877, 23797, 22717, 21652, 20616, 19823, 19305, 18787, 18269, 18104, 18087, 18057, 18024, 18007, 17991, 17991, 17991, 17991, 17991, 17991, 17991, 17991],
+      [24217, 23787, 22560, 21383, 20438, 19493, 18565, 17665, 17009, 16628, 16247, 15865, 15752, 15752, 15752, 15752, 15752, 15752, 15752, 15752, 15752, 15752, 15752, 15752, 15752],
+      [20379, 20113, 18972, 17884, 17053, 16221, 15426, 14696, 14210, 13999, 13787, 13576, 13513, 13513, 13513, 13513, 13513, 13513, 13513, 13513, 13513, 13513, 13513, 13513, 13513],
+      [16541, 16440, 15383, 14386, 13668, 12949, 12287, 11727, 11411, 11369, 11328, 11286, 11274, 11274, 11274, 11274, 11274, 11274, 11274, 11274, 11274, 11274, 11274, 11274, 11274]
+    ],
+    "military_N": [
+      [90202, 86570, 76625, 69116, 63591, 58348, 55586, 52823, 50061, 48223, 46679, 45574, 44469, 43364, 42259, 41493, 41493, 41493, 41493, 41493, 41493, 41493, 41493, 41493, 41493],
+      [84875, 81715, 72241, 64990, 59767, 54683, 52489, 50296, 48102, 46587, 45341, 44428, 43514, 42601, 41688, 40901, 40901, 40901, 40901, 40901, 40901, 40901, 40901, 40901, 40901],
+      [79548, 76852, 67842, 60850, 55923, 50996, 49320, 47683, 46046, 44879, 43967, 43237, 42512, 41786, 41061, 40335, 40309, 40309, 40309, 40309, 40309, 40309, 40309, 40309, 40309],
+      [74221, 71982, 63430, 56694, 52060, 47425, 46076, 44984, 43892, 43096, 42545, 42002, 41460, 40919, 40377, 39835, 39717, 39717, 39717, 39717, 39717, 39717, 39717, 39717, 39717],
+      [68612, 66590, 58816, 52667, 48648, 44629, 43176, 42147, 41258, 40528, 40001, 39294, 38526, 38082, 37637, 37192, 37012, 37012, 37012, 37012, 37012, 37012, 37012, 37012, 37012],
+      [62990, 61155, 54161, 48606, 45206, 41807, 40295, 39277, 38569, 37924, 37404, 36583, 35563, 35120, 34767, 34413, 34201, 34201, 34201, 34201, 34201, 34201, 34201, 34201, 34201],
+      [57367, 55704, 49474, 44503, 41709, 38915, 37416, 36388, 35847, 35321, 34807, 33945, 32685, 32132, 31867, 31602, 31389, 31389, 31389, 31389, 31389, 31389, 31389, 31389, 31389],
+      [51744, 50253, 44921, 40559, 38156, 35752, 34270, 33256, 32690, 32183, 31676, 31019, 30052, 29434, 29105, 28834, 28581, 28578, 28578, 28578, 28578, 28578, 28578, 28578, 28578],
+      [46121, 44783, 40343, 36610, 34567, 32524, 31097, 30096, 29489, 28989, 28489, 27966, 27341, 26797, 26391, 26074, 25824, 25767, 25767, 25767, 25767, 25767, 25767, 25767, 25767],
+      [40498, 39291, 35721, 32635, 30944, 29253, 27924, 26938, 26289, 25796, 25303, 24815, 24522, 24191, 23710, 23315, 23068, 22955, 22955, 22955, 22955, 22955, 22955, 22955, 22955],
+      [35640, 34662, 31872, 29376, 27937, 26499, 25262, 24290, 23599, 23113, 22627, 22140, 21925, 21747, 21398, 21076, 20901, 20779, 20779, 20779, 20779, 20779, 20779, 20779, 20779],
+      [30909, 30162, 28120, 26224, 25016, 23808, 22687, 21729, 20995, 20516, 20037, 19558, 19350, 19256, 19085, 18898, 18798, 18709, 18709, 18709, 18709, 18709, 18709, 18709, 18709],
+      [26179, 25621, 24285, 23009, 22010, 21011, 20026, 19068, 18335, 17855, 17376, 16897, 16744, 16729, 16701, 16671, 16654, 16640, 16640, 16640, 16640, 16640, 16640, 16640, 16640],
+      [22399, 22000, 20866, 19777, 18903, 18029, 17170, 16339, 15732, 15379, 15026, 14674, 14569, 14569, 14569, 14569, 14569, 14569, 14569, 14569, 14569, 14569, 14569, 14569, 14569],
+      [18849, 18603, 17547, 16541, 15772, 15003, 14267, 13593, 13143, 12947, 12752, 12556, 12498, 12498, 12498, 12498, 12498, 12498, 12498, 12498, 12498, 12498, 12498, 12498, 12498],
+      [15298, 15205, 14228, 13305, 12641, 11977, 11364, 10847, 10554, 10516, 10477, 10439, 10427, 10427, 10427, 10427, 10427, 10427, 10427, 10427, 10427, 10427, 10427, 10427, 10427]
+    ]
+  },
+  "loadouts": [
+    {
+      "id": "harrier_gr7_aim_9l_default",
+      "name": "2× AIM-9L, 2× AIM-9M",
+      "mass_kg": 338.0,
+      "cd0Delta": 0.003332,
+      "selection": {"1": "aim9l_default", "3": "aim9m_default", "9": "aim9m_default", "11": "aim9l_default"}
+    },
+    {"id": "clean", "name": "Clean", "mass_kg": 0.0, "cd0Delta": 0.0, "selection": {}},
+    {
+      "id": "harrier_gr7_default",
+      "name": "2× ADEN 25",
+      "mass_kg": 303.8,
+      "cd0Delta": 0.000462,
+      "selection": {"5": "aden_25_left", "7": "aden_25_right"}
+    },
+    {
+      "id": "harrier_gr7_aim_9l",
+      "name": "4× AIM-9L",
+      "mass_kg": 338.0,
+      "cd0Delta": 0.003332,
+      "selection": {"1": "aim9l_default", "3": "aim9l", "9": "aim9l", "11": "aim9l_default"}
+    },
+    {
+      "id": "harrier_gr7_aim_9m",
+      "name": "4× AIM-9M",
+      "mass_kg": 338.0,
+      "cd0Delta": 0.003332,
+      "selection": {"1": "aim9m", "3": "aim9m_default", "9": "aim9m_default", "11": "aim9m"}
+    },
+    {
+      "id": "harrier_gr7_aim_9l_bol",
+      "name": "4× Flares/Chaff (BOL), 4× AIM-9L",
+      "mass_kg": 495.6,
+      "cd0Delta": 0.003344,
+      "selection": {"1": "aim9l_default_bol", "3": "aim9l_bol", "9": "aim9l_bol", "11": "aim9l_default_bol"}
+    },
+    {
+      "id": "harrier_gr7_aim_9m_bol",
+      "name": "4× Flares/Chaff (BOL), 4× AIM-9M",
+      "mass_kg": 495.6,
+      "cd0Delta": 0.003344,
+      "selection": {"1": "aim9m_bol", "3": "aim9m_bol", "9": "aim9m_bol", "11": "aim9m_bol"}
+    },
+    {
+      "id": "harrier_gr7_matra_155",
+      "name": "108× SNEB type 23 rockets",
+      "mass_kg": 1103.4,
+      "cd0Delta": 0.001386,
+      "selection": {
+        "1": "matra_sneb",
+        "2": "matra_sneb",
+        "4": "matra_sneb",
+        "8": "matra_sneb",
+        "10": "matra_sneb",
+        "11": "matra_sneb"
+      }
+    },
+    {
+      "id": "harrier_gr7_lau_5003b",
+      "name": "114× CRV7 M247",
+      "mass_kg": 1583.4,
+      "cd0Delta": 0.001386,
+      "selection": {
+        "1": "lau_5003b",
+        "2": "lau_5003b",
+        "4": "lau_5003b",
+        "8": "lau_5003b",
+        "10": "lau_5003b",
+        "11": "lau_5003b"
+      }
+    },
+    {
+      "id": "harrier_gr7_uk_500lb",
+      "name": "7× Mk.M2 540 lb",
+      "mass_kg": 1784.3,
+      "cd0Delta": 0.00875,
+      "selection": {
+        "1": "uk_500lbs",
+        "2": "uk_500lbs",
+        "4": "uk_500lbs",
+        "6": "uk_500lbs",
+        "8": "uk_500lbs",
+        "10": "uk_500lbs",
+        "11": "uk_500lbs"
+      }
+    },
+    {
+      "id": "harrier_gr7_uk_500lb_retarded",
+      "name": "7× H.E. M.C. 540 lb",
+      "mass_kg": 2065.0,
+      "cd0Delta": 0.00833,
+      "selection": {
+        "1": "uk_500lbs_retard",
+        "2": "uk_500lbs_retard",
+        "4": "uk_500lbs_retard",
+        "6": "uk_500lbs_retard",
+        "8": "uk_500lbs_retard",
+        "10": "uk_500lbs_retard",
+        "11": "uk_500lbs_retard"
+      }
+    },
+    {
+      "id": "harrier_gr7_uk_1000lb",
+      "name": "5× 1000 lb M.C. Mk.13",
+      "mass_kg": 2430.0,
+      "cd0Delta": 0.00972,
+      "selection": {
+        "2": "uk_1000lbs",
+        "4": "uk_1000lbs",
+        "6": "uk_1000lbs",
+        "8": "uk_1000lbs",
+        "10": "uk_1000lbs"
+      }
+    },
+    {
+      "id": "harrier_gr7_uk_1000lb_n117",
+      "name": "5× 1000 lb Mk.13 No.117",
+      "mass_kg": 2430.0,
+      "cd0Delta": 0.00972,
+      "selection": {
+        "2": "uk_1000lbs_n117",
+        "4": "uk_1000lbs_n117",
+        "6": "uk_1000lbs_n117",
+        "8": "uk_1000lbs_n117",
+        "10": "uk_1000lbs_n117"
+      }
+    },
+    {
+      "id": "harrier_gr7_gbu_12",
+      "name": "6× GBU-12 Paveway II, 1× TIALD",
+      "mass_kg": 1782.6,
+      "cd0Delta": 0.01177,
+      "selection": {
+        "1": "gbu_12",
+        "2": "gbu_12",
+        "4": "gbu_12",
+        "5": "tiald",
+        "8": "gbu_12",
+        "10": "gbu_12",
+        "11": "gbu_12"
+      }
+    },
+    {
+      "id": "harrier_gr7_mk13",
+      "name": "4× PW2 (Mk.13), 1× TIALD",
+      "mass_kg": 2306.0,
+      "cd0Delta": 0.00939,
+      "selection": {
+        "2": "uk_mk_13_18",
+        "4": "uk_mk_13_18",
+        "5": "tiald",
+        "8": "uk_mk_13_18",
+        "10": "uk_mk_13_18"
+      }
+    },
+    {
+      "id": "harrier_gr7_epv2",
+      "name": "4× EPW2, 1× TIALD",
+      "mass_kg": 2306.0,
+      "cd0Delta": 0.00939,
+      "selection": {"2": "epv2", "4": "epv2", "5": "tiald", "8": "epv2", "10": "epv2"}
+    },
+    {
+      "id": "harrier_gr7_gbu_24",
+      "name": "2× GBU-24 Paveway III, 1× TIALD",
+      "mass_kg": 2279.0,
+      "cd0Delta": 0.00701,
+      "selection": {"4": "gbu_24", "5": "tiald", "8": "gbu_24"}
+    },
+    {
+      "id": "harrier_gr7_agm_65d",
+      "name": "4× AGM-65D",
+      "mass_kg": 907.2,
+      "cd0Delta": 0.000648,
+      "selection": {"2": "agm_65d", "4": "agm_65d", "8": "agm_65d", "10": "agm_65d"}
+    },
+    {
+      "id": "harrier_gr7_agm_65g",
+      "name": "4× AGM-65G",
+      "mass_kg": 1214.0,
+      "cd0Delta": 0.000648,
+      "selection": {"2": "agm_65g", "4": "agm_65g", "8": "agm_65g", "10": "agm_65g"}
+    },
+    {
+      "id": "harrier_gr7_agm_65e",
+      "name": "4× AGM-65E",
+      "mass_kg": 1164.8,
+      "cd0Delta": 0.000648,
+      "selection": {"2": "agm_65e", "4": "agm_65e", "8": "agm_65e", "10": "agm_65e"}
+    },
+    {
+      "id": "harrier_gr7_phimat",
+      "name": "1× Chaff",
+      "mass_kg": 216.2,
+      "cd0Delta": 2e-06,
+      "selection": {"1": "phimat_container"}
+    },
+    {
+      "id": "harrier_gr7_tiald",
+      "name": "1× TIALD",
+      "mass_kg": 120.0,
+      "cd0Delta": 0.00463,
+      "selection": {"5": "tiald"}
+    }
+  ],
+  "stores": {
+    "maxLoad_kg": 4250.0,
+    "maxLoadLeft_kg": 2000.0,
+    "maxLoadRight_kg": 2000.0,
+    "maxDisbalance_kg": 1400.0,
+    "dragValidated": false,
+    "slots": [
+      {
+        "index": 1,
+        "order": 1,
+        "side": "left",
+        "presets": [
+          {
+            "id": "aim9l_default",
+            "name": "AIM-9L",
+            "roles": ["aam"],
+            "weapons": [{"id": "us_aim9l_sidewinder_default", "name": "AIM-9L", "count": 1}],
+            "mass_kg": 84.5,
+            "cd0Delta": 0.000833
+          },
+          {
+            "id": "bol_pod",
+            "name": "Flares/Chaff (BOL)",
+            "roles": ["pod"],
+            "weapons": [
+              {
+                "id": "countermeasure_split_launcher_jet_bol_pod",
+                "name": "Flares/Chaff (BOL)",
+                "count": 1
+              }
+            ],
+            "mass_kg": 39.4,
+            "cd0Delta": 2e-06
+          },
+          {
+            "id": "aim9l_default_bol",
+            "name": "Flares/Chaff (BOL) + AIM-9L",
+            "roles": ["aam", "pod"],
+            "weapons": [
+              {
+                "id": "countermeasure_split_launcher_jet_bol_pod",
+                "name": "Flares/Chaff (BOL)",
+                "count": 1
+              },
+              {"id": "us_aim9l_sidewinder_default_bol_pod", "name": "AIM-9L", "count": 1}
+            ],
+            "mass_kg": 123.9,
+            "cd0Delta": 0.000836
+          },
+          {
+            "id": "aim9m",
+            "name": "AIM-9M",
+            "roles": ["aam"],
+            "weapons": [{"id": "us_aim9m_sidewinder", "name": "AIM-9M", "count": 1}],
+            "mass_kg": 84.5,
+            "cd0Delta": 0.000833
+          },
+          {
+            "id": "aim9m_bol",
+            "name": "Flares/Chaff (BOL) + AIM-9M",
+            "roles": ["aam", "pod"],
+            "weapons": [
+              {
+                "id": "countermeasure_split_launcher_jet_bol_pod",
+                "name": "Flares/Chaff (BOL)",
+                "count": 1
+              },
+              {"id": "us_aim9m_sidewinder_bol_pod", "name": "AIM-9M", "count": 1}
+            ],
+            "mass_kg": 123.9,
+            "cd0Delta": 0.000836
+          },
+          {
+            "id": "lau_5003b",
+            "name": "19× CRV7 M247",
+            "roles": ["rocket"],
+            "weapons": [{"id": "uk_crv7_m247", "name": "CRV7 M247", "count": 19}],
+            "mass_kg": 263.9,
+            "cd0Delta": 0.000231
+          },
+          {
+            "id": "matra_sneb",
+            "name": "18× SNEB type 23 rockets",
+            "roles": ["rocket"],
+            "weapons": [{"id": "fr_sneb_type23", "name": "SNEB type 23 rockets", "count": 18}],
+            "mass_kg": 183.9,
+            "cd0Delta": 0.000231
+          },
+          {
+            "id": "uk_500lbs",
+            "name": "Mk.M2 540 lb",
+            "roles": ["bomb"],
+            "weapons": [{"id": "uk_540lbs", "name": "Mk.M2 540 lb", "count": 1}],
+            "mass_kg": 254.9,
+            "cd0Delta": 0.00125
+          },
+          {
+            "id": "uk_500lbs_retard",
+            "name": "H.E. M.C. 540 lb",
+            "roles": ["bomb"],
+            "weapons": [{"id": "uk_540lb_mc_mk2_retarded", "name": "H.E. M.C. 540 lb", "count": 1}],
+            "mass_kg": 295.0,
+            "cd0Delta": 0.00119
+          },
+          {
+            "id": "gbu_12",
+            "name": "GBU-12 Paveway II",
+            "roles": ["bomb"],
+            "weapons": [{"id": "us_gbu_12_paveway_2", "name": "GBU-12 Paveway II", "count": 1}],
+            "mass_kg": 277.1,
+            "cd0Delta": 0.00119,
+            "requires": [{"slot": 5, "preset": "tiald"}]
+          },
+          {
+            "id": "phimat_container",
+            "name": "Chaff",
+            "roles": ["pod"],
+            "weapons": [{"id": "countermeasure_chaff_only_large", "name": "Chaff", "count": 1}],
+            "mass_kg": 216.2,
+            "cd0Delta": 2e-06
+          }
+        ]
+      },
+      {
+        "index": 2,
+        "order": 3,
+        "side": "left",
+        "presets": [
+          {
+            "id": "agm_65d",
+            "name": "AGM-65D",
+            "roles": ["agm"],
+            "weapons": [{"id": "us_agm_65d", "name": "AGM-65D", "count": 1}],
+            "mass_kg": 226.8,
+            "cd0Delta": 0.000162
+          },
+          {
+            "id": "agm_65g",
+            "name": "AGM-65G",
+            "roles": ["agm"],
+            "weapons": [{"id": "us_agm_65g", "name": "AGM-65G", "count": 1}],
+            "mass_kg": 303.5,
+            "cd0Delta": 0.000162
+          },
+          {
+            "id": "agm_65e",
+            "name": "AGM-65E",
+            "roles": ["agm"],
+            "weapons": [{"id": "us_agm_65e", "name": "AGM-65E", "count": 1}],
+            "mass_kg": 291.2,
+            "cd0Delta": 0.000162
+          },
+          {
+            "id": "lau_5003b",
+            "name": "19× CRV7 M247",
+            "roles": ["rocket"],
+            "weapons": [{"id": "uk_crv7_m247", "name": "CRV7 M247", "count": 19}],
+            "mass_kg": 263.9,
+            "cd0Delta": 0.000231
+          },
+          {
+            "id": "matra_sneb",
+            "name": "18× SNEB type 23 rockets",
+            "roles": ["rocket"],
+            "weapons": [{"id": "fr_sneb_type23", "name": "SNEB type 23 rockets", "count": 18}],
+            "mass_kg": 183.9,
+            "cd0Delta": 0.000231
+          },
+          {
+            "id": "uk_500lbs",
+            "name": "Mk.M2 540 lb",
+            "roles": ["bomb"],
+            "weapons": [{"id": "uk_540lbs", "name": "Mk.M2 540 lb", "count": 1}],
+            "mass_kg": 254.9,
+            "cd0Delta": 0.00125
+          },
+          {
+            "id": "uk_500lbs_retard",
+            "name": "H.E. M.C. 540 lb",
+            "roles": ["bomb"],
+            "weapons": [{"id": "uk_540lb_mc_mk2_retarded", "name": "H.E. M.C. 540 lb", "count": 1}],
+            "mass_kg": 295.0,
+            "cd0Delta": 0.00119
+          },
+          {
+            "id": "uk_1000lbs",
+            "name": "1000 lb M.C. Mk.13",
+            "roles": ["bomb"],
+            "weapons": [{"id": "uk_1000lbs_gp", "name": "1000 lb M.C. Mk.13", "count": 1}],
+            "mass_kg": 486.0,
+            "cd0Delta": 0.001944
+          },
+          {
+            "id": "uk_1000lbs_n117",
+            "name": "1000 lb Mk.13 No.117",
+            "roles": ["bomb"],
+            "weapons": [{"id": "uk_1000lbs_gp_n117", "name": "1000 lb Mk.13 No.117", "count": 1}],
+            "mass_kg": 486.0,
+            "cd0Delta": 0.001944
+          },
+          {
+            "id": "gbu_12",
+            "name": "GBU-12 Paveway II",
+            "roles": ["bomb"],
+            "weapons": [{"id": "us_gbu_12_paveway_2", "name": "GBU-12 Paveway II", "count": 1}],
+            "mass_kg": 277.1,
+            "cd0Delta": 0.00119,
+            "requires": [{"slot": 5, "preset": "tiald"}]
+          },
+          {
+            "id": "uk_mk_13_18",
+            "name": "PW2 (Mk.13)",
+            "roles": ["bomb"],
+            "weapons": [{"id": "fr_mk13", "name": "PW2 (Mk.13)", "count": 1}],
+            "mass_kg": 546.5,
+            "cd0Delta": 0.00119,
+            "requires": [{"slot": 5, "preset": "tiald"}]
+          },
+          {
+            "id": "epv2",
+            "name": "EPW2",
+            "roles": ["bomb"],
+            "weapons": [{"id": "uk_1000lb_enhanced_paveway2_mk13", "name": "EPW2", "count": 1}],
+            "mass_kg": 546.5,
+            "cd0Delta": 0.00119,
+            "requires": [{"slot": 5, "preset": "tiald"}]
+          }
+        ]
+      },
+      {
+        "index": 3,
+        "order": 5,
+        "side": "left",
+        "presets": [
+          {
+            "id": "aim9l",
+            "name": "AIM-9L",
+            "roles": ["aam"],
+            "weapons": [{"id": "us_aim9l_sidewinder", "name": "AIM-9L", "count": 1}],
+            "mass_kg": 84.5,
+            "cd0Delta": 0.000833
+          },
+          {
+            "id": "bol_pod",
+            "name": "Flares/Chaff (BOL)",
+            "roles": ["pod"],
+            "weapons": [
+              {
+                "id": "countermeasure_split_launcher_jet_bol_pod",
+                "name": "Flares/Chaff (BOL)",
+                "count": 1
+              }
+            ],
+            "mass_kg": 39.4,
+            "cd0Delta": 2e-06
+          },
+          {
+            "id": "aim9l_bol",
+            "name": "Flares/Chaff (BOL) + AIM-9L",
+            "roles": ["aam", "pod"],
+            "weapons": [
+              {
+                "id": "countermeasure_split_launcher_jet_bol_pod",
+                "name": "Flares/Chaff (BOL)",
+                "count": 1
+              },
+              {"id": "us_aim9l_sidewinder_bol_pod", "name": "AIM-9L", "count": 1}
+            ],
+            "mass_kg": 123.9,
+            "cd0Delta": 0.000836
+          },
+          {
+            "id": "aim9m_default",
+            "name": "AIM-9M",
+            "roles": ["aam"],
+            "weapons": [{"id": "us_aim9m_sidewinder_default", "name": "AIM-9M", "count": 1}],
+            "mass_kg": 84.5,
+            "cd0Delta": 0.000833
+          },
+          {
+            "id": "aim9m_bol",
+            "name": "Flares/Chaff (BOL) + AIM-9M",
+            "roles": ["aam", "pod"],
+            "weapons": [
+              {
+                "id": "countermeasure_split_launcher_jet_bol_pod",
+                "name": "Flares/Chaff (BOL)",
+                "count": 1
+              },
+              {"id": "us_aim9m_sidewinder_bol_pod", "name": "AIM-9M", "count": 1}
+            ],
+            "mass_kg": 123.9,
+            "cd0Delta": 0.000836
+          }
+        ]
+      },
+      {
+        "index": 4,
+        "order": 7,
+        "side": "left",
+        "presets": [
+          {
+            "id": "agm_65d",
+            "name": "AGM-65D",
+            "roles": ["agm"],
+            "weapons": [{"id": "us_agm_65d", "name": "AGM-65D", "count": 1}],
+            "mass_kg": 226.8,
+            "cd0Delta": 0.000162
+          },
+          {
+            "id": "agm_65g",
+            "name": "AGM-65G",
+            "roles": ["agm"],
+            "weapons": [{"id": "us_agm_65g", "name": "AGM-65G", "count": 1}],
+            "mass_kg": 303.5,
+            "cd0Delta": 0.000162
+          },
+          {
+            "id": "agm_65e",
+            "name": "AGM-65E",
+            "roles": ["agm"],
+            "weapons": [{"id": "us_agm_65e", "name": "AGM-65E", "count": 1}],
+            "mass_kg": 291.2,
+            "cd0Delta": 0.000162
+          },
+          {
+            "id": "lau_5003b",
+            "name": "19× CRV7 M247",
+            "roles": ["rocket"],
+            "weapons": [{"id": "uk_crv7_m247", "name": "CRV7 M247", "count": 19}],
+            "mass_kg": 263.9,
+            "cd0Delta": 0.000231
+          },
+          {
+            "id": "matra_sneb",
+            "name": "18× SNEB type 23 rockets",
+            "roles": ["rocket"],
+            "weapons": [{"id": "fr_sneb_type23", "name": "SNEB type 23 rockets", "count": 18}],
+            "mass_kg": 183.9,
+            "cd0Delta": 0.000231
+          },
+          {
+            "id": "uk_500lbs",
+            "name": "Mk.M2 540 lb",
+            "roles": ["bomb"],
+            "weapons": [{"id": "uk_540lbs", "name": "Mk.M2 540 lb", "count": 1}],
+            "mass_kg": 254.9,
+            "cd0Delta": 0.00125
+          },
+          {
+            "id": "uk_500lbs_retard",
+            "name": "H.E. M.C. 540 lb",
+            "roles": ["bomb"],
+            "weapons": [{"id": "uk_540lb_mc_mk2_retarded", "name": "H.E. M.C. 540 lb", "count": 1}],
+            "mass_kg": 295.0,
+            "cd0Delta": 0.00119
+          },
+          {
+            "id": "uk_1000lbs",
+            "name": "1000 lb M.C. Mk.13",
+            "roles": ["bomb"],
+            "weapons": [{"id": "uk_1000lbs_gp", "name": "1000 lb M.C. Mk.13", "count": 1}],
+            "mass_kg": 486.0,
+            "cd0Delta": 0.001944
+          },
+          {
+            "id": "uk_1000lbs_n117",
+            "name": "1000 lb Mk.13 No.117",
+            "roles": ["bomb"],
+            "weapons": [{"id": "uk_1000lbs_gp_n117", "name": "1000 lb Mk.13 No.117", "count": 1}],
+            "mass_kg": 486.0,
+            "cd0Delta": 0.001944
+          },
+          {
+            "id": "gbu_12",
+            "name": "GBU-12 Paveway II",
+            "roles": ["bomb"],
+            "weapons": [{"id": "us_gbu_12_paveway_2", "name": "GBU-12 Paveway II", "count": 1}],
+            "mass_kg": 277.1,
+            "cd0Delta": 0.00119,
+            "requires": [{"slot": 5, "preset": "tiald"}]
+          },
+          {
+            "id": "uk_mk_13_18",
+            "name": "PW2 (Mk.13)",
+            "roles": ["bomb"],
+            "weapons": [{"id": "fr_mk13", "name": "PW2 (Mk.13)", "count": 1}],
+            "mass_kg": 546.5,
+            "cd0Delta": 0.00119,
+            "requires": [{"slot": 5, "preset": "tiald"}]
+          },
+          {
+            "id": "epv2",
+            "name": "EPW2",
+            "roles": ["bomb"],
+            "weapons": [{"id": "uk_1000lb_enhanced_paveway2_mk13", "name": "EPW2", "count": 1}],
+            "mass_kg": 546.5,
+            "cd0Delta": 0.00119,
+            "requires": [{"slot": 5, "preset": "tiald"}]
+          },
+          {
+            "id": "gbu_24",
+            "name": "GBU-24 Paveway III",
+            "roles": ["bomb"],
+            "weapons": [{"id": "us_2000lb_gbu_24", "name": "GBU-24 Paveway III", "count": 1}],
+            "mass_kg": 1079.5,
+            "cd0Delta": 0.00119,
+            "requires": [{"slot": 5, "preset": "tiald"}]
+          }
+        ]
+      },
+      {
+        "index": 5,
+        "order": 9,
+        "side": "centre",
+        "presets": [
+          {
+            "id": "aden_25_left",
+            "name": "ADEN 25",
+            "roles": ["pod"],
+            "weapons": [{"id": "cannonaden_25", "name": "ADEN 25", "count": 1}],
+            "mass_kg": 151.9,
+            "cd0Delta": 0.000231
+          },
+          {
+            "id": "tiald",
+            "name": "TIALD",
+            "roles": ["pod"],
+            "weapons": [{"id": "uk_tiald_targeting_pod", "name": "TIALD", "count": 1}],
+            "mass_kg": 120.0,
+            "cd0Delta": 0.00463
+          }
+        ]
+      },
+      {
+        "index": 6,
+        "order": 11,
+        "side": "centre",
+        "presets": [
+          {
+            "id": "uk_500lbs",
+            "name": "Mk.M2 540 lb",
+            "roles": ["bomb"],
+            "weapons": [{"id": "uk_540lbs", "name": "Mk.M2 540 lb", "count": 1}],
+            "mass_kg": 254.9,
+            "cd0Delta": 0.00125
+          },
+          {
+            "id": "uk_500lbs_retard",
+            "name": "H.E. M.C. 540 lb",
+            "roles": ["bomb"],
+            "weapons": [{"id": "uk_540lb_mc_mk2_retarded", "name": "H.E. M.C. 540 lb", "count": 1}],
+            "mass_kg": 295.0,
+            "cd0Delta": 0.00119
+          },
+          {
+            "id": "uk_1000lbs",
+            "name": "1000 lb M.C. Mk.13",
+            "roles": ["bomb"],
+            "weapons": [{"id": "uk_1000lbs_gp", "name": "1000 lb M.C. Mk.13", "count": 1}],
+            "mass_kg": 486.0,
+            "cd0Delta": 0.001944
+          },
+          {
+            "id": "uk_1000lbs_n117",
+            "name": "1000 lb Mk.13 No.117",
+            "roles": ["bomb"],
+            "weapons": [{"id": "uk_1000lbs_gp_n117", "name": "1000 lb Mk.13 No.117", "count": 1}],
+            "mass_kg": 486.0,
+            "cd0Delta": 0.001944
+          }
+        ]
+      },
+      {
+        "index": 7,
+        "order": 10,
+        "side": "centre",
+        "presets": [
+          {
+            "id": "aden_25_right",
+            "name": "ADEN 25",
+            "roles": ["pod"],
+            "weapons": [{"id": "cannonaden_25", "name": "ADEN 25", "count": 1}],
+            "mass_kg": 151.9,
+            "cd0Delta": 0.000231
+          }
+        ]
+      },
+      {
+        "index": 8,
+        "order": 8,
+        "side": "right",
+        "presets": [
+          {
+            "id": "agm_65d",
+            "name": "AGM-65D",
+            "roles": ["agm"],
+            "weapons": [{"id": "us_agm_65d", "name": "AGM-65D", "count": 1}],
+            "mass_kg": 226.8,
+            "cd0Delta": 0.000162
+          },
+          {
+            "id": "agm_65g",
+            "name": "AGM-65G",
+            "roles": ["agm"],
+            "weapons": [{"id": "us_agm_65g", "name": "AGM-65G", "count": 1}],
+            "mass_kg": 303.5,
+            "cd0Delta": 0.000162
+          },
+          {
+            "id": "agm_65e",
+            "name": "AGM-65E",
+            "roles": ["agm"],
+            "weapons": [{"id": "us_agm_65e", "name": "AGM-65E", "count": 1}],
+            "mass_kg": 291.2,
+            "cd0Delta": 0.000162
+          },
+          {
+            "id": "lau_5003b",
+            "name": "19× CRV7 M247",
+            "roles": ["rocket"],
+            "weapons": [{"id": "uk_crv7_m247", "name": "CRV7 M247", "count": 19}],
+            "mass_kg": 263.9,
+            "cd0Delta": 0.000231
+          },
+          {
+            "id": "matra_sneb",
+            "name": "18× SNEB type 23 rockets",
+            "roles": ["rocket"],
+            "weapons": [{"id": "fr_sneb_type23", "name": "SNEB type 23 rockets", "count": 18}],
+            "mass_kg": 183.9,
+            "cd0Delta": 0.000231
+          },
+          {
+            "id": "uk_500lbs",
+            "name": "Mk.M2 540 lb",
+            "roles": ["bomb"],
+            "weapons": [{"id": "uk_540lbs", "name": "Mk.M2 540 lb", "count": 1}],
+            "mass_kg": 254.9,
+            "cd0Delta": 0.00125
+          },
+          {
+            "id": "uk_500lbs_retard",
+            "name": "H.E. M.C. 540 lb",
+            "roles": ["bomb"],
+            "weapons": [{"id": "uk_540lb_mc_mk2_retarded", "name": "H.E. M.C. 540 lb", "count": 1}],
+            "mass_kg": 295.0,
+            "cd0Delta": 0.00119
+          },
+          {
+            "id": "uk_1000lbs",
+            "name": "1000 lb M.C. Mk.13",
+            "roles": ["bomb"],
+            "weapons": [{"id": "uk_1000lbs_gp", "name": "1000 lb M.C. Mk.13", "count": 1}],
+            "mass_kg": 486.0,
+            "cd0Delta": 0.001944
+          },
+          {
+            "id": "uk_1000lbs_n117",
+            "name": "1000 lb Mk.13 No.117",
+            "roles": ["bomb"],
+            "weapons": [{"id": "uk_1000lbs_gp_n117", "name": "1000 lb Mk.13 No.117", "count": 1}],
+            "mass_kg": 486.0,
+            "cd0Delta": 0.001944
+          },
+          {
+            "id": "gbu_12",
+            "name": "GBU-12 Paveway II",
+            "roles": ["bomb"],
+            "weapons": [{"id": "us_gbu_12_paveway_2", "name": "GBU-12 Paveway II", "count": 1}],
+            "mass_kg": 277.1,
+            "cd0Delta": 0.00119,
+            "requires": [{"slot": 5, "preset": "tiald"}]
+          },
+          {
+            "id": "uk_mk_13_18",
+            "name": "PW2 (Mk.13)",
+            "roles": ["bomb"],
+            "weapons": [{"id": "fr_mk13", "name": "PW2 (Mk.13)", "count": 1}],
+            "mass_kg": 546.5,
+            "cd0Delta": 0.00119,
+            "requires": [{"slot": 5, "preset": "tiald"}]
+          },
+          {
+            "id": "epv2",
+            "name": "EPW2",
+            "roles": ["bomb"],
+            "weapons": [{"id": "uk_1000lb_enhanced_paveway2_mk13", "name": "EPW2", "count": 1}],
+            "mass_kg": 546.5,
+            "cd0Delta": 0.00119,
+            "requires": [{"slot": 5, "preset": "tiald"}]
+          },
+          {
+            "id": "gbu_24",
+            "name": "GBU-24 Paveway III",
+            "roles": ["bomb"],
+            "weapons": [{"id": "us_2000lb_gbu_24", "name": "GBU-24 Paveway III", "count": 1}],
+            "mass_kg": 1079.5,
+            "cd0Delta": 0.00119,
+            "requires": [{"slot": 5, "preset": "tiald"}]
+          }
+        ]
+      },
+      {
+        "index": 9,
+        "order": 6,
+        "side": "right",
+        "presets": [
+          {
+            "id": "aim9l",
+            "name": "AIM-9L",
+            "roles": ["aam"],
+            "weapons": [{"id": "us_aim9l_sidewinder", "name": "AIM-9L", "count": 1}],
+            "mass_kg": 84.5,
+            "cd0Delta": 0.000833
+          },
+          {
+            "id": "bol_pod",
+            "name": "Flares/Chaff (BOL)",
+            "roles": ["pod"],
+            "weapons": [
+              {
+                "id": "countermeasure_split_launcher_jet_bol_pod",
+                "name": "Flares/Chaff (BOL)",
+                "count": 1
+              }
+            ],
+            "mass_kg": 39.4,
+            "cd0Delta": 2e-06
+          },
+          {
+            "id": "aim9l_bol",
+            "name": "Flares/Chaff (BOL) + AIM-9L",
+            "roles": ["aam", "pod"],
+            "weapons": [
+              {
+                "id": "countermeasure_split_launcher_jet_bol_pod",
+                "name": "Flares/Chaff (BOL)",
+                "count": 1
+              },
+              {"id": "us_aim9l_sidewinder_bol_pod", "name": "AIM-9L", "count": 1}
+            ],
+            "mass_kg": 123.9,
+            "cd0Delta": 0.000836
+          },
+          {
+            "id": "aim9m_default",
+            "name": "AIM-9M",
+            "roles": ["aam"],
+            "weapons": [{"id": "us_aim9m_sidewinder_default", "name": "AIM-9M", "count": 1}],
+            "mass_kg": 84.5,
+            "cd0Delta": 0.000833
+          },
+          {
+            "id": "aim9m_bol",
+            "name": "Flares/Chaff (BOL) + AIM-9M",
+            "roles": ["aam", "pod"],
+            "weapons": [
+              {
+                "id": "countermeasure_split_launcher_jet_bol_pod",
+                "name": "Flares/Chaff (BOL)",
+                "count": 1
+              },
+              {"id": "us_aim9m_sidewinder_bol_pod", "name": "AIM-9M", "count": 1}
+            ],
+            "mass_kg": 123.9,
+            "cd0Delta": 0.000836
+          }
+        ]
+      },
+      {
+        "index": 10,
+        "order": 4,
+        "side": "right",
+        "presets": [
+          {
+            "id": "agm_65d",
+            "name": "AGM-65D",
+            "roles": ["agm"],
+            "weapons": [{"id": "us_agm_65d", "name": "AGM-65D", "count": 1}],
+            "mass_kg": 226.8,
+            "cd0Delta": 0.000162
+          },
+          {
+            "id": "agm_65g",
+            "name": "AGM-65G",
+            "roles": ["agm"],
+            "weapons": [{"id": "us_agm_65g", "name": "AGM-65G", "count": 1}],
+            "mass_kg": 303.5,
+            "cd0Delta": 0.000162
+          },
+          {
+            "id": "agm_65e",
+            "name": "AGM-65E",
+            "roles": ["agm"],
+            "weapons": [{"id": "us_agm_65e", "name": "AGM-65E", "count": 1}],
+            "mass_kg": 291.2,
+            "cd0Delta": 0.000162
+          },
+          {
+            "id": "lau_5003b",
+            "name": "19× CRV7 M247",
+            "roles": ["rocket"],
+            "weapons": [{"id": "uk_crv7_m247", "name": "CRV7 M247", "count": 19}],
+            "mass_kg": 263.9,
+            "cd0Delta": 0.000231
+          },
+          {
+            "id": "matra_sneb",
+            "name": "18× SNEB type 23 rockets",
+            "roles": ["rocket"],
+            "weapons": [{"id": "fr_sneb_type23", "name": "SNEB type 23 rockets", "count": 18}],
+            "mass_kg": 183.9,
+            "cd0Delta": 0.000231
+          },
+          {
+            "id": "uk_500lbs",
+            "name": "Mk.M2 540 lb",
+            "roles": ["bomb"],
+            "weapons": [{"id": "uk_540lbs", "name": "Mk.M2 540 lb", "count": 1}],
+            "mass_kg": 254.9,
+            "cd0Delta": 0.00125
+          },
+          {
+            "id": "uk_500lbs_retard",
+            "name": "H.E. M.C. 540 lb",
+            "roles": ["bomb"],
+            "weapons": [{"id": "uk_540lb_mc_mk2_retarded", "name": "H.E. M.C. 540 lb", "count": 1}],
+            "mass_kg": 295.0,
+            "cd0Delta": 0.00119
+          },
+          {
+            "id": "uk_1000lbs",
+            "name": "1000 lb M.C. Mk.13",
+            "roles": ["bomb"],
+            "weapons": [{"id": "uk_1000lbs_gp", "name": "1000 lb M.C. Mk.13", "count": 1}],
+            "mass_kg": 486.0,
+            "cd0Delta": 0.001944
+          },
+          {
+            "id": "uk_1000lbs_n117",
+            "name": "1000 lb Mk.13 No.117",
+            "roles": ["bomb"],
+            "weapons": [{"id": "uk_1000lbs_gp_n117", "name": "1000 lb Mk.13 No.117", "count": 1}],
+            "mass_kg": 486.0,
+            "cd0Delta": 0.001944
+          },
+          {
+            "id": "gbu_12",
+            "name": "GBU-12 Paveway II",
+            "roles": ["bomb"],
+            "weapons": [{"id": "us_gbu_12_paveway_2", "name": "GBU-12 Paveway II", "count": 1}],
+            "mass_kg": 277.1,
+            "cd0Delta": 0.00119,
+            "requires": [{"slot": 5, "preset": "tiald"}]
+          },
+          {
+            "id": "uk_mk_13_18",
+            "name": "PW2 (Mk.13)",
+            "roles": ["bomb"],
+            "weapons": [{"id": "fr_mk13", "name": "PW2 (Mk.13)", "count": 1}],
+            "mass_kg": 546.5,
+            "cd0Delta": 0.00119,
+            "requires": [{"slot": 5, "preset": "tiald"}]
+          },
+          {
+            "id": "epv2",
+            "name": "EPW2",
+            "roles": ["bomb"],
+            "weapons": [{"id": "uk_1000lb_enhanced_paveway2_mk13", "name": "EPW2", "count": 1}],
+            "mass_kg": 546.5,
+            "cd0Delta": 0.00119,
+            "requires": [{"slot": 5, "preset": "tiald"}]
+          }
+        ]
+      },
+      {
+        "index": 11,
+        "order": 2,
+        "side": "right",
+        "presets": [
+          {
+            "id": "aim9l_default",
+            "name": "AIM-9L",
+            "roles": ["aam"],
+            "weapons": [{"id": "us_aim9l_sidewinder_default", "name": "AIM-9L", "count": 1}],
+            "mass_kg": 84.5,
+            "cd0Delta": 0.000833
+          },
+          {
+            "id": "bol_pod",
+            "name": "Flares/Chaff (BOL)",
+            "roles": ["pod"],
+            "weapons": [
+              {
+                "id": "countermeasure_split_launcher_jet_bol_pod",
+                "name": "Flares/Chaff (BOL)",
+                "count": 1
+              }
+            ],
+            "mass_kg": 39.4,
+            "cd0Delta": 2e-06
+          },
+          {
+            "id": "aim9l_default_bol",
+            "name": "Flares/Chaff (BOL) + AIM-9L",
+            "roles": ["aam", "pod"],
+            "weapons": [
+              {
+                "id": "countermeasure_split_launcher_jet_bol_pod",
+                "name": "Flares/Chaff (BOL)",
+                "count": 1
+              },
+              {"id": "us_aim9l_sidewinder_default_bol_pod", "name": "AIM-9L", "count": 1}
+            ],
+            "mass_kg": 123.9,
+            "cd0Delta": 0.000836
+          },
+          {
+            "id": "aim9m",
+            "name": "AIM-9M",
+            "roles": ["aam"],
+            "weapons": [{"id": "us_aim9m_sidewinder", "name": "AIM-9M", "count": 1}],
+            "mass_kg": 84.5,
+            "cd0Delta": 0.000833
+          },
+          {
+            "id": "aim9m_bol",
+            "name": "Flares/Chaff (BOL) + AIM-9M",
+            "roles": ["aam", "pod"],
+            "weapons": [
+              {
+                "id": "countermeasure_split_launcher_jet_bol_pod",
+                "name": "Flares/Chaff (BOL)",
+                "count": 1
+              },
+              {"id": "us_aim9m_sidewinder_bol_pod", "name": "AIM-9M", "count": 1}
+            ],
+            "mass_kg": 123.9,
+            "cd0Delta": 0.000836
+          },
+          {
+            "id": "lau_5003b",
+            "name": "19× CRV7 M247",
+            "roles": ["rocket"],
+            "weapons": [{"id": "uk_crv7_m247", "name": "CRV7 M247", "count": 19}],
+            "mass_kg": 263.9,
+            "cd0Delta": 0.000231
+          },
+          {
+            "id": "matra_sneb",
+            "name": "18× SNEB type 23 rockets",
+            "roles": ["rocket"],
+            "weapons": [{"id": "fr_sneb_type23", "name": "SNEB type 23 rockets", "count": 18}],
+            "mass_kg": 183.9,
+            "cd0Delta": 0.000231
+          },
+          {
+            "id": "uk_500lbs",
+            "name": "Mk.M2 540 lb",
+            "roles": ["bomb"],
+            "weapons": [{"id": "uk_540lbs", "name": "Mk.M2 540 lb", "count": 1}],
+            "mass_kg": 254.9,
+            "cd0Delta": 0.00125
+          },
+          {
+            "id": "uk_500lbs_retard",
+            "name": "H.E. M.C. 540 lb",
+            "roles": ["bomb"],
+            "weapons": [{"id": "uk_540lb_mc_mk2_retarded", "name": "H.E. M.C. 540 lb", "count": 1}],
+            "mass_kg": 295.0,
+            "cd0Delta": 0.00119
+          },
+          {
+            "id": "gbu_12",
+            "name": "GBU-12 Paveway II",
+            "roles": ["bomb"],
+            "weapons": [{"id": "us_gbu_12_paveway_2", "name": "GBU-12 Paveway II", "count": 1}],
+            "mass_kg": 277.1,
+            "cd0Delta": 0.00119,
+            "requires": [{"slot": 5, "preset": "tiald"}]
+          }
+        ]
+      }
+    ]
+  }
+}

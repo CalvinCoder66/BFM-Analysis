@@ -1,0 +1,963 @@
+{
+  "id": "mirage-f1c-200",
+  "name": "Mirage F1C-200",
+  "nation": "France",
+  "br": 12.0,
+  "variants": [{"id": "mirage_f1c_200", "name": "Mirage F1C-200", "nation": "France", "br": 12.0}],
+  "source": "datamine",
+  "gamePatch": "2.59.0.65",
+  "provenance": {
+    "datamineRef": "2.59.0.65",
+    "commit": "95071962947ba68093e0cbdca0dacc743e1ec176",
+    "validated": false
+  },
+  "notes": "Generated from the War Thunder datamine (2.59.0.65) by apps/pipeline; do not edit by hand. Lift and drag follow the polar reduction fitted to the Typhoon FGR.4 (the Gripen C makes about 22% more lift than it predicts); store drag is unvalidated. See docs/FINDINGS.md.",
+  "wingArea_m2": 24.96,
+  "emptyMass_kg": 8194.9,
+  "internalFuel_kg": 3407.0,
+  "gLimits": {"wingBreakLoad_N": 1340000.0, "fcs": null, "instructorFraction": 1.0},
+  "maxIas_kmh": 1457.0,
+  "maxMach": 2.2,
+  "aero": {
+    "mach": [0.0, 0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9, 1.0, 1.1, 1.2, 1.3, 1.4, 1.5, 1.6, 1.7, 1.8, 1.9, 2.0, 2.1, 2.2, 2.3, 2.4],
+    "clMax": [1.25, 1.25, 1.25, 1.25, 1.25, 1.2515, 1.2217, 1.1419, 1.0349, 0.9244, 0.8345, 0.791, 0.7794, 0.7678, 0.7562, 0.7445, 0.7329, 0.7212, 0.7095, 0.6978, 0.6861, 0.6744, 0.6626, 0.6508, 0.6391],
+    "cd0": [0.01433, 0.01433, 0.01433, 0.01433, 0.01433, 0.01433, 0.01433, 0.01433, 0.01433, 0.01745, 0.03079, 0.03388, 0.03368, 0.03304, 0.0324, 0.03177, 0.03113, 0.03049, 0.02985, 0.02921, 0.02858, 0.02794, 0.0273, 0.02666, 0.02603],
+    "k": [0.1564, 0.1564, 0.1564, 0.1564, 0.1564, 0.1564, 0.1564, 0.1579, 0.1611, 0.1639, 0.1642, 0.1626, 0.1611, 0.1595, 0.158, 0.1564, 0.1548, 0.1533, 0.1517, 0.1501, 0.1486, 0.147, 0.1454, 0.1439, 0.1423]
+  },
+  "thrust": {
+    "altitude_m": [0.0, 1000.0, 2000.0, 3000.0, 4000.0, 5000.0, 6000.0, 7000.0, 8000.0, 9000.0, 10000.0, 11000.0, 12000.0, 13000.0, 14000.0, 15000.0],
+    "mach": [0.0, 0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9, 1.0, 1.1, 1.2, 1.3, 1.4, 1.5, 1.6, 1.7, 1.8, 1.9, 2.0, 2.1, 2.2, 2.3, 2.4],
+    "afterburner_N": [
+      [66695, 65061, 64444, 65545, 68849, 73303, 79997, 86248, 91926, 94895, 96336, 93864, 88676, 81652, 76657, 70858, 62687, 54517, 46938, 52963, 58989, 65015, 66362, 66362, 66362],
+      [62693, 61078, 60396, 61449, 64626, 68912, 74916, 80525, 85367, 88631, 91083, 90841, 89184, 85781, 83657, 81500, 76937, 71238, 64683, 67166, 71454, 75742, 77744, 77744, 77744],
+      [58692, 57095, 56370, 57424, 60483, 64687, 70010, 75019, 79059, 82377, 85299, 86969, 88063, 87934, 88487, 89301, 88858, 86932, 83272, 82442, 83453, 84465, 85192, 85192, 85192],
+      [54690, 53112, 52362, 53466, 56420, 60617, 65278, 69727, 73001, 76153, 79191, 82358, 85436, 88214, 91251, 94450, 98095, 100886, 101249, 99873, 96125, 92378, 88705, 88705, 88705],
+      [50911, 49742, 49190, 50164, 52784, 56704, 60938, 65122, 68201, 71020, 73466, 76567, 79826, 82941, 86201, 89740, 93080, 95907, 97181, 97449, 94591, 91701, 88777, 88038, 88038],
+      [47131, 46362, 46026, 46886, 49189, 52838, 56682, 60586, 63447, 66026, 67956, 70790, 74130, 77480, 80841, 84577, 87801, 90511, 92454, 93938, 92152, 90095, 87983, 86837, 86837],
+      [43352, 42972, 42870, 43630, 45635, 49020, 52508, 56101, 58748, 61153, 62639, 65048, 68411, 71866, 75279, 79052, 82201, 84847, 87146, 89099, 88814, 87559, 86239, 85103, 85103],
+      [39971, 39772, 39792, 40580, 42227, 45006, 47938, 50995, 53528, 55908, 57227, 59163, 62243, 65533, 68993, 72824, 76263, 79705, 82824, 85615, 86547, 85334, 84088, 82809, 82643],
+      [36632, 36616, 36765, 37588, 38955, 41191, 43597, 46158, 48520, 50862, 52003, 53432, 56195, 59131, 62558, 66302, 69936, 73823, 77628, 81141, 83682, 82594, 81494, 80383, 79886],
+      [33334, 33504, 33790, 34654, 35815, 37565, 39480, 41585, 43723, 45903, 46986, 47878, 50294, 52701, 56018, 59531, 63272, 67281, 71627, 75734, 79601, 79260, 78385, 77510, 76833],
+      [29672, 29788, 29990, 30716, 31680, 33237, 34856, 36587, 38335, 40099, 41525, 42773, 45261, 47738, 51324, 54741, 57964, 61326, 65484, 69706, 74036, 75469, 75013, 74553, 74087],
+      [26164, 26239, 26370, 26962, 27739, 29122, 30496, 31888, 33277, 34646, 36147, 37706, 40175, 42885, 46404, 49941, 52757, 55445, 59400, 63385, 68071, 71269, 71191, 71106, 71011],
+      [22810, 22856, 22945, 23412, 24065, 25312, 26495, 27601, 28672, 29680, 31160, 32963, 35608, 38509, 42108, 45672, 48178, 50631, 54394, 58294, 63258, 66772, 67030, 67279, 67518],
+      [20424, 20529, 20659, 21025, 21536, 22517, 23445, 24302, 25179, 26074, 27353, 28894, 30999, 33242, 35902, 38495, 40310, 42041, 44512, 46978, 49876, 51814, 51705, 51588, 51463],
+      [18111, 18268, 18434, 18709, 19088, 19811, 20509, 21165, 21880, 22682, 23781, 25082, 26701, 28355, 30186, 31931, 33140, 34244, 35616, 36880, 38082, 38751, 38367, 37978, 37583],
+      [15873, 16073, 16270, 16462, 16720, 17196, 17686, 18188, 18777, 19504, 20444, 21528, 22713, 23846, 24961, 25978, 26669, 27240, 27706, 27999, 27877, 27581, 27014, 26448, 25881]
+    ],
+    "military_N": [
+      [47955, 46780, 45820, 45233, 46157, 47805, 51037, 53854, 56204, 57324, 58025, 58025, 57185, 55716, 53972, 50947, 45073, 39198, 33749, 38081, 42414, 46747, 47715, 47715, 47715],
+      [45077, 43916, 43092, 42898, 43987, 45686, 48493, 50957, 52893, 53929, 54575, 54430, 53836, 52675, 51207, 49230, 44584, 40126, 35867, 37148, 39520, 41892, 42999, 42999, 42999],
+      [42200, 41052, 40345, 40536, 41799, 43617, 46002, 48120, 49651, 50564, 51138, 50871, 50409, 49548, 48384, 47044, 43676, 40456, 37777, 37048, 37502, 37957, 38284, 38284, 38284],
+      [39323, 38188, 37580, 38147, 39591, 41577, 43562, 45346, 46480, 47228, 47653, 47351, 46902, 46335, 45499, 44364, 42342, 40177, 39043, 37794, 36376, 34958, 33568, 33568, 33568],
+      [36605, 35765, 35328, 35889, 37203, 39071, 40939, 42663, 43597, 44325, 44791, 44576, 44108, 43547, 42758, 41450, 39809, 37941, 36734, 35597, 34383, 33169, 31955, 31650, 31650],
+      [33888, 33335, 33076, 33630, 34823, 36575, 38327, 40012, 40749, 41410, 41917, 41815, 41308, 40761, 40084, 38608, 37133, 35657, 34428, 33321, 32301, 31286, 30272, 29732, 29732],
+      [31170, 30897, 30824, 31371, 32451, 34089, 35728, 37367, 37938, 38485, 39031, 39068, 38522, 37976, 37429, 35841, 34310, 33218, 32125, 31033, 30128, 29308, 28489, 27814, 27814],
+      [28933, 28843, 28912, 29541, 30567, 32094, 33562, 34999, 35643, 36145, 36324, 36211, 35493, 34872, 34333, 33104, 31667, 30762, 29863, 28965, 28182, 27553, 26925, 26296, 26215],
+      [26695, 26783, 26994, 27703, 28691, 30109, 31423, 32664, 33347, 33879, 33714, 33409, 32523, 31770, 31238, 30300, 29059, 28227, 27518, 26809, 26143, 25700, 25257, 24813, 24617],
+      [24457, 24719, 25071, 25858, 26824, 28135, 29312, 30361, 31050, 31575, 31201, 30662, 29613, 28668, 28144, 27425, 26376, 25611, 25087, 24563, 24038, 23745, 23483, 23221, 23018],
+      [22379, 22637, 22952, 23598, 24419, 25668, 26768, 27673, 28228, 28530, 28332, 27944, 27182, 26368, 25851, 25293, 24517, 23847, 23416, 22985, 22554, 22251, 22036, 21820, 21605],
+      [20301, 20555, 20840, 21349, 22018, 23207, 24246, 25010, 25456, 25541, 25426, 25172, 24678, 24084, 23559, 23050, 22541, 22040, 21701, 21361, 21022, 20731, 20561, 20392, 20222],
+      [18223, 18477, 18747, 19129, 19690, 20836, 21803, 22440, 22719, 22591, 22464, 22337, 22030, 21648, 21162, 20652, 20382, 20127, 19872, 19618, 19363, 19145, 19018, 18890, 18763],
+      [16624, 16879, 17144, 17483, 17962, 18896, 19740, 20420, 20780, 20780, 20731, 20646, 20322, 19897, 19403, 18894, 18544, 18204, 17864, 17525, 17185, 16895, 16725, 16555, 16385],
+      [15026, 15280, 15540, 15837, 16234, 16956, 17677, 18399, 18842, 18969, 18997, 18955, 18614, 18147, 17645, 17136, 16706, 16281, 15857, 15432, 15008, 14645, 14432, 14220, 14008],
+      [13427, 13682, 13937, 14191, 14506, 15015, 15614, 16378, 16903, 17158, 17264, 17264, 16905, 16396, 15887, 15377, 14868, 14358, 13849, 13340, 12830, 12395, 12140, 11885, 11630]
+    ]
+  },
+  "loadouts": [
+    {
+      "id": "mirage_f1c_fr_r_550_magic",
+      "name": "2× Matra R550 Magic 1",
+      "mass_kg": 178.0,
+      "cd0Delta": 0.001202,
+      "selection": {"1": "wing_left_rocket_r550_magic_1", "7": "wing_right_rocket_r550_magic_1"}
+    },
+    {"id": "clean", "name": "Clean", "mass_kg": 0.0, "cd0Delta": 0.0, "selection": {}},
+    {
+      "id": "mirage_f1c_default",
+      "name": "2× Matra R550 Magic 2, 3× Drop tank",
+      "mass_kg": 3499.0,
+      "cd0Delta": 0.008414,
+      "selection": {
+        "1": "wing_left_rocket_r550_magic_2",
+        "3": "ptb_rp35_slot3",
+        "4": "ptb_rp35_slot4",
+        "5": "ptb_rp35_slot5",
+        "7": "wing_right_rocket_r550_magic_2"
+      }
+    },
+    {
+      "id": "mirage_f1c_matra_lr_f1",
+      "name": "144× SNEB type 23 rockets",
+      "mass_kg": 727.2,
+      "cd0Delta": 0.017308,
+      "selection": {
+        "2": "containers_matra_lr_f1",
+        "6": "containers_matra_lr_f1",
+        "3": "containers_matra_lr_f1",
+        "5": "containers_matra_lr_f1"
+      }
+    },
+    {
+      "id": "mirage_f1c_matra_lr_f4",
+      "name": "72× Type 23 SNEB",
+      "mass_kg": 735.6,
+      "cd0Delta": 0.0008,
+      "selection": {
+        "2": "containers_matra_lr_f4",
+        "6": "containers_matra_lr_f4",
+        "3": "containers_matra_lr_f4",
+        "5": "containers_matra_lr_f4"
+      }
+    },
+    {
+      "id": "mirage_f1c_gunpods",
+      "name": "2× DEFA 553",
+      "mass_kg": 252.6,
+      "cd0Delta": 8e-05,
+      "selection": {"3": "wing_left_middle_cc420", "5": "wing_right_middle_cc420"}
+    },
+    {
+      "id": "mirage_f1c_5x_250_samp_type_25",
+      "name": "2× Matra R550 Magic 2, 5× 250 kg Type 25",
+      "mass_kg": 1413.0,
+      "cd0Delta": 0.006352,
+      "selection": {
+        "1": "wing_left_rocket_r550_magic_2",
+        "2": "wing_left_1_bomb_250_samp",
+        "6": "wing_right_1_bomb_250_samp",
+        "3": "wing_left_middle_bomb_250_samp",
+        "5": "wing_right_middle_bomb_250_samp",
+        "4": "fuse_bomb_250_samp",
+        "7": "wing_right_rocket_r550_magic_2"
+      }
+    },
+    {
+      "id": "mirage_f1c_5x_400_samp_type_21",
+      "name": "2× Matra R550 Magic 2, 5× SAMP 400 kg Type 21",
+      "mass_kg": 2178.0,
+      "cd0Delta": 0.009617,
+      "selection": {
+        "1": "wing_left_rocket_r550_magic_2",
+        "2": "wing_left_1_bomb_400_samp",
+        "6": "wing_right_1_bomb_400_samp",
+        "3": "wing_left_middle_bomb_400_samp",
+        "5": "wing_right_middle_bomb_400_samp",
+        "4": "fuse_bomb_400_samp",
+        "7": "wing_right_rocket_r550_magic_2"
+      }
+    },
+    {
+      "id": "mirage_f1c_5x_250_samp_type_25_200",
+      "name": "2× Matra R550 Magic 2, 5× 250 kg Type 25 200",
+      "mass_kg": 1498.0,
+      "cd0Delta": 0.006352,
+      "selection": {
+        "1": "wing_left_rocket_r550_magic_2",
+        "2": "wing_left_1_bomb_250_samp_200",
+        "6": "wing_right_1_bomb_250_samp_200",
+        "3": "wing_left_middle_bomb_250_samp_200",
+        "5": "wing_right_middle_bomb_250_samp_200",
+        "4": "fuse_bomb_250_samp_200",
+        "7": "wing_right_rocket_r550_magic_2"
+      }
+    },
+    {
+      "id": "mirage_f1c_5x_400_samp_type_21_200",
+      "name": "2× Matra R550 Magic 2, 5× SAMP 400 kg Type 21 200",
+      "mass_kg": 2178.0,
+      "cd0Delta": 0.009617,
+      "selection": {
+        "1": "wing_left_rocket_r550_magic_2",
+        "2": "wing_left_1_bomb_400_samp_200",
+        "6": "wing_right_1_bomb_400_samp_200",
+        "3": "wing_left_middle_bomb_400_samp_200",
+        "5": "wing_right_middle_bomb_400_samp_200",
+        "4": "fuse_bomb_400_samp_200",
+        "7": "wing_right_rocket_r550_magic_2"
+      }
+    },
+    {
+      "id": "mirage_f1c_3x_1000kg_mk84",
+      "name": "2× Matra R550 Magic 2, 3× MK84 2000 lb",
+      "mass_kg": 2858.8,
+      "cd0Delta": 0.010733,
+      "selection": {
+        "1": "wing_left_rocket_r550_magic_2",
+        "3": "wing_left_middle_bomb_1000kg_samp_mk84",
+        "5": "wing_right_middle_bomb_1000kg_samp_mk84",
+        "4": "fuse_bomb_1000kg_samp_mk84",
+        "7": "wing_right_rocket_r550_magic_2"
+      }
+    },
+    {
+      "id": "mirage_f1c_fr_r_550_magic2",
+      "name": "2× Matra R550 Magic 2",
+      "mass_kg": 178.0,
+      "cd0Delta": 0.001202,
+      "selection": {"1": "wing_left_rocket_r550_magic_2", "7": "wing_right_rocket_r550_magic_2"}
+    },
+    {
+      "id": "mirage_f1c_3x_matra_530",
+      "name": "2× Matra R530E, 1× Matra R530",
+      "mass_kg": 580.5,
+      "cd0Delta": 0.001803,
+      "selection": {
+        "3": "wing_left_middle_rocket_r530_matra_ir",
+        "5": "wing_right_middle_rocket_r530_matra_ir",
+        "4": "fuse_rocket_r530_matra_radar"
+      }
+    },
+    {
+      "id": "mirage_f1c_2x530",
+      "name": "2× Matra Super 530F",
+      "mass_kg": 490.0,
+      "cd0Delta": 0.001202,
+      "selection": {"3": "wing_right_2_rocket_matra_super_530f", "5": "wing_right_2_rocket_matra_super_530f"}
+    },
+    {
+      "id": "mirage_f1c_2x_550_2x_530f_1x_530r",
+      "name": "2× Matra R550 Magic 1, 2× Matra Super 530F, 1× Matra R530",
+      "mass_kg": 861.5,
+      "cd0Delta": 0.003005,
+      "selection": {
+        "1": "wing_left_rocket_r550_magic_1",
+        "7": "wing_right_rocket_r550_magic_1",
+        "3": "wing_right_2_rocket_matra_super_530f",
+        "5": "wing_right_2_rocket_matra_super_530f",
+        "4": "fuse_rocket_r530_matra_radar"
+      }
+    },
+    {
+      "id": "mirage_f1c_gunpods_r550_r530e",
+      "name": "2× Matra R550 Magic 1, 2× DEFA 553, 1× Matra R530E",
+      "mass_kg": 624.1,
+      "cd0Delta": 0.001883,
+      "selection": {
+        "1": "wing_left_rocket_r550_magic_1",
+        "7": "wing_right_rocket_r550_magic_1",
+        "3": "wing_left_middle_cc420",
+        "5": "wing_right_middle_cc420",
+        "4": "fuse_rocket_r530_matra_ir"
+      }
+    },
+    {
+      "id": "mirage_f1c_2x_550_magic2_2x_530f_1x_530r",
+      "name": "2× Matra R550 Magic 2, 2× Matra Super 530F, 1× Matra R530",
+      "mass_kg": 861.5,
+      "cd0Delta": 0.003005,
+      "selection": {
+        "1": "wing_left_rocket_r550_magic_2",
+        "7": "wing_right_rocket_r550_magic_2",
+        "3": "wing_right_2_rocket_matra_super_530f",
+        "5": "wing_right_2_rocket_matra_super_530f",
+        "4": "fuse_rocket_r530_matra_radar"
+      }
+    },
+    {
+      "id": "mirage_f1c_gunpods_r550_magic2_r530e",
+      "name": "2× Matra R550 Magic 2, 2× DEFA 553, 1× Matra R530E",
+      "mass_kg": 624.1,
+      "cd0Delta": 0.001883,
+      "selection": {
+        "1": "wing_left_rocket_r550_magic_2",
+        "7": "wing_right_rocket_r550_magic_2",
+        "3": "wing_left_middle_cc420",
+        "5": "wing_right_middle_cc420",
+        "4": "fuse_rocket_r530_matra_ir"
+      }
+    },
+    {
+      "id": "mirage_f1c_530_ir_center",
+      "name": "1× Matra R530E",
+      "mass_kg": 193.5,
+      "cd0Delta": 0.000601,
+      "selection": {"4": "fuse_rocket_r530_matra_ir"}
+    },
+    {
+      "id": "mirage_f1c_530_radar_center",
+      "name": "1× Matra R530",
+      "mass_kg": 193.5,
+      "cd0Delta": 0.000601,
+      "selection": {"4": "fuse_rocket_r530_matra_radar"}
+    },
+    {
+      "id": "mirage_f1c_2xmagic_2x530",
+      "name": "2× Matra R550 Magic 1, 2× Matra Super 530F",
+      "mass_kg": 668.0,
+      "cd0Delta": 0.002404,
+      "selection": {
+        "1": "wing_left_rocket_r550_magic_1",
+        "7": "wing_right_rocket_r550_magic_1",
+        "3": "wing_right_2_rocket_matra_super_530f",
+        "5": "wing_right_2_rocket_matra_super_530f"
+      }
+    },
+    {
+      "id": "mirage_f1c_2x_magic_5x_400",
+      "name": "2× Matra R550 Magic 1, 5× SAMP 400 kg Type 21",
+      "mass_kg": 2178.0,
+      "cd0Delta": 0.009617,
+      "selection": {
+        "1": "wing_left_rocket_r550_magic_1",
+        "7": "wing_right_rocket_r550_magic_1",
+        "2": "wing_left_1_bomb_400_samp",
+        "6": "wing_right_1_bomb_400_samp",
+        "3": "wing_left_middle_bomb_400_samp",
+        "5": "wing_right_middle_bomb_400_samp",
+        "4": "fuse_bomb_400_samp"
+      }
+    },
+    {
+      "id": "mirage_f1c_2x_magic_4x_ir_f1",
+      "name": "2× Matra R550 Magic 1, 144× SNEB type 23 rockets",
+      "mass_kg": 905.2,
+      "cd0Delta": 0.01851,
+      "selection": {
+        "1": "wing_left_rocket_r550_magic_1",
+        "7": "wing_right_rocket_r550_magic_1",
+        "2": "containers_matra_lr_f1",
+        "6": "containers_matra_lr_f1",
+        "3": "containers_matra_lr_f1",
+        "5": "containers_matra_lr_f1"
+      }
+    },
+    {
+      "id": "mirage_f1c_1000kg_mk84_sneb23_r550",
+      "name": "2× Matra R550 Magic 1, 72× SNEB type 23 rockets, 1× MK84 2000 lb",
+      "mass_kg": 1435.2,
+      "cd0Delta": 0.013033,
+      "selection": {
+        "1": "wing_left_rocket_r550_magic_1",
+        "7": "wing_right_rocket_r550_magic_1",
+        "2": "containers_matra_lr_f1",
+        "6": "containers_matra_lr_f1",
+        "4": "fuse_bomb_1000kg_samp_mk84"
+      }
+    },
+    {
+      "id": "mirage_f1c_fr_400_samp_r550_gunpod_sneb",
+      "name": "2× Matra R550 Magic 1, 36× Type 23 SNEB, 2× DEFA 553, 1× SAMP 400 kg Type 21",
+      "mass_kg": 1198.4,
+      "cd0Delta": 0.003365,
+      "selection": {
+        "1": "wing_left_rocket_r550_magic_1",
+        "7": "wing_right_rocket_r550_magic_1",
+        "4": "fuse_bomb_400_samp",
+        "3": "wing_left_middle_cc420",
+        "5": "wing_right_middle_cc420",
+        "2": "containers_matra_lr_f4",
+        "6": "containers_matra_lr_f4"
+      }
+    },
+    {
+      "id": "mirage_f1c_2xmagic2_2x530",
+      "name": "2× Matra R550 Magic 2, 2× Matra Super 530F",
+      "mass_kg": 668.0,
+      "cd0Delta": 0.002404,
+      "selection": {
+        "1": "wing_left_rocket_r550_magic_2",
+        "7": "wing_right_rocket_r550_magic_2",
+        "3": "wing_right_2_rocket_matra_super_530f",
+        "5": "wing_right_2_rocket_matra_super_530f"
+      }
+    },
+    {
+      "id": "mirage_f1c_2x_magic2_4x_ir_f1",
+      "name": "2× Matra R550 Magic 2, 144× SNEB type 23 rockets",
+      "mass_kg": 905.2,
+      "cd0Delta": 0.01851,
+      "selection": {
+        "1": "wing_left_rocket_r550_magic_2",
+        "7": "wing_right_rocket_r550_magic_2",
+        "2": "containers_matra_lr_f1",
+        "6": "containers_matra_lr_f1",
+        "3": "containers_matra_lr_f1",
+        "5": "containers_matra_lr_f1"
+      }
+    },
+    {
+      "id": "mirage_f1c_1000kg_mk84_sneb23_r550_magic2",
+      "name": "2× Matra R550 Magic 2, 72× SNEB type 23 rockets, 1× MK84 2000 lb",
+      "mass_kg": 1435.2,
+      "cd0Delta": 0.013033,
+      "selection": {
+        "1": "wing_left_rocket_r550_magic_2",
+        "7": "wing_right_rocket_r550_magic_2",
+        "2": "containers_matra_lr_f1",
+        "6": "containers_matra_lr_f1",
+        "4": "fuse_bomb_1000kg_samp_mk84"
+      }
+    },
+    {
+      "id": "mirage_f1c_fr_400_samp_r550_magic2_gunpod_sneb",
+      "name": "2× Matra R550 Magic 2, 36× Type 23 SNEB, 2× DEFA 553, 1× SAMP 400 kg Type 21",
+      "mass_kg": 1198.4,
+      "cd0Delta": 0.003365,
+      "selection": {
+        "1": "wing_left_rocket_r550_magic_2",
+        "7": "wing_right_rocket_r550_magic_2",
+        "4": "fuse_bomb_400_samp",
+        "3": "wing_left_middle_cc420",
+        "5": "wing_right_middle_cc420",
+        "2": "containers_matra_lr_f4",
+        "6": "containers_matra_lr_f4"
+      }
+    },
+    {
+      "id": "mirage_f1c_5x_500kg",
+      "name": "5× MK83 1000 lb",
+      "mass_kg": 2234.0,
+      "cd0Delta": 0.008415,
+      "selection": {
+        "2": "wing_left_1_bomb_500kg_samp_mk83",
+        "3": "wing_left_middle_bomb_500kg_samp_mk83",
+        "4": "fuse_bomb_500kg_samp_mk83",
+        "5": "wing_right_middle_bomb_500kg_samp_mk83",
+        "6": "wing_right_1_bomb_500kg_samp_mk83"
+      }
+    },
+    {
+      "id": "mirage_f1c_phimat",
+      "name": "1× Chaff",
+      "mass_kg": 216.2,
+      "cd0Delta": 2e-06,
+      "selection": {"6": "chaff_right"}
+    }
+  ],
+  "stores": {
+    "maxLoad_kg": 3000.0,
+    "maxLoadLeft_kg": 1500.0,
+    "maxLoadRight_kg": 1500.0,
+    "maxDisbalance_kg": 500.0,
+    "dragValidated": false,
+    "slots": [
+      {
+        "index": 1,
+        "order": 1,
+        "side": "left",
+        "presets": [
+          {
+            "id": "wing_left_rocket_r550_magic_1",
+            "name": "Matra R550 Magic 1",
+            "roles": ["aam"],
+            "weapons": [{"id": "fr_r_550_magic", "name": "Matra R550 Magic 1", "count": 1}],
+            "mass_kg": 89.0,
+            "cd0Delta": 0.000601
+          },
+          {
+            "id": "wing_left_rocket_r550_magic_2",
+            "name": "Matra R550 Magic 2",
+            "roles": ["aam"],
+            "weapons": [{"id": "fr_r_550_magic_2", "name": "Matra R550 Magic 2", "count": 1}],
+            "mass_kg": 89.0,
+            "cd0Delta": 0.000601
+          }
+        ]
+      },
+      {
+        "index": 2,
+        "order": 3,
+        "side": "left",
+        "presets": [
+          {
+            "id": "wing_left_1_bomb_250_samp",
+            "name": "250 kg Type 25",
+            "roles": ["bomb"],
+            "weapons": [{"id": "fr_250_samp_type_25", "name": "250 kg Type 25", "count": 1}],
+            "mass_kg": 247.0,
+            "cd0Delta": 0.00103
+          },
+          {
+            "id": "wing_left_1_bomb_400_samp",
+            "name": "SAMP 400 kg Type 21",
+            "roles": ["bomb"],
+            "weapons": [{"id": "fr_400_samp_type_21", "name": "SAMP 400 kg Type 21", "count": 1}],
+            "mass_kg": 400.0,
+            "cd0Delta": 0.001683
+          },
+          {
+            "id": "wing_left_1_bomb_250_samp_200",
+            "name": "250 kg Type 25 200",
+            "roles": ["bomb"],
+            "weapons": [{"id": "fr_250_samp_type_25_200", "name": "250 kg Type 25 200", "count": 1}],
+            "mass_kg": 264.0,
+            "cd0Delta": 0.00103
+          },
+          {
+            "id": "wing_left_1_bomb_400_samp_200",
+            "name": "SAMP 400 kg Type 21 200",
+            "roles": ["bomb"],
+            "weapons": [{"id": "fr_400_samp_type_21_200", "name": "SAMP 400 kg Type 21 200", "count": 1}],
+            "mass_kg": 400.0,
+            "cd0Delta": 0.001683
+          },
+          {
+            "id": "wing_left_1_bomb_250kg_samp_mk82",
+            "name": "MK82 500 lb",
+            "roles": ["bomb"],
+            "weapons": [{"id": "fr_250kg_samp_mk82", "name": "MK82 500 lb", "count": 1}],
+            "mass_kg": 240.9,
+            "cd0Delta": 0.00103
+          },
+          {
+            "id": "wing_left_1_bomb_500kg_samp_mk83",
+            "name": "MK83 1000 lb",
+            "roles": ["bomb"],
+            "weapons": [{"id": "fr_500kg_samp_mk83", "name": "MK83 1000 lb", "count": 1}],
+            "mass_kg": 446.8,
+            "cd0Delta": 0.001683
+          },
+          {
+            "id": "containers_matra_lr_f1",
+            "name": "36× SNEB type 23 rockets",
+            "roles": ["rocket"],
+            "weapons": [{"id": "fr_sneb_type23", "name": "SNEB type 23 rockets", "count": 36}],
+            "mass_kg": 181.8,
+            "cd0Delta": 0.004327
+          },
+          {
+            "id": "containers_matra_lr_f4",
+            "name": "18× Type 23 SNEB",
+            "roles": ["rocket"],
+            "weapons": [{"id": "fr_sneb_type23_late", "name": "Type 23 SNEB", "count": 18}],
+            "mass_kg": 183.9,
+            "cd0Delta": 0.0002
+          }
+        ]
+      },
+      {
+        "index": 3,
+        "order": 5,
+        "side": "left",
+        "presets": [
+          {
+            "id": "wing_left_middle_rocket_r530_matra_ir",
+            "name": "Matra R530E",
+            "roles": ["aam"],
+            "weapons": [{"id": "fr_r_530_matra_ir", "name": "Matra R530E", "count": 1}],
+            "mass_kg": 193.5,
+            "cd0Delta": 0.000601
+          },
+          {
+            "id": "wing_left_middle_rocket_r530_matra_radar",
+            "name": "Matra R530",
+            "roles": ["aam"],
+            "weapons": [{"id": "fr_r_530_matra_radar", "name": "Matra R530", "count": 1}],
+            "mass_kg": 193.5,
+            "cd0Delta": 0.000601
+          },
+          {
+            "id": "wing_right_2_rocket_matra_super_530f",
+            "name": "Matra Super 530F",
+            "roles": ["aam"],
+            "weapons": [{"id": "fr_matra_super_530f", "name": "Matra Super 530F", "count": 1}],
+            "mass_kg": 245.0,
+            "cd0Delta": 0.000601
+          },
+          {
+            "id": "wing_left_middle_bomb_250_samp",
+            "name": "250 kg Type 25",
+            "roles": ["bomb"],
+            "weapons": [{"id": "fr_250_samp_type_25", "name": "250 kg Type 25", "count": 1}],
+            "mass_kg": 247.0,
+            "cd0Delta": 0.00103
+          },
+          {
+            "id": "wing_left_middle_bomb_400_samp",
+            "name": "SAMP 400 kg Type 21",
+            "roles": ["bomb"],
+            "weapons": [{"id": "fr_400_samp_type_21", "name": "SAMP 400 kg Type 21", "count": 1}],
+            "mass_kg": 400.0,
+            "cd0Delta": 0.001683
+          },
+          {
+            "id": "wing_left_middle_bomb_250_samp_200",
+            "name": "250 kg Type 25 200",
+            "roles": ["bomb"],
+            "weapons": [{"id": "fr_250_samp_type_25_200", "name": "250 kg Type 25 200", "count": 1}],
+            "mass_kg": 264.0,
+            "cd0Delta": 0.00103
+          },
+          {
+            "id": "wing_left_middle_bomb_400_samp_200",
+            "name": "SAMP 400 kg Type 21 200",
+            "roles": ["bomb"],
+            "weapons": [{"id": "fr_400_samp_type_21_200", "name": "SAMP 400 kg Type 21 200", "count": 1}],
+            "mass_kg": 400.0,
+            "cd0Delta": 0.001683
+          },
+          {
+            "id": "wing_left_middle_bomb_250kg_samp_mk82",
+            "name": "MK82 500 lb",
+            "roles": ["bomb"],
+            "weapons": [{"id": "fr_250kg_samp_mk82", "name": "MK82 500 lb", "count": 1}],
+            "mass_kg": 240.9,
+            "cd0Delta": 0.00103
+          },
+          {
+            "id": "wing_left_middle_bomb_500kg_samp_mk83",
+            "name": "MK83 1000 lb",
+            "roles": ["bomb"],
+            "weapons": [{"id": "fr_500kg_samp_mk83", "name": "MK83 1000 lb", "count": 1}],
+            "mass_kg": 446.8,
+            "cd0Delta": 0.001683
+          },
+          {
+            "id": "wing_left_middle_bomb_1000kg_samp_mk84",
+            "name": "MK84 2000 lb",
+            "roles": ["bomb"],
+            "weapons": [{"id": "fr_1000kg_samp_mk84", "name": "MK84 2000 lb", "count": 1}],
+            "mass_kg": 893.6,
+            "cd0Delta": 0.003177
+          },
+          {
+            "id": "wing_left_middle_cc420",
+            "name": "DEFA 553",
+            "roles": ["pod"],
+            "weapons": [{"id": "cannondefa553_gunpod", "name": "DEFA 553", "count": 1}],
+            "mass_kg": 126.3,
+            "cd0Delta": 4e-05
+          },
+          {
+            "id": "containers_matra_lr_f1",
+            "name": "36× SNEB type 23 rockets",
+            "roles": ["rocket"],
+            "weapons": [{"id": "fr_sneb_type23", "name": "SNEB type 23 rockets", "count": 36}],
+            "mass_kg": 181.8,
+            "cd0Delta": 0.004327
+          },
+          {
+            "id": "containers_matra_lr_f4",
+            "name": "18× Type 23 SNEB",
+            "roles": ["rocket"],
+            "weapons": [{"id": "fr_sneb_type23_late", "name": "Type 23 SNEB", "count": 18}],
+            "mass_kg": 183.9,
+            "cd0Delta": 0.0002
+          },
+          {
+            "id": "ptb_rp35_slot3",
+            "name": "Drop tank",
+            "roles": ["fuel"],
+            "weapons": [{"id": "fr_1200l_rp35_drop_tank_aluminium_1", "name": "Drop tank", "count": 1}],
+            "mass_kg": 1107.0,
+            "fuel_kg": 972.0,
+            "cd0Delta": 0.002404,
+            "requires": [{"slot": 5, "preset": "ptb_rp35_slot5"}]
+          }
+        ]
+      },
+      {
+        "index": 4,
+        "order": 7,
+        "side": "centre",
+        "presets": [
+          {
+            "id": "fuse_rocket_r530_matra_ir",
+            "name": "Matra R530E",
+            "roles": ["aam"],
+            "weapons": [{"id": "fr_r_530_matra_ir", "name": "Matra R530E", "count": 1}],
+            "mass_kg": 193.5,
+            "cd0Delta": 0.000601
+          },
+          {
+            "id": "fuse_rocket_r530_matra_radar",
+            "name": "Matra R530",
+            "roles": ["aam"],
+            "weapons": [{"id": "fr_r_530_matra_radar", "name": "Matra R530", "count": 1}],
+            "mass_kg": 193.5,
+            "cd0Delta": 0.000601
+          },
+          {
+            "id": "fuse_bomb_250_samp",
+            "name": "250 kg Type 25",
+            "roles": ["bomb"],
+            "weapons": [{"id": "fr_250_samp_type_25", "name": "250 kg Type 25", "count": 1}],
+            "mass_kg": 247.0,
+            "cd0Delta": 0.00103
+          },
+          {
+            "id": "fuse_bomb_400_samp",
+            "name": "SAMP 400 kg Type 21",
+            "roles": ["bomb"],
+            "weapons": [{"id": "fr_400_samp_type_21", "name": "SAMP 400 kg Type 21", "count": 1}],
+            "mass_kg": 400.0,
+            "cd0Delta": 0.001683
+          },
+          {
+            "id": "fuse_bomb_250_samp_200",
+            "name": "250 kg Type 25 200",
+            "roles": ["bomb"],
+            "weapons": [{"id": "fr_250_samp_type_25_200", "name": "250 kg Type 25 200", "count": 1}],
+            "mass_kg": 264.0,
+            "cd0Delta": 0.00103
+          },
+          {
+            "id": "fuse_bomb_400_samp_200",
+            "name": "SAMP 400 kg Type 21 200",
+            "roles": ["bomb"],
+            "weapons": [{"id": "fr_400_samp_type_21_200", "name": "SAMP 400 kg Type 21 200", "count": 1}],
+            "mass_kg": 400.0,
+            "cd0Delta": 0.001683
+          },
+          {
+            "id": "fuse_bomb_250kg_samp_mk82",
+            "name": "MK82 500 lb",
+            "roles": ["bomb"],
+            "weapons": [{"id": "fr_250kg_samp_mk82", "name": "MK82 500 lb", "count": 1}],
+            "mass_kg": 240.9,
+            "cd0Delta": 0.00103
+          },
+          {
+            "id": "fuse_bomb_500kg_samp_mk83",
+            "name": "MK83 1000 lb",
+            "roles": ["bomb"],
+            "weapons": [{"id": "fr_500kg_samp_mk83", "name": "MK83 1000 lb", "count": 1}],
+            "mass_kg": 446.8,
+            "cd0Delta": 0.001683
+          },
+          {
+            "id": "fuse_bomb_1000kg_samp_mk84",
+            "name": "MK84 2000 lb",
+            "roles": ["bomb"],
+            "weapons": [{"id": "fr_1000kg_samp_mk84", "name": "MK84 2000 lb", "count": 1}],
+            "mass_kg": 893.6,
+            "cd0Delta": 0.003177
+          },
+          {
+            "id": "ptb_rp35_slot4",
+            "name": "Drop tank",
+            "roles": ["fuel"],
+            "weapons": [{"id": "fr_1200l_rp35_drop_tank_aluminium_fuse", "name": "Drop tank", "count": 1}],
+            "mass_kg": 1107.0,
+            "fuel_kg": 972.0,
+            "cd0Delta": 0.002404
+          }
+        ]
+      },
+      {
+        "index": 5,
+        "order": 6,
+        "side": "right",
+        "presets": [
+          {
+            "id": "wing_right_middle_rocket_r530_matra_ir",
+            "name": "Matra R530E",
+            "roles": ["aam"],
+            "weapons": [{"id": "fr_r_530_matra_ir", "name": "Matra R530E", "count": 1}],
+            "mass_kg": 193.5,
+            "cd0Delta": 0.000601
+          },
+          {
+            "id": "wing_right_middle_rocket_r530_matra_radar",
+            "name": "Matra R530",
+            "roles": ["aam"],
+            "weapons": [{"id": "fr_r_530_matra_radar", "name": "Matra R530", "count": 1}],
+            "mass_kg": 193.5,
+            "cd0Delta": 0.000601
+          },
+          {
+            "id": "wing_right_2_rocket_matra_super_530f",
+            "name": "Matra Super 530F",
+            "roles": ["aam"],
+            "weapons": [{"id": "fr_matra_super_530f", "name": "Matra Super 530F", "count": 1}],
+            "mass_kg": 245.0,
+            "cd0Delta": 0.000601
+          },
+          {
+            "id": "wing_right_middle_bomb_250_samp",
+            "name": "250 kg Type 25",
+            "roles": ["bomb"],
+            "weapons": [{"id": "fr_250_samp_type_25", "name": "250 kg Type 25", "count": 1}],
+            "mass_kg": 247.0,
+            "cd0Delta": 0.00103
+          },
+          {
+            "id": "wing_right_middle_bomb_400_samp",
+            "name": "SAMP 400 kg Type 21",
+            "roles": ["bomb"],
+            "weapons": [{"id": "fr_400_samp_type_21", "name": "SAMP 400 kg Type 21", "count": 1}],
+            "mass_kg": 400.0,
+            "cd0Delta": 0.001683
+          },
+          {
+            "id": "wing_right_middle_bomb_250_samp_200",
+            "name": "250 kg Type 25 200",
+            "roles": ["bomb"],
+            "weapons": [{"id": "fr_250_samp_type_25_200", "name": "250 kg Type 25 200", "count": 1}],
+            "mass_kg": 264.0,
+            "cd0Delta": 0.00103
+          },
+          {
+            "id": "wing_right_middle_bomb_400_samp_200",
+            "name": "SAMP 400 kg Type 21 200",
+            "roles": ["bomb"],
+            "weapons": [{"id": "fr_400_samp_type_21_200", "name": "SAMP 400 kg Type 21 200", "count": 1}],
+            "mass_kg": 400.0,
+            "cd0Delta": 0.001683
+          },
+          {
+            "id": "wing_right_middle_bomb_250kg_samp_mk82",
+            "name": "MK82 500 lb",
+            "roles": ["bomb"],
+            "weapons": [{"id": "fr_250kg_samp_mk82", "name": "MK82 500 lb", "count": 1}],
+            "mass_kg": 240.9,
+            "cd0Delta": 0.00103
+          },
+          {
+            "id": "wing_right_middle_bomb_500kg_samp_mk83",
+            "name": "MK83 1000 lb",
+            "roles": ["bomb"],
+            "weapons": [{"id": "fr_500kg_samp_mk83", "name": "MK83 1000 lb", "count": 1}],
+            "mass_kg": 446.8,
+            "cd0Delta": 0.001683
+          },
+          {
+            "id": "wing_right_middle_bomb_1000kg_samp_mk84",
+            "name": "MK84 2000 lb",
+            "roles": ["bomb"],
+            "weapons": [{"id": "fr_1000kg_samp_mk84", "name": "MK84 2000 lb", "count": 1}],
+            "mass_kg": 893.6,
+            "cd0Delta": 0.003177
+          },
+          {
+            "id": "wing_right_middle_cc420",
+            "name": "DEFA 553",
+            "roles": ["pod"],
+            "weapons": [{"id": "cannondefa553_gunpod", "name": "DEFA 553", "count": 1}],
+            "mass_kg": 126.3,
+            "cd0Delta": 4e-05
+          },
+          {
+            "id": "containers_matra_lr_f1",
+            "name": "36× SNEB type 23 rockets",
+            "roles": ["rocket"],
+            "weapons": [{"id": "fr_sneb_type23", "name": "SNEB type 23 rockets", "count": 36}],
+            "mass_kg": 181.8,
+            "cd0Delta": 0.004327
+          },
+          {
+            "id": "containers_matra_lr_f4",
+            "name": "18× Type 23 SNEB",
+            "roles": ["rocket"],
+            "weapons": [{"id": "fr_sneb_type23_late", "name": "Type 23 SNEB", "count": 18}],
+            "mass_kg": 183.9,
+            "cd0Delta": 0.0002
+          },
+          {
+            "id": "ptb_rp35_slot5",
+            "name": "Drop tank",
+            "roles": ["fuel"],
+            "weapons": [{"id": "fr_1200l_rp35_drop_tank_aluminium_2", "name": "Drop tank", "count": 1}],
+            "mass_kg": 1107.0,
+            "fuel_kg": 972.0,
+            "cd0Delta": 0.002404,
+            "requires": [{"slot": 3, "preset": "ptb_rp35_slot3"}]
+          }
+        ]
+      },
+      {
+        "index": 6,
+        "order": 4,
+        "side": "right",
+        "presets": [
+          {
+            "id": "wing_right_1_bomb_250_samp",
+            "name": "250 kg Type 25",
+            "roles": ["bomb"],
+            "weapons": [{"id": "fr_250_samp_type_25", "name": "250 kg Type 25", "count": 1}],
+            "mass_kg": 247.0,
+            "cd0Delta": 0.00103
+          },
+          {
+            "id": "wing_right_1_bomb_400_samp",
+            "name": "SAMP 400 kg Type 21",
+            "roles": ["bomb"],
+            "weapons": [{"id": "fr_400_samp_type_21", "name": "SAMP 400 kg Type 21", "count": 1}],
+            "mass_kg": 400.0,
+            "cd0Delta": 0.001683
+          },
+          {
+            "id": "wing_right_1_bomb_250_samp_200",
+            "name": "250 kg Type 25 200",
+            "roles": ["bomb"],
+            "weapons": [{"id": "fr_250_samp_type_25_200", "name": "250 kg Type 25 200", "count": 1}],
+            "mass_kg": 264.0,
+            "cd0Delta": 0.00103
+          },
+          {
+            "id": "wing_right_1_bomb_400_samp_200",
+            "name": "SAMP 400 kg Type 21 200",
+            "roles": ["bomb"],
+            "weapons": [{"id": "fr_400_samp_type_21_200", "name": "SAMP 400 kg Type 21 200", "count": 1}],
+            "mass_kg": 400.0,
+            "cd0Delta": 0.001683
+          },
+          {
+            "id": "wing_right_1_bomb_250kg_samp_mk82",
+            "name": "MK82 500 lb",
+            "roles": ["bomb"],
+            "weapons": [{"id": "fr_250kg_samp_mk82", "name": "MK82 500 lb", "count": 1}],
+            "mass_kg": 240.9,
+            "cd0Delta": 0.00103
+          },
+          {
+            "id": "wing_right_1_bomb_500kg_samp_mk83",
+            "name": "MK83 1000 lb",
+            "roles": ["bomb"],
+            "weapons": [{"id": "fr_500kg_samp_mk83", "name": "MK83 1000 lb", "count": 1}],
+            "mass_kg": 446.8,
+            "cd0Delta": 0.001683
+          },
+          {
+            "id": "containers_matra_lr_f1",
+            "name": "36× SNEB type 23 rockets",
+            "roles": ["rocket"],
+            "weapons": [{"id": "fr_sneb_type23", "name": "SNEB type 23 rockets", "count": 36}],
+            "mass_kg": 181.8,
+            "cd0Delta": 0.004327
+          },
+          {
+            "id": "containers_matra_lr_f4",
+            "name": "18× Type 23 SNEB",
+            "roles": ["rocket"],
+            "weapons": [{"id": "fr_sneb_type23_late", "name": "Type 23 SNEB", "count": 18}],
+            "mass_kg": 183.9,
+            "cd0Delta": 0.0002
+          },
+          {
+            "id": "chaff_right",
+            "name": "Chaff",
+            "roles": ["pod"],
+            "weapons": [{"id": "countermeasure_chaff_only_large", "name": "Chaff", "count": 1}],
+            "mass_kg": 216.2,
+            "cd0Delta": 2e-06
+          }
+        ]
+      },
+      {
+        "index": 7,
+        "order": 2,
+        "side": "right",
+        "presets": [
+          {
+            "id": "wing_right_rocket_r550_magic_1",
+            "name": "Matra R550 Magic 1",
+            "roles": ["aam"],
+            "weapons": [{"id": "fr_r_550_magic", "name": "Matra R550 Magic 1", "count": 1}],
+            "mass_kg": 89.0,
+            "cd0Delta": 0.000601
+          },
+          {
+            "id": "wing_right_rocket_r550_magic_2",
+            "name": "Matra R550 Magic 2",
+            "roles": ["aam"],
+            "weapons": [{"id": "fr_r_550_magic_2", "name": "Matra R550 Magic 2", "count": 1}],
+            "mass_kg": 89.0,
+            "cd0Delta": 0.000601
+          }
+        ]
+      }
+    ]
+  }
+}

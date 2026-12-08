@@ -203,7 +203,10 @@ def render_extraction_markdown(extraction: Extraction) -> str:
             f'| {lo.gun_ammo_kg:,.0f} | {len(named)} | {default} |'
         )
         notes += [f'| {a.entry.name} | Left out: {d} |' for d in lo.dropped]
-        notes += [f'| {a.entry.name} | Game loadout breaks a rule: {b} |' for b in lo.rule_breaks]
+        notes += [
+            f'| {a.entry.name} | Game loadout left out, it breaks a rule: {b} |'
+            for b in lo.rule_breaks
+        ]
     if notes:
         lines += [
             '',
