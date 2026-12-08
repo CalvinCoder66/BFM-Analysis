@@ -147,8 +147,8 @@ pass the validation below before we drop the mock badge for that aircraft.
 | `name`, `variants` | `units.csv` `<id>_0`, roster grouping | Direct; normalise non-breaking spaces | High |
 | `br`, `nation` (new) | `wpcost.blkx` `economicRankHistorical`, `country` | BR = 1 + rank / 3 | High |
 | `wingArea_m2` | `Aerodynamics.WingPlane.Areas` | Sum of the six wing panels (not `Aileron`). F-16: 27.9 m² | High |
-| `emptyMass_kg` | `Mass.EmptyMass` (+ oil, pilot, gun ammunition) | Same additions as the community mass calculator | High |
-| `internalFuel_kg` | `Mass.MaxFuelMass0` or `MaxFuelMass` | Direct | High |
+| `emptyMass_kg` | `Mass.EmptyMass` (+ oil, pilot) + gun ammunition from slot 0 | Same additions as the community mass calculator; ammunition from the gun and countermeasure files | High |
+| `internalFuel_kg` | `Mass.Parts.tank<n>_capacity` for tanks not marked `_external` (fallback `MaxFuelMass0`) | Sum. `MaxFuelMass0` also counts the drop tanks (FINDINGS.md) | Medium |
 | `maxIas_kmh`, `maxMach` | `WingPlane.Strength.VNE` / `MNE` (fallback: top-level `Vne` / `VneMach`) | Direct | Medium |
 | `gLimits.wingBreakLoad_N` | `WingPlane.Strength.CritOverload[1]` | Need to confirm whether the force is per wing or total; today's mock doubles it | **Low until validated** |
 | `gLimits` instructor (reworked) | FM `Instructor` (`overloadMult`, `overloadTimeRange`, `critMult`), overridden by the unit's `instructorOverloadMult` / `instructorCritMult` | Model two limits: a **steady** limit and a short **peak** the instructor allows briefly. That covers the 12–13 g you see in RB. Keep the raw arrays | **Low until validated** |
@@ -157,8 +157,10 @@ pass the validation below before we drop the mock badge for that aircraft.
 | `aero.clMax(M)` | Wing `FlapsPolar0` (`ClCritHigh`, `alphaCritHigh`, `lineClCoeff`, `Cl0`) with the seven Mach curves, at the instructor's AoA limit `AoaLimits` × (1 + `AoaLimitsMargin` %) | Dagor Engine polar maths; wing-only lift fits the Typhoon within 5% (FINDINGS.md). Built in milestone 5 | Low (one aircraft) |
 | `aero.cd0(M)` | `CdMin` of wing, fuselage and tail polars weighted by area, with Mach curve 1 | Sum; measured is 1.05 × on the Typhoon | Low (one aircraft) |
 | `aero.k(M)` | Wing `OswaldsEfficiencyNumber`, span and area (k = 1 / (π·e·AR)), with Mach curve 5 | Drag under load fits the Typhoon within 2% (median) | Medium |
-| `loadouts[].mass_kg` | Preset → slot → weapon files (`mass`, `rocket.mass`, racks, tanks) | Sum resolved masses; fail if any reference is unresolved | High |
-| `loadouts[].cd0Delta` | Store `dragCx` / slot modifiers | Needs the game's store-drag formula and reference area | **Low until validated** |
+| `stores` (slots, presets, bans, requires, limits) | `WeaponSlots` | Slot 0 (gun) left out; sides from the slot index and `notUseforDisbalanceCalculation`; dangling bans and dependencies dropped and listed. Built in milestone 6 | High |
+| `loadouts[]` (quick picks) | Clean + the unit's `weapon_presets` files | Each is a `selection` of slot presets; mass and ΔCD0 are the sums | High |
+| preset `mass_kg`, `fuel_kg` | Weapon files (`rocket.mass`, `bomb.mass`, `payload.mass`, containers, gun and countermeasure pods with ammunition), `Weapon` overrides, drop-tank fuel from the tank `capacity` | Sum resolved masses; fail if a file is missing. Load limits leave `fuel_kg` out (FINDINGS.md) | High |
+| preset `cd0Delta` | Store `dragCx` (or the `Weapon` override) | Taken as a drag area in m²: Σ dragCx ÷ wing area. A guess until a loaded card A | **Low until validated** |
 | `provenance` (new) | `version`, tag, commit SHA | Per file, with per-field confidence | — |
 
 Aerodynamics is the hard part. War Thunder builds lift and drag from several component polars with

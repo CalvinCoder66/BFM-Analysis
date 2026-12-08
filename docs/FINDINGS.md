@@ -17,14 +17,16 @@ with what replaced them.
   the test cards in `apps/pipeline/validation/protocol.md`. Reproduce any number here with
   `mise run data:analyse -- <logs>`.
 - **Mass** in the figures below is datamine empty mass (11,340 kg, including crew and oil) plus the
-  fuel the game reported at that moment. Gun ammunition is not included, so masses may be low by
-  roughly 100 kg (under 1%).
+  fuel the game reported at that moment. Gun ammunition (71 kg with the countermeasures, from the
+  files) is not included, so masses are low by under 1%.
 
 ## Summary
 
 | Datamine field | Datamine value (or our reading of it) | What the game does | Verdict |
 | --- | --- | --- | --- |
-| `Mass.MaxFuelMass0` | 7,110 kg | Telemetry `Mfuel0` = 7,110 kg | ✅ Exact |
+| `Mass.MaxFuelMass0` | 7,110 kg, first read as internal fuel | Telemetry `Mfuel0` = 7,110 kg, but the full-fuel runs started with at most 4,397 kg, airborne | ⚠️ Includes the drop tanks; internal fuel is the internal tanks in `Mass.Parts`, 4,650 kg |
+| `WeaponSlots.maxloadMass` and side limits | Cap on store mass | Every game loadout fits once drop-tank fuel is left out; with it, 11 aircraft's own defaults are over | ⚠️ Counts stores without tank fuel |
+| Store `dragCx` | A drag area in m² (ΔCD0 = Σ dragCx ÷ wing area), as a working guess | Not flown yet | ❓ Needs a loaded card A |
 | `EngineType0.Main.ThrustMax` grid, `Mode*.ThrustMult`, `AfterburnerBoost` | Thrust from the community formula (below) | Logged engine thrust: median 0.992 × the formula at military power, 0.998 × in afterburner | ✅ Within 1% |
 | `Main.ThrottleBoost` | 1.01 | Not applied at 100% throttle (it would put the formula 1% further from the log) | ✅ Ignored |
 | `WingPlane.Strength.VNE` | 1,607 km/h IAS | Overspeed reported at Mach 1.42, about 1,200 m, where IAS first passed 1,607 km/h | ✅ Matches |
@@ -40,12 +42,6 @@ with what replaced them.
 
 ## Values that match
 
-### Internal fuel
-
-The datamine's `Mass.MaxFuelMass0` is 7,110 kg, more than published figures for the real aircraft.
-The game's own full-tank figure, telemetry `Mfuel0, kg`, is also **7,110 kg** in every run, so
-the datamine value is what the game uses. Extraction confidence for fuel is now high.
-
 ### Speed limit (VNE)
 
 The datamine gives 1,607 km/h IAS (`WingPlane.Strength.VNE`). In card A run 1, the aircraft first
@@ -54,6 +50,45 @@ Mach 1.42 at about 4,000 ft (1,220 m). The run peaked at 1,648 km/h IAS, Mach 1.
 accelerating, so at 1,000 m the Typhoon's top speed is set by VNE, not thrust.
 
 ## Values that mean something else
+
+### Internal fuel is the internal tanks, not `MaxFuelMass0`
+
+`Mass.MaxFuelMass0` is 7,110 kg, and telemetry `Mfuel0, kg` reports the same 7,110 kg in every
+run, so it was first taken as the Typhoon's internal fuel. It isn't. The flight model's tank list
+(`Mass.Parts.tank<n>_capacity`) adds up to 4,650 kg for the tanks marked internal and 2,460 kg for
+the three marked `tank<n>_external`, which are the drop tanks: a drop tank's weapon file names its
+tank (`payload.itemIndex1`). The runs flown at full fuel (A-100, A-101) started with 4,397 kg, already
+airborne, which fits 4,650 kg less the take-off and climb; no run ever logged more than 4,397 kg.
+The same holds across the roster: the F-16C's internal tanks add up to 3,305 kg (the real jet holds
+about 3,200 kg), and its `MaxFuelMass0` of 6,398 kg is within 5 kg of that plus its three tanks.
+`Mfuel0` is the most fuel the aircraft can hold with tanks fitted. Earlier G results are not
+affected: they used the logged fuel, not this figure. To confirm in the hangar: a clean Typhoon on
+full fuel should show 4,650 kg.
+
+### Load limits leave out drop-tank fuel
+
+`WeaponSlots.maxloadMass`, the per-side `maxloadMassLeftConsoles` / `RightConsoles` and
+`maxDisbalance` cap the stores. Counting full drop tanks, 11 aircraft's own game loadouts are over
+`maxloadMass` (the Mirage F1C's default by 499 kg, the MiG-29K's by 1,814 kg); leaving the tanks'
+fuel out, every one of the roster's 2,293 game loadouts fits except two: the F-2A ADTW's Mk 84
+loadouts are 8 kg over a side limit. So the game counts stores without tank fuel, and the pipeline
+reports tank fuel separately (`fuel_kg`) so limits can leave it out while the physics keeps it.
+Two aircraft have game loadouts that break a ban or a dependency as written (Tornado GR.4,
+F-16D Barak II), and 8 aircraft name dependencies on presets that aren't in the slot given (usually
+a targeting pod in another slot); `data/EXTRACTION.md` lists them.
+
+### Store drag (`dragCx`): unvalidated
+
+Each weapon file has a `dragCx`, and the unit file overrides it for some stores (0.028 for the
+F-15's tanks, 0.035 for targeting pods). The game's carriage drag formula isn't in the files. Two
+readings are possible, and they differ a hundredfold. For the Typhoon with 8 AIM-120C and 2 AIM-9M
+(1,461 kg):
+
+- as a drag area in m² (ΔCD0 = Σ dragCx ÷ wing area): ΔCD0 0.0035, about +21% on the clean 0.0166;
+- as a coefficient on each store's frontal area: ΔCD0 0.00008, about +0.5%.
+
+The pipeline uses the first reading, which gives store drag of the size real aircraft see, and
+marks it unvalidated. A loaded card A settles it (Next flights).
 
 ### G limit: a constant force, with the instructor on
 
@@ -317,4 +352,9 @@ card and check `Mfuel` in the log.
 - [ ] **6. CF-18 (`cf_188a_canada`, same flight model as the F/A-18A) and Sea Harrier FA 2.**
   Lowest priority: the Super Hornet covers the Hornet limiter, and the Harrier is subsonic.
 
-For the Typhoon, still missing: card B (top speed at 6,000 m) and card C in afterburner.
+For the Typhoon, still missing: card B (top speed at 6,000 m) and card C in afterburner, and
+**a loaded card A** for store drag: 8× AIM-120C-5 and 2× AIM-9M (the game's AIM-120C loadout plus
+the wingtip AIM-9Ms), about 30% fuel, from 600 km/h to VNE at 1,000 m, three runs, recorded with
+`--loadout "8x AIM-120C-5, 2x AIM-9M"`. If ΔCD0 is near 0.0035 the drag-area reading holds; if
+the acceleration matches the clean runs once the extra 1,461 kg is allowed for, store drag is
+almost nil.
