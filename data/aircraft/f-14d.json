@@ -284,6 +284,7 @@
               }
             ],
             "mass_kg": 982,
+            "fuel_kg": 848,
             "cd0Delta": 0.0018,
             "requires": [
               {
@@ -521,6 +522,7 @@
               }
             ],
             "mass_kg": 982,
+            "fuel_kg": 848,
             "cd0Delta": 0.0018,
             "requires": [
               {

@@ -36,27 +36,34 @@ const presetRefSchema = z.object({
 export const STORE_ROLES = ['aam', 'agm', 'bomb', 'rocket', 'pod', 'fuel'] as const;
 
 /** One choice for a pylon slot (WT `WeaponSlots[].WeaponPreset`). */
-const storePresetSchema = z.object({
-  id: z.string().min(1),
-  /** Short display name, e.g. "AIM-54C ×2". */
-  name: z.string().min(1),
-  roles: z.array(z.enum(STORE_ROLES)),
-  weapons: z.array(
-    z.object({
-      id: z.string().min(1),
-      name: z.string().min(1),
-      count: z.number().int().positive(),
-    }),
-  ),
-  /** Mass of the stores and their pylon or launcher. */
-  mass_kg: z.number().nonnegative(),
-  /** Added zero-lift drag coefficient, referred to the wing area. */
-  cd0Delta: z.number().nonnegative(),
-  /** Presets this one rules out in other slots (WT `BannedWeaponPreset`); bans work both ways. */
-  bans: z.array(presetRefSchema).default([]),
-  /** Presets this one needs in other slots (WT `DependentWeaponPreset`), all of them. */
-  requires: z.array(presetRefSchema).default([]),
-});
+const storePresetSchema = z
+  .object({
+    id: z.string().min(1),
+    /** Short display name, e.g. "AIM-54C ×2". */
+    name: z.string().min(1),
+    roles: z.array(z.enum(STORE_ROLES)),
+    weapons: z.array(
+      z.object({
+        id: z.string().min(1),
+        name: z.string().min(1),
+        count: z.number().int().positive(),
+      }),
+    ),
+    /** Mass of the stores and their pylon or launcher, including any drop-tank fuel. */
+    mass_kg: z.number().nonnegative(),
+    /** Drop-tank fuel included in `mass_kg`; the game's load limits leave it out. */
+    fuel_kg: z.number().nonnegative().default(0),
+    /** Added zero-lift drag coefficient, referred to the wing area. */
+    cd0Delta: z.number().nonnegative(),
+    /** Presets this one rules out in other slots (WT `BannedWeaponPreset`); bans work both ways. */
+    bans: z.array(presetRefSchema).default([]),
+    /** Presets this one needs in other slots (WT `DependentWeaponPreset`), all of them. */
+    requires: z.array(presetRefSchema).default([]),
+  })
+  .refine((p) => p.fuel_kg <= p.mass_kg, {
+    message: 'fuel_kg must not exceed mass_kg',
+    path: ['fuel_kg'],
+  });
 
 const storeSlotSchema = z.object({
   /** WT slot index (0 is the gun, usually left out). */

@@ -182,7 +182,8 @@ function StoresEditor({
           );
         })}
         <p className="text-[11px] text-slate-500">
-          {kg(load.mass_kg)} of {kg(stores.maxLoad_kg)} maximum load
+          {kg(load.load_kg)} of {kg(stores.maxLoad_kg)} maximum load
+          {load.mass_kg > load.load_kg ? ` (+${kg(load.mass_kg - load.load_kg)} tank fuel)` : ''}
           {stores.dragValidated ? '' : ' · store drag is an estimate until flight-tested'}
         </p>
         {load.violations.length > 0 && (
