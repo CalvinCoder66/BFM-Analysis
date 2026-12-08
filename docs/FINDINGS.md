@@ -7,16 +7,20 @@ with what replaced them.
 
 - **Game version:** War Thunder 2.59.0.65, the latest patch at the time of flying, and the same
   patch as the datamine. All 25 runs were flown on **12 October 2026, 20:54–21:43 UTC**, on the
-  live game. The datamine's newest tag, `2.59.0.65` (pinned in `apps/pipeline/pipeline.toml`),
+  live game; the 22 Gripen C runs on **14 October 2026, 18:02–18:26 UTC**, with no newer tag
+  by then. The datamine's newest tag, `2.59.0.65` (pinned in `apps/pipeline/pipeline.toml`),
   was published earlier the same day at 14:11 UTC, and no newer tag exists. The telemetry doesn't
   report the game version, so the folder name `2.59.0.65` is the pinned datamine tag; pass
   `--game-version` to the recorder if the game is ever ahead of the datamine.
-- **Aircraft flown:** EF-2000 Typhoon FGR.4 (`ef_2000_fgr4`, RB 14.3), fully upgraded, clean,
-  Realistic with mouse aim (instructor on), Western Europe map.
-- **Evidence:** 25 runs in `apps/pipeline/validation/flights/2.59.0.65/ef_2000_fgr4/`, flown to
+- **Aircraft flown:** EF-2000 Typhoon FGR.4 (`ef_2000_fgr4`, RB 14.3) and JAS39C Gripen
+  (`saab_jas39c`), fully upgraded, clean, Realistic with mouse aim (instructor on), Western Europe
+  map. The Gripen flew on very little fuel (190–1,180 kg).
+- **Evidence:** 25 Typhoon runs and 22 Gripen runs in
+  `apps/pipeline/validation/flights/2.59.0.65/<aircraft>/`, flown to
   the test cards in `apps/pipeline/validation/protocol.md`. Reproduce any number here with
   `mise run data:analyse -- <logs>`.
-- **Mass** in the figures below is datamine empty mass (11,340 kg, including crew and oil) plus the
+- **Mass** in the figures below is datamine empty mass (Typhoon 11,340 kg, Gripen 6,865 kg,
+  including crew and oil) plus the
   fuel the game reported at that moment. Gun ammunition (71 kg with the countermeasures, from the
   files) is not included, so masses are low by under 1%.
 
@@ -39,6 +43,39 @@ with what replaced them.
 | Fuselage polar (`FuselagePlane.Polar`) lift and induced drag | Adds lift and drag | Including them (and the stabiliser's lift) overstates lift by about 20% and drag under load by 20–70% | ❌ Leave out (only its `CdMin` counts) |
 | Summed `CdMin` of all surfaces | Zero-lift drag | Measured CD0 is 1.05 × the sum, Mach 0.6–1.45 | ✅ Within 5% |
 | Dashboard model (mock data) | Instructor allows 0.85 × wing-break load | 0.98–1.04 × | ❌ Too strict; fix when the frontend switches to real data (milestone 7) |
+
+## Second aircraft: the Gripen C against the Typhoon's rules
+
+The Gripen confirms the G, angle-of-attack and thrust rules, but not the lift reduction: it makes
+about 22% more lift than the wing-only model fitted to the Typhoon.
+
+| Rule found on the Typhoon | Typhoon | Gripen C | Verdict |
+| --- | --- | --- | --- |
+| G limit = 2 × `CritOverload` ÷ weight, instructor on | Load held 0.98–1.04 × 2 × `CritOverload` | 1.03–1.10 × 0.9 MN in the 11 runs at the limit (12.7–13.5 g held at 7.1–7.7 t) | ✅ Holds, about 5% higher |
+| `overloadMult` / `instructorCritMult` as fractions of it | 0.90 / 1.05 don't apply | 0.85 / 0.92 and 0.8 would allow 10.4 / 11.3 / 9.8 g at 7.5 t; it held 12.7–13.5 g | ❌ Don't apply (two aircraft now) |
+| Angle-of-attack limit = `AoaLimits` × (1 + `AoaLimitsMargin` %) | 25.2° predicted, 25.3° flown | 22° × 1.2 = 26.4° predicted; plateau 25.1–26.5°, median 26.1° over 6 runs | ✅ Holds |
+| Thrust formula (milestone 4) | 0.992 military, 0.998 afterburner | 0.998 military, 0.997 afterburner, Mach 0.4–1.8, 1% lower above 10° AoA | ✅ Within 1% |
+| Lift from the wing polar alone (milestone 5) | Measured ÷ model 1.03 | 1.22 at 10–20°, rising from 1.19 at Mach 0.5 to 1.27 at Mach 0.9 | ❌ 22% low |
+| Wing plus fuselage lift | 0.87 | 1.00 | Fits the Gripen only |
+| Summed `CdMin` (CD0) | 1.05 | 1.05–1.07 above Mach 1.1; 1.14–1.22 subsonic | ✅ supersonic, ⚠️ subsonic |
+| Drag at high CL | 0.98 | 1.20 | ❌ Follows the missing lift |
+
+**The lift gap has a lead.** Neither "wing only" nor "wing plus fuselage" fits both aircraft. The
+clearest difference in their files is the wing's `DownwashCoeff`: 0.4 on the Typhoon, 0.0 on the
+Gripen. Across the roster it ranges from 0 to 0.8 (50 aircraft at 0.4, 22 F-16-family at 0.8,
+8 at 0.0 including the F-16XL, J-10A and every Gripen). If the game counts fuselage lift and
+downwash takes some of it back, both results fit. Until a third aircraft settles it, lift for
+other aircraft is uncertain by about ±20%. The F/A-18F (0.4) should match the Typhoon and the
+F-16XL (0.0) the Gripen; see Next flights.
+
+**The G excess is small.** The Gripen holds 3–10% more load than 2 × `CritOverload`, against the
+Typhoon's −2 to +4%. A 5% error in the Gripen's empty mass would explain it, and gun ammunition
+(123 kg) makes it 2% larger, not smaller. The pitch limiter (14 g, strength 0.4) didn't bind:
+peaks reached 14.6 g only briefly at 1,100 km/h.
+
+**Speed.** Card A reached 1,469 km/h IAS (Mach 1.27) at 1,000 m, still gaining 1.7 km/h per second,
+so the Gripen is thrust-limited just short of its 1,543 km/h VNE. Card B reached Mach 1.77 at
+6,100 m (MNE 2.0).
 
 ## Values that match
 
@@ -299,14 +336,16 @@ Not datamine findings, but they shaped how the evidence is gathered:
 
 ## Open questions
 
-- What `Instructor.overloadMult` and `overloadTimeRange` do (a second aircraft with different
-  values).
-- Whether the constant-force G rule holds for aircraft with other instructor settings or a hard
-  fly-by-wire limit (the F-16's `Autopilot.Pitch` strength is 1.0).
+- What `Instructor.overloadMult` and `overloadTimeRange` do. They don't scale the G limit on
+  either the Typhoon (0.90 / 1.05) or the Gripen (0.85 / 0.92, `instructorCritMult` 0.8).
+- Whether the constant-force G rule holds with a hard fly-by-wire limit (the F-16's
+  `Autopilot.Pitch` strength is 1.0). It holds for the Typhoon and the Gripen, whose limiters are
+  soft.
 - ~~Where the instructor's 25–26.5° angle-of-attack limit comes from~~ — `AoaLimits` ×
-  (1 + `AoaLimitsMargin` %) fits; needs a second aircraft.
-- Why the fuselage polar's lift and induced drag don't show in the flights, and whether that holds
-  for other layouts (no canards, LERX).
+  (1 + `AoaLimitsMargin` %) fits the Typhoon and the Gripen.
+- **How the game adds up lift.** Wing-only lift fits the Typhoon (1.03) but is 22% low for the
+  Gripen; wing plus fuselage fits the Gripen (1.00) but is 13% high for the Typhoon. Lead: the
+  wing's `DownwashCoeff` (0.4 vs 0.0). See the Gripen section.
 - ~~Whether the datamine thrust tables reproduce the logged thrust~~ — yes, within 1% (see
   Engine thrust).
 - Where the afterburner's angle-of-attack thrust loss comes from in the files.
@@ -325,28 +364,24 @@ the Typhoon (instructor holds 2 × `CritOverload`), so each test either confirms
 replaces it. Masses are datamine empty mass plus fuel; aim for the stated fuel at the start of the
 card and check `Mfuel` in the log.
 
-- [ ] **1. JAS39C Gripen (`saab_jas39c`) — next.** The cleanest test of the instructor settings.
-  Its `overloadMult` is 0.85 / 0.92 (the Typhoon's is 0.90 / 1.05) and it has `instructorCritMult`
-  0.8, while its pitch limiter (14 g, strength 0.4) is too high to interfere. With 2 × 450 kN =
-  0.9 MN at about 2,000 kg of fuel (8,865 kg), the candidate rules predict clearly different G:
-  1.0 × → 10.3 g, 0.92 × → 9.5 g, 0.85 × → 8.8 g, 0.8 × → 8.3 g. Its result applies to the four
-  Gripen variants and to every aircraft with the common 0.85 / 0.92 setting.
-  - Card D at 900 km/h, three runs at about 30% fuel, plus one or two at 70% or more to confirm
-    the force scales with weight.
-  - Card D at 500 and 700 km/h for the angle-of-attack limit (the files say 22°; the margin rule
-    predicts 26.4°).
-  - Card A (to top speed or VNE) and card C in afterburner, for thrust and drag.
-- [ ] **2. Su-30MKK (`su_30mkk`).** Tests whether a near-hard limiter binds: `Autopilot.Pitch` is
+- [x] **1. JAS39C Gripen (`saab_jas39c`) — flown 14 October 2026.** G, angle-of-attack and
+  thrust rules hold; lift doesn't fit the Typhoon's reduction (Gripen section). Still missing: a
+  run at 70% fuel or more, to confirm the G limit scales with weight.
+- [ ] **2. F/A-18F Super Hornet (`fa_18f_block_2_raaf`) — next.** Now the most useful flight:
+  its wing `DownwashCoeff` is 0.4 like the Typhoon's, so if downwash explains the lift gap its
+  lift should fit the wing-only model (about 1.0) rather than the Gripen's 1.2. It also has a
+  strong soft limiter (11 g, strength 0.85) and a 30° angle-of-attack limit in the files (the
+  margin rule predicts 33°). Force rule at about 3,000 kg of fuel: 13.1 g. Cards D at 500, 700 and
+  900 km/h and E at 700 km/h, two runs each, at low fuel.
+- [ ] **3. Su-30MKK (`su_30mkk`).** Tests whether a near-hard limiter binds: `Autopilot.Pitch` is
   12 g at strength 0.95, below the 0.99 we treat as hard. At about 3,000 kg of fuel the force rule
   predicts 14.3 g (2 × 1,450 kN over 20,730 kg); a binding limiter would hold 12 g. Covers the
   Flanker family. Same cards as the Gripen, at low fuel.
-- [ ] **3. F-16XL (`f_16xl`).** A hard fly-by-wire limit (10 g, strength 1.0) with the F-16
+- [ ] **4. F-16XL (`f_16xl`).** `DownwashCoeff` 0.0 like the Gripen, so its lift should fit wing plus
+  fuselage. A hard fly-by-wire limit (10 g, strength 1.0) with the F-16
   family's `overloadMult` 0.6 / 0.67. At about 2,000 kg of fuel the force rule predicts 15.3 g,
   so a fixed 10 g would show the limiter overriding it. Its flight model is separate from the
   F-16C's, but the limiter setting is the same.
-- [ ] **4. F/A-18F Super Hornet (`fa_18f_block_2_raaf`).** Strong soft limiter (11 g, strength
-  0.85) and a 30° angle-of-attack limit in the files, the highest of the roster's mainstream
-  fighters. Force rule at about 3,000 kg of fuel: 13.1 g.
 - [ ] **5. F-14D (`f_14d`).** The variable-sweep flight-model layout, with no pitch limiter. Useful
   once the sweep extraction exists (milestone 5).
 - [ ] **6. CF-18 (`cf_188a_canada`, same flight model as the F/A-18A) and Sea Harrier FA 2.**
