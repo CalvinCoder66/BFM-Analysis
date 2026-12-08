@@ -1,0 +1,702 @@
+{
+  "id": "kfir-c7",
+  "name": "Kfir C.7",
+  "nation": "Israel",
+  "br": 12.0,
+  "variants": [{"id": "kfir_c7", "name": "Kfir C.7", "nation": "Israel", "br": 12.0}],
+  "source": "datamine",
+  "gamePatch": "2.59.0.65",
+  "provenance": {
+    "datamineRef": "2.59.0.65",
+    "commit": "95071962947ba68093e0cbdca0dacc743e1ec176",
+    "validated": false
+  },
+  "notes": "Generated from the War Thunder datamine (2.59.0.65) by apps/pipeline; do not edit by hand. Lift and drag follow the polar reduction fitted to the Typhoon FGR.4 (the Gripen C makes about 22% more lift than it predicts); store drag is unvalidated. See docs/FINDINGS.md.",
+  "wingArea_m2": 34.4,
+  "emptyMass_kg": 7458.7,
+  "internalFuel_kg": 2518.0,
+  "gLimits": {"wingBreakLoad_N": 1140000.0, "fcs": null, "instructorFraction": 1.0},
+  "maxIas_kmh": 1460.0,
+  "maxMach": 2.5,
+  "aero": {
+    "mach": [0.0, 0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9, 1.0, 1.1, 1.2, 1.3, 1.4, 1.5, 1.6, 1.7, 1.8, 1.9, 2.0, 2.1, 2.2, 2.3, 2.4],
+    "clMax": [1.28, 1.2809, 1.2833, 1.2866, 1.2905, 1.2566, 1.1635, 1.0362, 0.9005, 0.783, 0.7101, 0.6683, 0.6264, 0.5846, 0.5427, 0.5009, 0.459, 0.4171, 0.3778, 0.3778, 0.3778, 0.3778, 0.3778, 0.3678, 0.3317],
+    "cd0": [0.01741, 0.01741, 0.01741, 0.01741, 0.01741, 0.01741, 0.01741, 0.01741, 0.01741, 0.01741, 0.0231, 0.02535, 0.02496, 0.02423, 0.02351, 0.02279, 0.02207, 0.02134, 0.02062, 0.0199, 0.01918, 0.01845, 0.01773, 0.01701, 0.01637],
+    "k": [0.2419, 0.2419, 0.2419, 0.2419, 0.2419, 0.2419, 0.2386, 0.2304, 0.2195, 0.2082, 0.1988, 0.1935, 0.1911, 0.1887, 0.1862, 0.1838, 0.1814, 0.179, 0.1766, 0.1741, 0.1717, 0.1693, 0.1669, 0.1645, 0.1621]
+  },
+  "thrust": {
+    "altitude_m": [0.0, 1000.0, 2000.0, 3000.0, 4000.0, 5000.0, 6000.0, 7000.0, 8000.0, 9000.0, 10000.0, 11000.0, 12000.0, 13000.0, 14000.0, 15000.0],
+    "mach": [0.0, 0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9, 1.0, 1.1, 1.2, 1.3, 1.4, 1.5, 1.6, 1.7, 1.8, 1.9, 2.0, 2.1, 2.2, 2.3, 2.4],
+    "afterburner_N": [
+      [86659, 84497, 83341, 83813, 85259, 87539, 93499, 100396, 108470, 113308, 116690, 116698, 115142, 112251, 107135, 101883, 97355, 93630, 90126, 90126, 90126, 90126, 90126, 90126, 90126],
+      [79836, 77658, 76458, 77028, 78700, 81038, 86054, 92096, 99781, 105391, 110001, 111510, 112192, 111780, 109012, 105655, 102181, 98466, 94818, 92981, 91492, 90004, 89309, 89309, 89309],
+      [73012, 70871, 69682, 70405, 72268, 74772, 78917, 84047, 91253, 97335, 102834, 105800, 108341, 110110, 109627, 107878, 105913, 102426, 98985, 95941, 93119, 90297, 88268, 88268, 88268],
+      [66189, 64134, 63008, 63940, 65969, 68714, 72075, 76272, 82920, 89169, 95129, 99585, 103675, 107332, 109084, 108674, 108255, 105386, 102356, 98936, 94932, 90928, 87003, 87003, 87003],
+      [62072, 60047, 58746, 59217, 60831, 63301, 66559, 70339, 76039, 81712, 87335, 92075, 96433, 100186, 102928, 103240, 103530, 101930, 99670, 97131, 93247, 89363, 85479, 84504, 84504],
+      [58091, 56091, 54634, 54651, 55793, 57901, 60996, 64506, 69340, 74373, 79697, 84570, 89067, 92846, 96199, 97098, 97959, 97510, 95940, 94371, 90824, 87138, 83452, 81490, 81490],
+      [54111, 52137, 50552, 50158, 50811, 52499, 55333, 58685, 62736, 67091, 72193, 77123, 81737, 85558, 89096, 90566, 91889, 92448, 91475, 90502, 87812, 84340, 80868, 78006, 78006],
+      [50645, 48696, 47114, 46807, 47234, 48540, 50867, 53795, 57417, 61273, 65688, 70216, 74818, 78833, 82394, 84621, 86399, 87913, 87362, 86805, 85105, 81897, 78690, 75482, 75072],
+      [47233, 45311, 43732, 43535, 43804, 44768, 46561, 48983, 52145, 55582, 59300, 63213, 67741, 71918, 75510, 78324, 80501, 82655, 82820, 82674, 82063, 79119, 76176, 73232, 71925],
+      [43821, 41925, 40339, 40226, 40373, 41027, 42298, 44172, 46799, 49843, 52920, 56072, 60476, 64752, 68353, 71597, 74109, 76616, 77730, 78003, 78257, 75912, 73227, 70542, 68465],
+      [38894, 37448, 36196, 36288, 36459, 36964, 37891, 39443, 41261, 43324, 46047, 49072, 53070, 57225, 60800, 64223, 66356, 68516, 69911, 69954, 69929, 68442, 65983, 63525, 61066],
+      [33817, 32740, 31741, 31704, 31691, 32037, 32690, 34052, 35598, 37389, 39716, 42463, 45938, 49710, 53073, 56439, 58369, 60228, 61893, 61778, 61562, 60704, 58483, 56261, 54040],
+      [29177, 28449, 27745, 27368, 27116, 27359, 27874, 29000, 30656, 33027, 35373, 37686, 40545, 43654, 46467, 49272, 50989, 52646, 54100, 53814, 53477, 52633, 50654, 48674, 46695],
+      [25162, 24443, 23755, 23410, 23154, 23224, 23601, 24617, 26039, 27992, 30060, 32198, 34739, 37483, 39840, 42149, 43686, 45172, 46471, 46278, 46063, 45457, 43938, 42419, 40900],
+      [21321, 20532, 19801, 19581, 19397, 19351, 19650, 20630, 21784, 23152, 24892, 26902, 29200, 31656, 33592, 35435, 36821, 38162, 39331, 39256, 39176, 38807, 37737, 36667, 35598],
+      [17505, 16663, 15903, 15830, 15754, 15672, 15954, 16937, 17859, 18687, 20120, 22002, 24057, 26226, 27776, 29201, 30472, 31699, 32757, 32757, 32757, 32558, 31867, 31177, 30486]
+    ],
+    "military_N": [
+      [51583, 49687, 47791, 45896, 45393, 45458, 46090, 47315, 49211, 50313, 51261, 52209, 53338, 54601, 54678, 54678, 54058, 52794, 51583, 51583, 51583, 51583, 51583, 51583, 51583],
+      [47521, 45852, 44290, 42928, 42587, 42714, 43339, 44295, 45759, 46908, 47966, 49211, 50458, 51707, 51862, 51726, 51369, 50530, 49690, 49552, 49552, 49552, 49552, 49552, 49552],
+      [43460, 42012, 40765, 39926, 39772, 39975, 40588, 41340, 42382, 43480, 44609, 46133, 47576, 48811, 49091, 48821, 48531, 48106, 47682, 47521, 47521, 47521, 47521, 47521, 47521],
+      [39398, 38168, 37217, 36888, 36948, 37248, 37836, 38450, 39080, 40029, 41245, 42974, 44692, 45912, 46365, 45965, 45564, 45521, 45502, 45491, 45491, 45491, 45491, 45491, 45491],
+      [36947, 35742, 34770, 34375, 34218, 34237, 34761, 35364, 35967, 36919, 38313, 40078, 41962, 42885, 43401, 42999, 42598, 42493, 42493, 42493, 42493, 42493, 42493, 42493, 42493],
+      [34578, 33388, 32385, 31896, 31522, 31248, 31670, 32265, 32860, 33781, 35353, 37168, 39144, 39943, 40425, 40028, 39632, 39447, 39447, 39447, 39447, 39447, 39447, 39447, 39447],
+      [32209, 31034, 30004, 29426, 28857, 28297, 28578, 29165, 29753, 30597, 32341, 34227, 36274, 37096, 37418, 37058, 36667, 36401, 36401, 36401, 36401, 36401, 36401, 36401, 36401],
+      [30146, 28986, 27954, 27374, 26794, 26214, 26232, 26554, 27028, 27634, 29202, 30892, 32836, 33923, 34299, 34177, 33905, 33672, 33786, 33901, 33966, 33966, 33966, 33966, 33966],
+      [28115, 26971, 25939, 25367, 24795, 24223, 24009, 24045, 24362, 24756, 26098, 27541, 29364, 30677, 31141, 31258, 31115, 30971, 31159, 31397, 31597, 31597, 31597, 31597, 31597],
+      [26084, 24956, 23924, 23360, 22796, 22232, 21833, 21591, 21717, 22012, 23044, 24214, 25920, 27396, 27947, 28287, 28269, 28251, 28469, 28828, 29186, 29228, 29228, 29228, 29228],
+      [22894, 21782, 20728, 20015, 19348, 18792, 18425, 18303, 18503, 18937, 19750, 20706, 22281, 23934, 24490, 24991, 25199, 25407, 25755, 26334, 26913, 27148, 27148, 27148, 27148],
+      [19734, 18758, 17806, 17044, 16332, 15784, 15408, 15348, 15573, 16121, 16830, 17652, 18968, 20492, 21264, 21872, 22290, 22695, 23128, 23779, 24430, 24893, 24893, 24893, 24893],
+      [17026, 16409, 15797, 15214, 14640, 14092, 13652, 13413, 13543, 14090, 14799, 15621, 16684, 17849, 18704, 19492, 20033, 20558, 21070, 21481, 21892, 22185, 22185, 22185, 22185],
+      [14725, 14177, 13643, 13214, 12784, 12354, 12035, 11919, 12040, 12430, 13073, 13895, 14854, 15871, 16664, 17407, 18016, 18617, 19178, 19439, 19699, 19884, 19884, 19884, 19884],
+      [12521, 11973, 11456, 11173, 10889, 10606, 10450, 10529, 10662, 10857, 11420, 12242, 13132, 14052, 14747, 15392, 16056, 16722, 17327, 17457, 17587, 17679, 17679, 17679, 17679],
+      [10317, 9769, 9269, 9132, 8995, 8858, 8865, 9139, 9285, 9285, 9767, 10589, 11410, 12232, 12829, 13377, 14097, 14827, 15475, 15475, 15475, 15475, 15475, 15475, 15475]
+    ]
+  },
+  "loadouts": [
+    {
+      "id": "kfir_c7_default_aim9d",
+      "name": "2× AIM-9D",
+      "mass_kg": 177.0,
+      "cd0Delta": 0.001046,
+      "selection": {"1": "aim9d_default", "7": "aim9d_default"}
+    },
+    {"id": "clean", "name": "Clean", "mass_kg": 0.0, "cd0Delta": 0.0, "selection": {}},
+    {
+      "id": "kfir_c7_default",
+      "name": "1× Drop tank",
+      "mass_kg": 833.0,
+      "cd0Delta": 2.9e-05,
+      "selection": {"4": "ptb_880"}
+    },
+    {
+      "id": "kfir_c7_shafrir2",
+      "name": "2× Shafrir 2",
+      "mass_kg": 180.0,
+      "cd0Delta": 0.001046,
+      "selection": {"1": "shafrir_2_default", "7": "shafrir_2_default"}
+    },
+    {
+      "id": "kfir_c7_shafrir2_x4",
+      "name": "4× Shafrir 2",
+      "mass_kg": 360.0,
+      "cd0Delta": 0.002092,
+      "selection": {"1": "shafrir_2_default", "2": "shafrir_2", "6": "shafrir_2", "7": "shafrir_2_default"}
+    },
+    {
+      "id": "kfir_c7_aim9d",
+      "name": "4× AIM-9D",
+      "mass_kg": 354.0,
+      "cd0Delta": 0.002092,
+      "selection": {"1": "aim9d_default", "2": "aim9d", "6": "aim9d", "7": "aim9d_default"}
+    },
+    {
+      "id": "kfir_c7_aim9g",
+      "name": "4× AIM-9G",
+      "mass_kg": 354.0,
+      "cd0Delta": 0.002092,
+      "selection": {"1": "aim9g", "2": "aim9g", "6": "aim9g", "7": "aim9g"}
+    },
+    {
+      "id": "kfir_c7_python3",
+      "name": "4× Python 3",
+      "mass_kg": 484.0,
+      "cd0Delta": 0.002092,
+      "selection": {"1": "python3", "2": "python3", "6": "python3", "7": "python3"}
+    },
+    {
+      "id": "kfir_c7_mk82",
+      "name": "13× MK82 500 lb",
+      "mass_kg": 3131.7,
+      "cd0Delta": 0.009711,
+      "selection": {
+        "2": "mdnp_us_500lb_mk_82_ldgp",
+        "3": "pylon_c2_f5_us_500lb_mk_82_ldgp",
+        "4": "napgach_us_500lb_mk_82_ldgp_x5",
+        "5": "pylon_c2_f5_us_500lb_mk_82_ldgp",
+        "6": "mdnp_us_500lb_mk_82_ldgp"
+      }
+    },
+    {
+      "id": "kfir_c7_mk82_snakeye",
+      "name": "15× SAMP Mk 82 250 Snakeye",
+      "mass_kg": 3810.0,
+      "cd0Delta": 0.011205,
+      "selection": {
+        "2": "ter_us_500lb_mk_82_x3_snakeye",
+        "3": "pylon_c2_f5_us_500lb_mk_82_ldgp_snakeye",
+        "4": "napgach_us_500lb_mk_82_ldgp_x5_snakeye",
+        "5": "pylon_c2_f5_us_500lb_mk_82_ldgp_snakeye",
+        "6": "ter_us_500lb_mk_82_x3_snakeye"
+      }
+    },
+    {
+      "id": "kfir_c7_mk83",
+      "name": "8× MK83 1000 lb",
+      "mass_kg": 3574.4,
+      "cd0Delta": 0.009768,
+      "selection": {
+        "2": "ter_us_1000lb_mk_83_x2_left_wing",
+        "3": "pylon_c2_f5_us_1000lb_mk_83_ldgp",
+        "5": "pylon_c2_f5_us_1000lb_mk_83_ldgp",
+        "6": "ter_us_1000lb_mk_83_x2_right_wing"
+      }
+    },
+    {
+      "id": "kfir_c7_mk83_ter",
+      "name": "11× MK82 500 lb, 4× MK83 1000 lb",
+      "mass_kg": 4437.1,
+      "cd0Delta": 0.013101,
+      "selection": {
+        "2": "ter_us_500lb_mk_82_x3",
+        "3": "pylon_c2_f5_us_1000lb_mk_83_ldgp",
+        "4": "napgach_us_500lb_mk_82_ldgp_x5",
+        "5": "pylon_c2_f5_us_1000lb_mk_83_ldgp",
+        "6": "ter_us_500lb_mk_82_x3"
+      }
+    },
+    {
+      "id": "kfir_c7_mk117",
+      "name": "8× M117 750 lb",
+      "mass_kg": 2899.2,
+      "cd0Delta": 0.008836,
+      "selection": {
+        "2": "mdnp_us_750lb_m117_cone_45",
+        "3": "pylon_c2_f5_us_750lb_m117_cone_45",
+        "5": "pylon_c2_f5_us_750lb_m117_cone_45",
+        "6": "mdnp_us_750lb_m117_cone_45"
+      }
+    },
+    {
+      "id": "kfir_c7_mk84",
+      "name": "2× MK84 2000 lb",
+      "mass_kg": 1787.2,
+      "cd0Delta": 0.00461,
+      "selection": {"2": "2000lb_mk_84_ldgp", "6": "2000lb_mk_84_ldgp"}
+    },
+    {
+      "id": "kfir_c7_m118",
+      "name": "1× M118 3000 lb",
+      "mass_kg": 1369.8,
+      "cd0Delta": 0.002355,
+      "selection": {"4": "m118"}
+    },
+    {
+      "id": "kfir_c7_suu_23",
+      "name": "2× GAU-4",
+      "mass_kg": 1227.4,
+      "cd0Delta": 0.00872,
+      "selection": {"2": "suu_23a", "6": "suu_23a"}
+    },
+    {
+      "id": "kfir_c7_lau10",
+      "name": "32× Zuni Mk32",
+      "mass_kg": 2242.2,
+      "cd0Delta": 0.001162,
+      "selection": {
+        "2": "lau_10a_zuni_wafar_mk32_x3",
+        "3": "lau_10a_zuni_wafar_mk32_left_fuse",
+        "5": "lau_10a_zuni_wafar_mk32_right_fuse",
+        "6": "lau_10a_zuni_wafar_mk32_x3"
+      }
+    },
+    {
+      "id": "kfir_c7_lau3a",
+      "name": "152× FFAR",
+      "mass_kg": 1837.0,
+      "cd0Delta": 0.001162,
+      "selection": {
+        "2": "lau_3a_ffar_mighty_mouse_x3",
+        "3": "lau_3a_ffar_mighty_mouse_left_fuse",
+        "5": "lau_3a_ffar_mighty_mouse_right_fuse",
+        "6": "lau_3a_ffar_mighty_mouse_x3"
+      }
+    }
+  ],
+  "stores": {
+    "maxLoad_kg": 5775.0,
+    "maxLoadLeft_kg": 1751.0,
+    "maxLoadRight_kg": 1751.0,
+    "maxDisbalance_kg": 1500.0,
+    "dragValidated": false,
+    "slots": [
+      {
+        "index": 1,
+        "order": 1,
+        "side": "left",
+        "presets": [
+          {
+            "id": "shafrir_2_default",
+            "name": "Shafrir 2",
+            "roles": ["aam"],
+            "weapons": [{"id": "il_shafrir_2_default", "name": "Shafrir 2", "count": 1}],
+            "mass_kg": 90.0,
+            "cd0Delta": 0.000523
+          },
+          {
+            "id": "aim9d_default",
+            "name": "AIM-9D",
+            "roles": ["aam"],
+            "weapons": [{"id": "us_aim9d_sidewinder_default", "name": "AIM-9D", "count": 1}],
+            "mass_kg": 88.5,
+            "cd0Delta": 0.000523
+          },
+          {
+            "id": "aim9g",
+            "name": "AIM-9G",
+            "roles": ["aam"],
+            "weapons": [{"id": "us_aim9g_sidewinder", "name": "AIM-9G", "count": 1}],
+            "mass_kg": 88.5,
+            "cd0Delta": 0.000523
+          },
+          {
+            "id": "python3",
+            "name": "Python 3",
+            "roles": ["aam"],
+            "weapons": [{"id": "il_pyton_3", "name": "Python 3", "count": 1}],
+            "mass_kg": 121.0,
+            "cd0Delta": 0.000523
+          }
+        ]
+      },
+      {
+        "index": 2,
+        "order": 3,
+        "side": "left",
+        "presets": [
+          {
+            "id": "shafrir_2",
+            "name": "Shafrir 2",
+            "roles": ["aam"],
+            "weapons": [{"id": "il_shafrir_2", "name": "Shafrir 2", "count": 1}],
+            "mass_kg": 90.0,
+            "cd0Delta": 0.000523
+          },
+          {
+            "id": "aim9d",
+            "name": "AIM-9D",
+            "roles": ["aam"],
+            "weapons": [{"id": "us_aim9d_sidewinder", "name": "AIM-9D", "count": 1}],
+            "mass_kg": 88.5,
+            "cd0Delta": 0.000523
+          },
+          {
+            "id": "aim9g",
+            "name": "AIM-9G",
+            "roles": ["aam"],
+            "weapons": [{"id": "us_aim9g_sidewinder", "name": "AIM-9G", "count": 1}],
+            "mass_kg": 88.5,
+            "cd0Delta": 0.000523
+          },
+          {
+            "id": "python3",
+            "name": "Python 3",
+            "roles": ["aam"],
+            "weapons": [{"id": "il_pyton_3", "name": "Python 3", "count": 1}],
+            "mass_kg": 121.0,
+            "cd0Delta": 0.000523
+          },
+          {
+            "id": "lau_3a_ffar_mighty_mouse_x3",
+            "name": "57× FFAR",
+            "roles": ["rocket"],
+            "weapons": [{"id": "us_2_75_in_ffar_mighty_mouse", "name": "FFAR", "count": 57}],
+            "mass_kg": 688.9,
+            "cd0Delta": 0.000436
+          },
+          {
+            "id": "lau_10a_zuni_wafar_mk32_x3",
+            "name": "12× Zuni Mk32",
+            "roles": ["rocket"],
+            "weapons": [{"id": "us_zuni_wafar_mk32", "name": "Zuni Mk32", "count": 12}],
+            "mass_kg": 840.8,
+            "cd0Delta": 0.000436
+          },
+          {
+            "id": "ter_us_500lb_mk_82_x3",
+            "name": "3× MK82 500 lb",
+            "roles": ["bomb"],
+            "weapons": [{"id": "us_500lb_mk_82_ldgp", "name": "MK82 500 lb", "count": 3}],
+            "mass_kg": 722.7,
+            "cd0Delta": 0.002241
+          },
+          {
+            "id": "ter_us_500lb_mk_82_x3_snakeye",
+            "name": "3× SAMP Mk 82 250 Snakeye",
+            "roles": ["bomb"],
+            "weapons": [{"id": "fr_samp_mk_82_250_ldgp_snakeye", "name": "SAMP Mk 82 250 Snakeye", "count": 3}],
+            "mass_kg": 762.0,
+            "cd0Delta": 0.002241
+          },
+          {
+            "id": "ter_us_750lb_m117_cone_45_x2_left_wing",
+            "name": "2× M117 750 lb",
+            "roles": ["bomb"],
+            "weapons": [{"id": "us_750lb_m117_cone_45", "name": "M117 750 lb", "count": 2}],
+            "mass_kg": 724.8,
+            "cd0Delta": 0.002209
+          },
+          {
+            "id": "ter_us_1000lb_mk_83_x2_left_wing",
+            "name": "2× MK83 1000 lb",
+            "roles": ["bomb"],
+            "weapons": [{"id": "us_1000lb_mk_83_ldgp", "name": "MK83 1000 lb", "count": 2}],
+            "mass_kg": 893.6,
+            "cd0Delta": 0.002442
+          },
+          {
+            "id": "2000lb_mk_84_ldgp",
+            "name": "MK84 2000 lb",
+            "roles": ["bomb"],
+            "weapons": [{"id": "us_2000lb_mk_84_ldgp", "name": "MK84 2000 lb", "count": 1}],
+            "mass_kg": 893.6,
+            "cd0Delta": 0.002305
+          },
+          {
+            "id": "suu_23a",
+            "name": "GAU-4",
+            "roles": ["pod"],
+            "weapons": [{"id": "cannongau4", "name": "GAU-4", "count": 1}],
+            "mass_kg": 613.7,
+            "cd0Delta": 0.00436
+          },
+          {
+            "id": "mdnp_us_500lb_mk_82_ldgp",
+            "name": "2× MK82 500 lb",
+            "roles": ["bomb"],
+            "weapons": [{"id": "us_500lb_mk_82_ldgp", "name": "MK82 500 lb", "count": 2}],
+            "mass_kg": 481.8,
+            "cd0Delta": 0.001494
+          },
+          {
+            "id": "mdnp_us_750lb_m117_cone_45",
+            "name": "2× M117 750 lb",
+            "roles": ["bomb"],
+            "weapons": [{"id": "us_750lb_m117_cone_45", "name": "M117 750 lb", "count": 2}],
+            "mass_kg": 724.8,
+            "cd0Delta": 0.002209
+          }
+        ]
+      },
+      {
+        "index": 3,
+        "order": 5,
+        "side": "centre",
+        "presets": [
+          {
+            "id": "pylon_c2_f5_us_500lb_mk_82_ldgp",
+            "name": "2× MK82 500 lb",
+            "roles": ["bomb"],
+            "weapons": [{"id": "us_500lb_mk_82_ldgp", "name": "MK82 500 lb", "count": 2}],
+            "mass_kg": 481.8,
+            "cd0Delta": 0.001494
+          },
+          {
+            "id": "pylon_c2_f5_us_500lb_mk_82_ldgp_snakeye",
+            "name": "2× SAMP Mk 82 250 Snakeye",
+            "roles": ["bomb"],
+            "weapons": [{"id": "fr_samp_mk_82_250_ldgp_snakeye", "name": "SAMP Mk 82 250 Snakeye", "count": 2}],
+            "mass_kg": 508.0,
+            "cd0Delta": 0.001494
+          },
+          {
+            "id": "pylon_c2_f5_us_750lb_m117_cone_45",
+            "name": "2× M117 750 lb",
+            "roles": ["bomb"],
+            "weapons": [{"id": "us_750lb_m117_cone_45", "name": "M117 750 lb", "count": 2}],
+            "mass_kg": 724.8,
+            "cd0Delta": 0.002209
+          },
+          {
+            "id": "pylon_c2_f5_us_1000lb_mk_83_ldgp",
+            "name": "2× MK83 1000 lb",
+            "roles": ["bomb"],
+            "weapons": [{"id": "us_1000lb_mk_83_ldgp", "name": "MK83 1000 lb", "count": 2}],
+            "mass_kg": 893.6,
+            "cd0Delta": 0.002442
+          },
+          {
+            "id": "lau_3a_ffar_mighty_mouse_left_fuse",
+            "name": "19× FFAR",
+            "roles": ["rocket"],
+            "weapons": [{"id": "us_2_75_in_ffar_mighty_mouse", "name": "FFAR", "count": 19}],
+            "mass_kg": 229.6,
+            "cd0Delta": 0.000145
+          },
+          {
+            "id": "lau_10a_zuni_wafar_mk32_left_fuse",
+            "name": "4× Zuni Mk32",
+            "roles": ["rocket"],
+            "weapons": [{"id": "us_zuni_wafar_mk32", "name": "Zuni Mk32", "count": 4}],
+            "mass_kg": 280.3,
+            "cd0Delta": 0.000145
+          }
+        ]
+      },
+      {
+        "index": 4,
+        "order": 7,
+        "side": "centre",
+        "presets": [
+          {
+            "id": "napgach_us_500lb_mk_82_ldgp_x5",
+            "name": "5× MK82 500 lb",
+            "roles": ["bomb"],
+            "weapons": [{"id": "us_500lb_mk_82_ldgp", "name": "MK82 500 lb", "count": 5}],
+            "mass_kg": 1204.5,
+            "cd0Delta": 0.003735
+          },
+          {
+            "id": "napgach_us_500lb_mk_82_ldgp_x5_snakeye",
+            "name": "5× SAMP Mk 82 250 Snakeye",
+            "roles": ["bomb"],
+            "weapons": [{"id": "fr_samp_mk_82_250_ldgp_snakeye", "name": "SAMP Mk 82 250 Snakeye", "count": 5}],
+            "mass_kg": 1270.0,
+            "cd0Delta": 0.003735
+          },
+          {
+            "id": "m118",
+            "name": "M118 3000 lb",
+            "roles": ["bomb"],
+            "weapons": [{"id": "us_3000lb_m118", "name": "M118 3000 lb", "count": 1}],
+            "mass_kg": 1369.8,
+            "cd0Delta": 0.002355
+          },
+          {
+            "id": "ptb_880",
+            "name": "Drop tank",
+            "roles": ["fuel"],
+            "weapons": [{"id": "il_880l_rp825_drop_tank_mirage_3cj", "name": "Drop tank", "count": 1}],
+            "mass_kg": 833.0,
+            "fuel_kg": 713.0,
+            "cd0Delta": 2.9e-05
+          }
+        ]
+      },
+      {
+        "index": 5,
+        "order": 6,
+        "side": "centre",
+        "presets": [
+          {
+            "id": "pylon_c2_f5_us_500lb_mk_82_ldgp",
+            "name": "2× MK82 500 lb",
+            "roles": ["bomb"],
+            "weapons": [{"id": "us_500lb_mk_82_ldgp", "name": "MK82 500 lb", "count": 2}],
+            "mass_kg": 481.8,
+            "cd0Delta": 0.001494
+          },
+          {
+            "id": "pylon_c2_f5_us_500lb_mk_82_ldgp_snakeye",
+            "name": "2× SAMP Mk 82 250 Snakeye",
+            "roles": ["bomb"],
+            "weapons": [{"id": "fr_samp_mk_82_250_ldgp_snakeye", "name": "SAMP Mk 82 250 Snakeye", "count": 2}],
+            "mass_kg": 508.0,
+            "cd0Delta": 0.001494
+          },
+          {
+            "id": "pylon_c2_f5_us_750lb_m117_cone_45",
+            "name": "2× M117 750 lb",
+            "roles": ["bomb"],
+            "weapons": [{"id": "us_750lb_m117_cone_45", "name": "M117 750 lb", "count": 2}],
+            "mass_kg": 724.8,
+            "cd0Delta": 0.002209
+          },
+          {
+            "id": "pylon_c2_f5_us_1000lb_mk_83_ldgp",
+            "name": "2× MK83 1000 lb",
+            "roles": ["bomb"],
+            "weapons": [{"id": "us_1000lb_mk_83_ldgp", "name": "MK83 1000 lb", "count": 2}],
+            "mass_kg": 893.6,
+            "cd0Delta": 0.002442
+          },
+          {
+            "id": "lau_3a_ffar_mighty_mouse_right_fuse",
+            "name": "19× FFAR",
+            "roles": ["rocket"],
+            "weapons": [{"id": "us_2_75_in_ffar_mighty_mouse", "name": "FFAR", "count": 19}],
+            "mass_kg": 229.6,
+            "cd0Delta": 0.000145
+          },
+          {
+            "id": "lau_10a_zuni_wafar_mk32_right_fuse",
+            "name": "4× Zuni Mk32",
+            "roles": ["rocket"],
+            "weapons": [{"id": "us_zuni_wafar_mk32", "name": "Zuni Mk32", "count": 4}],
+            "mass_kg": 280.3,
+            "cd0Delta": 0.000145
+          }
+        ]
+      },
+      {
+        "index": 6,
+        "order": 4,
+        "side": "right",
+        "presets": [
+          {
+            "id": "shafrir_2",
+            "name": "Shafrir 2",
+            "roles": ["aam"],
+            "weapons": [{"id": "il_shafrir_2", "name": "Shafrir 2", "count": 1}],
+            "mass_kg": 90.0,
+            "cd0Delta": 0.000523
+          },
+          {
+            "id": "aim9d",
+            "name": "AIM-9D",
+            "roles": ["aam"],
+            "weapons": [{"id": "us_aim9d_sidewinder", "name": "AIM-9D", "count": 1}],
+            "mass_kg": 88.5,
+            "cd0Delta": 0.000523
+          },
+          {
+            "id": "aim9g",
+            "name": "AIM-9G",
+            "roles": ["aam"],
+            "weapons": [{"id": "us_aim9g_sidewinder", "name": "AIM-9G", "count": 1}],
+            "mass_kg": 88.5,
+            "cd0Delta": 0.000523
+          },
+          {
+            "id": "python3",
+            "name": "Python 3",
+            "roles": ["aam"],
+            "weapons": [{"id": "il_pyton_3", "name": "Python 3", "count": 1}],
+            "mass_kg": 121.0,
+            "cd0Delta": 0.000523
+          },
+          {
+            "id": "lau_3a_ffar_mighty_mouse_x3",
+            "name": "57× FFAR",
+            "roles": ["rocket"],
+            "weapons": [{"id": "us_2_75_in_ffar_mighty_mouse", "name": "FFAR", "count": 57}],
+            "mass_kg": 688.9,
+            "cd0Delta": 0.000436
+          },
+          {
+            "id": "lau_10a_zuni_wafar_mk32_x3",
+            "name": "12× Zuni Mk32",
+            "roles": ["rocket"],
+            "weapons": [{"id": "us_zuni_wafar_mk32", "name": "Zuni Mk32", "count": 12}],
+            "mass_kg": 840.8,
+            "cd0Delta": 0.000436
+          },
+          {
+            "id": "ter_us_500lb_mk_82_x3",
+            "name": "3× MK82 500 lb",
+            "roles": ["bomb"],
+            "weapons": [{"id": "us_500lb_mk_82_ldgp", "name": "MK82 500 lb", "count": 3}],
+            "mass_kg": 722.7,
+            "cd0Delta": 0.002241
+          },
+          {
+            "id": "ter_us_500lb_mk_82_x3_snakeye",
+            "name": "3× SAMP Mk 82 250 Snakeye",
+            "roles": ["bomb"],
+            "weapons": [{"id": "fr_samp_mk_82_250_ldgp_snakeye", "name": "SAMP Mk 82 250 Snakeye", "count": 3}],
+            "mass_kg": 762.0,
+            "cd0Delta": 0.002241
+          },
+          {
+            "id": "ter_us_750lb_m117_cone_45_x2_right_wing",
+            "name": "2× M117 750 lb",
+            "roles": ["bomb"],
+            "weapons": [{"id": "us_750lb_m117_cone_45", "name": "M117 750 lb", "count": 2}],
+            "mass_kg": 724.8,
+            "cd0Delta": 0.002209
+          },
+          {
+            "id": "ter_us_1000lb_mk_83_x2_right_wing",
+            "name": "2× MK83 1000 lb",
+            "roles": ["bomb"],
+            "weapons": [{"id": "us_1000lb_mk_83_ldgp", "name": "MK83 1000 lb", "count": 2}],
+            "mass_kg": 893.6,
+            "cd0Delta": 0.002442
+          },
+          {
+            "id": "2000lb_mk_84_ldgp",
+            "name": "MK84 2000 lb",
+            "roles": ["bomb"],
+            "weapons": [{"id": "us_2000lb_mk_84_ldgp", "name": "MK84 2000 lb", "count": 1}],
+            "mass_kg": 893.6,
+            "cd0Delta": 0.002305
+          },
+          {
+            "id": "suu_23a",
+            "name": "GAU-4",
+            "roles": ["pod"],
+            "weapons": [{"id": "cannongau4", "name": "GAU-4", "count": 1}],
+            "mass_kg": 613.7,
+            "cd0Delta": 0.00436
+          },
+          {
+            "id": "mdnp_us_500lb_mk_82_ldgp",
+            "name": "2× MK82 500 lb",
+            "roles": ["bomb"],
+            "weapons": [{"id": "us_500lb_mk_82_ldgp", "name": "MK82 500 lb", "count": 2}],
+            "mass_kg": 481.8,
+            "cd0Delta": 0.001494
+          },
+          {
+            "id": "mdnp_us_750lb_m117_cone_45",
+            "name": "2× M117 750 lb",
+            "roles": ["bomb"],
+            "weapons": [{"id": "us_750lb_m117_cone_45", "name": "M117 750 lb", "count": 2}],
+            "mass_kg": 724.8,
+            "cd0Delta": 0.002209
+          }
+        ]
+      },
+      {
+        "index": 7,
+        "order": 2,
+        "side": "right",
+        "presets": [
+          {
+            "id": "shafrir_2_default",
+            "name": "Shafrir 2",
+            "roles": ["aam"],
+            "weapons": [{"id": "il_shafrir_2_default", "name": "Shafrir 2", "count": 1}],
+            "mass_kg": 90.0,
+            "cd0Delta": 0.000523
+          },
+          {
+            "id": "aim9d_default",
+            "name": "AIM-9D",
+            "roles": ["aam"],
+            "weapons": [{"id": "us_aim9d_sidewinder_default", "name": "AIM-9D", "count": 1}],
+            "mass_kg": 88.5,
+            "cd0Delta": 0.000523
+          },
+          {
+            "id": "aim9g",
+            "name": "AIM-9G",
+            "roles": ["aam"],
+            "weapons": [{"id": "us_aim9g_sidewinder", "name": "AIM-9G", "count": 1}],
+            "mass_kg": 88.5,
+            "cd0Delta": 0.000523
+          },
+          {
+            "id": "python3",
+            "name": "Python 3",
+            "roles": ["aam"],
+            "weapons": [{"id": "il_pyton_3", "name": "Python 3", "count": 1}],
+            "mass_kg": 121.0,
+            "cd0Delta": 0.000523
+          }
+        ]
+      }
+    ]
+  }
+}

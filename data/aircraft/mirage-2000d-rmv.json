@@ -1,0 +1,1276 @@
+{
+  "id": "mirage-2000d-rmv",
+  "name": "Mirage 2000D-RMV",
+  "nation": "France",
+  "br": 12.7,
+  "variants": [{"id": "mirage_2000d_rmv", "name": "Mirage 2000D-RMV", "nation": "France", "br": 12.7}],
+  "source": "datamine",
+  "gamePatch": "2.59.0.65",
+  "provenance": {
+    "datamineRef": "2.59.0.65",
+    "commit": "95071962947ba68093e0cbdca0dacc743e1ec176",
+    "validated": false
+  },
+  "notes": "Generated from the War Thunder datamine (2.59.0.65) by apps/pipeline; do not edit by hand. Lift and drag follow the polar reduction fitted to the Typhoon FGR.4 (the Gripen C makes about 22% more lift than it predicts); store drag is unvalidated. See docs/FINDINGS.md.",
+  "wingArea_m2": 40.8,
+  "emptyMass_kg": 7864.0,
+  "internalFuel_kg": 3165.0,
+  "gLimits": {"wingBreakLoad_N": 1180000.0, "fcs": null, "instructorFraction": 1.0},
+  "maxIas_kmh": 1545.0,
+  "maxMach": 2.35,
+  "aero": {
+    "mach": [0.0, 0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9, 1.0, 1.1, 1.2, 1.3, 1.4, 1.5, 1.6, 1.7, 1.8, 1.9, 2.0, 2.1, 2.2, 2.3, 2.4],
+    "clMax": [1.229, 1.23, 1.2325, 1.2359, 1.2394, 1.2331, 1.2107, 1.1783, 1.1425, 1.1076, 1.0814, 1.0616, 1.0407, 1.0182, 0.9939, 0.9689, 0.9439, 0.919, 0.894, 0.869, 0.8441, 0.8191, 0.7941, 0.7692, 0.7442],
+    "cd0": [0.01696, 0.01696, 0.01696, 0.01696, 0.01696, 0.01696, 0.01696, 0.01696, 0.01696, 0.01769, 0.02346, 0.02519, 0.02482, 0.02412, 0.02342, 0.02272, 0.02202, 0.02132, 0.02061, 0.01991, 0.01921, 0.01851, 0.01781, 0.01711, 0.01641],
+    "k": [0.2863, 0.2863, 0.2863, 0.2863, 0.2808, 0.2667, 0.2479, 0.2282, 0.2115, 0.2016, 0.2007, 0.2013, 0.2018, 0.2024, 0.203, 0.2036, 0.2041, 0.2047, 0.2053, 0.2059, 0.2064, 0.207, 0.2076, 0.2081, 0.2087]
+  },
+  "thrust": {
+    "altitude_m": [0.0, 1000.0, 2000.0, 3000.0, 4000.0, 5000.0, 6000.0, 7000.0, 8000.0, 9000.0, 10000.0, 11000.0, 12000.0, 13000.0, 14000.0, 15000.0],
+    "mach": [0.0, 0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9, 1.0, 1.1, 1.2, 1.3, 1.4, 1.5, 1.6, 1.7, 1.8, 1.9, 2.0, 2.1, 2.2, 2.3, 2.4],
+    "afterburner_N": [
+      [95002, 90900, 88040, 87387, 88751, 90992, 94541, 99787, 107089, 113643, 119925, 125339, 130035, 134193, 135624, 136257, 135594, 133141, 129483, 118231, 107479, 97225, 95002, 95002, 95002],
+      [88035, 84324, 81758, 81394, 82533, 84412, 87884, 92577, 99209, 105521, 111767, 117641, 122990, 127611, 130111, 131736, 131736, 130740, 128694, 122173, 114971, 107986, 104798, 104798, 104798],
+      [81068, 77740, 75446, 75315, 76289, 77857, 81126, 85283, 91319, 97332, 103395, 109622, 115520, 120420, 123846, 126363, 126998, 127122, 126180, 123562, 119970, 116430, 113918, 113918, 113918],
+      [74101, 71149, 69108, 69154, 70012, 71398, 74288, 77892, 83403, 89074, 94905, 101313, 107692, 112698, 116840, 119941, 121424, 122362, 122362, 122362, 122362, 122362, 122362, 122362, 122362],
+      [68085, 65378, 63468, 63544, 64310, 65615, 68335, 71601, 76475, 81556, 86857, 92617, 98651, 103482, 107713, 110407, 112347, 113773, 113939, 113939, 113939, 113939, 113939, 113939, 113939],
+      [62068, 59624, 57857, 57941, 58613, 59839, 62414, 65465, 69722, 74213, 79043, 84189, 89631, 94390, 98792, 101111, 103198, 104937, 105515, 105515, 105515, 105515, 105515, 105515, 105515],
+      [56051, 53887, 52276, 52348, 52922, 54070, 56517, 59497, 63145, 67032, 71447, 76034, 80863, 85435, 89948, 92042, 94017, 95992, 97092, 97092, 97092, 97092, 97092, 97092, 97092],
+      [51903, 49781, 48172, 48353, 48918, 50000, 51963, 54415, 57800, 61414, 65286, 69436, 74154, 78794, 83360, 85909, 87833, 89641, 91143, 91491, 91633, 91505, 91377, 91250, 91234],
+      [47805, 45726, 44117, 44424, 44995, 45992, 47532, 49477, 52528, 55956, 59307, 62889, 67401, 71971, 76524, 79582, 81479, 83182, 84823, 85444, 85882, 85624, 85367, 85109, 84995],
+      [43758, 41721, 40110, 40557, 41157, 42050, 43225, 44681, 47330, 50596, 53510, 56432, 60654, 65001, 69473, 73047, 74937, 76613, 78094, 79030, 79723, 79457, 79068, 78678, 78377],
+      [39548, 37921, 36546, 36657, 36991, 37879, 38993, 40421, 42765, 45846, 48808, 51768, 55592, 59638, 63543, 67267, 69557, 71515, 72650, 73448, 73817, 73657, 73139, 72622, 72104],
+      [35507, 34261, 33138, 32952, 33012, 33883, 34929, 36316, 38360, 41200, 44059, 46954, 50380, 54084, 57512, 60940, 63562, 66075, 66973, 67745, 67883, 67793, 67148, 66503, 65858],
+      [31636, 30727, 29872, 29418, 29272, 30129, 31157, 32517, 34442, 37043, 39724, 42486, 45653, 49033, 51999, 54917, 57703, 60417, 61199, 61846, 61846, 61620, 60838, 60056, 59274],
+      [27973, 27027, 26137, 25641, 25429, 26143, 27099, 28516, 30295, 32506, 34675, 36822, 39344, 42065, 44466, 46830, 49123, 51376, 52371, 53244, 53491, 53503, 52946, 52382, 51812],
+      [24426, 23455, 22542, 22018, 21759, 22366, 23262, 24702, 26330, 28179, 29873, 31448, 33396, 35539, 37432, 39293, 41135, 42962, 44073, 45066, 45445, 45591, 45200, 44795, 44379],
+      [20995, 20012, 19089, 18547, 18261, 18800, 19645, 21074, 22546, 24061, 25316, 26365, 27808, 29454, 30896, 32307, 33739, 35175, 36305, 37313, 37708, 37884, 37599, 37296, 36973]
+    ],
+    "military_N": [
+      [60801, 57822, 55663, 54919, 54721, 54873, 56363, 58203, 60437, 62672, 64906, 67141, 68949, 70439, 69830, 69313, 69313, 69313, 69205, 66598, 63991, 61384, 60801, 60801, 60801],
+      [56342, 53642, 51627, 50891, 50753, 50921, 52026, 53567, 55776, 57985, 60194, 62403, 64180, 65407, 65278, 64855, 64855, 64855, 64855, 63419, 61701, 59982, 59180, 59180, 59180],
+      [51884, 49458, 47591, 46863, 46774, 47017, 47739, 48928, 51112, 53295, 55479, 57663, 59476, 60446, 60647, 60405, 60396, 60396, 60396, 59867, 59018, 58169, 57558, 57558, 57558],
+      [47425, 45267, 43554, 42835, 42783, 43143, 43502, 44288, 46446, 48603, 50761, 52918, 54839, 55559, 55937, 55937, 55937, 55937, 55937, 55937, 55937, 55937, 55937, 55937, 55937],
+      [43574, 41680, 40127, 39416, 39320, 39676, 40236, 41028, 42922, 44921, 47053, 49011, 50884, 51594, 52086, 52086, 52086, 52086, 52086, 52086, 52086, 52086, 52086, 52086, 52086],
+      [39723, 38086, 36699, 35997, 35857, 36208, 36933, 37806, 39444, 41237, 43341, 45165, 46802, 47628, 48236, 48236, 48236, 48236, 48236, 48236, 48236, 48236, 48236, 48236, 48236],
+      [35873, 34488, 33271, 32579, 32394, 32740, 33594, 34633, 36010, 37549, 39627, 41382, 42767, 43661, 44353, 44385, 44385, 44385, 44385, 44385, 44385, 44385, 44385, 44385, 44385],
+      [33441, 32074, 30908, 30452, 30299, 30526, 31132, 31929, 33230, 34645, 36468, 38068, 39207, 40097, 40781, 41027, 41141, 41142, 41118, 41004, 40915, 40858, 40801, 40744, 40737],
+      [31009, 29660, 28532, 28308, 28215, 28328, 28705, 29267, 30448, 31796, 33366, 34818, 35717, 36532, 37206, 37623, 37848, 37899, 37899, 37682, 37476, 37363, 37251, 37139, 37089],
+      [28577, 27247, 26145, 26145, 26145, 26145, 26315, 26648, 27664, 28994, 30323, 31635, 32300, 32965, 33630, 34172, 34504, 34657, 34657, 34420, 34087, 33902, 33735, 33569, 33441],
+      [26550, 25457, 24507, 24398, 24320, 24320, 24463, 24791, 25530, 26568, 27605, 28643, 29254, 29800, 30346, 30858, 31186, 31447, 31556, 31519, 31300, 31082, 30863, 30645, 30426],
+      [24523, 23662, 22877, 22661, 22496, 22496, 22610, 22933, 23458, 24211, 24965, 25718, 26245, 26675, 27106, 27536, 27866, 28183, 28398, 28558, 28450, 28296, 28027, 27758, 27489],
+      [22496, 21851, 21243, 20920, 20672, 20672, 20786, 21109, 21508, 21992, 22476, 22961, 23332, 23654, 23977, 24300, 24623, 24946, 25269, 25537, 25537, 25443, 25120, 24797, 24474],
+      [20267, 19621, 19013, 18690, 18468, 18576, 18759, 19082, 19456, 19886, 20254, 20577, 20900, 21222, 21501, 21770, 22039, 22306, 22521, 22681, 22573, 22403, 22080, 21757, 21434],
+      [18038, 17392, 16784, 16461, 16264, 16479, 16733, 17055, 17404, 17780, 18031, 18192, 18467, 18790, 19025, 19240, 19456, 19665, 19773, 19825, 19609, 19363, 19040, 18717, 18394],
+      [15808, 15162, 14554, 14232, 14060, 14383, 14706, 15029, 15352, 15675, 15808, 15808, 16035, 16358, 16549, 16710, 16872, 17024, 17024, 16969, 16646, 16323, 16000, 15677, 15354]
+    ]
+  },
+  "loadouts": [
+    {
+      "id": "mirage_2000d_rmv_r_550_magic_2",
+      "name": "2× Matra R550 Magic 2",
+      "mass_kg": 178.0,
+      "cd0Delta": 0.000736,
+      "selection": {"1": "r550_magic_2", "9": "r550_magic_2"}
+    },
+    {"id": "clean", "name": "Clean", "mass_kg": 0.0, "cd0Delta": 0.0, "selection": {}},
+    {
+      "id": "mirage_2000d_rmv_default",
+      "name": "2× Matra R550 Magic 2, 1× DEFA 553, 1× Drop tank",
+      "mass_kg": 1505.9,
+      "cd0Delta": 0.000786,
+      "selection": {"1": "r550_magic_2", "4": "cc_422_gunpod", "5": "ptb", "9": "r550_magic_2"}
+    },
+    {
+      "id": "mirage_2000d_rmv_cc_422_gunpod",
+      "name": "1× DEFA 553",
+      "mass_kg": 182.9,
+      "cd0Delta": 2.5e-05,
+      "selection": {"4": "cc_422_gunpod"}
+    },
+    {
+      "id": "mirage_2000d_rmv_matra_lr_f4",
+      "name": "72× Type 23 SNEB",
+      "mass_kg": 735.6,
+      "cd0Delta": 0.000492,
+      "selection": {"1": "lr_f4", "2": "lr_f4", "8": "lr_f4", "9": "lr_f4"}
+    },
+    {
+      "id": "mirage_2000d_rmv_matra_super_250_samp_type_25",
+      "name": "9× 250 kg Type 25",
+      "mass_kg": 2223.0,
+      "cd0Delta": 0.00567,
+      "selection": {
+        "1": "fr_250_slot1",
+        "2": "fr_250_slot2",
+        "3": "fr_250_slot3",
+        "4": "fr_250_slot4",
+        "5": "fr_250_slot5",
+        "6": "fr_250_slot6",
+        "7": "fr_250_slot7",
+        "8": "fr_250_slot8",
+        "9": "fr_250_slot9"
+      }
+    },
+    {
+      "id": "mirage_2000d_rmv_mk82",
+      "name": "10× MK82 500 lb",
+      "mass_kg": 2409.0,
+      "cd0Delta": 0.0063,
+      "selection": {
+        "1": "mk82_slot1",
+        "2": "mk82_slot2",
+        "3": "mk82_slot3",
+        "4": "mk82_slot4",
+        "5": "mk82_x2_slot5",
+        "6": "mk82_slot6",
+        "7": "mk82_slot7",
+        "8": "mk82_slot8",
+        "9": "mk82_slot9"
+      }
+    },
+    {
+      "id": "mirage_2000d_rmv_matra_super_250_samp_type_25_200",
+      "name": "9× 250 kg Type 25 200",
+      "mass_kg": 2376.0,
+      "cd0Delta": 0.00567,
+      "selection": {
+        "1": "fr_250_drag_slot1",
+        "2": "fr_250_drag_slot2",
+        "3": "fr_250_drag_slot3",
+        "4": "fr_250_drag_slot4",
+        "5": "fr_250_drag_slot5",
+        "6": "fr_250_drag_slot6",
+        "7": "fr_250_drag_slot7",
+        "8": "fr_250_drag_slot8",
+        "9": "fr_250_drag_slot9"
+      }
+    },
+    {
+      "id": "mirage_2000d_rmv_mk82_snakeye",
+      "name": "10× SAMP Mk 82 250 Snakeye",
+      "mass_kg": 2540.0,
+      "cd0Delta": 0.0063,
+      "selection": {
+        "1": "mk82_snakeye_slot1",
+        "2": "mk82_snakeye_slot2",
+        "3": "mk82_snakeye_slot3",
+        "4": "mk82_snakeye_slot4",
+        "5": "mk82_snakeye_x2_slot5",
+        "6": "mk82_snakeye_slot6",
+        "7": "mk82_snakeye_slot7",
+        "8": "mk82_snakeye_slot8",
+        "9": "mk82_snakeye_slot9"
+      }
+    },
+    {
+      "id": "mirage_2000d_rmv_gbu_12",
+      "name": "5× GBU-12 Paveway II, 1× DAMOCLES",
+      "mass_kg": 1650.6,
+      "cd0Delta": 0.003346,
+      "selection": {
+        "2": "gbu_12_slot2",
+        "4": "gbu_12_slot4",
+        "5": "gbu_12_x2_slot5",
+        "6": "damocles",
+        "8": "gbu_12_slot8"
+      }
+    },
+    {
+      "id": "mirage_2000d_rmv_gbu_49",
+      "name": "5× GBU-49 Paveway II, 1× DAMOCLES",
+      "mass_kg": 1650.6,
+      "cd0Delta": 0.003346,
+      "selection": {
+        "2": "gbu_49_slot2",
+        "4": "gbu_49_slot4",
+        "5": "gbu_49_x2_slot5",
+        "6": "damocles",
+        "8": "gbu_49_slot8"
+      }
+    },
+    {
+      "id": "mirage_2000d_rmv_gbu_48",
+      "name": "1× GBU-48 Paveway II, 1× DAMOCLES",
+      "mass_kg": 760.3,
+      "cd0Delta": 0.000826,
+      "selection": {"5": "gbu_48_slot5", "6": "damocles"}
+    },
+    {
+      "id": "mirage_2000d_rmv_gbu_50",
+      "name": "1× GBU-50 Paveway II, 1× DAMOCLES",
+      "mass_kg": 1208.9,
+      "cd0Delta": 0.000826,
+      "selection": {"5": "gbu_50_slot5", "6": "damocles"}
+    },
+    {
+      "id": "mirage_2000d_rmv_gbu_24",
+      "name": "1× GBU-24 Paveway III, 1× DAMOCLES",
+      "mass_kg": 1344.5,
+      "cd0Delta": 0.000826,
+      "selection": {"5": "gbu_24_slot5", "6": "damocles"}
+    },
+    {
+      "id": "mirage_2000d_rmv_bgl_1000",
+      "name": "1× BGL-1000, 1× DAMOCLES",
+      "mass_kg": 1235.0,
+      "cd0Delta": 0.000826,
+      "selection": {"5": "fr_bgl1000_slot5", "6": "damocles"}
+    },
+    {
+      "id": "mirage_2000d_rmv_bgl_400",
+      "name": "2× BGL-400, 1× DAMOCLES",
+      "mass_kg": 1065.0,
+      "cd0Delta": 0.001456,
+      "selection": {"2": "bgl_400_slot2", "6": "damocles", "8": "bgl_400_slot8"}
+    },
+    {
+      "id": "mirage_2000d_rmv_pgm_500_laser",
+      "name": "3× PGM 500/1, 1× DAMOCLES",
+      "mass_kg": 1477.0,
+      "cd0Delta": 0.002035,
+      "selection": {
+        "2": "pgm_500_laser_slot2",
+        "4": "pgm_500_laser_slot4",
+        "6": "damocles",
+        "8": "pgm_500_laser_slot8"
+      }
+    },
+    {
+      "id": "mirage_2000d_rmv_pgm_2000_laser",
+      "name": "3× PGM 2000/1, 1× DAMOCLES",
+      "mass_kg": 3445.0,
+      "cd0Delta": 0.002035,
+      "selection": {
+        "2": "pgm_2000_laser_slot2",
+        "5": "pgm_2000_laser_slot5",
+        "6": "damocles",
+        "8": "pgm_2000_laser_slot8"
+      }
+    },
+    {
+      "id": "mirage_2000d_rmv_pgm_500",
+      "name": "4× PGM 500/3",
+      "mass_kg": 1616.0,
+      "cd0Delta": 0.002452,
+      "selection": {"2": "pgm_500_slot2", "4": "pgm_500_slot4", "6": "pgm_500_slot6", "8": "pgm_500_slot8"}
+    },
+    {
+      "id": "mirage_2000d_rmv_pgm_2000",
+      "name": "3× PGM 2000/3",
+      "mass_kg": 3180.0,
+      "cd0Delta": 0.001839,
+      "selection": {"2": "pgm_2000_slot2", "5": "pgm_2000_slot5", "8": "pgm_2000_slot8"}
+    },
+    {
+      "id": "mirage_2000d_rmv_as_30l",
+      "name": "2× AS-30L Nord, 1× DAMOCLES",
+      "mass_kg": 1305.0,
+      "cd0Delta": 0.001176,
+      "selection": {"2": "as_30l_slot2", "6": "damocles", "8": "as_30l_slot8"}
+    },
+    {
+      "id": "mirage_2000d_rmv_aasm_250_sbu_38",
+      "name": "8× AASM 250 (SBU 38)",
+      "mass_kg": 2640.0,
+      "cd0Delta": 0.004903,
+      "selection": {
+        "2": "aasm_250_sbu_38_slot2",
+        "3": "aasm_250_sbu_38_slot3",
+        "4": "aasm_250_sbu_38_slot4",
+        "5": "aasm_250_sbu_38_x2_slot5",
+        "6": "aasm_250_sbu_38_slot6",
+        "7": "aasm_250_sbu_38_slot7",
+        "8": "aasm_250_sbu_38_slot8"
+      }
+    },
+    {
+      "id": "mirage_2000d_rmv_aasm_250_sbu_64",
+      "name": "8× AASM 250 (SBU 64)",
+      "mass_kg": 2640.0,
+      "cd0Delta": 0.004903,
+      "selection": {
+        "2": "aasm_250_sbu_64_slot2",
+        "3": "aasm_250_sbu_64_slot3",
+        "4": "aasm_250_sbu_64_slot4",
+        "5": "aasm_250_sbu_64_x2_slot5",
+        "6": "aasm_250_sbu_64_slot6",
+        "7": "aasm_250_sbu_64_slot7",
+        "8": "aasm_250_sbu_64_slot8"
+      }
+    },
+    {
+      "id": "mirage_2000d_rmv_aasm_250_sbu_54",
+      "name": "7× AASM 250 (SBU 54), 1× DAMOCLES",
+      "mass_kg": 2575.0,
+      "cd0Delta": 0.004486,
+      "selection": {
+        "2": "aasm_250_sbu_54_slot2",
+        "3": "aasm_250_sbu_54_slot3",
+        "4": "aasm_250_sbu_54_slot4",
+        "5": "aasm_250_sbu_54_x2_slot5",
+        "6": "damocles",
+        "7": "aasm_250_sbu_54_slot7",
+        "8": "aasm_250_sbu_54_slot8"
+      }
+    },
+    {
+      "id": "mirage_2000d_rmv_as_37",
+      "name": "2× AS-37 ARMAT",
+      "mass_kg": 1064.0,
+      "cd0Delta": 0.001226,
+      "selection": {"2": "as_37_slot2", "8": "as_37_slot8"}
+    }
+  ],
+  "stores": {
+    "maxLoad_kg": 6200.0,
+    "maxLoadLeft_kg": 1900.0,
+    "maxLoadRight_kg": 1900.0,
+    "maxDisbalance_kg": 1500.0,
+    "dragValidated": false,
+    "slots": [
+      {
+        "index": 1,
+        "order": 1,
+        "side": "left",
+        "presets": [
+          {
+            "id": "r550_magic_2",
+            "name": "Matra R550 Magic 2",
+            "roles": ["aam"],
+            "weapons": [{"id": "fr_r_550_magic_2_default", "name": "Matra R550 Magic 2", "count": 1}],
+            "mass_kg": 89.0,
+            "cd0Delta": 0.000368
+          },
+          {
+            "id": "lr_f4",
+            "name": "18× Type 23 SNEB",
+            "roles": ["rocket"],
+            "weapons": [{"id": "fr_sneb_type23_late", "name": "Type 23 SNEB", "count": 18}],
+            "mass_kg": 183.9,
+            "cd0Delta": 0.000123
+          },
+          {
+            "id": "fr_250_slot1",
+            "name": "250 kg Type 25",
+            "roles": ["bomb"],
+            "weapons": [{"id": "fr_250_samp_type_25", "name": "250 kg Type 25", "count": 1}],
+            "mass_kg": 247.0,
+            "cd0Delta": 0.00063
+          },
+          {
+            "id": "mk82_slot1",
+            "name": "MK82 500 lb",
+            "roles": ["bomb"],
+            "weapons": [{"id": "us_500lb_mk_82_ldgp", "name": "MK82 500 lb", "count": 1}],
+            "mass_kg": 240.9,
+            "cd0Delta": 0.00063
+          },
+          {
+            "id": "fr_250_drag_slot1",
+            "name": "250 kg Type 25 200",
+            "roles": ["bomb"],
+            "weapons": [{"id": "fr_250_samp_type_25_200", "name": "250 kg Type 25 200", "count": 1}],
+            "mass_kg": 264.0,
+            "cd0Delta": 0.00063
+          },
+          {
+            "id": "mk82_snakeye_slot1",
+            "name": "SAMP Mk 82 250 Snakeye",
+            "roles": ["bomb"],
+            "weapons": [{"id": "fr_samp_mk_82_250_ldgp_snakeye", "name": "SAMP Mk 82 250 Snakeye", "count": 1}],
+            "mass_kg": 254.0,
+            "cd0Delta": 0.00063
+          }
+        ]
+      },
+      {
+        "index": 2,
+        "order": 3,
+        "side": "left",
+        "presets": [
+          {
+            "id": "lr_f4",
+            "name": "18× Type 23 SNEB",
+            "roles": ["rocket"],
+            "weapons": [{"id": "fr_sneb_type23_late", "name": "Type 23 SNEB", "count": 18}],
+            "mass_kg": 183.9,
+            "cd0Delta": 0.000123
+          },
+          {
+            "id": "as_30l_slot2",
+            "name": "AS-30L Nord",
+            "roles": ["agm"],
+            "weapons": [{"id": "fr_as30l", "name": "AS-30L Nord", "count": 1}],
+            "mass_kg": 520.0,
+            "cd0Delta": 0.00049,
+            "requires": [{"slot": 6, "preset": "damocles"}]
+          },
+          {
+            "id": "fr_250_slot2",
+            "name": "250 kg Type 25",
+            "roles": ["bomb"],
+            "weapons": [{"id": "fr_250_samp_type_25", "name": "250 kg Type 25", "count": 1}],
+            "mass_kg": 247.0,
+            "cd0Delta": 0.00063
+          },
+          {
+            "id": "mk82_slot2",
+            "name": "MK82 500 lb",
+            "roles": ["bomb"],
+            "weapons": [{"id": "us_500lb_mk_82_ldgp", "name": "MK82 500 lb", "count": 1}],
+            "mass_kg": 240.9,
+            "cd0Delta": 0.00063
+          },
+          {
+            "id": "fr_250_drag_slot2",
+            "name": "250 kg Type 25 200",
+            "roles": ["bomb"],
+            "weapons": [{"id": "fr_250_samp_type_25_200", "name": "250 kg Type 25 200", "count": 1}],
+            "mass_kg": 264.0,
+            "cd0Delta": 0.00063
+          },
+          {
+            "id": "mk82_snakeye_slot2",
+            "name": "SAMP Mk 82 250 Snakeye",
+            "roles": ["bomb"],
+            "weapons": [{"id": "fr_samp_mk_82_250_ldgp_snakeye", "name": "SAMP Mk 82 250 Snakeye", "count": 1}],
+            "mass_kg": 254.0,
+            "cd0Delta": 0.00063
+          },
+          {
+            "id": "bgl_400_slot2",
+            "name": "BGL-400",
+            "roles": ["bomb"],
+            "weapons": [{"id": "fr_bgl_400", "name": "BGL-400", "count": 1}],
+            "mass_kg": 400.0,
+            "cd0Delta": 0.00063,
+            "requires": [{"slot": 6, "preset": "damocles"}]
+          },
+          {
+            "id": "pgm_500_slot2",
+            "name": "PGM 500/3",
+            "roles": ["bomb"],
+            "weapons": [{"id": "uk_pgm_500_iir", "name": "PGM 500/3", "count": 1}],
+            "mass_kg": 404.0,
+            "cd0Delta": 0.000613
+          },
+          {
+            "id": "pgm_500_laser_slot2",
+            "name": "PGM 500/1",
+            "roles": ["bomb"],
+            "weapons": [{"id": "uk_pgm_500_laser", "name": "PGM 500/1", "count": 1}],
+            "mass_kg": 404.0,
+            "cd0Delta": 0.000613,
+            "requires": [{"slot": 6, "preset": "damocles"}]
+          },
+          {
+            "id": "pgm_2000_slot2",
+            "name": "PGM 2000/3",
+            "roles": ["bomb"],
+            "weapons": [{"id": "uk_pgm_2000_iir", "name": "PGM 2000/3", "count": 1}],
+            "mass_kg": 1060.0,
+            "cd0Delta": 0.000613
+          },
+          {
+            "id": "pgm_2000_laser_slot2",
+            "name": "PGM 2000/1",
+            "roles": ["bomb"],
+            "weapons": [{"id": "uk_pgm_2000_laser", "name": "PGM 2000/1", "count": 1}],
+            "mass_kg": 1060.0,
+            "cd0Delta": 0.000613,
+            "requires": [{"slot": 6, "preset": "damocles"}]
+          },
+          {
+            "id": "gbu_12_slot2",
+            "name": "GBU-12 Paveway II",
+            "roles": ["bomb"],
+            "weapons": [{"id": "us_gbu_12_paveway_2", "name": "GBU-12 Paveway II", "count": 1}],
+            "mass_kg": 277.1,
+            "cd0Delta": 0.00063,
+            "requires": [{"slot": 6, "preset": "damocles"}]
+          },
+          {
+            "id": "gbu_49_slot2",
+            "name": "GBU-49 Paveway II",
+            "roles": ["bomb"],
+            "weapons": [{"id": "us_gbu_49_paveway_2", "name": "GBU-49 Paveway II", "count": 1}],
+            "mass_kg": 277.1,
+            "cd0Delta": 0.00063,
+            "requires": [{"slot": 6, "preset": "damocles"}]
+          },
+          {
+            "id": "aasm_250_sbu_38_slot2",
+            "name": "AASM 250 (SBU 38)",
+            "roles": ["bomb"],
+            "weapons": [{"id": "fr_250kg_aasm_250_hammer_gps", "name": "AASM 250 (SBU 38)", "count": 1}],
+            "mass_kg": 330.0,
+            "cd0Delta": 0.000613
+          },
+          {
+            "id": "aasm_250_sbu_64_slot2",
+            "name": "AASM 250 (SBU 64)",
+            "roles": ["bomb"],
+            "weapons": [{"id": "fr_250kg_aasm_250_hammer_ir", "name": "AASM 250 (SBU 64)", "count": 1}],
+            "mass_kg": 330.0,
+            "cd0Delta": 0.000613
+          },
+          {
+            "id": "aasm_250_sbu_54_slot2",
+            "name": "AASM 250 (SBU 54)",
+            "roles": ["bomb"],
+            "weapons": [{"id": "fr_250kg_aasm_250_hammer_laser", "name": "AASM 250 (SBU 54)", "count": 1}],
+            "mass_kg": 330.0,
+            "cd0Delta": 0.000613
+          },
+          {
+            "id": "as_37_slot2",
+            "name": "AS-37 ARMAT",
+            "roles": ["agm"],
+            "weapons": [{"id": "fr_as37_armat", "name": "AS-37 ARMAT", "count": 1}],
+            "mass_kg": 532.0,
+            "cd0Delta": 0.000613
+          }
+        ]
+      },
+      {
+        "index": 3,
+        "order": 5,
+        "side": "centre",
+        "presets": [
+          {
+            "id": "fr_250_slot3",
+            "name": "250 kg Type 25",
+            "roles": ["bomb"],
+            "weapons": [{"id": "fr_250_samp_type_25", "name": "250 kg Type 25", "count": 1}],
+            "mass_kg": 247.0,
+            "cd0Delta": 0.00063
+          },
+          {
+            "id": "mk82_slot3",
+            "name": "MK82 500 lb",
+            "roles": ["bomb"],
+            "weapons": [{"id": "us_500lb_mk_82_ldgp", "name": "MK82 500 lb", "count": 1}],
+            "mass_kg": 240.9,
+            "cd0Delta": 0.00063
+          },
+          {
+            "id": "fr_250_drag_slot3",
+            "name": "250 kg Type 25 200",
+            "roles": ["bomb"],
+            "weapons": [{"id": "fr_250_samp_type_25_200", "name": "250 kg Type 25 200", "count": 1}],
+            "mass_kg": 264.0,
+            "cd0Delta": 0.00063
+          },
+          {
+            "id": "mk82_snakeye_slot3",
+            "name": "SAMP Mk 82 250 Snakeye",
+            "roles": ["bomb"],
+            "weapons": [{"id": "fr_samp_mk_82_250_ldgp_snakeye", "name": "SAMP Mk 82 250 Snakeye", "count": 1}],
+            "mass_kg": 254.0,
+            "cd0Delta": 0.00063
+          },
+          {
+            "id": "aasm_250_sbu_38_slot3",
+            "name": "AASM 250 (SBU 38)",
+            "roles": ["bomb"],
+            "weapons": [{"id": "fr_250kg_aasm_250_hammer_gps", "name": "AASM 250 (SBU 38)", "count": 1}],
+            "mass_kg": 330.0,
+            "cd0Delta": 0.000613
+          },
+          {
+            "id": "aasm_250_sbu_64_slot3",
+            "name": "AASM 250 (SBU 64)",
+            "roles": ["bomb"],
+            "weapons": [{"id": "fr_250kg_aasm_250_hammer_ir", "name": "AASM 250 (SBU 64)", "count": 1}],
+            "mass_kg": 330.0,
+            "cd0Delta": 0.000613
+          },
+          {
+            "id": "aasm_250_sbu_54_slot3",
+            "name": "AASM 250 (SBU 54)",
+            "roles": ["bomb"],
+            "weapons": [{"id": "fr_250kg_aasm_250_hammer_laser", "name": "AASM 250 (SBU 54)", "count": 1}],
+            "mass_kg": 330.0,
+            "cd0Delta": 0.000613
+          }
+        ]
+      },
+      {
+        "index": 4,
+        "order": 7,
+        "side": "centre",
+        "presets": [
+          {
+            "id": "fr_250_slot4",
+            "name": "250 kg Type 25",
+            "roles": ["bomb"],
+            "weapons": [{"id": "fr_250_samp_type_25", "name": "250 kg Type 25", "count": 1}],
+            "mass_kg": 247.0,
+            "cd0Delta": 0.00063
+          },
+          {
+            "id": "mk82_slot4",
+            "name": "MK82 500 lb",
+            "roles": ["bomb"],
+            "weapons": [{"id": "us_500lb_mk_82_ldgp", "name": "MK82 500 lb", "count": 1}],
+            "mass_kg": 240.9,
+            "cd0Delta": 0.00063
+          },
+          {
+            "id": "fr_250_drag_slot4",
+            "name": "250 kg Type 25 200",
+            "roles": ["bomb"],
+            "weapons": [{"id": "fr_250_samp_type_25_200", "name": "250 kg Type 25 200", "count": 1}],
+            "mass_kg": 264.0,
+            "cd0Delta": 0.00063
+          },
+          {
+            "id": "mk82_snakeye_slot4",
+            "name": "SAMP Mk 82 250 Snakeye",
+            "roles": ["bomb"],
+            "weapons": [{"id": "fr_samp_mk_82_250_ldgp_snakeye", "name": "SAMP Mk 82 250 Snakeye", "count": 1}],
+            "mass_kg": 254.0,
+            "cd0Delta": 0.00063
+          },
+          {
+            "id": "pgm_500_slot4",
+            "name": "PGM 500/3",
+            "roles": ["bomb"],
+            "weapons": [{"id": "uk_pgm_500_iir", "name": "PGM 500/3", "count": 1}],
+            "mass_kg": 404.0,
+            "cd0Delta": 0.000613,
+            "bans": [
+              {"slot": 5, "preset": "mk82_x2_slot5"},
+              {"slot": 5, "preset": "mk82_snakeye_x2_slot5"},
+              {"slot": 5, "preset": "gbu_12_x2_slot5"},
+              {"slot": 5, "preset": "gbu_49_x2_slot5"}
+            ]
+          },
+          {
+            "id": "pgm_500_laser_slot4",
+            "name": "PGM 500/1",
+            "roles": ["bomb"],
+            "weapons": [{"id": "uk_pgm_500_laser", "name": "PGM 500/1", "count": 1}],
+            "mass_kg": 404.0,
+            "cd0Delta": 0.000613,
+            "bans": [
+              {"slot": 5, "preset": "mk82_x2_slot5"},
+              {"slot": 5, "preset": "mk82_snakeye_x2_slot5"},
+              {"slot": 5, "preset": "gbu_12_x2_slot5"},
+              {"slot": 5, "preset": "gbu_49_x2_slot5"}
+            ],
+            "requires": [{"slot": 6, "preset": "damocles"}]
+          },
+          {
+            "id": "gbu_12_slot4",
+            "name": "GBU-12 Paveway II",
+            "roles": ["bomb"],
+            "weapons": [{"id": "us_gbu_12_paveway_2", "name": "GBU-12 Paveway II", "count": 1}],
+            "mass_kg": 277.1,
+            "cd0Delta": 0.00063,
+            "requires": [{"slot": 6, "preset": "damocles"}]
+          },
+          {
+            "id": "gbu_49_slot4",
+            "name": "GBU-49 Paveway II",
+            "roles": ["bomb"],
+            "weapons": [{"id": "us_gbu_49_paveway_2", "name": "GBU-49 Paveway II", "count": 1}],
+            "mass_kg": 277.1,
+            "cd0Delta": 0.00063,
+            "requires": [{"slot": 6, "preset": "damocles"}]
+          },
+          {
+            "id": "aasm_250_sbu_38_slot4",
+            "name": "AASM 250 (SBU 38)",
+            "roles": ["bomb"],
+            "weapons": [{"id": "fr_250kg_aasm_250_hammer_gps", "name": "AASM 250 (SBU 38)", "count": 1}],
+            "mass_kg": 330.0,
+            "cd0Delta": 0.000613
+          },
+          {
+            "id": "aasm_250_sbu_64_slot4",
+            "name": "AASM 250 (SBU 64)",
+            "roles": ["bomb"],
+            "weapons": [{"id": "fr_250kg_aasm_250_hammer_ir", "name": "AASM 250 (SBU 64)", "count": 1}],
+            "mass_kg": 330.0,
+            "cd0Delta": 0.000613
+          },
+          {
+            "id": "aasm_250_sbu_54_slot4",
+            "name": "AASM 250 (SBU 54)",
+            "roles": ["bomb"],
+            "weapons": [{"id": "fr_250kg_aasm_250_hammer_laser", "name": "AASM 250 (SBU 54)", "count": 1}],
+            "mass_kg": 330.0,
+            "cd0Delta": 0.000613
+          },
+          {
+            "id": "cc_422_gunpod",
+            "name": "DEFA 553",
+            "roles": ["pod"],
+            "weapons": [{"id": "cannondefa553_gunpod", "name": "DEFA 553", "count": 1}],
+            "mass_kg": 182.9,
+            "cd0Delta": 2.5e-05
+          }
+        ]
+      },
+      {
+        "index": 5,
+        "order": 9,
+        "side": "centre",
+        "presets": [
+          {
+            "id": "fr_250_slot5",
+            "name": "250 kg Type 25",
+            "roles": ["bomb"],
+            "weapons": [{"id": "fr_250_samp_type_25", "name": "250 kg Type 25", "count": 1}],
+            "mass_kg": 247.0,
+            "cd0Delta": 0.00063
+          },
+          {
+            "id": "mk82_slot5",
+            "name": "MK82 500 lb",
+            "roles": ["bomb"],
+            "weapons": [{"id": "us_500lb_mk_82_ldgp", "name": "MK82 500 lb", "count": 1}],
+            "mass_kg": 240.9,
+            "cd0Delta": 0.00063
+          },
+          {
+            "id": "mk82_x2_slot5",
+            "name": "2× MK82 500 lb",
+            "roles": ["bomb"],
+            "weapons": [{"id": "us_500lb_mk_82_ldgp", "name": "MK82 500 lb", "count": 2}],
+            "mass_kg": 481.8,
+            "cd0Delta": 0.00126
+          },
+          {
+            "id": "mk82_snakeye_slot5",
+            "name": "SAMP Mk 82 250 Snakeye",
+            "roles": ["bomb"],
+            "weapons": [{"id": "fr_samp_mk_82_250_ldgp_snakeye", "name": "SAMP Mk 82 250 Snakeye", "count": 1}],
+            "mass_kg": 254.0,
+            "cd0Delta": 0.00063
+          },
+          {
+            "id": "mk82_snakeye_x2_slot5",
+            "name": "2× SAMP Mk 82 250 Snakeye",
+            "roles": ["bomb"],
+            "weapons": [{"id": "fr_samp_mk_82_250_ldgp_snakeye", "name": "SAMP Mk 82 250 Snakeye", "count": 2}],
+            "mass_kg": 508.0,
+            "cd0Delta": 0.00126
+          },
+          {
+            "id": "fr_250_drag_slot5",
+            "name": "250 kg Type 25 200",
+            "roles": ["bomb"],
+            "weapons": [{"id": "fr_250_samp_type_25_200", "name": "250 kg Type 25 200", "count": 1}],
+            "mass_kg": 264.0,
+            "cd0Delta": 0.00063
+          },
+          {
+            "id": "gbu_12_x2_slot5",
+            "name": "2× GBU-12 Paveway II",
+            "roles": ["bomb"],
+            "weapons": [{"id": "us_gbu_12_paveway_2", "name": "GBU-12 Paveway II", "count": 2}],
+            "mass_kg": 554.3,
+            "cd0Delta": 0.00126,
+            "bans": [
+              {"slot": 4, "preset": "pgm_500_slot4"},
+              {"slot": 4, "preset": "pgm_500_laser_slot4"},
+              {"slot": 6, "preset": "pgm_500_slot6"}
+            ],
+            "requires": [{"slot": 6, "preset": "damocles"}]
+          },
+          {
+            "id": "gbu_49_x2_slot5",
+            "name": "2× GBU-49 Paveway II",
+            "roles": ["bomb"],
+            "weapons": [{"id": "us_gbu_49_paveway_2", "name": "GBU-49 Paveway II", "count": 2}],
+            "mass_kg": 554.3,
+            "cd0Delta": 0.00126,
+            "requires": [{"slot": 6, "preset": "damocles"}]
+          },
+          {
+            "id": "fr_bgl1000_slot5",
+            "name": "BGL-1000",
+            "roles": ["bomb"],
+            "weapons": [{"id": "fr_bgl_1000", "name": "BGL-1000", "count": 1}],
+            "mass_kg": 970.0,
+            "cd0Delta": 0.00063,
+            "bans": [
+              {"slot": 4, "preset": "pgm_500_slot4"},
+              {"slot": 4, "preset": "pgm_500_laser_slot4"},
+              {"slot": 6, "preset": "pgm_500_slot6"}
+            ],
+            "requires": [{"slot": 6, "preset": "damocles"}]
+          },
+          {
+            "id": "gbu_24_slot5",
+            "name": "GBU-24 Paveway III",
+            "roles": ["bomb"],
+            "weapons": [{"id": "us_2000lb_gbu_24", "name": "GBU-24 Paveway III", "count": 1}],
+            "mass_kg": 1079.5,
+            "cd0Delta": 0.00063,
+            "bans": [
+              {"slot": 4, "preset": "pgm_500_slot4"},
+              {"slot": 4, "preset": "pgm_500_laser_slot4"},
+              {"slot": 6, "preset": "pgm_500_slot6"}
+            ],
+            "requires": [{"slot": 6, "preset": "damocles"}]
+          },
+          {
+            "id": "gbu_50_slot5",
+            "name": "GBU-50 Paveway II",
+            "roles": ["bomb"],
+            "weapons": [{"id": "us_gbu_50_paveway_2", "name": "GBU-50 Paveway II", "count": 1}],
+            "mass_kg": 943.9,
+            "cd0Delta": 0.00063,
+            "bans": [
+              {"slot": 4, "preset": "pgm_500_slot4"},
+              {"slot": 4, "preset": "pgm_500_laser_slot4"},
+              {"slot": 6, "preset": "pgm_500_slot6"}
+            ],
+            "requires": [{"slot": 6, "preset": "damocles"}]
+          },
+          {
+            "id": "gbu_48_slot5",
+            "name": "GBU-48 Paveway II",
+            "roles": ["bomb"],
+            "weapons": [{"id": "us_gbu_48_paveway_2", "name": "GBU-48 Paveway II", "count": 1}],
+            "mass_kg": 495.3,
+            "cd0Delta": 0.00063,
+            "bans": [
+              {"slot": 4, "preset": "pgm_500_slot4"},
+              {"slot": 4, "preset": "pgm_500_laser_slot4"},
+              {"slot": 6, "preset": "pgm_500_slot6"}
+            ],
+            "requires": [{"slot": 6, "preset": "damocles"}]
+          },
+          {
+            "id": "pgm_2000_slot5",
+            "name": "PGM 2000/3",
+            "roles": ["bomb"],
+            "weapons": [{"id": "uk_pgm_2000_iir", "name": "PGM 2000/3", "count": 1}],
+            "mass_kg": 1060.0,
+            "cd0Delta": 0.000613,
+            "bans": [
+              {"slot": 4, "preset": "pgm_500_slot4"},
+              {"slot": 4, "preset": "pgm_500_laser_slot4"},
+              {"slot": 6, "preset": "pgm_500_slot6"}
+            ]
+          },
+          {
+            "id": "pgm_2000_laser_slot5",
+            "name": "PGM 2000/1",
+            "roles": ["bomb"],
+            "weapons": [{"id": "uk_pgm_2000_laser", "name": "PGM 2000/1", "count": 1}],
+            "mass_kg": 1060.0,
+            "cd0Delta": 0.000613,
+            "bans": [
+              {"slot": 4, "preset": "pgm_500_slot4"},
+              {"slot": 4, "preset": "pgm_500_laser_slot4"},
+              {"slot": 6, "preset": "pgm_500_slot6"}
+            ],
+            "requires": [{"slot": 6, "preset": "damocles"}]
+          },
+          {
+            "id": "aasm_250_sbu_38_x2_slot5",
+            "name": "2× AASM 250 (SBU 38)",
+            "roles": ["bomb"],
+            "weapons": [{"id": "fr_250kg_aasm_250_hammer_gps", "name": "AASM 250 (SBU 38)", "count": 2}],
+            "mass_kg": 660.0,
+            "cd0Delta": 0.001225,
+            "bans": [
+              {"slot": 4, "preset": "pgm_500_slot4"},
+              {"slot": 4, "preset": "pgm_500_laser_slot4"},
+              {"slot": 6, "preset": "pgm_500_slot6"}
+            ]
+          },
+          {
+            "id": "aasm_250_sbu_64_x2_slot5",
+            "name": "2× AASM 250 (SBU 64)",
+            "roles": ["bomb"],
+            "weapons": [{"id": "fr_250kg_aasm_250_hammer_ir", "name": "AASM 250 (SBU 64)", "count": 2}],
+            "mass_kg": 660.0,
+            "cd0Delta": 0.001225,
+            "bans": [
+              {"slot": 4, "preset": "pgm_500_slot4"},
+              {"slot": 4, "preset": "pgm_500_laser_slot4"},
+              {"slot": 6, "preset": "pgm_500_slot6"}
+            ]
+          },
+          {
+            "id": "aasm_250_sbu_54_x2_slot5",
+            "name": "2× AASM 250 (SBU 54)",
+            "roles": ["bomb"],
+            "weapons": [{"id": "fr_250kg_aasm_250_hammer_laser", "name": "AASM 250 (SBU 54)", "count": 2}],
+            "mass_kg": 660.0,
+            "cd0Delta": 0.001225,
+            "bans": [
+              {"slot": 4, "preset": "pgm_500_slot4"},
+              {"slot": 4, "preset": "pgm_500_laser_slot4"},
+              {"slot": 6, "preset": "pgm_500_slot6"}
+            ]
+          },
+          {
+            "id": "ptb",
+            "name": "Drop tank",
+            "roles": ["fuel"],
+            "weapons": [{"id": "fr_1300l_rp522_mirage_2000d_r1", "name": "Drop tank", "count": 1}],
+            "mass_kg": 1145.0,
+            "fuel_kg": 1040.0,
+            "cd0Delta": 2.5e-05,
+            "bans": [
+              {"slot": 4, "preset": "pgm_500_slot4"},
+              {"slot": 4, "preset": "pgm_500_laser_slot4"},
+              {"slot": 6, "preset": "pgm_500_slot6"}
+            ]
+          }
+        ]
+      },
+      {
+        "index": 6,
+        "order": 8,
+        "side": "centre",
+        "presets": [
+          {
+            "id": "fr_250_slot6",
+            "name": "250 kg Type 25",
+            "roles": ["bomb"],
+            "weapons": [{"id": "fr_250_samp_type_25", "name": "250 kg Type 25", "count": 1}],
+            "mass_kg": 247.0,
+            "cd0Delta": 0.00063
+          },
+          {
+            "id": "mk82_slot6",
+            "name": "MK82 500 lb",
+            "roles": ["bomb"],
+            "weapons": [{"id": "us_500lb_mk_82_ldgp", "name": "MK82 500 lb", "count": 1}],
+            "mass_kg": 240.9,
+            "cd0Delta": 0.00063
+          },
+          {
+            "id": "fr_250_drag_slot6",
+            "name": "250 kg Type 25 200",
+            "roles": ["bomb"],
+            "weapons": [{"id": "fr_250_samp_type_25_200", "name": "250 kg Type 25 200", "count": 1}],
+            "mass_kg": 264.0,
+            "cd0Delta": 0.00063
+          },
+          {
+            "id": "mk82_snakeye_slot6",
+            "name": "SAMP Mk 82 250 Snakeye",
+            "roles": ["bomb"],
+            "weapons": [{"id": "fr_samp_mk_82_250_ldgp_snakeye", "name": "SAMP Mk 82 250 Snakeye", "count": 1}],
+            "mass_kg": 254.0,
+            "cd0Delta": 0.00063
+          },
+          {
+            "id": "pgm_500_slot6",
+            "name": "PGM 500/3",
+            "roles": ["bomb"],
+            "weapons": [{"id": "uk_pgm_500_iir", "name": "PGM 500/3", "count": 1}],
+            "mass_kg": 404.0,
+            "cd0Delta": 0.000613,
+            "bans": [
+              {"slot": 5, "preset": "mk82_x2_slot5"},
+              {"slot": 5, "preset": "mk82_snakeye_x2_slot5"},
+              {"slot": 5, "preset": "gbu_12_x2_slot5"},
+              {"slot": 5, "preset": "gbu_49_x2_slot5"}
+            ]
+          },
+          {
+            "id": "aasm_250_sbu_38_slot6",
+            "name": "AASM 250 (SBU 38)",
+            "roles": ["bomb"],
+            "weapons": [{"id": "fr_250kg_aasm_250_hammer_gps", "name": "AASM 250 (SBU 38)", "count": 1}],
+            "mass_kg": 330.0,
+            "cd0Delta": 0.000613
+          },
+          {
+            "id": "aasm_250_sbu_64_slot6",
+            "name": "AASM 250 (SBU 64)",
+            "roles": ["bomb"],
+            "weapons": [{"id": "fr_250kg_aasm_250_hammer_ir", "name": "AASM 250 (SBU 64)", "count": 1}],
+            "mass_kg": 330.0,
+            "cd0Delta": 0.000613
+          },
+          {
+            "id": "damocles",
+            "name": "DAMOCLES",
+            "roles": ["pod"],
+            "weapons": [{"id": "fr_damocles_pod_targeting_pod", "name": "DAMOCLES", "count": 1}],
+            "mass_kg": 265.0,
+            "cd0Delta": 0.000196
+          }
+        ]
+      },
+      {
+        "index": 7,
+        "order": 6,
+        "side": "centre",
+        "presets": [
+          {
+            "id": "fr_250_slot7",
+            "name": "250 kg Type 25",
+            "roles": ["bomb"],
+            "weapons": [{"id": "fr_250_samp_type_25", "name": "250 kg Type 25", "count": 1}],
+            "mass_kg": 247.0,
+            "cd0Delta": 0.00063
+          },
+          {
+            "id": "mk82_slot7",
+            "name": "MK82 500 lb",
+            "roles": ["bomb"],
+            "weapons": [{"id": "us_500lb_mk_82_ldgp", "name": "MK82 500 lb", "count": 1}],
+            "mass_kg": 240.9,
+            "cd0Delta": 0.00063
+          },
+          {
+            "id": "fr_250_drag_slot7",
+            "name": "250 kg Type 25 200",
+            "roles": ["bomb"],
+            "weapons": [{"id": "fr_250_samp_type_25_200", "name": "250 kg Type 25 200", "count": 1}],
+            "mass_kg": 264.0,
+            "cd0Delta": 0.00063
+          },
+          {
+            "id": "mk82_snakeye_slot7",
+            "name": "SAMP Mk 82 250 Snakeye",
+            "roles": ["bomb"],
+            "weapons": [{"id": "fr_samp_mk_82_250_ldgp_snakeye", "name": "SAMP Mk 82 250 Snakeye", "count": 1}],
+            "mass_kg": 254.0,
+            "cd0Delta": 0.00063
+          },
+          {
+            "id": "aasm_250_sbu_38_slot7",
+            "name": "AASM 250 (SBU 38)",
+            "roles": ["bomb"],
+            "weapons": [{"id": "fr_250kg_aasm_250_hammer_gps", "name": "AASM 250 (SBU 38)", "count": 1}],
+            "mass_kg": 330.0,
+            "cd0Delta": 0.000613
+          },
+          {
+            "id": "aasm_250_sbu_64_slot7",
+            "name": "AASM 250 (SBU 64)",
+            "roles": ["bomb"],
+            "weapons": [{"id": "fr_250kg_aasm_250_hammer_ir", "name": "AASM 250 (SBU 64)", "count": 1}],
+            "mass_kg": 330.0,
+            "cd0Delta": 0.000613
+          },
+          {
+            "id": "aasm_250_sbu_54_slot7",
+            "name": "AASM 250 (SBU 54)",
+            "roles": ["bomb"],
+            "weapons": [{"id": "fr_250kg_aasm_250_hammer_laser", "name": "AASM 250 (SBU 54)", "count": 1}],
+            "mass_kg": 330.0,
+            "cd0Delta": 0.000613
+          }
+        ]
+      },
+      {
+        "index": 8,
+        "order": 4,
+        "side": "right",
+        "presets": [
+          {
+            "id": "lr_f4",
+            "name": "18× Type 23 SNEB",
+            "roles": ["rocket"],
+            "weapons": [{"id": "fr_sneb_type23_late", "name": "Type 23 SNEB", "count": 18}],
+            "mass_kg": 183.9,
+            "cd0Delta": 0.000123
+          },
+          {
+            "id": "as_30l_slot8",
+            "name": "AS-30L Nord",
+            "roles": ["agm"],
+            "weapons": [{"id": "fr_as30l", "name": "AS-30L Nord", "count": 1}],
+            "mass_kg": 520.0,
+            "cd0Delta": 0.00049,
+            "requires": [{"slot": 6, "preset": "damocles"}]
+          },
+          {
+            "id": "fr_250_slot8",
+            "name": "250 kg Type 25",
+            "roles": ["bomb"],
+            "weapons": [{"id": "fr_250_samp_type_25", "name": "250 kg Type 25", "count": 1}],
+            "mass_kg": 247.0,
+            "cd0Delta": 0.00063
+          },
+          {
+            "id": "mk82_slot8",
+            "name": "MK82 500 lb",
+            "roles": ["bomb"],
+            "weapons": [{"id": "us_500lb_mk_82_ldgp", "name": "MK82 500 lb", "count": 1}],
+            "mass_kg": 240.9,
+            "cd0Delta": 0.00063
+          },
+          {
+            "id": "fr_250_drag_slot8",
+            "name": "250 kg Type 25 200",
+            "roles": ["bomb"],
+            "weapons": [{"id": "fr_250_samp_type_25_200", "name": "250 kg Type 25 200", "count": 1}],
+            "mass_kg": 264.0,
+            "cd0Delta": 0.00063
+          },
+          {
+            "id": "mk82_snakeye_slot8",
+            "name": "SAMP Mk 82 250 Snakeye",
+            "roles": ["bomb"],
+            "weapons": [{"id": "fr_samp_mk_82_250_ldgp_snakeye", "name": "SAMP Mk 82 250 Snakeye", "count": 1}],
+            "mass_kg": 254.0,
+            "cd0Delta": 0.00063
+          },
+          {
+            "id": "bgl_400_slot8",
+            "name": "BGL-400",
+            "roles": ["bomb"],
+            "weapons": [{"id": "fr_bgl_400", "name": "BGL-400", "count": 1}],
+            "mass_kg": 400.0,
+            "cd0Delta": 0.00063,
+            "requires": [{"slot": 6, "preset": "damocles"}]
+          },
+          {
+            "id": "pgm_500_slot8",
+            "name": "PGM 500/3",
+            "roles": ["bomb"],
+            "weapons": [{"id": "uk_pgm_500_iir", "name": "PGM 500/3", "count": 1}],
+            "mass_kg": 404.0,
+            "cd0Delta": 0.000613
+          },
+          {
+            "id": "pgm_500_laser_slot8",
+            "name": "PGM 500/1",
+            "roles": ["bomb"],
+            "weapons": [{"id": "uk_pgm_500_laser", "name": "PGM 500/1", "count": 1}],
+            "mass_kg": 404.0,
+            "cd0Delta": 0.000613,
+            "requires": [{"slot": 6, "preset": "damocles"}]
+          },
+          {
+            "id": "pgm_2000_slot8",
+            "name": "PGM 2000/3",
+            "roles": ["bomb"],
+            "weapons": [{"id": "uk_pgm_2000_iir", "name": "PGM 2000/3", "count": 1}],
+            "mass_kg": 1060.0,
+            "cd0Delta": 0.000613
+          },
+          {
+            "id": "pgm_2000_laser_slot8",
+            "name": "PGM 2000/1",
+            "roles": ["bomb"],
+            "weapons": [{"id": "uk_pgm_2000_laser", "name": "PGM 2000/1", "count": 1}],
+            "mass_kg": 1060.0,
+            "cd0Delta": 0.000613,
+            "requires": [{"slot": 6, "preset": "damocles"}]
+          },
+          {
+            "id": "gbu_12_slot8",
+            "name": "GBU-12 Paveway II",
+            "roles": ["bomb"],
+            "weapons": [{"id": "us_gbu_12_paveway_2", "name": "GBU-12 Paveway II", "count": 1}],
+            "mass_kg": 277.1,
+            "cd0Delta": 0.00063,
+            "requires": [{"slot": 6, "preset": "damocles"}]
+          },
+          {
+            "id": "gbu_49_slot8",
+            "name": "GBU-49 Paveway II",
+            "roles": ["bomb"],
+            "weapons": [{"id": "us_gbu_49_paveway_2", "name": "GBU-49 Paveway II", "count": 1}],
+            "mass_kg": 277.1,
+            "cd0Delta": 0.00063,
+            "requires": [{"slot": 6, "preset": "damocles"}]
+          },
+          {
+            "id": "aasm_250_sbu_38_slot8",
+            "name": "AASM 250 (SBU 38)",
+            "roles": ["bomb"],
+            "weapons": [{"id": "fr_250kg_aasm_250_hammer_gps", "name": "AASM 250 (SBU 38)", "count": 1}],
+            "mass_kg": 330.0,
+            "cd0Delta": 0.000613
+          },
+          {
+            "id": "aasm_250_sbu_64_slot8",
+            "name": "AASM 250 (SBU 64)",
+            "roles": ["bomb"],
+            "weapons": [{"id": "fr_250kg_aasm_250_hammer_ir", "name": "AASM 250 (SBU 64)", "count": 1}],
+            "mass_kg": 330.0,
+            "cd0Delta": 0.000613
+          },
+          {
+            "id": "aasm_250_sbu_54_slot8",
+            "name": "AASM 250 (SBU 54)",
+            "roles": ["bomb"],
+            "weapons": [{"id": "fr_250kg_aasm_250_hammer_laser", "name": "AASM 250 (SBU 54)", "count": 1}],
+            "mass_kg": 330.0,
+            "cd0Delta": 0.000613
+          },
+          {
+            "id": "as_37_slot8",
+            "name": "AS-37 ARMAT",
+            "roles": ["agm"],
+            "weapons": [{"id": "fr_as37_armat", "name": "AS-37 ARMAT", "count": 1}],
+            "mass_kg": 532.0,
+            "cd0Delta": 0.000613
+          }
+        ]
+      },
+      {
+        "index": 9,
+        "order": 2,
+        "side": "right",
+        "presets": [
+          {
+            "id": "r550_magic_2",
+            "name": "Matra R550 Magic 2",
+            "roles": ["aam"],
+            "weapons": [{"id": "fr_r_550_magic_2_default", "name": "Matra R550 Magic 2", "count": 1}],
+            "mass_kg": 89.0,
+            "cd0Delta": 0.000368
+          },
+          {
+            "id": "lr_f4",
+            "name": "18× Type 23 SNEB",
+            "roles": ["rocket"],
+            "weapons": [{"id": "fr_sneb_type23_late", "name": "Type 23 SNEB", "count": 18}],
+            "mass_kg": 183.9,
+            "cd0Delta": 0.000123
+          },
+          {
+            "id": "fr_250_slot9",
+            "name": "250 kg Type 25",
+            "roles": ["bomb"],
+            "weapons": [{"id": "fr_250_samp_type_25", "name": "250 kg Type 25", "count": 1}],
+            "mass_kg": 247.0,
+            "cd0Delta": 0.00063
+          },
+          {
+            "id": "mk82_slot9",
+            "name": "MK82 500 lb",
+            "roles": ["bomb"],
+            "weapons": [{"id": "us_500lb_mk_82_ldgp", "name": "MK82 500 lb", "count": 1}],
+            "mass_kg": 240.9,
+            "cd0Delta": 0.00063
+          },
+          {
+            "id": "fr_250_drag_slot9",
+            "name": "250 kg Type 25 200",
+            "roles": ["bomb"],
+            "weapons": [{"id": "fr_250_samp_type_25_200", "name": "250 kg Type 25 200", "count": 1}],
+            "mass_kg": 264.0,
+            "cd0Delta": 0.00063
+          },
+          {
+            "id": "mk82_snakeye_slot9",
+            "name": "SAMP Mk 82 250 Snakeye",
+            "roles": ["bomb"],
+            "weapons": [{"id": "fr_samp_mk_82_250_ldgp_snakeye", "name": "SAMP Mk 82 250 Snakeye", "count": 1}],
+            "mass_kg": 254.0,
+            "cd0Delta": 0.00063
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -25,7 +25,7 @@ except the ammunition, which is reported separately (`gun_ammo_kg`) for the empt
 from collections.abc import Callable
 from typing import Any, Literal
 
-from pydantic import BaseModel
+from pydantic import BaseModel, Field
 
 from ..blkx import as_list
 from .basic import ExtractionError, internal_tanks
@@ -59,22 +59,22 @@ class StorePreset(BaseModel):
     #: with tanks fits `maxloadMass` without their fuel, and a dozen don't with it.
     fuel_kg: float = 0.0
     cd0Delta: float
-    bans: list[PresetRef]
-    requires: list[PresetRef]
+    bans: list[PresetRef] = Field(default_factory=list)
+    requires: list[PresetRef] = Field(default_factory=list)
 
 
 class StoreSlot(BaseModel):
     index: int
-    order: int | None
+    order: int | None = None
     side: Side
     presets: list[StorePreset]
 
 
 class Stores(BaseModel):
     maxLoad_kg: float
-    maxLoadLeft_kg: float | None
-    maxLoadRight_kg: float | None
-    maxDisbalance_kg: float | None
+    maxLoadLeft_kg: float | None = None
+    maxLoadRight_kg: float | None = None
+    maxDisbalance_kg: float | None = None
     dragValidated: bool = False
     slots: list[StoreSlot]
 
@@ -97,7 +97,8 @@ class LoadoutData(BaseModel):
     gun_ammo_kg: float
     #: References the output leaves out (to slot 0, to presets that don't exist, misspelt keys).
     dropped: list[str]
-    #: Game loadouts that break a rule as we read it (a sign that the reading is wrong).
+    #: Game loadouts left out because they break a rule as we read it (the game may not check its
+    #: own loadouts, or our reading is wrong).
     rule_breaks: list[str]
 
 
@@ -389,6 +390,11 @@ def extract_loadouts(
         if key in seen:
             continue
         seen.add(key)
+        broken = rule_breaks(stores, selection)
+        if broken:
+            # The dashboard would flag it as illegal, so it is left out (and reported).
+            breaks += [f'{named["name"]}: {b}' for b in broken]
+            continue
         picked = [by_slot[int(s)][p] for s, p in sorted(selection.items(), key=lambda x: int(x[0]))]
         loadouts.append(
             Loadout(
@@ -399,7 +405,6 @@ def extract_loadouts(
                 selection=selection,
             )
         )
-        breaks += [f'{named["name"]}: {b}' for b in rule_breaks(stores, selection)]
 
     return LoadoutData(
         stores=stores,

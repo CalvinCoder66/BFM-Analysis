@@ -253,9 +253,12 @@ in the turn timeline. Any change there is a frontend physics fix and doesn't aff
    Weapon masses come from the weapon files; store drag needs the game's formula and is checked
    with a loaded run of card A.
 7. **Switch the frontend to real data.** Schema additions, picker, RB-only limiter, badges, credits,
-   `data:check` in CI. Mock files are removed once every roster aircraft has real data.
+   `data:check` in CI. `data:extract` writes `data/aircraft/<id>.json` for every roster aircraft;
+   the mock files are gone and the frontend tests fly frozen fixtures instead.
 8. **Automation.** A scheduled GitHub Action checks for a new datamine tag, runs `data:update` and
-   opens a PR with the change and roster summary.
+   opens a PR with the change and roster summary. The pipeline also writes a small
+   `data/aircraft-index.json` (id, name, nation, BR, variants, source, patch, validated) so the
+   dashboard can list every aircraft up front and load each full file only when it's picked.
 
 Milestones 1–4 are fairly mechanical. Milestone 5 is the risky one, and its pace depends on flight
 data from milestone 3.

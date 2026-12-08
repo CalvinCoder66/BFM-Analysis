@@ -1,0 +1,1176 @@
+{
+  "id": "j-11",
+  "name": "J-11 Responsive Dragon",
+  "nation": "China",
+  "br": 13.0,
+  "variants": [{"id": "j_11", "name": "J-11 Responsive Dragon", "nation": "China", "br": 13.0}],
+  "source": "datamine",
+  "gamePatch": "2.59.0.65",
+  "provenance": {
+    "datamineRef": "2.59.0.65",
+    "commit": "95071962947ba68093e0cbdca0dacc743e1ec176",
+    "validated": false
+  },
+  "notes": "Generated from the War Thunder datamine (2.59.0.65) by apps/pipeline; do not edit by hand. Lift and drag follow the polar reduction fitted to the Typhoon FGR.4 (the Gripen C makes about 22% more lift than it predicts); store drag is unvalidated. See docs/FINDINGS.md.",
+  "wingArea_m2": 61.98,
+  "emptyMass_kg": 17145.2,
+  "internalFuel_kg": 9400.0,
+  "gLimits": {"wingBreakLoad_N": 2700000.0, "fcs": null, "instructorFraction": 1.0},
+  "maxIas_kmh": 1540.0,
+  "maxMach": 2.35,
+  "aero": {
+    "mach": [0.0, 0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9, 1.0, 1.1, 1.2, 1.3, 1.4, 1.5, 1.6, 1.7, 1.8, 1.9, 2.0, 2.1, 2.2, 2.3, 2.4],
+    "clMax": [1.5078, 1.5078, 1.5078, 1.5078, 1.5078, 1.5073, 1.4992, 1.4793, 1.4503, 1.4149, 1.3734, 1.326, 1.2752, 1.2246, 1.1768, 1.1309, 1.085, 1.0391, 0.9933, 0.9474, 0.9015, 0.8557, 0.8098, 0.7639, 0.7181],
+    "cd0": [0.01934, 0.01934, 0.01934, 0.01934, 0.01934, 0.01934, 0.01934, 0.01934, 0.01934, 0.01938, 0.0295, 0.0416, 0.04311, 0.04295, 0.04278, 0.04261, 0.04244, 0.04227, 0.0421, 0.04193, 0.04176, 0.04159, 0.04142, 0.04125, 0.04108],
+    "k": [0.1723, 0.1723, 0.1723, 0.1723, 0.1723, 0.1648, 0.1477, 0.129, 0.1167, 0.1163, 0.118, 0.1197, 0.1214, 0.1232, 0.1249, 0.1266, 0.1283, 0.1301, 0.1318, 0.1335, 0.1352, 0.1369, 0.1387, 0.1404, 0.1421]
+  },
+  "thrust": {
+    "altitude_m": [0.0, 1000.0, 2000.0, 3000.0, 4000.0, 5000.0, 6000.0, 7000.0, 8000.0, 9000.0, 10000.0, 11000.0, 12000.0, 13000.0, 14000.0, 15000.0],
+    "mach": [0.0, 0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9, 1.0, 1.1, 1.2, 1.3, 1.4, 1.5, 1.6, 1.7, 1.8, 1.9, 2.0, 2.1, 2.2, 2.3, 2.4],
+    "afterburner_N": [
+      [228615, 228293, 227740, 226694, 228638, 231911, 238070, 245797, 255340, 265983, 276899, 287885, 299660, 312049, 324644, 334542, 338323, 338116, 334890, 330358, 327067, 327067, 327067, 327067, 327067],
+      [207685, 206575, 206373, 207814, 211194, 215535, 222261, 230134, 239764, 249965, 260571, 272400, 284926, 298304, 312550, 325663, 330478, 333424, 334210, 334742, 334986, 334986, 334986, 334986, 334986],
+      [185212, 183672, 183948, 187924, 192964, 198613, 205993, 214188, 223982, 233978, 244174, 256735, 269959, 284255, 299752, 315821, 321934, 326832, 329702, 332571, 335441, 335579, 335579, 335579, 335579],
+      [166361, 165858, 166591, 170150, 175355, 181664, 189492, 197958, 207849, 218322, 229330, 241788, 254818, 268691, 283145, 298064, 307149, 314178, 317018, 319858, 322698, 323520, 323520, 323520, 323520],
+      [148003, 148232, 149250, 152401, 157674, 164620, 173060, 181960, 191853, 202521, 214137, 226486, 239244, 252545, 266136, 280020, 290947, 299800, 303292, 306079, 308867, 310370, 310370, 310370, 310370],
+      [130139, 130804, 131926, 134678, 139919, 147479, 156656, 166216, 176018, 186631, 198655, 210904, 223307, 235896, 248673, 261636, 273478, 283422, 288538, 291250, 293962, 296128, 296128, 296128, 296128],
+      [112250, 114038, 116165, 119778, 125407, 133140, 142524, 152662, 162427, 172775, 184514, 196113, 207398, 219253, 231471, 244040, 256446, 267521, 276897, 284075, 291252, 298430, 298922, 298922, 298922],
+      [93736, 96304, 99204, 103723, 110120, 118610, 128074, 138385, 148349, 158668, 170356, 181756, 192073, 203111, 214783, 226890, 239243, 251304, 263270, 274468, 285665, 296863, 300769, 300769, 300769],
+      [74599, 77611, 81036, 86505, 93950, 103785, 113388, 123487, 133725, 144224, 156094, 167764, 177277, 187460, 198605, 210199, 222122, 234825, 247906, 262635, 277418, 292200, 301671, 301671, 301671],
+      [66025, 68815, 71929, 76893, 83162, 91491, 99797, 108556, 117893, 127626, 138682, 150015, 160577, 171232, 181127, 191489, 202432, 214023, 226183, 239219, 252587, 265995, 278701, 278701, 278701],
+      [57450, 60023, 62843, 67314, 72491, 79072, 86011, 93689, 102170, 111288, 121760, 132589, 143888, 155658, 164466, 173633, 183675, 194199, 205471, 217153, 229175, 241270, 253440, 256641, 256641],
+      [48875, 51235, 53779, 57769, 61978, 66599, 71977, 78824, 86512, 95161, 105200, 115820, 127306, 139767, 148552, 156639, 165814, 175346, 185762, 196405, 207153, 218000, 228946, 235490, 235490],
+      [43731, 45842, 48093, 51434, 55015, 59160, 64002, 70195, 77084, 84785, 93701, 103258, 113156, 123647, 131545, 138991, 147722, 156828, 167005, 177279, 187285, 197371, 207538, 213610, 213610],
+      [38586, 40449, 42411, 45143, 48135, 51824, 56158, 61737, 67857, 74630, 82365, 90700, 99033, 107678, 114692, 121467, 129469, 137801, 147209, 156595, 165639, 174740, 183899, 189363, 189363],
+      [33441, 35056, 36733, 38896, 41338, 44591, 48444, 53449, 58832, 64694, 71192, 78148, 84937, 91861, 97991, 104069, 111055, 118265, 126373, 134353, 142215, 150107, 158030, 162747, 162747],
+      [28296, 29663, 31059, 32695, 34624, 37462, 40860, 45331, 50009, 54979, 60181, 65601, 70868, 76195, 81444, 86795, 92479, 98221, 104497, 110555, 117013, 123472, 129931, 133764, 133764]
+    ],
+    "military_N": [
+      [141592, 139747, 137224, 133533, 131199, 129542, 129542, 129759, 130220, 130681, 131143, 131604, 132065, 132527, 132555, 132555, 132555, 136256, 141746, 147236, 150480, 150480, 150480, 150480, 150480],
+      [125023, 123655, 122127, 120303, 119433, 119040, 119952, 120954, 122094, 123235, 124375, 125515, 126655, 127796, 128036, 128036, 128036, 129357, 132071, 134785, 136998, 136998, 136998, 136998, 136998],
+      [108454, 107552, 106947, 106947, 107541, 108443, 110235, 112038, 113842, 115645, 117448, 119251, 121054, 122858, 123517, 123517, 123517, 123517, 123517, 123517, 123517, 123517, 123517, 123517, 123517],
+      [98914, 97726, 96905, 96905, 97824, 99308, 102171, 104859, 106641, 108422, 110204, 111732, 113217, 114702, 115624, 115921, 115985, 115985, 115985, 115985, 115985, 115985, 115985, 115985, 115985],
+      [89374, 87907, 86863, 86863, 88048, 90101, 93931, 97678, 99438, 101198, 102958, 104290, 105463, 106636, 107630, 108216, 108454, 108454, 108454, 108454, 108454, 108454, 108454, 108454, 108454],
+      [79834, 78096, 76821, 76821, 78212, 80820, 85513, 90495, 92233, 93971, 95709, 96925, 97794, 98663, 99532, 100401, 100922, 100922, 100922, 100922, 100922, 100922, 100922, 100922, 100922],
+      [67784, 66497, 65699, 66414, 68736, 72739, 77162, 81738, 84218, 86712, 89429, 91546, 92976, 94203, 95347, 96218, 96962, 97248, 97407, 97407, 97407, 97407, 97407, 97407, 97407],
+      [55733, 54886, 54539, 55950, 59107, 64469, 68896, 72847, 76050, 79214, 82883, 86000, 87976, 89643, 91054, 92032, 92879, 93446, 93893, 93893, 93893, 93893, 93893, 93893, 93893],
+      [43683, 43265, 43340, 45428, 49323, 56005, 60716, 64058, 67727, 71486, 76066, 80284, 82790, 84982, 86652, 87844, 88679, 89515, 90350, 90378, 90378, 90378, 90378, 90378, 90378],
+      [38662, 38387, 38489, 40411, 43461, 48678, 52907, 56202, 59873, 63717, 68736, 73885, 76630, 79212, 81134, 82802, 84037, 85124, 86085, 86459, 86596, 86734, 86863, 86863, 86863],
+      [33641, 33505, 33644, 35404, 37751, 41540, 45094, 48342, 51981, 55906, 61202, 67021, 70371, 73337, 75502, 77581, 79205, 80665, 81747, 82466, 82736, 83007, 83278, 83349, 83349],
+      [28620, 28620, 28807, 30407, 32195, 34595, 37276, 40477, 44052, 48052, 53459, 59859, 64009, 67209, 69753, 72153, 74178, 76134, 77334, 78396, 78797, 79197, 79597, 79834, 79834],
+      [25607, 25607, 25771, 27171, 28759, 30959, 33440, 36440, 39722, 43322, 47977, 53377, 56949, 59749, 62057, 64257, 65801, 67257, 67957, 68588, 68888, 69188, 69488, 69666, 69666],
+      [22595, 22595, 22735, 23935, 25323, 27323, 29604, 32404, 35392, 38592, 42496, 46896, 49889, 52290, 54361, 56362, 57424, 58380, 58580, 58780, 58980, 59180, 59380, 59499, 59499],
+      [19582, 19582, 19699, 20699, 21887, 23687, 25768, 28368, 31062, 33862, 37014, 40414, 42830, 44830, 46666, 48466, 49047, 49503, 49203, 48972, 49072, 49172, 49272, 49331, 49331],
+      [16569, 16569, 16663, 17463, 18451, 20051, 21932, 24332, 26732, 29132, 31533, 33933, 35770, 37370, 38970, 40570, 40670, 40626, 39826, 39164, 39164, 39164, 39164, 39164, 39164]
+    ]
+  },
+  "loadouts": [
+    {
+      "id": "j_11_r73e_default",
+      "name": "2× R-73E, 2× R-27R1",
+      "mass_kg": 716.0,
+      "cd0Delta": 0.001064,
+      "selection": {"1": "r73_default", "4": "r27r_slot4", "7": "r27r_slot7", "10": "r73_default"}
+    },
+    {"id": "clean", "name": "Clean", "mass_kg": 0.0, "cd0Delta": 0.0, "selection": {}},
+    {
+      "id": "j_11_r73",
+      "name": "6× R-73E",
+      "mass_kg": 630.0,
+      "cd0Delta": 0.001452,
+      "selection": {"1": "r73_default", "2": "r73", "3": "r73", "8": "r73", "9": "r73", "10": "r73_default"}
+    },
+    {
+      "id": "j_11_r27t",
+      "name": "2× R-27T1",
+      "mass_kg": 491.0,
+      "cd0Delta": 0.00058,
+      "selection": {"3": "r27t_slot3", "8": "r27t_slot8"}
+    },
+    {
+      "id": "j_11_r27r",
+      "name": "6× R-27R1",
+      "mass_kg": 1518.0,
+      "cd0Delta": 0.00174,
+      "selection": {
+        "3": "r27r_slot3",
+        "4": "r27r_slot4",
+        "5": "r27r_fuse_slot5",
+        "6": "r27r_fuse_slot6",
+        "7": "r27r_slot7",
+        "8": "r27r_slot8"
+      }
+    },
+    {
+      "id": "j_11_r27et",
+      "name": "2× R-27ET1",
+      "mass_kg": 686.0,
+      "cd0Delta": 0.00058,
+      "selection": {"3": "r27et_slot3", "8": "r27et_slot8"}
+    },
+    {
+      "id": "j_11_r27er",
+      "name": "6× R-27ER1",
+      "mass_kg": 2100.0,
+      "cd0Delta": 0.00174,
+      "selection": {
+        "3": "r27er_slot3",
+        "4": "r27er_slot4",
+        "5": "r27er_fuse_slot5",
+        "6": "r27er_fuse_slot6",
+        "7": "r27er_slot7",
+        "8": "r27er_slot8"
+      }
+    },
+    {
+      "id": "j_11_b8m1",
+      "name": "80× S-8KO",
+      "mass_kg": 1504.0,
+      "cd0Delta": 0.000646,
+      "selection": {"3": "s_8ko_slot3_x2", "8": "s_8ko_slot8_x2"}
+    },
+    {
+      "id": "j_11_c13",
+      "name": "20× S-13OF",
+      "mass_kg": 2020.0,
+      "cd0Delta": 0.000322,
+      "selection": {"3": "c13_slot3_x2", "8": "c13_slot8_x2"}
+    },
+    {
+      "id": "j_11_c25o",
+      "name": "4× S-25O",
+      "mass_kg": 1480.0,
+      "cd0Delta": 0.00071,
+      "selection": {"3": "s_25o_1_slot3_x2", "8": "s_25o_2_slot8_x2"}
+    },
+    {
+      "id": "j_11_fab_100_120",
+      "name": "38× OFAB-100",
+      "mass_kg": 4332.0,
+      "cd0Delta": 0.024522,
+      "selection": {
+        "2": "fab_100_slot2",
+        "3": "ofab_100_x6_slot3",
+        "4": "ofab_100_x6_slot4",
+        "5": "ofab_100_x6_slot5",
+        "6": "ofab_100_x6_slot6",
+        "7": "ofab_100_x6_slot7",
+        "8": "ofab_100_x6_slot8",
+        "9": "fab_100_slot9"
+      }
+    },
+    {
+      "id": "j_11_fab_250_270",
+      "name": "30× OFAB-250-270",
+      "mass_kg": 8040.0,
+      "cd0Delta": 0.04695,
+      "selection": {
+        "2": "fab_250_270_slot2",
+        "3": "fab_250_270_x6_slot3",
+        "4": "fab_250_270_x5_slot4",
+        "5": "fab_250_270_x2_slot5",
+        "6": "fab_250_270_x5_front_fuse_slot6",
+        "7": "fab_250_270_x5_slot7",
+        "8": "fab_250_270_x6_slot8",
+        "9": "fab_250_270_slot9"
+      }
+    },
+    {
+      "id": "j_11_fab_250m_62",
+      "name": "8× FAB-250M-62",
+      "mass_kg": 1816.0,
+      "cd0Delta": 0.003318,
+      "selection": {
+        "3": "fab_250m_62_slot3_x2",
+        "4": "fab_250m_62_slot4",
+        "5": "fab_250m_62_slot5",
+        "6": "fab_250m_62_slot6",
+        "7": "fab_250m_62_slot7",
+        "8": "fab_250m_62_slot8_x2"
+      }
+    },
+    {
+      "id": "j_11_ofab_250sh",
+      "name": "8× OFAB-250Sh",
+      "mass_kg": 2200.0,
+      "cd0Delta": 0.009034,
+      "selection": {
+        "3": "fab_250sh_slot3_x2",
+        "4": "fab_250sh_slot4",
+        "5": "fab_250sh_slot5",
+        "6": "fab_250sh_slot6",
+        "7": "fab_250sh_slot7",
+        "8": "fab_250sh_slot8_x2"
+      }
+    },
+    {
+      "id": "j_11_fab_500m_62",
+      "name": "8× FAB-500M-62",
+      "mass_kg": 4066.4,
+      "cd0Delta": 0.01252,
+      "selection": {
+        "3": "fab_500m_62_slot3_x2",
+        "4": "fab_500m_62_slot4",
+        "5": "fab_500m_62_slot5",
+        "6": "fab_500m_62_slot6",
+        "7": "fab_500m_62_slot7",
+        "8": "fab_500m_62_slot8_x2"
+      }
+    },
+    {
+      "id": "j_11_fab_500sh",
+      "name": "8× FAB-500Sh",
+      "mass_kg": 4120.0,
+      "cd0Delta": 0.01252,
+      "selection": {
+        "3": "fab_500sh_slot3_x2",
+        "4": "fab_500sh_slot4",
+        "5": "fab_500sh_slot5",
+        "6": "fab_500sh_slot6",
+        "7": "fab_500sh_slot7",
+        "8": "fab_500sh_slot8_x2"
+      }
+    },
+    {
+      "id": "j_11_zb500",
+      "name": "8× ZB-500",
+      "mass_kg": 2992.0,
+      "cd0Delta": 0.009034,
+      "selection": {
+        "3": "zb_500_slot3_x2",
+        "4": "zb_500_slot4",
+        "5": "zb_500_slot5",
+        "6": "zb_500_slot6",
+        "7": "zb_500_slot7",
+        "8": "zb_500_slot8_x2"
+      }
+    }
+  ],
+  "stores": {
+    "maxLoad_kg": 8040.0,
+    "maxLoadLeft_kg": 3000.0,
+    "maxLoadRight_kg": 3000.0,
+    "maxDisbalance_kg": 1500.0,
+    "dragValidated": false,
+    "slots": [
+      {
+        "index": 1,
+        "order": 1,
+        "side": "left",
+        "presets": [
+          {
+            "id": "r73_default",
+            "name": "R-73E",
+            "roles": ["aam"],
+            "weapons": [{"id": "su_r_73e_default", "name": "R-73E", "count": 1}],
+            "mass_kg": 105.0,
+            "cd0Delta": 0.000242
+          }
+        ]
+      },
+      {
+        "index": 2,
+        "order": 3,
+        "side": "left",
+        "presets": [
+          {
+            "id": "r73",
+            "name": "R-73E",
+            "roles": ["aam"],
+            "weapons": [{"id": "su_r_73e", "name": "R-73E", "count": 1}],
+            "mass_kg": 105.0,
+            "cd0Delta": 0.000242
+          },
+          {
+            "id": "fab_100_slot2",
+            "name": "OFAB-100",
+            "roles": ["bomb"],
+            "weapons": [{"id": "su_ofab100_120", "name": "OFAB-100", "count": 1}],
+            "mass_kg": 114.0,
+            "cd0Delta": 0.000645
+          },
+          {
+            "id": "fab_250_270_slot2",
+            "name": "OFAB-250-270",
+            "roles": ["bomb"],
+            "weapons": [{"id": "su_fab250_270", "name": "OFAB-250-270", "count": 1}],
+            "mass_kg": 268.0,
+            "cd0Delta": 0.001565
+          }
+        ]
+      },
+      {
+        "index": 3,
+        "order": 5,
+        "side": "left",
+        "presets": [
+          {
+            "id": "r73",
+            "name": "R-73E",
+            "roles": ["aam"],
+            "weapons": [{"id": "su_r_73e", "name": "R-73E", "count": 1}],
+            "mass_kg": 105.0,
+            "cd0Delta": 0.000242
+          },
+          {
+            "id": "r27r_slot3",
+            "name": "R-27R1",
+            "roles": ["aam"],
+            "weapons": [{"id": "su_r_27r1", "name": "R-27R1", "count": 1}],
+            "mass_kg": 253.0,
+            "cd0Delta": 0.00029
+          },
+          {
+            "id": "r27er_slot3",
+            "name": "R-27ER1",
+            "roles": ["aam"],
+            "weapons": [{"id": "su_r_27er1", "name": "R-27ER1", "count": 1}],
+            "mass_kg": 350.0,
+            "cd0Delta": 0.00029
+          },
+          {
+            "id": "r27t_slot3",
+            "name": "R-27T1",
+            "roles": ["aam"],
+            "weapons": [{"id": "su_r_27t1", "name": "R-27T1", "count": 1}],
+            "mass_kg": 245.5,
+            "cd0Delta": 0.00029
+          },
+          {
+            "id": "r27et_slot3",
+            "name": "R-27ET1",
+            "roles": ["aam"],
+            "weapons": [{"id": "su_r_27et1", "name": "R-27ET1", "count": 1}],
+            "mass_kg": 343.0,
+            "cd0Delta": 0.00029
+          },
+          {
+            "id": "ofab_100_x6_slot3",
+            "name": "6× OFAB-100",
+            "roles": ["bomb"],
+            "weapons": [{"id": "su_ofab100_120", "name": "OFAB-100", "count": 6}],
+            "mass_kg": 684.0,
+            "cd0Delta": 0.003872
+          },
+          {
+            "id": "fab_250_270_slot3",
+            "name": "OFAB-250-270",
+            "roles": ["bomb"],
+            "weapons": [{"id": "su_fab250_270", "name": "OFAB-250-270", "count": 1}],
+            "mass_kg": 268.0,
+            "cd0Delta": 0.001565
+          },
+          {
+            "id": "fab_250_270_x6_slot3",
+            "name": "6× OFAB-250-270",
+            "roles": ["bomb"],
+            "weapons": [{"id": "su_fab250_270", "name": "OFAB-250-270", "count": 6}],
+            "mass_kg": 1608.0,
+            "cd0Delta": 0.00939
+          },
+          {
+            "id": "fab_250m_62_slot3",
+            "name": "FAB-250M-62",
+            "roles": ["bomb"],
+            "weapons": [{"id": "su_fab_250m_62", "name": "FAB-250M-62", "count": 1}],
+            "mass_kg": 227.0,
+            "cd0Delta": 0.000415
+          },
+          {
+            "id": "fab_250sh_slot3",
+            "name": "OFAB-250Sh",
+            "roles": ["bomb"],
+            "weapons": [{"id": "su_ofab250sh", "name": "OFAB-250Sh", "count": 1}],
+            "mass_kg": 275.0,
+            "cd0Delta": 0.001129
+          },
+          {
+            "id": "fab_500m_62_slot3",
+            "name": "FAB-500M-62",
+            "roles": ["bomb"],
+            "weapons": [{"id": "su_fab_500m_62t", "name": "FAB-500M-62", "count": 1}],
+            "mass_kg": 508.3,
+            "cd0Delta": 0.001565
+          },
+          {
+            "id": "fab_500sh_slot3",
+            "name": "FAB-500Sh",
+            "roles": ["bomb"],
+            "weapons": [{"id": "su_fab500sh", "name": "FAB-500Sh", "count": 1}],
+            "mass_kg": 515.0,
+            "cd0Delta": 0.001565
+          },
+          {
+            "id": "zb_500_slot3",
+            "name": "ZB-500",
+            "roles": ["bomb"],
+            "weapons": [{"id": "su_zb_500", "name": "ZB-500", "count": 1}],
+            "mass_kg": 374.0,
+            "cd0Delta": 0.001129
+          },
+          {
+            "id": "s_8ko_slot3",
+            "name": "20× S-8KO",
+            "roles": ["rocket"],
+            "weapons": [{"id": "su_s_8ko_rocket", "name": "S-8KO", "count": 20}],
+            "mass_kg": 376.0,
+            "cd0Delta": 0.000161
+          },
+          {
+            "id": "c13_slot3",
+            "name": "5× S-13OF",
+            "roles": ["rocket"],
+            "weapons": [{"id": "su_s_13of_rocket", "name": "S-13OF", "count": 5}],
+            "mass_kg": 505.0,
+            "cd0Delta": 8.1e-05
+          },
+          {
+            "id": "s_25o_1_slot3",
+            "name": "S-25O",
+            "roles": ["rocket"],
+            "weapons": [{"id": "su_s_25o_rocket", "name": "S-25O", "count": 1}],
+            "mass_kg": 370.0,
+            "cd0Delta": 0.000177
+          },
+          {
+            "id": "s_25of_1_slot3",
+            "name": "S-25OF",
+            "roles": ["rocket"],
+            "weapons": [{"id": "su_s_25of_rocket", "name": "S-25OF", "count": 1}],
+            "mass_kg": 367.0,
+            "cd0Delta": 0.000177
+          },
+          {
+            "id": "s_25ofm_1_slot3",
+            "name": "S-25OFM",
+            "roles": ["rocket"],
+            "weapons": [{"id": "su_s_25ofm_rocket", "name": "S-25OFM", "count": 1}],
+            "mass_kg": 367.0,
+            "cd0Delta": 0.000177
+          },
+          {
+            "id": "fab_250_270_slot3_x2",
+            "name": "2× OFAB-250-270",
+            "roles": ["bomb"],
+            "weapons": [{"id": "su_fab250_270", "name": "OFAB-250-270", "count": 2}],
+            "mass_kg": 536.0,
+            "cd0Delta": 0.00313
+          },
+          {
+            "id": "fab_250m_62_slot3_x2",
+            "name": "2× FAB-250M-62",
+            "roles": ["bomb"],
+            "weapons": [{"id": "su_fab_250m_62", "name": "FAB-250M-62", "count": 2}],
+            "mass_kg": 454.0,
+            "cd0Delta": 0.000829
+          },
+          {
+            "id": "fab_250sh_slot3_x2",
+            "name": "2× OFAB-250Sh",
+            "roles": ["bomb"],
+            "weapons": [{"id": "su_ofab250sh", "name": "OFAB-250Sh", "count": 2}],
+            "mass_kg": 550.0,
+            "cd0Delta": 0.002259
+          },
+          {
+            "id": "fab_500m_62_slot3_x2",
+            "name": "2× FAB-500M-62",
+            "roles": ["bomb"],
+            "weapons": [{"id": "su_fab_500m_62t", "name": "FAB-500M-62", "count": 2}],
+            "mass_kg": 1016.6,
+            "cd0Delta": 0.00313
+          },
+          {
+            "id": "fab_500sh_slot3_x2",
+            "name": "2× FAB-500Sh",
+            "roles": ["bomb"],
+            "weapons": [{"id": "su_fab500sh", "name": "FAB-500Sh", "count": 2}],
+            "mass_kg": 1030.0,
+            "cd0Delta": 0.00313
+          },
+          {
+            "id": "zb_500_slot3_x2",
+            "name": "2× ZB-500",
+            "roles": ["bomb"],
+            "weapons": [{"id": "su_zb_500", "name": "ZB-500", "count": 2}],
+            "mass_kg": 748.0,
+            "cd0Delta": 0.002259
+          },
+          {
+            "id": "s_8ko_slot3_x2",
+            "name": "40× S-8KO",
+            "roles": ["rocket"],
+            "weapons": [{"id": "su_s_8ko_rocket", "name": "S-8KO", "count": 40}],
+            "mass_kg": 752.0,
+            "cd0Delta": 0.000323
+          },
+          {
+            "id": "c13_slot3_x2",
+            "name": "10× S-13OF",
+            "roles": ["rocket"],
+            "weapons": [{"id": "su_s_13of_rocket", "name": "S-13OF", "count": 10}],
+            "mass_kg": 1010.0,
+            "cd0Delta": 0.000161
+          },
+          {
+            "id": "s_25o_1_slot3_x2",
+            "name": "2× S-25O",
+            "roles": ["rocket"],
+            "weapons": [{"id": "su_s_25o_rocket", "name": "S-25O", "count": 2}],
+            "mass_kg": 740.0,
+            "cd0Delta": 0.000355
+          },
+          {
+            "id": "s_25of_1_slot3_x2",
+            "name": "2× S-25OF",
+            "roles": ["rocket"],
+            "weapons": [{"id": "su_s_25of_rocket", "name": "S-25OF", "count": 2}],
+            "mass_kg": 734.0,
+            "cd0Delta": 0.000355
+          },
+          {
+            "id": "s_25ofm_1_slot3_x2",
+            "name": "2× S-25OFM",
+            "roles": ["rocket"],
+            "weapons": [{"id": "su_s_25ofm_rocket", "name": "S-25OFM", "count": 2}],
+            "mass_kg": 734.0,
+            "cd0Delta": 0.000355
+          }
+        ]
+      },
+      {
+        "index": 4,
+        "order": 7,
+        "side": "centre",
+        "presets": [
+          {
+            "id": "r27r_slot4",
+            "name": "R-27R1",
+            "roles": ["aam"],
+            "weapons": [{"id": "su_r_27r1_default", "name": "R-27R1", "count": 1}],
+            "mass_kg": 253.0,
+            "cd0Delta": 0.00029
+          },
+          {
+            "id": "r27er_slot4",
+            "name": "R-27ER1",
+            "roles": ["aam"],
+            "weapons": [{"id": "su_r_27er1", "name": "R-27ER1", "count": 1}],
+            "mass_kg": 350.0,
+            "cd0Delta": 0.00029
+          },
+          {
+            "id": "ofab_100_x6_slot4",
+            "name": "6× OFAB-100",
+            "roles": ["bomb"],
+            "weapons": [{"id": "su_ofab100_120", "name": "OFAB-100", "count": 6}],
+            "mass_kg": 684.0,
+            "cd0Delta": 0.003872
+          },
+          {
+            "id": "fab_250_270_slot4",
+            "name": "OFAB-250-270",
+            "roles": ["bomb"],
+            "weapons": [{"id": "su_fab250_270", "name": "OFAB-250-270", "count": 1}],
+            "mass_kg": 268.0,
+            "cd0Delta": 0.001565
+          },
+          {
+            "id": "fab_250_270_x5_slot4",
+            "name": "5× OFAB-250-270",
+            "roles": ["bomb"],
+            "weapons": [{"id": "su_fab250_270", "name": "OFAB-250-270", "count": 5}],
+            "mass_kg": 1340.0,
+            "cd0Delta": 0.007825
+          },
+          {
+            "id": "fab_250m_62_slot4",
+            "name": "FAB-250M-62",
+            "roles": ["bomb"],
+            "weapons": [{"id": "su_fab_250m_62", "name": "FAB-250M-62", "count": 1}],
+            "mass_kg": 227.0,
+            "cd0Delta": 0.000415
+          },
+          {
+            "id": "fab_250sh_slot4",
+            "name": "OFAB-250Sh",
+            "roles": ["bomb"],
+            "weapons": [{"id": "su_ofab250sh", "name": "OFAB-250Sh", "count": 1}],
+            "mass_kg": 275.0,
+            "cd0Delta": 0.001129
+          },
+          {
+            "id": "fab_500m_62_slot4",
+            "name": "FAB-500M-62",
+            "roles": ["bomb"],
+            "weapons": [{"id": "su_fab_500m_62t", "name": "FAB-500M-62", "count": 1}],
+            "mass_kg": 508.3,
+            "cd0Delta": 0.001565
+          },
+          {
+            "id": "fab_500sh_slot4",
+            "name": "FAB-500Sh",
+            "roles": ["bomb"],
+            "weapons": [{"id": "su_fab500sh", "name": "FAB-500Sh", "count": 1}],
+            "mass_kg": 515.0,
+            "cd0Delta": 0.001565
+          },
+          {
+            "id": "zb_500_slot4",
+            "name": "ZB-500",
+            "roles": ["bomb"],
+            "weapons": [{"id": "su_zb_500", "name": "ZB-500", "count": 1}],
+            "mass_kg": 374.0,
+            "cd0Delta": 0.001129
+          }
+        ]
+      },
+      {
+        "index": 5,
+        "order": 10,
+        "side": "centre",
+        "presets": [
+          {
+            "id": "r27r_fuse_slot5",
+            "name": "R-27R1",
+            "roles": ["aam"],
+            "weapons": [{"id": "su_r_27r1", "name": "R-27R1", "count": 1}],
+            "mass_kg": 253.0,
+            "cd0Delta": 0.00029
+          },
+          {
+            "id": "r27er_fuse_slot5",
+            "name": "R-27ER1",
+            "roles": ["aam"],
+            "weapons": [{"id": "su_r_27er1", "name": "R-27ER1", "count": 1}],
+            "mass_kg": 350.0,
+            "cd0Delta": 0.00029
+          },
+          {
+            "id": "ofab_100_x6_slot5",
+            "name": "6× OFAB-100",
+            "roles": ["bomb"],
+            "weapons": [{"id": "su_ofab100_120", "name": "OFAB-100", "count": 6}],
+            "mass_kg": 684.0,
+            "cd0Delta": 0.003872
+          },
+          {
+            "id": "fab_250_270_slot5",
+            "name": "OFAB-250-270",
+            "roles": ["bomb"],
+            "weapons": [{"id": "su_fab250_270", "name": "OFAB-250-270", "count": 1}],
+            "mass_kg": 268.0,
+            "cd0Delta": 0.001565
+          },
+          {
+            "id": "fab_250_270_x2_slot5",
+            "name": "2× OFAB-250-270",
+            "roles": ["bomb"],
+            "weapons": [{"id": "su_fab250_270", "name": "OFAB-250-270", "count": 2}],
+            "mass_kg": 536.0,
+            "cd0Delta": 0.00313
+          },
+          {
+            "id": "fab_250m_62_slot5",
+            "name": "FAB-250M-62",
+            "roles": ["bomb"],
+            "weapons": [{"id": "su_fab_250m_62", "name": "FAB-250M-62", "count": 1}],
+            "mass_kg": 227.0,
+            "cd0Delta": 0.000415
+          },
+          {
+            "id": "fab_250sh_slot5",
+            "name": "OFAB-250Sh",
+            "roles": ["bomb"],
+            "weapons": [{"id": "su_ofab250sh", "name": "OFAB-250Sh", "count": 1}],
+            "mass_kg": 275.0,
+            "cd0Delta": 0.001129
+          },
+          {
+            "id": "fab_500m_62_slot5",
+            "name": "FAB-500M-62",
+            "roles": ["bomb"],
+            "weapons": [{"id": "su_fab_500m_62t", "name": "FAB-500M-62", "count": 1}],
+            "mass_kg": 508.3,
+            "cd0Delta": 0.001565
+          },
+          {
+            "id": "fab_500sh_slot5",
+            "name": "FAB-500Sh",
+            "roles": ["bomb"],
+            "weapons": [{"id": "su_fab500sh", "name": "FAB-500Sh", "count": 1}],
+            "mass_kg": 515.0,
+            "cd0Delta": 0.001565
+          },
+          {
+            "id": "zb_500_slot5",
+            "name": "ZB-500",
+            "roles": ["bomb"],
+            "weapons": [{"id": "su_zb_500", "name": "ZB-500", "count": 1}],
+            "mass_kg": 374.0,
+            "cd0Delta": 0.001129
+          }
+        ]
+      },
+      {
+        "index": 6,
+        "order": 9,
+        "side": "centre",
+        "presets": [
+          {
+            "id": "r27r_fuse_slot6",
+            "name": "R-27R1",
+            "roles": ["aam"],
+            "weapons": [{"id": "su_r_27r1", "name": "R-27R1", "count": 1}],
+            "mass_kg": 253.0,
+            "cd0Delta": 0.00029
+          },
+          {
+            "id": "r27er_fuse_slot6",
+            "name": "R-27ER1",
+            "roles": ["aam"],
+            "weapons": [{"id": "su_r_27er1", "name": "R-27ER1", "count": 1}],
+            "mass_kg": 350.0,
+            "cd0Delta": 0.00029
+          },
+          {
+            "id": "ofab_100_x6_slot6",
+            "name": "6× OFAB-100",
+            "roles": ["bomb"],
+            "weapons": [{"id": "su_ofab100_120", "name": "OFAB-100", "count": 6}],
+            "mass_kg": 684.0,
+            "cd0Delta": 0.003872
+          },
+          {
+            "id": "fab_250_270_slot6",
+            "name": "OFAB-250-270",
+            "roles": ["bomb"],
+            "weapons": [{"id": "su_fab250_270", "name": "OFAB-250-270", "count": 1}],
+            "mass_kg": 268.0,
+            "cd0Delta": 0.001565
+          },
+          {
+            "id": "fab_250_270_x5_front_fuse_slot6",
+            "name": "4× OFAB-250-270",
+            "roles": ["bomb"],
+            "weapons": [{"id": "su_fab250_270", "name": "OFAB-250-270", "count": 4}],
+            "mass_kg": 1072.0,
+            "cd0Delta": 0.00626
+          },
+          {
+            "id": "fab_250m_62_slot6",
+            "name": "FAB-250M-62",
+            "roles": ["bomb"],
+            "weapons": [{"id": "su_fab_250m_62", "name": "FAB-250M-62", "count": 1}],
+            "mass_kg": 227.0,
+            "cd0Delta": 0.000415
+          },
+          {
+            "id": "fab_250sh_slot6",
+            "name": "OFAB-250Sh",
+            "roles": ["bomb"],
+            "weapons": [{"id": "su_ofab250sh", "name": "OFAB-250Sh", "count": 1}],
+            "mass_kg": 275.0,
+            "cd0Delta": 0.001129
+          },
+          {
+            "id": "fab_500m_62_slot6",
+            "name": "FAB-500M-62",
+            "roles": ["bomb"],
+            "weapons": [{"id": "su_fab_500m_62t", "name": "FAB-500M-62", "count": 1}],
+            "mass_kg": 508.3,
+            "cd0Delta": 0.001565
+          },
+          {
+            "id": "fab_500sh_slot6",
+            "name": "FAB-500Sh",
+            "roles": ["bomb"],
+            "weapons": [{"id": "su_fab500sh", "name": "FAB-500Sh", "count": 1}],
+            "mass_kg": 515.0,
+            "cd0Delta": 0.001565
+          },
+          {
+            "id": "zb_500_slot6",
+            "name": "ZB-500",
+            "roles": ["bomb"],
+            "weapons": [{"id": "su_zb_500", "name": "ZB-500", "count": 1}],
+            "mass_kg": 374.0,
+            "cd0Delta": 0.001129
+          }
+        ]
+      },
+      {
+        "index": 7,
+        "order": 8,
+        "side": "centre",
+        "presets": [
+          {
+            "id": "r27r_slot7",
+            "name": "R-27R1",
+            "roles": ["aam"],
+            "weapons": [{"id": "su_r_27r1_default", "name": "R-27R1", "count": 1}],
+            "mass_kg": 253.0,
+            "cd0Delta": 0.00029
+          },
+          {
+            "id": "r27er_slot7",
+            "name": "R-27ER1",
+            "roles": ["aam"],
+            "weapons": [{"id": "su_r_27er1", "name": "R-27ER1", "count": 1}],
+            "mass_kg": 350.0,
+            "cd0Delta": 0.00029
+          },
+          {
+            "id": "ofab_100_x6_slot7",
+            "name": "6× OFAB-100",
+            "roles": ["bomb"],
+            "weapons": [{"id": "su_ofab100_120", "name": "OFAB-100", "count": 6}],
+            "mass_kg": 684.0,
+            "cd0Delta": 0.003872
+          },
+          {
+            "id": "fab_250_270_slot7",
+            "name": "OFAB-250-270",
+            "roles": ["bomb"],
+            "weapons": [{"id": "su_fab250_270", "name": "OFAB-250-270", "count": 1}],
+            "mass_kg": 268.0,
+            "cd0Delta": 0.001565
+          },
+          {
+            "id": "fab_250_270_x5_slot7",
+            "name": "5× OFAB-250-270",
+            "roles": ["bomb"],
+            "weapons": [{"id": "su_fab250_270", "name": "OFAB-250-270", "count": 5}],
+            "mass_kg": 1340.0,
+            "cd0Delta": 0.007825
+          },
+          {
+            "id": "fab_250m_62_slot7",
+            "name": "FAB-250M-62",
+            "roles": ["bomb"],
+            "weapons": [{"id": "su_fab_250m_62", "name": "FAB-250M-62", "count": 1}],
+            "mass_kg": 227.0,
+            "cd0Delta": 0.000415
+          },
+          {
+            "id": "fab_250sh_slot7",
+            "name": "OFAB-250Sh",
+            "roles": ["bomb"],
+            "weapons": [{"id": "su_ofab250sh", "name": "OFAB-250Sh", "count": 1}],
+            "mass_kg": 275.0,
+            "cd0Delta": 0.001129
+          },
+          {
+            "id": "fab_500m_62_slot7",
+            "name": "FAB-500M-62",
+            "roles": ["bomb"],
+            "weapons": [{"id": "su_fab_500m_62t", "name": "FAB-500M-62", "count": 1}],
+            "mass_kg": 508.3,
+            "cd0Delta": 0.001565
+          },
+          {
+            "id": "fab_500sh_slot7",
+            "name": "FAB-500Sh",
+            "roles": ["bomb"],
+            "weapons": [{"id": "su_fab500sh", "name": "FAB-500Sh", "count": 1}],
+            "mass_kg": 515.0,
+            "cd0Delta": 0.001565
+          },
+          {
+            "id": "zb_500_slot7",
+            "name": "ZB-500",
+            "roles": ["bomb"],
+            "weapons": [{"id": "su_zb_500", "name": "ZB-500", "count": 1}],
+            "mass_kg": 374.0,
+            "cd0Delta": 0.001129
+          }
+        ]
+      },
+      {
+        "index": 8,
+        "order": 6,
+        "side": "right",
+        "presets": [
+          {
+            "id": "r73",
+            "name": "R-73E",
+            "roles": ["aam"],
+            "weapons": [{"id": "su_r_73e", "name": "R-73E", "count": 1}],
+            "mass_kg": 105.0,
+            "cd0Delta": 0.000242
+          },
+          {
+            "id": "r27r_slot8",
+            "name": "R-27R1",
+            "roles": ["aam"],
+            "weapons": [{"id": "su_r_27r1", "name": "R-27R1", "count": 1}],
+            "mass_kg": 253.0,
+            "cd0Delta": 0.00029
+          },
+          {
+            "id": "r27er_slot8",
+            "name": "R-27ER1",
+            "roles": ["aam"],
+            "weapons": [{"id": "su_r_27er1", "name": "R-27ER1", "count": 1}],
+            "mass_kg": 350.0,
+            "cd0Delta": 0.00029
+          },
+          {
+            "id": "r27t_slot8",
+            "name": "R-27T1",
+            "roles": ["aam"],
+            "weapons": [{"id": "su_r_27t1", "name": "R-27T1", "count": 1}],
+            "mass_kg": 245.5,
+            "cd0Delta": 0.00029
+          },
+          {
+            "id": "r27et_slot8",
+            "name": "R-27ET1",
+            "roles": ["aam"],
+            "weapons": [{"id": "su_r_27et1", "name": "R-27ET1", "count": 1}],
+            "mass_kg": 343.0,
+            "cd0Delta": 0.00029
+          },
+          {
+            "id": "ofab_100_x6_slot8",
+            "name": "6× OFAB-100",
+            "roles": ["bomb"],
+            "weapons": [{"id": "su_ofab100_120", "name": "OFAB-100", "count": 6}],
+            "mass_kg": 684.0,
+            "cd0Delta": 0.003872
+          },
+          {
+            "id": "fab_250_270_slot8",
+            "name": "OFAB-250-270",
+            "roles": ["bomb"],
+            "weapons": [{"id": "su_fab250_270", "name": "OFAB-250-270", "count": 1}],
+            "mass_kg": 268.0,
+            "cd0Delta": 0.001565
+          },
+          {
+            "id": "fab_250_270_x6_slot8",
+            "name": "6× OFAB-250-270",
+            "roles": ["bomb"],
+            "weapons": [{"id": "su_fab250_270", "name": "OFAB-250-270", "count": 6}],
+            "mass_kg": 1608.0,
+            "cd0Delta": 0.00939
+          },
+          {
+            "id": "fab_250m_62_slot8",
+            "name": "FAB-250M-62",
+            "roles": ["bomb"],
+            "weapons": [{"id": "su_fab_250m_62", "name": "FAB-250M-62", "count": 1}],
+            "mass_kg": 227.0,
+            "cd0Delta": 0.000415
+          },
+          {
+            "id": "fab_250sh_slot8",
+            "name": "OFAB-250Sh",
+            "roles": ["bomb"],
+            "weapons": [{"id": "su_ofab250sh", "name": "OFAB-250Sh", "count": 1}],
+            "mass_kg": 275.0,
+            "cd0Delta": 0.001129
+          },
+          {
+            "id": "fab_500m_62_slot8",
+            "name": "FAB-500M-62",
+            "roles": ["bomb"],
+            "weapons": [{"id": "su_fab_500m_62t", "name": "FAB-500M-62", "count": 1}],
+            "mass_kg": 508.3,
+            "cd0Delta": 0.001565
+          },
+          {
+            "id": "fab_500sh_slot8",
+            "name": "FAB-500Sh",
+            "roles": ["bomb"],
+            "weapons": [{"id": "su_fab500sh", "name": "FAB-500Sh", "count": 1}],
+            "mass_kg": 515.0,
+            "cd0Delta": 0.001565
+          },
+          {
+            "id": "zb_500_slot8",
+            "name": "ZB-500",
+            "roles": ["bomb"],
+            "weapons": [{"id": "su_zb_500", "name": "ZB-500", "count": 1}],
+            "mass_kg": 374.0,
+            "cd0Delta": 0.001129
+          },
+          {
+            "id": "s_8ko_slot8",
+            "name": "20× S-8KO",
+            "roles": ["rocket"],
+            "weapons": [{"id": "su_s_8ko_rocket", "name": "S-8KO", "count": 20}],
+            "mass_kg": 376.0,
+            "cd0Delta": 0.000161
+          },
+          {
+            "id": "c13_slot8",
+            "name": "5× S-13OF",
+            "roles": ["rocket"],
+            "weapons": [{"id": "su_s_13of_rocket", "name": "S-13OF", "count": 5}],
+            "mass_kg": 505.0,
+            "cd0Delta": 8.1e-05
+          },
+          {
+            "id": "s_25o_2_slot8",
+            "name": "S-25O",
+            "roles": ["rocket"],
+            "weapons": [{"id": "su_s_25o_rocket", "name": "S-25O", "count": 1}],
+            "mass_kg": 370.0,
+            "cd0Delta": 0.000177
+          },
+          {
+            "id": "s_25of_2_slot8",
+            "name": "S-25OF",
+            "roles": ["rocket"],
+            "weapons": [{"id": "su_s_25of_rocket", "name": "S-25OF", "count": 1}],
+            "mass_kg": 367.0,
+            "cd0Delta": 0.000177
+          },
+          {
+            "id": "s_25ofm_2_slot8",
+            "name": "S-25OFM",
+            "roles": ["rocket"],
+            "weapons": [{"id": "su_s_25ofm_rocket", "name": "S-25OFM", "count": 1}],
+            "mass_kg": 367.0,
+            "cd0Delta": 0.000177
+          },
+          {
+            "id": "fab_250_270_slot8_x2",
+            "name": "2× OFAB-250-270",
+            "roles": ["bomb"],
+            "weapons": [{"id": "su_fab250_270", "name": "OFAB-250-270", "count": 2}],
+            "mass_kg": 536.0,
+            "cd0Delta": 0.00313
+          },
+          {
+            "id": "fab_250m_62_slot8_x2",
+            "name": "2× FAB-250M-62",
+            "roles": ["bomb"],
+            "weapons": [{"id": "su_fab_250m_62", "name": "FAB-250M-62", "count": 2}],
+            "mass_kg": 454.0,
+            "cd0Delta": 0.000829
+          },
+          {
+            "id": "fab_250sh_slot8_x2",
+            "name": "2× OFAB-250Sh",
+            "roles": ["bomb"],
+            "weapons": [{"id": "su_ofab250sh", "name": "OFAB-250Sh", "count": 2}],
+            "mass_kg": 550.0,
+            "cd0Delta": 0.002259
+          },
+          {
+            "id": "fab_500m_62_slot8_x2",
+            "name": "2× FAB-500M-62",
+            "roles": ["bomb"],
+            "weapons": [{"id": "su_fab_500m_62t", "name": "FAB-500M-62", "count": 2}],
+            "mass_kg": 1016.6,
+            "cd0Delta": 0.00313
+          },
+          {
+            "id": "fab_500sh_slot8_x2",
+            "name": "2× FAB-500Sh",
+            "roles": ["bomb"],
+            "weapons": [{"id": "su_fab500sh", "name": "FAB-500Sh", "count": 2}],
+            "mass_kg": 1030.0,
+            "cd0Delta": 0.00313
+          },
+          {
+            "id": "zb_500_slot8_x2",
+            "name": "2× ZB-500",
+            "roles": ["bomb"],
+            "weapons": [{"id": "su_zb_500", "name": "ZB-500", "count": 2}],
+            "mass_kg": 748.0,
+            "cd0Delta": 0.002259
+          },
+          {
+            "id": "s_8ko_slot8_x2",
+            "name": "40× S-8KO",
+            "roles": ["rocket"],
+            "weapons": [{"id": "su_s_8ko_rocket", "name": "S-8KO", "count": 40}],
+            "mass_kg": 752.0,
+            "cd0Delta": 0.000323
+          },
+          {
+            "id": "c13_slot8_x2",
+            "name": "10× S-13OF",
+            "roles": ["rocket"],
+            "weapons": [{"id": "su_s_13of_rocket", "name": "S-13OF", "count": 10}],
+            "mass_kg": 1010.0,
+            "cd0Delta": 0.000161
+          },
+          {
+            "id": "s_25o_2_slot8_x2",
+            "name": "2× S-25O",
+            "roles": ["rocket"],
+            "weapons": [{"id": "su_s_25o_rocket", "name": "S-25O", "count": 2}],
+            "mass_kg": 740.0,
+            "cd0Delta": 0.000355
+          },
+          {
+            "id": "s_25of_2_slot8_x2",
+            "name": "2× S-25OF",
+            "roles": ["rocket"],
+            "weapons": [{"id": "su_s_25of_rocket", "name": "S-25OF", "count": 2}],
+            "mass_kg": 734.0,
+            "cd0Delta": 0.000355
+          },
+          {
+            "id": "s_25ofm_2_slot8_x2",
+            "name": "2× S-25OFM",
+            "roles": ["rocket"],
+            "weapons": [{"id": "su_s_25ofm_rocket", "name": "S-25OFM", "count": 2}],
+            "mass_kg": 734.0,
+            "cd0Delta": 0.000355
+          }
+        ]
+      },
+      {
+        "index": 9,
+        "order": 4,
+        "side": "right",
+        "presets": [
+          {
+            "id": "r73",
+            "name": "R-73E",
+            "roles": ["aam"],
+            "weapons": [{"id": "su_r_73e", "name": "R-73E", "count": 1}],
+            "mass_kg": 105.0,
+            "cd0Delta": 0.000242
+          },
+          {
+            "id": "fab_100_slot9",
+            "name": "OFAB-100",
+            "roles": ["bomb"],
+            "weapons": [{"id": "su_ofab100_120", "name": "OFAB-100", "count": 1}],
+            "mass_kg": 114.0,
+            "cd0Delta": 0.000645
+          },
+          {
+            "id": "fab_250_270_slot9",
+            "name": "OFAB-250-270",
+            "roles": ["bomb"],
+            "weapons": [{"id": "su_fab250_270", "name": "OFAB-250-270", "count": 1}],
+            "mass_kg": 268.0,
+            "cd0Delta": 0.001565
+          }
+        ]
+      },
+      {
+        "index": 10,
+        "order": 2,
+        "side": "right",
+        "presets": [
+          {
+            "id": "r73_default",
+            "name": "R-73E",
+            "roles": ["aam"],
+            "weapons": [{"id": "su_r_73e_default", "name": "R-73E", "count": 1}],
+            "mass_kg": 105.0,
+            "cd0Delta": 0.000242
+          }
+        ]
+      }
+    ]
+  }
+}

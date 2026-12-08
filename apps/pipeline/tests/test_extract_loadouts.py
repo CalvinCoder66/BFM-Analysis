@@ -124,15 +124,22 @@ def test_quick_picks_start_clean_and_total_their_presets() -> None:
     assert data.rule_breaks == []
 
 
-@pytest.mark.parametrize(('max_load', 'breaks'), [(3200.0, False), (3000.0, True)])
-def test_load_limit_leaves_out_drop_tank_fuel(max_load: float, breaks: bool) -> None:
-    # The default load is 4,836 kg with 2 × 863 kg of tank fuel, 3,110 kg without it.
+def test_load_limit_leaves_out_drop_tank_fuel() -> None:
+    # The default load is 4,836 kg with 2 × 863 kg of tank fuel: 3,110 kg against the limit.
     unit = copy.deepcopy(FIXTURE['unit'])
-    unit['WeaponSlots']['maxloadMass'] = max_load
+    unit['WeaponSlots']['maxloadMass'] = 3200.0
     data = extract(unit)
     default = next(lo for lo in data.loadouts if lo.id == 'f_14d_default')
     assert default.mass_kg == pytest.approx(4836.0, abs=0.1)
-    assert bool(rule_breaks(data.stores, default.selection)) is breaks
+    assert data.rule_breaks == []
+
+
+def test_game_loadouts_that_break_a_rule_are_left_out() -> None:
+    unit = copy.deepcopy(FIXTURE['unit'])
+    unit['WeaponSlots']['maxloadMass'] = 3000.0
+    data = extract(unit)
+    assert 'f_14d_default' not in [lo.id for lo in data.loadouts]
+    assert data.rule_breaks == ['f_14d_default: 3110 kg over the 3000 kg maximum load']
 
 
 def test_rule_breaks_report_bans_either_way_and_missing_needs() -> None:

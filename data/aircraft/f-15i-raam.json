@@ -1,0 +1,2827 @@
+{
+  "id": "f-15i-raam",
+  "name": "F-15I Ra’am",
+  "nation": "Israel",
+  "br": 14.0,
+  "variants": [{"id": "f_15i_raam", "name": "F-15I Ra’am", "nation": "Israel", "br": 14.0}],
+  "source": "datamine",
+  "gamePatch": "2.59.0.65",
+  "provenance": {
+    "datamineRef": "2.59.0.65",
+    "commit": "95071962947ba68093e0cbdca0dacc743e1ec176",
+    "validated": false
+  },
+  "notes": "Generated from the War Thunder datamine (2.59.0.65) by apps/pipeline; do not edit by hand. Lift and drag follow the polar reduction fitted to the Typhoon FGR.4 (the Gripen C makes about 22% more lift than it predicts); store drag is unvalidated. See docs/FINDINGS.md.",
+  "wingArea_m2": 56.46,
+  "emptyMass_kg": 15581.1,
+  "internalFuel_kg": 6103.0,
+  "gLimits": {"wingBreakLoad_N": 2380000.0, "fcs": 12.0, "instructorFraction": 1.0},
+  "maxIas_kmh": 1629.0,
+  "maxMach": 2.55,
+  "aero": {
+    "mach": [0.0, 0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9, 1.0, 1.1, 1.2, 1.3, 1.4, 1.5, 1.6, 1.7, 1.8, 1.9, 2.0, 2.1, 2.2, 2.3, 2.4],
+    "clMax": [1.1787, 1.1787, 1.1787, 1.1787, 1.2099, 1.2765, 1.3379, 1.3524, 1.3311, 1.3115, 1.2918, 1.2701, 1.2469, 1.2238, 1.2006, 1.1774, 1.1542, 1.1311, 1.1079, 1.0847, 1.0615, 1.0383, 1.0151, 0.992, 0.9688],
+    "cd0": [0.01874, 0.01874, 0.01874, 0.01874, 0.01874, 0.01874, 0.01874, 0.01874, 0.01874, 0.02122, 0.03538, 0.04735, 0.04878, 0.04841, 0.04804, 0.04768, 0.04731, 0.04695, 0.04658, 0.04622, 0.04585, 0.04548, 0.04512, 0.04475, 0.04439],
+    "k": [0.1317, 0.1317, 0.1317, 0.1317, 0.1358, 0.1571, 0.1712, 0.1719, 0.1725, 0.1732, 0.1739, 0.1745, 0.1752, 0.1758, 0.1765, 0.1771, 0.1778, 0.1785, 0.1791, 0.1798, 0.1804, 0.1811, 0.1818, 0.1824, 0.1831]
+  },
+  "thrust": {
+    "altitude_m": [0.0, 1000.0, 2000.0, 3000.0, 4000.0, 5000.0, 6000.0, 7000.0, 8000.0, 9000.0, 10000.0, 11000.0, 12000.0, 13000.0, 14000.0, 15000.0],
+    "mach": [0.0, 0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9, 1.0, 1.1, 1.2, 1.3, 1.4, 1.5, 1.6, 1.7, 1.8, 1.9, 2.0, 2.1, 2.2, 2.3, 2.4],
+    "afterburner_N": [
+      [206599, 212538, 219611, 229674, 239931, 250821, 266244, 283972, 304445, 322243, 336855, 339344, 332377, 318968, 311505, 304860, 299235, 293645, 284758, 275443, 266256, 257199, 248271, 247918, 247918],
+      [190759, 197446, 204950, 214805, 225173, 235994, 249936, 265193, 282436, 297887, 312413, 321754, 325175, 321131, 318700, 316242, 311321, 306400, 298991, 290377, 281847, 273402, 265041, 262610, 262610],
+      [174920, 182332, 190275, 199870, 210223, 221073, 233542, 246632, 260836, 273807, 286215, 300173, 311350, 315491, 318985, 322072, 318486, 314605, 309002, 301423, 293875, 286357, 278869, 274730, 274730],
+      [159081, 167195, 175588, 184874, 195095, 206010, 217069, 228272, 239620, 250054, 259731, 275412, 291321, 302429, 312239, 320559, 320508, 318030, 314567, 308352, 302105, 295826, 289515, 284280, 284280],
+      [141864, 148875, 156526, 166055, 176458, 187633, 198972, 210476, 222144, 234355, 247219, 264497, 283492, 296972, 309171, 318205, 321638, 321171, 320549, 316455, 312360, 308265, 304170, 300075, 299637],
+      [124648, 130579, 137356, 146785, 157026, 168115, 179388, 190844, 202484, 215302, 230326, 248476, 268854, 284643, 299109, 308565, 314696, 315700, 316683, 314723, 312043, 309374, 306714, 304065, 303011],
+      [107431, 112307, 118101, 127103, 136848, 147519, 158392, 169466, 180740, 193204, 209396, 227701, 248445, 265793, 281886, 291784, 299958, 301919, 303880, 303625, 301664, 299702, 297741, 295780, 294403],
+      [97101, 101537, 106940, 116114, 125884, 136528, 147159, 157927, 169354, 181487, 196859, 213454, 232232, 249381, 264821, 276153, 286364, 290555, 294691, 296849, 294775, 292705, 290639, 288577, 286519],
+      [86771, 90777, 95724, 104880, 114510, 124940, 135317, 145795, 157329, 169477, 184063, 199388, 216399, 232813, 247087, 258822, 269093, 275699, 281167, 286120, 284049, 281984, 279925, 277873, 275826],
+      [76442, 80026, 84470, 93421, 102755, 112792, 122860, 133065, 144642, 157176, 170984, 185428, 200875, 216335, 229082, 240029, 249971, 257853, 263886, 269782, 269393, 267444, 265501, 263566, 261637],
+      [65423, 68363, 71810, 78629, 85903, 94268, 102922, 111988, 123085, 135973, 150642, 166327, 180745, 195177, 205440, 215317, 227373, 238186, 246263, 254135, 257859, 257895, 257918, 257927, 257923],
+      [54404, 56716, 59286, 64232, 69599, 76346, 83461, 91214, 101056, 113509, 127737, 143335, 156300, 167999, 177131, 185347, 197359, 209151, 217878, 226338, 232948, 234155, 235331, 236474, 237584],
+      [43386, 45112, 46983, 50358, 54159, 59430, 65104, 71502, 80165, 91706, 104977, 119537, 129708, 137487, 145316, 153217, 163819, 173892, 181972, 189715, 195821, 197429, 198985, 200489, 201942],
+      [38565, 40036, 41573, 44014, 47007, 51973, 57674, 64667, 73207, 83702, 94775, 106274, 115782, 124137, 131821, 139442, 147703, 155456, 161203, 166655, 170848, 171678, 172465, 173209, 173909],
+      [33744, 34959, 36173, 37769, 40025, 44681, 50286, 57517, 65617, 74791, 83719, 92476, 101369, 110245, 117790, 125149, 131420, 137196, 140894, 144341, 146866, 147032, 147163, 147260, 147322],
+      [28924, 29882, 30782, 31624, 33213, 37554, 42938, 50050, 57395, 64972, 71809, 78143, 86469, 95809, 103223, 110339, 114969, 119113, 121046, 122772, 123874, 123489, 123079, 122642, 122180]
+    ],
+    "military_N": [
+      [149061, 144496, 141440, 140984, 141198, 141795, 143621, 145876, 148615, 152883, 157821, 164213, 165904, 164078, 160536, 157818, 157209, 156601, 155209, 153687, 152165, 150643, 149122, 149061, 149061],
+      [137633, 134323, 132063, 131762, 132090, 132734, 134238, 135980, 138086, 141088, 144508, 149022, 151147, 150245, 148392, 146577, 146577, 146577, 145980, 145077, 144174, 143272, 142369, 142105, 142105],
+      [126205, 124123, 122678, 122529, 122968, 123712, 124896, 126180, 127667, 129538, 131620, 134283, 136142, 136142, 135765, 135170, 135722, 136317, 136503, 136206, 135908, 135611, 135314, 135149, 135149],
+      [114777, 113895, 113286, 113286, 113832, 114713, 115595, 116476, 117358, 118240, 119121, 120003, 120884, 121766, 122648, 123529, 124641, 125816, 126774, 127068, 127362, 127656, 127950, 128193, 128193],
+      [102355, 101484, 100865, 100865, 101367, 102238, 103109, 103980, 104850, 105721, 106592, 107463, 108334, 109205, 110076, 110947, 111875, 112843, 113783, 113783, 113783, 113783, 113783, 113783, 113783],
+      [89934, 89074, 88443, 88443, 88902, 89762, 90622, 91482, 92342, 93202, 94062, 94922, 95782, 96642, 97502, 98362, 99184, 99948, 100712, 100635, 100348, 100062, 99775, 99488, 99374],
+      [77512, 76663, 76021, 76021, 76436, 77285, 78134, 78983, 79832, 80681, 81530, 82379, 83228, 84077, 84926, 85775, 86568, 87134, 87700, 87626, 87060, 86494, 85928, 85362, 84965],
+      [70059, 69360, 68847, 68987, 69435, 70273, 71296, 72413, 73777, 75144, 76261, 77379, 78496, 78850, 78570, 78934, 79493, 79683, 79869, 79847, 79382, 78916, 78451, 77985, 77520],
+      [62606, 62055, 61666, 61942, 62434, 63260, 64412, 65790, 67601, 69529, 70916, 72294, 73671, 74012, 72635, 72204, 72480, 72402, 72218, 72023, 71655, 71288, 70920, 70553, 70186],
+      [55153, 54745, 54477, 54885, 55432, 56247, 57481, 59111, 61300, 63745, 65492, 67123, 68753, 69572, 67127, 65587, 65587, 65293, 64749, 64206, 63879, 63608, 63336, 63064, 62793],
+      [47203, 46801, 46496, 46764, 47148, 47818, 48778, 50117, 51922, 54065, 55625, 56965, 57838, 58609, 57002, 55607, 55339, 54990, 54454, 53919, 53523, 53255, 52987, 52719, 52451],
+      [39253, 38857, 38523, 38655, 38880, 39407, 40121, 41176, 42603, 44450, 45834, 46889, 47203, 47203, 46553, 45761, 45217, 44689, 44162, 43634, 43167, 42903, 42639, 42375, 42111],
+      [31303, 30907, 30558, 30558, 30650, 31046, 31581, 32373, 33536, 35119, 36239, 37030, 36709, 35917, 35775, 35775, 35032, 34255, 33727, 33200, 32733, 32469, 32205, 31941, 31677],
+      [27825, 27429, 27064, 26932, 26955, 27483, 28057, 28716, 29624, 30811, 31689, 32349, 32267, 31871, 31908, 32040, 31430, 30777, 30249, 29721, 29254, 28991, 28727, 28463, 28199],
+      [24347, 23951, 23570, 23307, 23259, 23919, 24532, 25060, 25712, 26503, 27140, 27668, 27825, 27825, 28041, 28305, 27827, 27299, 26771, 26243, 25776, 25512, 25249, 24985, 24721],
+      [20869, 20473, 20077, 19681, 19564, 20355, 21008, 21404, 21799, 22195, 22591, 22987, 23383, 23779, 24175, 24570, 24224, 23821, 23293, 22765, 22298, 22034, 21770, 21507, 21243]
+    ]
+  },
+  "loadouts": [
+    {
+      "id": "f_15i_raam_aim_9l",
+      "name": "4× AIM-9L, 4× Flares/Chaff",
+      "mass_kg": 408.8,
+      "cd0Delta": 0.00128,
+      "selection": {
+        "1": "aim_9l_default",
+        "3": "aim_9l_slot3",
+        "6": "ltc_left",
+        "8": "ltc_right",
+        "11": "aim_9l_slot11",
+        "13": "aim_9l_default"
+      }
+    },
+    {"id": "clean", "name": "Clean", "mass_kg": 0.0, "cd0Delta": 0.0, "selection": {}},
+    {
+      "id": "f_15i_raam_default",
+      "name": "2× AIM-9L, 3× Drop tank, 2× AIM-120B, 2× CFT, 4× Flares/Chaff",
+      "mass_kg": 11803.4,
+      "cd0Delta": 0.00376,
+      "selection": {
+        "1": "aim_9l_default",
+        "2": "ptb_left",
+        "3": "aim_120b_slot3_default",
+        "5": "fueltank_fuse_slot5",
+        "6": "ltc_left",
+        "7": "ptb_fuse",
+        "8": "ltc_right",
+        "9": "fueltank_fuse_slot9",
+        "11": "aim_120b_slot11_default",
+        "12": "ptb_right",
+        "13": "aim_9l_default"
+      }
+    },
+    {
+      "id": "f_15i_raam_aim_9m",
+      "name": "4× AIM-9M, 4× Flares/Chaff",
+      "mass_kg": 408.8,
+      "cd0Delta": 0.00128,
+      "selection": {
+        "1": "aim_9m_slot1",
+        "3": "aim_9m_slot3",
+        "6": "ltc_left",
+        "8": "ltc_right",
+        "11": "aim_9m_slot11",
+        "13": "aim_9m_slot13"
+      }
+    },
+    {
+      "id": "f_15i_raam_aim_7m",
+      "name": "4× AIM-7M, 4× Flares/Chaff",
+      "mass_kg": 996.2,
+      "cd0Delta": 0.00128,
+      "selection": {"4": "aim_7m_tank_slot4", "6": "ltc_left", "8": "ltc_right", "10": "aim_7m_tank_slot10"}
+    },
+    {
+      "id": "f_15i_raam_aim_120",
+      "name": "8× AIM-120B",
+      "mass_kg": 1252.0,
+      "cd0Delta": 0.002552,
+      "selection": {
+        "1": "aim_120b_slot1",
+        "3": "aim_120b_slot3_default",
+        "4": "aim_120b_tank_slot4",
+        "10": "aim_120b_tank_slot10",
+        "11": "aim_120b_slot11_default",
+        "13": "aim_120b_slot13"
+      }
+    },
+    {
+      "id": "f_15i_raam_aim_120_ltc",
+      "name": "8× AIM-120B, 4× Flares/Chaff",
+      "mass_kg": 1322.8,
+      "cd0Delta": 0.002556,
+      "selection": {
+        "1": "aim_120b_slot1",
+        "3": "aim_120b_slot3_default",
+        "4": "aim_120b_tank_slot4",
+        "6": "ltc_left",
+        "8": "ltc_right",
+        "10": "aim_120b_tank_slot10",
+        "11": "aim_120b_slot11_default",
+        "13": "aim_120b_slot13"
+      }
+    },
+    {
+      "id": "f_15i_raam_aim_120c",
+      "name": "8× AIM-120C-5",
+      "mass_kg": 1292.0,
+      "cd0Delta": 0.002552,
+      "selection": {
+        "1": "aim_120c_slot1",
+        "3": "aim_120c_slot3_default",
+        "4": "aim_120c_tank_slot4",
+        "10": "aim_120c_tank_slot10",
+        "11": "aim_120c_slot11_default",
+        "13": "aim_120c_slot13"
+      }
+    },
+    {
+      "id": "f_15i_raam_aim_120c_ltc",
+      "name": "8× AIM-120C-5, 4× Flares/Chaff",
+      "mass_kg": 1362.8,
+      "cd0Delta": 0.002556,
+      "selection": {
+        "1": "aim_120c_slot1",
+        "3": "aim_120c_slot3_default",
+        "4": "aim_120c_tank_slot4",
+        "6": "ltc_left",
+        "8": "ltc_right",
+        "10": "aim_120c_tank_slot10",
+        "11": "aim_120c_slot11_default",
+        "13": "aim_120c_slot13"
+      }
+    },
+    {
+      "id": "f_15i_raam_agm_65d",
+      "name": "6× AGM-65D, 4× Flares/Chaff",
+      "mass_kg": 1431.6,
+      "cd0Delta": 0.000376,
+      "selection": {"2": "agm_65d_x3", "6": "ltc_left", "8": "ltc_right", "12": "agm_65d_x3"}
+    },
+    {
+      "id": "f_15i_raam_mk82",
+      "name": "24× MK82 500 lb, 4× Flares/Chaff",
+      "mass_kg": 5852.4,
+      "cd0Delta": 0.010928,
+      "selection": {
+        "2": "mer_mk82_x6_slot2",
+        "5": "us_mk82_x6_tank_slot5",
+        "6": "ltc_left",
+        "8": "ltc_right",
+        "9": "us_mk82_x6_tank_slot9",
+        "12": "mer_mk82_x6_slot12"
+      }
+    },
+    {
+      "id": "f_15i_raam_mk82_snakeye",
+      "name": "24× Mk 82 Snakeye, 4× Flares/Chaff",
+      "mass_kg": 6166.8,
+      "cd0Delta": 0.010928,
+      "selection": {
+        "2": "mer_mk82_snakeye_x6_slot2",
+        "5": "us_mk82_x6_snakeye_tank_slot5",
+        "6": "ltc_left",
+        "8": "ltc_right",
+        "9": "us_mk82_x6_snakeye_tank_slot9",
+        "12": "mer_mk82_snakeye_x6_slot12"
+      }
+    },
+    {
+      "id": "f_15i_raam_mk84",
+      "name": "7× MK84 2000 lb, 4× Flares/Chaff",
+      "mass_kg": 6326.0,
+      "cd0Delta": 0.009837,
+      "selection": {
+        "2": "us_mk84_slot2",
+        "5": "us_mk84_tank_slot5",
+        "6": "ltc_left",
+        "7": "us_mk84_slot7",
+        "8": "ltc_right",
+        "9": "us_mk84_tank_slot9",
+        "12": "us_mk84_slot12"
+      }
+    },
+    {
+      "id": "f_15i_raam_mk84_air",
+      "name": "7× Mk 84 Air, 4× Flares/Chaff",
+      "mass_kg": 6326.0,
+      "cd0Delta": 0.009837,
+      "selection": {
+        "2": "us_mk84_air_slot2",
+        "5": "us_mk84_air_tank_slot5",
+        "6": "ltc_left",
+        "7": "us_mk84_air_slot7",
+        "8": "ltc_right",
+        "9": "us_mk84_air_tank_slot9",
+        "12": "us_mk84_air_slot12"
+      }
+    },
+    {
+      "id": "f_15i_raam_gbu_38",
+      "name": "9× GBU-38 JDAM, 4× Flares/Chaff",
+      "mass_kg": 2348.7,
+      "cd0Delta": 0.004101,
+      "selection": {
+        "2": "us_gbu_38_slot2",
+        "5": "us_gbu_38_slot5",
+        "6": "ltc_left",
+        "7": "us_gbu_38_slot7",
+        "8": "ltc_right",
+        "9": "us_gbu_38_slot9",
+        "12": "us_gbu_38_slot12"
+      }
+    },
+    {
+      "id": "f_15i_raam_gbu_54",
+      "name": "9× GBU-54B LJDAM, 1× LANTIRN",
+      "mass_kg": 2558.7,
+      "cd0Delta": 0.004717,
+      "selection": {
+        "2": "us_gbu_54_slot2",
+        "5": "us_gbu_54_slot5",
+        "6": "lantirn",
+        "7": "us_gbu_54_slot7",
+        "9": "us_gbu_54_slot9",
+        "12": "us_gbu_54_slot12"
+      }
+    },
+    {
+      "id": "f_15i_raam_gbu_31",
+      "name": "7× GBU-31 JDAM, 4× Flares/Chaff",
+      "mass_kg": 6326.0,
+      "cd0Delta": 0.009837,
+      "selection": {
+        "2": "us_gbu_31_slot2",
+        "5": "us_gbu_31_slot5",
+        "6": "ltc_left",
+        "7": "us_gbu_31_slot7",
+        "8": "ltc_right",
+        "9": "us_gbu_31_slot9",
+        "12": "us_gbu_31_slot12"
+      }
+    },
+    {
+      "id": "f_15i_raam_gbu_39",
+      "name": "20× GBU-39, 4× Flares/Chaff",
+      "mass_kg": 3237.1,
+      "cd0Delta": 0.009109,
+      "selection": {
+        "5": "us_gbu_39_slot5",
+        "6": "ltc_left",
+        "7": "us_gbu_39_slot7",
+        "8": "ltc_right",
+        "9": "us_gbu_39_slot9"
+      }
+    },
+    {
+      "id": "f_15i_raam_gbu_62",
+      "name": "7× GBU-62 JDAM-ER, 4× Flares/Chaff",
+      "mass_kg": 2098.7,
+      "cd0Delta": 0.003189,
+      "selection": {
+        "2": "us_gbu_62_slot2",
+        "5": "us_gbu_62_slot5",
+        "6": "ltc_left",
+        "7": "us_gbu_62_slot7",
+        "8": "ltc_right",
+        "9": "us_gbu_62_slot9",
+        "12": "us_gbu_62_slot12"
+      }
+    },
+    {
+      "id": "f_15i_raam_gbu_62_ljdam",
+      "name": "7× GBU-62 LJDAM-ER, 1× LANTIRN",
+      "mass_kg": 2239.4,
+      "cd0Delta": 0.003805,
+      "selection": {
+        "2": "us_gbu_62_ljdam_slot2",
+        "5": "us_gbu_62_ljdam_slot5",
+        "6": "lantirn",
+        "7": "us_gbu_62_ljdam_slot7",
+        "9": "us_gbu_62_ljdam_slot9",
+        "12": "us_gbu_62_ljdam_slot12"
+      }
+    },
+    {
+      "id": "f_15i_raam_gbu_64",
+      "name": "7× GBU-64 JDAM-ER, 4× Flares/Chaff",
+      "mass_kg": 6979.8,
+      "cd0Delta": 0.009837,
+      "selection": {
+        "2": "us_gbu_64_slot2",
+        "5": "us_gbu_64_slot5",
+        "6": "ltc_left",
+        "7": "us_gbu_64_slot7",
+        "8": "ltc_right",
+        "9": "us_gbu_64_slot9",
+        "12": "us_gbu_64_slot12"
+      }
+    },
+    {
+      "id": "f_15i_raam_gbu_12",
+      "name": "11× GBU-12 Paveway II, 1× LANTIRN",
+      "mass_kg": 3260.0,
+      "cd0Delta": 0.005627,
+      "selection": {
+        "2": "us_gbu_12_slot2",
+        "5": "us_gbu_12_slot5",
+        "6": "lantirn",
+        "7": "us_gbu_12_slot7",
+        "9": "us_gbu_12_slot9",
+        "12": "us_gbu_12_slot12"
+      }
+    },
+    {
+      "id": "f_15i_raam_gbu_10",
+      "name": "5× GBU-10 Paveway II, 1× LANTIRN",
+      "mass_kg": 4931.0,
+      "cd0Delta": 0.00239,
+      "selection": {
+        "2": "us_gbu_10_slot2",
+        "5": "us_gbu_10_slot5",
+        "6": "lantirn",
+        "7": "us_gbu_10_slot7",
+        "9": "us_gbu_10_slot9",
+        "12": "us_gbu_10_slot12"
+      }
+    },
+    {
+      "id": "f_15i_raam_gbu_24",
+      "name": "7× EGBU-24B Paveway III, 1× LANTIRN",
+      "mass_kg": 7768.2,
+      "cd0Delta": 0.003805,
+      "selection": {
+        "2": "us_gbu_24_slot2",
+        "5": "us_gbu_24_slot5",
+        "6": "lantirn",
+        "7": "us_gbu_24_slot7",
+        "9": "us_gbu_24_slot9",
+        "12": "us_gbu_24_slot12"
+      }
+    },
+    {
+      "id": "f_15i_raam_gbu_15v2",
+      "name": "2× GBU-15(V)22/B, 4× Flares/Chaff, 1× ASW-55",
+      "mass_kg": 2347.4,
+      "cd0Delta": 0.002938,
+      "selection": {"2": "gbu15v2", "6": "ltc_left", "7": "is_asw_55_pod", "8": "ltc_right", "12": "gbu15v2"}
+    },
+    {
+      "id": "f_15i_raam_gbu_15v2_tutorial",
+      "name": "2× GBU-15(V)22/B, 1× ASW-55",
+      "mass_kg": 2276.6,
+      "cd0Delta": 0.002934,
+      "selection": {"2": "gbu15v2", "7": "is_asw_55_pod", "12": "gbu15v2"}
+    },
+    {
+      "id": "f_15i_raam_spice_250",
+      "name": "16× SPICE 250, 4× Flares/Chaff",
+      "mass_kg": 2738.8,
+      "cd0Delta": 0.007088,
+      "selection": {"5": "il_spice_250_slot5", "6": "ltc_left", "8": "ltc_right", "9": "il_spice_250_slot9"}
+    },
+    {
+      "id": "f_15i_raam_spice_1000",
+      "name": "7× SPICE 1000, 4× Flares/Chaff",
+      "mass_kg": 3500.8,
+      "cd0Delta": 0.002838,
+      "selection": {
+        "2": "spice_1000_slot2",
+        "5": "spice_1000_slot5",
+        "6": "ltc_left",
+        "7": "spice_1000_slot7",
+        "8": "ltc_right",
+        "9": "spice_1000_slot9",
+        "12": "spice_1000_slot12"
+      }
+    },
+    {
+      "id": "f_15i_raam_spice_2000",
+      "name": "5× SPICE 2000, 4× Flares/Chaff",
+      "mass_kg": 4920.8,
+      "cd0Delta": 0.003876,
+      "selection": {
+        "2": "spice_2000_slot2",
+        "5": "spice_2000_slot5",
+        "6": "ltc_left",
+        "7": "spice_2000_slot7",
+        "8": "ltc_right",
+        "9": "spice_2000_slot9",
+        "12": "spice_2000_slot12"
+      }
+    }
+  ],
+  "stores": {
+    "maxLoad_kg": 11793.0,
+    "maxLoadLeft_kg": 5896.0,
+    "maxLoadRight_kg": 5896.0,
+    "maxDisbalance_kg": 1900.0,
+    "dragValidated": false,
+    "slots": [
+      {
+        "index": 1,
+        "order": 1,
+        "side": "left",
+        "presets": [
+          {
+            "id": "aim_9l_default",
+            "name": "AIM-9L",
+            "roles": ["aam"],
+            "weapons": [{"id": "us_aim9l_sidewinder_default", "name": "AIM-9L", "count": 1}],
+            "mass_kg": 84.5,
+            "cd0Delta": 0.000319
+          },
+          {
+            "id": "aim_9m_slot1",
+            "name": "AIM-9M",
+            "roles": ["aam"],
+            "weapons": [{"id": "us_aim9m_sidewinder_default", "name": "AIM-9M", "count": 1}],
+            "mass_kg": 84.5,
+            "cd0Delta": 0.000319
+          },
+          {
+            "id": "aim_120b_slot1",
+            "name": "AIM-120B",
+            "roles": ["aam"],
+            "weapons": [{"id": "us_aim_120b", "name": "AIM-120B", "count": 1}],
+            "mass_kg": 156.5,
+            "cd0Delta": 0.000319
+          },
+          {
+            "id": "aim_120c_slot1",
+            "name": "AIM-120C-5",
+            "roles": ["aam"],
+            "weapons": [{"id": "us_aim_120c_5", "name": "AIM-120C-5", "count": 1}],
+            "mass_kg": 161.5,
+            "cd0Delta": 0.000319
+          }
+        ]
+      },
+      {
+        "index": 2,
+        "order": 3,
+        "side": "left",
+        "presets": [
+          {
+            "id": "mer_mk82_x6_slot2",
+            "name": "6× MK82 500 lb",
+            "roles": ["bomb"],
+            "weapons": [{"id": "us_500lb_mk_82_ldgp", "name": "MK82 500 lb", "count": 6}],
+            "mass_kg": 1445.4,
+            "cd0Delta": 0.002731
+          },
+          {
+            "id": "mer_mk82_snakeye_x6_slot2",
+            "name": "6× Mk 82 Snakeye",
+            "roles": ["bomb"],
+            "weapons": [{"id": "us_500lb_mk_82_ldgp_snakeye", "name": "Mk 82 Snakeye", "count": 6}],
+            "mass_kg": 1524.0,
+            "cd0Delta": 0.002731
+          },
+          {
+            "id": "us_mk84_slot2",
+            "name": "MK84 2000 lb",
+            "roles": ["bomb"],
+            "weapons": [{"id": "us_2000lb_mk_84_ldgp", "name": "MK84 2000 lb", "count": 1}],
+            "mass_kg": 893.6,
+            "cd0Delta": 0.001405
+          },
+          {
+            "id": "us_mk84_air_slot2",
+            "name": "Mk 84 Air",
+            "roles": ["bomb"],
+            "weapons": [{"id": "us_2000lb_mk_84_ldgp_air", "name": "Mk 84 Air", "count": 1}],
+            "mass_kg": 893.6,
+            "cd0Delta": 0.001405
+          },
+          {
+            "id": "us_gbu_12_slot2",
+            "name": "GBU-12 Paveway II",
+            "roles": ["bomb"],
+            "weapons": [{"id": "us_gbu_12_paveway_2", "name": "GBU-12 Paveway II", "count": 1}],
+            "mass_kg": 277.1,
+            "cd0Delta": 0.000455,
+            "bans": [
+              {"slot": 1, "preset": "aim_9l_default"},
+              {"slot": 1, "preset": "aim_9m_slot1"},
+              {"slot": 1, "preset": "aim_120b_slot1"},
+              {"slot": 1, "preset": "aim_120c_slot1"},
+              {"slot": 3, "preset": "aim_9l_slot3"},
+              {"slot": 3, "preset": "aim_9m_slot3"},
+              {"slot": 3, "preset": "aim_120b_slot3_default"},
+              {"slot": 3, "preset": "aim_120c_slot3_default"}
+            ],
+            "requires": [{"slot": 6, "preset": "lantirn"}]
+          },
+          {
+            "id": "us_gbu_10_slot2",
+            "name": "GBU-10 Paveway II",
+            "roles": ["bomb"],
+            "weapons": [{"id": "us_gbu_10_paveway_2", "name": "GBU-10 Paveway II", "count": 1}],
+            "mass_kg": 943.9,
+            "cd0Delta": 0.000354,
+            "bans": [
+              {"slot": 1, "preset": "aim_9l_default"},
+              {"slot": 1, "preset": "aim_9m_slot1"},
+              {"slot": 1, "preset": "aim_120b_slot1"},
+              {"slot": 1, "preset": "aim_120c_slot1"},
+              {"slot": 3, "preset": "aim_9l_slot3"},
+              {"slot": 3, "preset": "aim_9m_slot3"},
+              {"slot": 3, "preset": "aim_120b_slot3_default"},
+              {"slot": 3, "preset": "aim_120c_slot3_default"}
+            ]
+          },
+          {
+            "id": "us_gbu_24_slot2",
+            "name": "EGBU-24B Paveway III",
+            "roles": ["bomb"],
+            "weapons": [{"id": "us_2000lb_egbu_24_paveway_3", "name": "EGBU-24B Paveway III", "count": 1}],
+            "mass_kg": 1079.5,
+            "cd0Delta": 0.000455,
+            "bans": [
+              {"slot": 1, "preset": "aim_9l_default"},
+              {"slot": 1, "preset": "aim_9m_slot1"},
+              {"slot": 1, "preset": "aim_120b_slot1"},
+              {"slot": 1, "preset": "aim_120c_slot1"},
+              {"slot": 3, "preset": "aim_9l_slot3"},
+              {"slot": 3, "preset": "aim_9m_slot3"},
+              {"slot": 3, "preset": "aim_120b_slot3_default"},
+              {"slot": 3, "preset": "aim_120c_slot3_default"}
+            ],
+            "requires": [{"slot": 6, "preset": "lantirn"}]
+          },
+          {
+            "id": "gbu15v2",
+            "name": "GBU-15(V)22/B",
+            "roles": ["bomb"],
+            "weapons": [{"id": "us_2000lb_gbu_15v22", "name": "GBU-15(V)22/B", "count": 1}],
+            "mass_kg": 1110.8,
+            "cd0Delta": 0.001405,
+            "requires": [{"slot": 7, "preset": "is_asw_55_pod"}]
+          },
+          {
+            "id": "spice_1000_slot2",
+            "name": "SPICE 1000",
+            "roles": ["bomb"],
+            "weapons": [{"id": "il_spice_1000", "name": "SPICE 1000", "count": 1}],
+            "mass_kg": 490.0,
+            "cd0Delta": 0.000354
+          },
+          {
+            "id": "spice_2000_slot2",
+            "name": "SPICE 2000",
+            "roles": ["bomb"],
+            "weapons": [{"id": "il_spice_2000", "name": "SPICE 2000", "count": 1}],
+            "mass_kg": 970.0,
+            "cd0Delta": 0.000354
+          },
+          {
+            "id": "us_gbu_38_slot2",
+            "name": "GBU-38 JDAM",
+            "roles": ["bomb"],
+            "weapons": [{"id": "us_500lb_gbu38_usaf", "name": "GBU-38 JDAM", "count": 1}],
+            "mass_kg": 253.1,
+            "cd0Delta": 0.000455
+          },
+          {
+            "id": "us_gbu_54_slot2",
+            "name": "GBU-54B LJDAM",
+            "roles": ["bomb"],
+            "weapons": [{"id": "us_500lb_gbu_54b", "name": "GBU-54B LJDAM", "count": 1}],
+            "mass_kg": 260.8,
+            "cd0Delta": 0.000455
+          },
+          {
+            "id": "us_gbu_31_slot2",
+            "name": "GBU-31 JDAM",
+            "roles": ["bomb"],
+            "weapons": [{"id": "us_2000lb_gbu31_usaf", "name": "GBU-31 JDAM", "count": 1}],
+            "mass_kg": 893.6,
+            "cd0Delta": 0.001405
+          },
+          {
+            "id": "us_gbu_62_slot2",
+            "name": "GBU-62 JDAM-ER",
+            "roles": ["bomb"],
+            "weapons": [{"id": "us_500lb_gbu_62_jdam_er", "name": "GBU-62 JDAM-ER", "count": 1}],
+            "mass_kg": 289.7,
+            "cd0Delta": 0.000455
+          },
+          {
+            "id": "us_gbu_62_ljdam_slot2",
+            "name": "GBU-62 LJDAM-ER",
+            "roles": ["bomb"],
+            "weapons": [{"id": "us_500lb_gbu_62_ljdam_er", "name": "GBU-62 LJDAM-ER", "count": 1}],
+            "mass_kg": 289.7,
+            "cd0Delta": 0.000455,
+            "requires": [{"slot": 6, "preset": "lantirn"}]
+          },
+          {
+            "id": "us_gbu_64_slot2",
+            "name": "GBU-64 JDAM-ER",
+            "roles": ["bomb"],
+            "weapons": [{"id": "us_2000lb_gbu_64_jdam_er", "name": "GBU-64 JDAM-ER", "count": 1}],
+            "mass_kg": 987.0,
+            "cd0Delta": 0.001405
+          },
+          {
+            "id": "ptb_left",
+            "name": "Drop tank",
+            "roles": ["fuel"],
+            "weapons": [{"id": "us_610_gal_f_15_left_wing_dark", "name": "Drop tank", "count": 1}],
+            "mass_kg": 1936.2,
+            "fuel_kg": 1791.0,
+            "cd0Delta": 0.000496,
+            "bans": [
+              {"slot": 4, "preset": "aim_7m_slot4"},
+              {"slot": 4, "preset": "aim_7m_tank_slot4"},
+              {"slot": 10, "preset": "aim_7m_slot10"},
+              {"slot": 10, "preset": "aim_7m_tank_slot10"}
+            ],
+            "requires": [{"slot": 12, "preset": "ptb_right"}]
+          },
+          {
+            "id": "agm_65d",
+            "name": "AGM-65D",
+            "roles": ["agm"],
+            "weapons": [{"id": "us_agm_65d", "name": "AGM-65D", "count": 1}],
+            "mass_kg": 226.8,
+            "cd0Delta": 6.2e-05
+          },
+          {
+            "id": "agm_65d_x3",
+            "name": "3× AGM-65D",
+            "roles": ["agm"],
+            "weapons": [{"id": "us_agm_65d", "name": "AGM-65D", "count": 3}],
+            "mass_kg": 680.4,
+            "cd0Delta": 0.000186
+          }
+        ]
+      },
+      {
+        "index": 3,
+        "order": 5,
+        "side": "left",
+        "presets": [
+          {
+            "id": "aim_9l_slot3",
+            "name": "AIM-9L",
+            "roles": ["aam"],
+            "weapons": [{"id": "us_aim9l_sidewinder", "name": "AIM-9L", "count": 1}],
+            "mass_kg": 84.5,
+            "cd0Delta": 0.000319
+          },
+          {
+            "id": "aim_9m_slot3",
+            "name": "AIM-9M",
+            "roles": ["aam"],
+            "weapons": [{"id": "us_aim9m_sidewinder", "name": "AIM-9M", "count": 1}],
+            "mass_kg": 84.5,
+            "cd0Delta": 0.000319
+          },
+          {
+            "id": "aim_120b_slot3_default",
+            "name": "AIM-120B",
+            "roles": ["aam"],
+            "weapons": [{"id": "us_aim_120b_default", "name": "AIM-120B", "count": 1}],
+            "mass_kg": 156.5,
+            "cd0Delta": 0.000319
+          },
+          {
+            "id": "aim_120c_slot3_default",
+            "name": "AIM-120C-5",
+            "roles": ["aam"],
+            "weapons": [{"id": "us_aim_120c_5_default", "name": "AIM-120C-5", "count": 1}],
+            "mass_kg": 161.5,
+            "cd0Delta": 0.000319
+          }
+        ]
+      },
+      {
+        "index": 4,
+        "order": 7,
+        "side": "centre",
+        "presets": [
+          {
+            "id": "aim_7m_slot4",
+            "name": "2× AIM-7M",
+            "roles": ["aam"],
+            "weapons": [{"id": "us_aim7m_sparrow_f_15", "name": "AIM-7M", "count": 2}],
+            "mass_kg": 462.7,
+            "cd0Delta": 0.000638
+          },
+          {
+            "id": "aim_7m_tank_slot4",
+            "name": "2× AIM-7M",
+            "roles": ["aam"],
+            "weapons": [{"id": "us_aim7m_sparrow_f_15", "name": "AIM-7M", "count": 2}],
+            "mass_kg": 462.7,
+            "cd0Delta": 0.000638,
+            "bans": [
+              {"slot": 10, "preset": "aim_7m_slot10"},
+              {"slot": 10, "preset": "aim_120b_slot10"},
+              {"slot": 10, "preset": "aim_120c_slot10"}
+            ]
+          },
+          {
+            "id": "aim_120b_slot4",
+            "name": "2× AIM-120B",
+            "roles": ["aam"],
+            "weapons": [{"id": "us_aim_120b", "name": "AIM-120B", "count": 2}],
+            "mass_kg": 313.0,
+            "cd0Delta": 0.000638
+          },
+          {
+            "id": "aim_120b_tank_slot4",
+            "name": "2× AIM-120B",
+            "roles": ["aam"],
+            "weapons": [{"id": "us_aim_120b", "name": "AIM-120B", "count": 2}],
+            "mass_kg": 313.0,
+            "cd0Delta": 0.000638,
+            "bans": [
+              {"slot": 10, "preset": "aim_7m_slot10"},
+              {"slot": 10, "preset": "aim_120b_slot10"},
+              {"slot": 10, "preset": "aim_120c_slot10"}
+            ]
+          },
+          {
+            "id": "aim_120c_slot4",
+            "name": "2× AIM-120C-5",
+            "roles": ["aam"],
+            "weapons": [{"id": "us_aim_120c_5", "name": "AIM-120C-5", "count": 2}],
+            "mass_kg": 323.0,
+            "cd0Delta": 0.000638
+          },
+          {
+            "id": "aim_120c_tank_slot4",
+            "name": "2× AIM-120C-5",
+            "roles": ["aam"],
+            "weapons": [{"id": "us_aim_120c_5", "name": "AIM-120C-5", "count": 2}],
+            "mass_kg": 323.0,
+            "cd0Delta": 0.000638,
+            "bans": [
+              {"slot": 10, "preset": "aim_7m_slot10"},
+              {"slot": 10, "preset": "aim_120b_slot10"},
+              {"slot": 10, "preset": "aim_120c_slot10"}
+            ]
+          }
+        ]
+      },
+      {
+        "index": 5,
+        "order": 9,
+        "side": "centre",
+        "presets": [
+          {
+            "id": "fueltank_fuse_slot5",
+            "name": "CFT",
+            "roles": ["fuel"],
+            "weapons": [{"id": "us_750_gal_fastpack_f_15c_left", "name": "CFT", "count": 1}],
+            "mass_kg": 2721.0,
+            "fuel_kg": 2157.0,
+            "cd0Delta": 0.000496,
+            "bans": [
+              {"slot": 4, "preset": "aim_7m_slot4"},
+              {"slot": 4, "preset": "aim_120b_slot4"},
+              {"slot": 4, "preset": "aim_120c_slot4"},
+              {"slot": 10, "preset": "aim_7m_slot10"},
+              {"slot": 10, "preset": "aim_120b_slot10"},
+              {"slot": 10, "preset": "aim_120c_slot10"}
+            ]
+          },
+          {
+            "id": "us_mk82_x6_tank_slot5_fuel_tank",
+            "name": "CFT + 6× MK82 500 lb",
+            "roles": ["bomb", "fuel"],
+            "weapons": [
+              {"id": "us_750_gal_fastpack_f_15c_left", "name": "CFT", "count": 1},
+              {"id": "us_500lb_mk_82_ldgp", "name": "MK82 500 lb", "count": 6}
+            ],
+            "mass_kg": 4166.4,
+            "fuel_kg": 2157.0,
+            "cd0Delta": 0.003227,
+            "bans": [
+              {"slot": 4, "preset": "aim_7m_slot4"},
+              {"slot": 4, "preset": "aim_7m_tank_slot4"},
+              {"slot": 4, "preset": "aim_120b_slot4"},
+              {"slot": 4, "preset": "aim_120c_slot4"},
+              {"slot": 4, "preset": "aim_120b_tank_slot4"},
+              {"slot": 4, "preset": "aim_120c_tank_slot4"},
+              {"slot": 10, "preset": "aim_7m_slot10"},
+              {"slot": 10, "preset": "aim_120b_slot10"},
+              {"slot": 10, "preset": "aim_120c_slot10"}
+            ]
+          },
+          {
+            "id": "us_mk82_x6_snakeye_tank_slot5_fuel_tank",
+            "name": "CFT + 6× Mk 82 Snakeye",
+            "roles": ["bomb", "fuel"],
+            "weapons": [
+              {"id": "us_750_gal_fastpack_f_15c_left", "name": "CFT", "count": 1},
+              {"id": "us_500lb_mk_82_ldgp_snakeye", "name": "Mk 82 Snakeye", "count": 6}
+            ],
+            "mass_kg": 4245.0,
+            "fuel_kg": 2157.0,
+            "cd0Delta": 0.003227,
+            "bans": [
+              {"slot": 4, "preset": "aim_7m_slot4"},
+              {"slot": 4, "preset": "aim_7m_tank_slot4"},
+              {"slot": 4, "preset": "aim_120b_slot4"},
+              {"slot": 4, "preset": "aim_120c_slot4"},
+              {"slot": 4, "preset": "aim_120b_tank_slot4"},
+              {"slot": 4, "preset": "aim_120c_tank_slot4"},
+              {"slot": 10, "preset": "aim_7m_slot10"},
+              {"slot": 10, "preset": "aim_120b_slot10"},
+              {"slot": 10, "preset": "aim_120c_slot10"}
+            ]
+          },
+          {
+            "id": "us_mk82_x6_tank_slot5",
+            "name": "6× MK82 500 lb",
+            "roles": ["bomb"],
+            "weapons": [{"id": "us_500lb_mk_82_ldgp", "name": "MK82 500 lb", "count": 6}],
+            "mass_kg": 1445.4,
+            "cd0Delta": 0.002731,
+            "bans": [
+              {"slot": 4, "preset": "aim_7m_slot4"},
+              {"slot": 4, "preset": "aim_7m_tank_slot4"},
+              {"slot": 4, "preset": "aim_120b_slot4"},
+              {"slot": 4, "preset": "aim_120c_slot4"},
+              {"slot": 4, "preset": "aim_120b_tank_slot4"},
+              {"slot": 4, "preset": "aim_120c_tank_slot4"},
+              {"slot": 10, "preset": "aim_7m_slot10"},
+              {"slot": 10, "preset": "aim_120b_slot10"},
+              {"slot": 10, "preset": "aim_120c_slot10"}
+            ]
+          },
+          {
+            "id": "us_mk82_x6_snakeye_tank_slot5",
+            "name": "6× Mk 82 Snakeye",
+            "roles": ["bomb"],
+            "weapons": [{"id": "us_500lb_mk_82_ldgp_snakeye", "name": "Mk 82 Snakeye", "count": 6}],
+            "mass_kg": 1524.0,
+            "cd0Delta": 0.002731,
+            "bans": [
+              {"slot": 4, "preset": "aim_7m_slot4"},
+              {"slot": 4, "preset": "aim_7m_tank_slot4"},
+              {"slot": 4, "preset": "aim_120b_slot4"},
+              {"slot": 4, "preset": "aim_120c_slot4"},
+              {"slot": 4, "preset": "aim_120b_tank_slot4"},
+              {"slot": 4, "preset": "aim_120c_tank_slot4"},
+              {"slot": 10, "preset": "aim_7m_slot10"},
+              {"slot": 10, "preset": "aim_120b_slot10"},
+              {"slot": 10, "preset": "aim_120c_slot10"}
+            ]
+          },
+          {
+            "id": "us_mk84_tank_slot5_fuel_tank",
+            "name": "CFT + 2× MK84 2000 lb",
+            "roles": ["bomb", "fuel"],
+            "weapons": [
+              {"id": "us_750_gal_fastpack_f_15c_left", "name": "CFT", "count": 1},
+              {"id": "us_2000lb_mk_84_ldgp", "name": "MK84 2000 lb", "count": 2}
+            ],
+            "mass_kg": 4508.2,
+            "fuel_kg": 2157.0,
+            "cd0Delta": 0.003305,
+            "bans": [
+              {"slot": 4, "preset": "aim_7m_slot4"},
+              {"slot": 4, "preset": "aim_7m_tank_slot4"},
+              {"slot": 4, "preset": "aim_120b_slot4"},
+              {"slot": 4, "preset": "aim_120c_slot4"},
+              {"slot": 4, "preset": "aim_120b_tank_slot4"},
+              {"slot": 4, "preset": "aim_120c_tank_slot4"},
+              {"slot": 10, "preset": "aim_7m_slot10"},
+              {"slot": 10, "preset": "aim_120b_slot10"},
+              {"slot": 10, "preset": "aim_120c_slot10"}
+            ]
+          },
+          {
+            "id": "us_mk84_tank_slot5",
+            "name": "2× MK84 2000 lb",
+            "roles": ["bomb"],
+            "weapons": [{"id": "us_2000lb_mk_84_ldgp", "name": "MK84 2000 lb", "count": 2}],
+            "mass_kg": 1787.2,
+            "cd0Delta": 0.002809,
+            "bans": [
+              {"slot": 4, "preset": "aim_7m_slot4"},
+              {"slot": 4, "preset": "aim_7m_tank_slot4"},
+              {"slot": 4, "preset": "aim_120b_slot4"},
+              {"slot": 4, "preset": "aim_120c_slot4"},
+              {"slot": 4, "preset": "aim_120b_tank_slot4"},
+              {"slot": 4, "preset": "aim_120c_tank_slot4"},
+              {"slot": 10, "preset": "aim_7m_slot10"},
+              {"slot": 10, "preset": "aim_120b_slot10"},
+              {"slot": 10, "preset": "aim_120c_slot10"}
+            ]
+          },
+          {
+            "id": "us_mk84_air_tank_slot5_fuel_tank",
+            "name": "CFT + 2× Mk 84 Air",
+            "roles": ["bomb", "fuel"],
+            "weapons": [
+              {"id": "us_750_gal_fastpack_f_15c_left", "name": "CFT", "count": 1},
+              {"id": "us_2000lb_mk_84_ldgp_air", "name": "Mk 84 Air", "count": 2}
+            ],
+            "mass_kg": 4508.2,
+            "fuel_kg": 2157.0,
+            "cd0Delta": 0.003305,
+            "bans": [
+              {"slot": 4, "preset": "aim_7m_slot4"},
+              {"slot": 4, "preset": "aim_7m_tank_slot4"},
+              {"slot": 4, "preset": "aim_120b_slot4"},
+              {"slot": 4, "preset": "aim_120c_slot4"},
+              {"slot": 4, "preset": "aim_120b_tank_slot4"},
+              {"slot": 4, "preset": "aim_120c_tank_slot4"},
+              {"slot": 10, "preset": "aim_7m_slot10"},
+              {"slot": 10, "preset": "aim_120b_slot10"},
+              {"slot": 10, "preset": "aim_120c_slot10"}
+            ]
+          },
+          {
+            "id": "us_mk84_air_tank_slot5",
+            "name": "2× Mk 84 Air",
+            "roles": ["bomb"],
+            "weapons": [{"id": "us_2000lb_mk_84_ldgp_air", "name": "Mk 84 Air", "count": 2}],
+            "mass_kg": 1787.2,
+            "cd0Delta": 0.002809,
+            "bans": [
+              {"slot": 4, "preset": "aim_7m_slot4"},
+              {"slot": 4, "preset": "aim_7m_tank_slot4"},
+              {"slot": 4, "preset": "aim_120b_slot4"},
+              {"slot": 4, "preset": "aim_120c_slot4"},
+              {"slot": 4, "preset": "aim_120b_tank_slot4"},
+              {"slot": 4, "preset": "aim_120c_tank_slot4"},
+              {"slot": 10, "preset": "aim_7m_slot10"},
+              {"slot": 10, "preset": "aim_120b_slot10"},
+              {"slot": 10, "preset": "aim_120c_slot10"}
+            ]
+          },
+          {
+            "id": "us_gbu_12_slot5_fuel_tank",
+            "name": "CFT + 4× GBU-12 Paveway II",
+            "roles": ["bomb", "fuel"],
+            "weapons": [
+              {"id": "us_750_gal_fastpack_f_15c_left", "name": "CFT", "count": 1},
+              {"id": "us_gbu_12_paveway_2", "name": "GBU-12 Paveway II", "count": 4}
+            ],
+            "mass_kg": 3829.6,
+            "fuel_kg": 2157.0,
+            "cd0Delta": 0.002317,
+            "bans": [
+              {"slot": 4, "preset": "aim_7m_slot4"},
+              {"slot": 4, "preset": "aim_7m_tank_slot4"},
+              {"slot": 4, "preset": "aim_120b_slot4"},
+              {"slot": 4, "preset": "aim_120c_slot4"},
+              {"slot": 4, "preset": "aim_120b_tank_slot4"},
+              {"slot": 4, "preset": "aim_120c_tank_slot4"},
+              {"slot": 10, "preset": "aim_7m_slot10"},
+              {"slot": 10, "preset": "aim_120b_slot10"},
+              {"slot": 10, "preset": "aim_120c_slot10"}
+            ],
+            "requires": [{"slot": 6, "preset": "lantirn"}]
+          },
+          {
+            "id": "us_gbu_10_slot5_fuel_tank",
+            "name": "CFT + GBU-10 Paveway II",
+            "roles": ["bomb", "fuel"],
+            "weapons": [
+              {"id": "us_750_gal_fastpack_f_15c_left", "name": "CFT", "count": 1},
+              {"id": "us_gbu_10_paveway_2", "name": "GBU-10 Paveway II", "count": 1}
+            ],
+            "mass_kg": 3664.9,
+            "fuel_kg": 2157.0,
+            "cd0Delta": 0.00085,
+            "bans": [
+              {"slot": 4, "preset": "aim_7m_slot4"},
+              {"slot": 4, "preset": "aim_7m_tank_slot4"},
+              {"slot": 4, "preset": "aim_120b_slot4"},
+              {"slot": 4, "preset": "aim_120c_slot4"},
+              {"slot": 4, "preset": "aim_120b_tank_slot4"},
+              {"slot": 4, "preset": "aim_120c_tank_slot4"},
+              {"slot": 10, "preset": "aim_7m_slot10"},
+              {"slot": 10, "preset": "aim_120b_slot10"},
+              {"slot": 10, "preset": "aim_120c_slot10"}
+            ],
+            "requires": [{"slot": 6, "preset": "lantirn"}]
+          },
+          {
+            "id": "us_gbu_24_slot5_fuel_tank",
+            "name": "CFT + 2× EGBU-24B Paveway III",
+            "roles": ["bomb", "fuel"],
+            "weapons": [
+              {"id": "us_750_gal_fastpack_f_15c_left", "name": "CFT", "count": 1},
+              {"id": "us_2000lb_egbu_24_paveway_3", "name": "EGBU-24B Paveway III", "count": 2}
+            ],
+            "mass_kg": 4880.1,
+            "fuel_kg": 2157.0,
+            "cd0Delta": 0.001406,
+            "bans": [
+              {"slot": 4, "preset": "aim_7m_slot4"},
+              {"slot": 4, "preset": "aim_7m_tank_slot4"},
+              {"slot": 4, "preset": "aim_120b_slot4"},
+              {"slot": 4, "preset": "aim_120c_slot4"},
+              {"slot": 4, "preset": "aim_120b_tank_slot4"},
+              {"slot": 4, "preset": "aim_120c_tank_slot4"},
+              {"slot": 10, "preset": "aim_7m_slot10"},
+              {"slot": 10, "preset": "aim_120b_slot10"},
+              {"slot": 10, "preset": "aim_120c_slot10"}
+            ],
+            "requires": [{"slot": 6, "preset": "lantirn"}]
+          },
+          {
+            "id": "il_spice_250_slot5_fuel_tank",
+            "name": "CFT + 8× SPICE 250",
+            "roles": ["bomb", "fuel"],
+            "weapons": [
+              {"id": "us_750_gal_fastpack_f_15c_left", "name": "CFT", "count": 1},
+              {"id": "il_spice_250", "name": "SPICE 250", "count": 8}
+            ],
+            "mass_kg": 4055.0,
+            "fuel_kg": 2157.0,
+            "cd0Delta": 0.004038,
+            "bans": [
+              {"slot": 4, "preset": "aim_7m_slot4"},
+              {"slot": 4, "preset": "aim_7m_tank_slot4"},
+              {"slot": 4, "preset": "aim_120b_slot4"},
+              {"slot": 4, "preset": "aim_120c_slot4"},
+              {"slot": 4, "preset": "aim_120b_tank_slot4"},
+              {"slot": 4, "preset": "aim_120c_tank_slot4"},
+              {"slot": 10, "preset": "aim_7m_slot10"},
+              {"slot": 10, "preset": "aim_120b_slot10"},
+              {"slot": 10, "preset": "aim_120c_slot10"}
+            ]
+          },
+          {
+            "id": "spice_1000_slot5_fuel_tank",
+            "name": "CFT + 2× SPICE 1000",
+            "roles": ["bomb", "fuel"],
+            "weapons": [
+              {"id": "us_750_gal_fastpack_f_15c_left", "name": "CFT", "count": 1},
+              {"id": "il_spice_1000", "name": "SPICE 1000", "count": 2}
+            ],
+            "mass_kg": 3701.0,
+            "fuel_kg": 2157.0,
+            "cd0Delta": 0.001382,
+            "bans": [
+              {"slot": 4, "preset": "aim_7m_slot4"},
+              {"slot": 4, "preset": "aim_7m_tank_slot4"},
+              {"slot": 4, "preset": "aim_120b_slot4"},
+              {"slot": 4, "preset": "aim_120c_slot4"},
+              {"slot": 4, "preset": "aim_120b_tank_slot4"},
+              {"slot": 4, "preset": "aim_120c_tank_slot4"},
+              {"slot": 10, "preset": "aim_7m_slot10"},
+              {"slot": 10, "preset": "aim_120b_slot10"},
+              {"slot": 10, "preset": "aim_120c_slot10"}
+            ]
+          },
+          {
+            "id": "spice_2000_slot5_fuel_tank",
+            "name": "CFT + SPICE 2000",
+            "roles": ["bomb", "fuel"],
+            "weapons": [
+              {"id": "us_750_gal_fastpack_f_15c_left", "name": "CFT", "count": 1},
+              {"id": "il_spice_2000", "name": "SPICE 2000", "count": 1}
+            ],
+            "mass_kg": 3691.0,
+            "fuel_kg": 2157.0,
+            "cd0Delta": 0.0019,
+            "bans": [
+              {"slot": 4, "preset": "aim_7m_slot4"},
+              {"slot": 4, "preset": "aim_7m_tank_slot4"},
+              {"slot": 4, "preset": "aim_120b_slot4"},
+              {"slot": 4, "preset": "aim_120c_slot4"},
+              {"slot": 4, "preset": "aim_120b_tank_slot4"},
+              {"slot": 4, "preset": "aim_120c_tank_slot4"},
+              {"slot": 10, "preset": "aim_7m_slot10"},
+              {"slot": 10, "preset": "aim_120b_slot10"},
+              {"slot": 10, "preset": "aim_120c_slot10"}
+            ]
+          },
+          {
+            "id": "us_gbu_38_slot5_fuel_tank",
+            "name": "CFT + 3× GBU-38 JDAM",
+            "roles": ["bomb", "fuel"],
+            "weapons": [
+              {"id": "us_750_gal_fastpack_f_15c_left", "name": "CFT", "count": 1},
+              {"id": "us_500lb_gbu38_usaf", "name": "GBU-38 JDAM", "count": 3}
+            ],
+            "mass_kg": 3480.3,
+            "fuel_kg": 2157.0,
+            "cd0Delta": 0.001861,
+            "bans": [
+              {"slot": 4, "preset": "aim_7m_slot4"},
+              {"slot": 4, "preset": "aim_7m_tank_slot4"},
+              {"slot": 4, "preset": "aim_120b_slot4"},
+              {"slot": 4, "preset": "aim_120c_slot4"},
+              {"slot": 4, "preset": "aim_120b_tank_slot4"},
+              {"slot": 4, "preset": "aim_120c_tank_slot4"},
+              {"slot": 10, "preset": "aim_7m_slot10"},
+              {"slot": 10, "preset": "aim_120b_slot10"},
+              {"slot": 10, "preset": "aim_120c_slot10"}
+            ]
+          },
+          {
+            "id": "us_gbu_54_slot5_fuel_tank",
+            "name": "CFT + 3× GBU-54B LJDAM",
+            "roles": ["bomb", "fuel"],
+            "weapons": [
+              {"id": "us_750_gal_fastpack_f_15c_left", "name": "CFT", "count": 1},
+              {"id": "us_500lb_gbu_54b", "name": "GBU-54B LJDAM", "count": 3}
+            ],
+            "mass_kg": 3503.4,
+            "fuel_kg": 2157.0,
+            "cd0Delta": 0.001861,
+            "bans": [
+              {"slot": 4, "preset": "aim_7m_slot4"},
+              {"slot": 4, "preset": "aim_7m_tank_slot4"},
+              {"slot": 4, "preset": "aim_120b_slot4"},
+              {"slot": 4, "preset": "aim_120c_slot4"},
+              {"slot": 4, "preset": "aim_120b_tank_slot4"},
+              {"slot": 4, "preset": "aim_120c_tank_slot4"},
+              {"slot": 10, "preset": "aim_7m_slot10"},
+              {"slot": 10, "preset": "aim_120b_slot10"},
+              {"slot": 10, "preset": "aim_120c_slot10"}
+            ]
+          },
+          {
+            "id": "us_gbu_31_slot5_fuel_tank",
+            "name": "CFT + 2× GBU-31 JDAM",
+            "roles": ["bomb", "fuel"],
+            "weapons": [
+              {"id": "us_750_gal_fastpack_f_15c_left", "name": "CFT", "count": 1},
+              {"id": "us_2000lb_gbu31_usaf", "name": "GBU-31 JDAM", "count": 2}
+            ],
+            "mass_kg": 4508.2,
+            "fuel_kg": 2157.0,
+            "cd0Delta": 0.003305,
+            "bans": [
+              {"slot": 4, "preset": "aim_7m_slot4"},
+              {"slot": 4, "preset": "aim_7m_tank_slot4"},
+              {"slot": 4, "preset": "aim_120b_slot4"},
+              {"slot": 4, "preset": "aim_120c_slot4"},
+              {"slot": 4, "preset": "aim_120b_tank_slot4"},
+              {"slot": 4, "preset": "aim_120c_tank_slot4"},
+              {"slot": 10, "preset": "aim_7m_slot10"},
+              {"slot": 10, "preset": "aim_120b_slot10"},
+              {"slot": 10, "preset": "aim_120c_slot10"}
+            ]
+          },
+          {
+            "id": "us_gbu_62_slot5_fuel_tank",
+            "name": "CFT + 2× GBU-62 JDAM-ER",
+            "roles": ["bomb", "fuel"],
+            "weapons": [
+              {"id": "us_750_gal_fastpack_f_15c_left", "name": "CFT", "count": 1},
+              {"id": "us_500lb_gbu_62_jdam_er", "name": "GBU-62 JDAM-ER", "count": 2}
+            ],
+            "mass_kg": 3300.4,
+            "fuel_kg": 2157.0,
+            "cd0Delta": 0.001406,
+            "bans": [
+              {"slot": 4, "preset": "aim_7m_slot4"},
+              {"slot": 4, "preset": "aim_7m_tank_slot4"},
+              {"slot": 4, "preset": "aim_120b_slot4"},
+              {"slot": 4, "preset": "aim_120c_slot4"},
+              {"slot": 4, "preset": "aim_120b_tank_slot4"},
+              {"slot": 4, "preset": "aim_120c_tank_slot4"},
+              {"slot": 10, "preset": "aim_7m_slot10"},
+              {"slot": 10, "preset": "aim_120b_slot10"},
+              {"slot": 10, "preset": "aim_120c_slot10"}
+            ]
+          },
+          {
+            "id": "us_gbu_62_ljdam_slot5_fuel_tank",
+            "name": "CFT + 2× GBU-62 LJDAM-ER",
+            "roles": ["bomb", "fuel"],
+            "weapons": [
+              {"id": "us_750_gal_fastpack_f_15c_left", "name": "CFT", "count": 1},
+              {"id": "us_500lb_gbu_62_ljdam_er", "name": "GBU-62 LJDAM-ER", "count": 2}
+            ],
+            "mass_kg": 3300.4,
+            "fuel_kg": 2157.0,
+            "cd0Delta": 0.001406,
+            "bans": [
+              {"slot": 4, "preset": "aim_7m_slot4"},
+              {"slot": 4, "preset": "aim_7m_tank_slot4"},
+              {"slot": 4, "preset": "aim_120b_slot4"},
+              {"slot": 4, "preset": "aim_120c_slot4"},
+              {"slot": 4, "preset": "aim_120b_tank_slot4"},
+              {"slot": 4, "preset": "aim_120c_tank_slot4"},
+              {"slot": 10, "preset": "aim_7m_slot10"},
+              {"slot": 10, "preset": "aim_120b_slot10"},
+              {"slot": 10, "preset": "aim_120c_slot10"}
+            ],
+            "requires": [{"slot": 6, "preset": "lantirn"}]
+          },
+          {
+            "id": "us_gbu_64_slot5_fuel_tank",
+            "name": "CFT + 2× GBU-64 JDAM-ER",
+            "roles": ["bomb", "fuel"],
+            "weapons": [
+              {"id": "us_750_gal_fastpack_f_15c_left", "name": "CFT", "count": 1},
+              {"id": "us_2000lb_gbu_64_jdam_er", "name": "GBU-64 JDAM-ER", "count": 2}
+            ],
+            "mass_kg": 4695.0,
+            "fuel_kg": 2157.0,
+            "cd0Delta": 0.003305,
+            "bans": [
+              {"slot": 4, "preset": "aim_7m_slot4"},
+              {"slot": 4, "preset": "aim_7m_tank_slot4"},
+              {"slot": 4, "preset": "aim_120b_slot4"},
+              {"slot": 4, "preset": "aim_120c_slot4"},
+              {"slot": 4, "preset": "aim_120b_tank_slot4"},
+              {"slot": 4, "preset": "aim_120c_tank_slot4"},
+              {"slot": 10, "preset": "aim_7m_slot10"},
+              {"slot": 10, "preset": "aim_120b_slot10"},
+              {"slot": 10, "preset": "aim_120c_slot10"}
+            ]
+          },
+          {
+            "id": "us_gbu_39_slot5_fuel_tank",
+            "name": "CFT + 8× GBU-39",
+            "roles": ["bomb", "fuel"],
+            "weapons": [
+              {"id": "us_750_gal_fastpack_f_15c_left", "name": "CFT", "count": 1},
+              {"id": "us_gbu_39", "name": "GBU-39", "count": 8}
+            ],
+            "mass_kg": 3987.5,
+            "fuel_kg": 2157.0,
+            "cd0Delta": 0.004137,
+            "bans": [
+              {"slot": 4, "preset": "aim_7m_slot4"},
+              {"slot": 4, "preset": "aim_7m_tank_slot4"},
+              {"slot": 4, "preset": "aim_120b_slot4"},
+              {"slot": 4, "preset": "aim_120c_slot4"},
+              {"slot": 4, "preset": "aim_120b_tank_slot4"},
+              {"slot": 4, "preset": "aim_120c_tank_slot4"},
+              {"slot": 10, "preset": "aim_7m_slot10"},
+              {"slot": 10, "preset": "aim_120b_slot10"},
+              {"slot": 10, "preset": "aim_120c_slot10"}
+            ]
+          },
+          {
+            "id": "us_gbu_12_slot5",
+            "name": "4× GBU-12 Paveway II",
+            "roles": ["bomb"],
+            "weapons": [{"id": "us_gbu_12_paveway_2", "name": "GBU-12 Paveway II", "count": 4}],
+            "mass_kg": 1108.6,
+            "cd0Delta": 0.001821,
+            "bans": [
+              {"slot": 4, "preset": "aim_7m_slot4"},
+              {"slot": 4, "preset": "aim_7m_tank_slot4"},
+              {"slot": 4, "preset": "aim_120b_slot4"},
+              {"slot": 4, "preset": "aim_120c_slot4"},
+              {"slot": 4, "preset": "aim_120b_tank_slot4"},
+              {"slot": 4, "preset": "aim_120c_tank_slot4"},
+              {"slot": 10, "preset": "aim_7m_slot10"},
+              {"slot": 10, "preset": "aim_120b_slot10"},
+              {"slot": 10, "preset": "aim_120c_slot10"}
+            ],
+            "requires": [{"slot": 6, "preset": "lantirn"}]
+          },
+          {
+            "id": "us_gbu_10_slot5",
+            "name": "GBU-10 Paveway II",
+            "roles": ["bomb"],
+            "weapons": [{"id": "us_gbu_10_paveway_2", "name": "GBU-10 Paveway II", "count": 1}],
+            "mass_kg": 943.9,
+            "cd0Delta": 0.000354,
+            "bans": [
+              {"slot": 4, "preset": "aim_7m_slot4"},
+              {"slot": 4, "preset": "aim_7m_tank_slot4"},
+              {"slot": 4, "preset": "aim_120b_slot4"},
+              {"slot": 4, "preset": "aim_120c_slot4"},
+              {"slot": 4, "preset": "aim_120b_tank_slot4"},
+              {"slot": 4, "preset": "aim_120c_tank_slot4"},
+              {"slot": 10, "preset": "aim_7m_slot10"},
+              {"slot": 10, "preset": "aim_120b_slot10"},
+              {"slot": 10, "preset": "aim_120c_slot10"}
+            ],
+            "requires": [{"slot": 6, "preset": "lantirn"}]
+          },
+          {
+            "id": "us_gbu_24_slot5",
+            "name": "2× EGBU-24B Paveway III",
+            "roles": ["bomb"],
+            "weapons": [{"id": "us_2000lb_egbu_24_paveway_3", "name": "EGBU-24B Paveway III", "count": 2}],
+            "mass_kg": 2159.1,
+            "cd0Delta": 0.00091,
+            "bans": [
+              {"slot": 4, "preset": "aim_7m_slot4"},
+              {"slot": 4, "preset": "aim_7m_tank_slot4"},
+              {"slot": 4, "preset": "aim_120b_slot4"},
+              {"slot": 4, "preset": "aim_120c_slot4"},
+              {"slot": 4, "preset": "aim_120b_tank_slot4"},
+              {"slot": 4, "preset": "aim_120c_tank_slot4"},
+              {"slot": 10, "preset": "aim_7m_slot10"},
+              {"slot": 10, "preset": "aim_120b_slot10"},
+              {"slot": 10, "preset": "aim_120c_slot10"}
+            ],
+            "requires": [{"slot": 6, "preset": "lantirn"}]
+          },
+          {
+            "id": "il_spice_250_slot5",
+            "name": "8× SPICE 250",
+            "roles": ["bomb"],
+            "weapons": [{"id": "il_spice_250", "name": "SPICE 250", "count": 8}],
+            "mass_kg": 1334.0,
+            "cd0Delta": 0.003542,
+            "bans": [
+              {"slot": 4, "preset": "aim_7m_slot4"},
+              {"slot": 4, "preset": "aim_7m_tank_slot4"},
+              {"slot": 4, "preset": "aim_120b_slot4"},
+              {"slot": 4, "preset": "aim_120c_slot4"},
+              {"slot": 4, "preset": "aim_120b_tank_slot4"},
+              {"slot": 4, "preset": "aim_120c_tank_slot4"},
+              {"slot": 10, "preset": "aim_7m_slot10"},
+              {"slot": 10, "preset": "aim_120b_slot10"},
+              {"slot": 10, "preset": "aim_120c_slot10"}
+            ]
+          },
+          {
+            "id": "spice_1000_slot5",
+            "name": "2× SPICE 1000",
+            "roles": ["bomb"],
+            "weapons": [{"id": "il_spice_1000", "name": "SPICE 1000", "count": 2}],
+            "mass_kg": 980.0,
+            "cd0Delta": 0.000886,
+            "bans": [
+              {"slot": 4, "preset": "aim_7m_slot4"},
+              {"slot": 4, "preset": "aim_7m_tank_slot4"},
+              {"slot": 4, "preset": "aim_120b_slot4"},
+              {"slot": 4, "preset": "aim_120c_slot4"},
+              {"slot": 4, "preset": "aim_120b_tank_slot4"},
+              {"slot": 4, "preset": "aim_120c_tank_slot4"},
+              {"slot": 10, "preset": "aim_7m_slot10"},
+              {"slot": 10, "preset": "aim_120b_slot10"},
+              {"slot": 10, "preset": "aim_120c_slot10"}
+            ]
+          },
+          {
+            "id": "spice_2000_slot5",
+            "name": "SPICE 2000",
+            "roles": ["bomb"],
+            "weapons": [{"id": "il_spice_2000", "name": "SPICE 2000", "count": 1}],
+            "mass_kg": 970.0,
+            "cd0Delta": 0.001405,
+            "bans": [
+              {"slot": 4, "preset": "aim_7m_slot4"},
+              {"slot": 4, "preset": "aim_7m_tank_slot4"},
+              {"slot": 4, "preset": "aim_120b_slot4"},
+              {"slot": 4, "preset": "aim_120c_slot4"},
+              {"slot": 4, "preset": "aim_120b_tank_slot4"},
+              {"slot": 4, "preset": "aim_120c_tank_slot4"},
+              {"slot": 10, "preset": "aim_7m_slot10"},
+              {"slot": 10, "preset": "aim_120b_slot10"},
+              {"slot": 10, "preset": "aim_120c_slot10"}
+            ]
+          },
+          {
+            "id": "us_gbu_38_slot5",
+            "name": "3× GBU-38 JDAM",
+            "roles": ["bomb"],
+            "weapons": [{"id": "us_500lb_gbu38_usaf", "name": "GBU-38 JDAM", "count": 3}],
+            "mass_kg": 759.3,
+            "cd0Delta": 0.001366,
+            "bans": [
+              {"slot": 4, "preset": "aim_7m_slot4"},
+              {"slot": 4, "preset": "aim_7m_tank_slot4"},
+              {"slot": 4, "preset": "aim_120b_slot4"},
+              {"slot": 4, "preset": "aim_120c_slot4"},
+              {"slot": 4, "preset": "aim_120b_tank_slot4"},
+              {"slot": 4, "preset": "aim_120c_tank_slot4"},
+              {"slot": 10, "preset": "aim_7m_slot10"},
+              {"slot": 10, "preset": "aim_120b_slot10"},
+              {"slot": 10, "preset": "aim_120c_slot10"}
+            ]
+          },
+          {
+            "id": "us_gbu_54_slot5",
+            "name": "3× GBU-54B LJDAM",
+            "roles": ["bomb"],
+            "weapons": [{"id": "us_500lb_gbu_54b", "name": "GBU-54B LJDAM", "count": 3}],
+            "mass_kg": 782.4,
+            "cd0Delta": 0.001366,
+            "bans": [
+              {"slot": 4, "preset": "aim_7m_slot4"},
+              {"slot": 4, "preset": "aim_7m_tank_slot4"},
+              {"slot": 4, "preset": "aim_120b_slot4"},
+              {"slot": 4, "preset": "aim_120c_slot4"},
+              {"slot": 4, "preset": "aim_120b_tank_slot4"},
+              {"slot": 4, "preset": "aim_120c_tank_slot4"},
+              {"slot": 10, "preset": "aim_7m_slot10"},
+              {"slot": 10, "preset": "aim_120b_slot10"},
+              {"slot": 10, "preset": "aim_120c_slot10"}
+            ]
+          },
+          {
+            "id": "us_gbu_31_slot5",
+            "name": "2× GBU-31 JDAM",
+            "roles": ["bomb"],
+            "weapons": [{"id": "us_2000lb_gbu31_usaf", "name": "GBU-31 JDAM", "count": 2}],
+            "mass_kg": 1787.2,
+            "cd0Delta": 0.002809,
+            "bans": [
+              {"slot": 4, "preset": "aim_7m_slot4"},
+              {"slot": 4, "preset": "aim_7m_tank_slot4"},
+              {"slot": 4, "preset": "aim_120b_slot4"},
+              {"slot": 4, "preset": "aim_120c_slot4"},
+              {"slot": 4, "preset": "aim_120b_tank_slot4"},
+              {"slot": 4, "preset": "aim_120c_tank_slot4"},
+              {"slot": 10, "preset": "aim_7m_slot10"},
+              {"slot": 10, "preset": "aim_120b_slot10"},
+              {"slot": 10, "preset": "aim_120c_slot10"}
+            ]
+          },
+          {
+            "id": "us_gbu_62_slot5",
+            "name": "2× GBU-62 JDAM-ER",
+            "roles": ["bomb"],
+            "weapons": [{"id": "us_500lb_gbu_62_jdam_er", "name": "GBU-62 JDAM-ER", "count": 2}],
+            "mass_kg": 579.4,
+            "cd0Delta": 0.00091,
+            "bans": [
+              {"slot": 4, "preset": "aim_7m_slot4"},
+              {"slot": 4, "preset": "aim_7m_tank_slot4"},
+              {"slot": 4, "preset": "aim_120b_slot4"},
+              {"slot": 4, "preset": "aim_120c_slot4"},
+              {"slot": 4, "preset": "aim_120b_tank_slot4"},
+              {"slot": 4, "preset": "aim_120c_tank_slot4"},
+              {"slot": 10, "preset": "aim_7m_slot10"},
+              {"slot": 10, "preset": "aim_120b_slot10"},
+              {"slot": 10, "preset": "aim_120c_slot10"}
+            ]
+          },
+          {
+            "id": "us_gbu_62_ljdam_slot5",
+            "name": "2× GBU-62 LJDAM-ER",
+            "roles": ["bomb"],
+            "weapons": [{"id": "us_500lb_gbu_62_ljdam_er", "name": "GBU-62 LJDAM-ER", "count": 2}],
+            "mass_kg": 579.4,
+            "cd0Delta": 0.00091,
+            "bans": [
+              {"slot": 4, "preset": "aim_7m_slot4"},
+              {"slot": 4, "preset": "aim_7m_tank_slot4"},
+              {"slot": 4, "preset": "aim_120b_slot4"},
+              {"slot": 4, "preset": "aim_120c_slot4"},
+              {"slot": 4, "preset": "aim_120b_tank_slot4"},
+              {"slot": 4, "preset": "aim_120c_tank_slot4"},
+              {"slot": 10, "preset": "aim_7m_slot10"},
+              {"slot": 10, "preset": "aim_120b_slot10"},
+              {"slot": 10, "preset": "aim_120c_slot10"}
+            ],
+            "requires": [{"slot": 6, "preset": "lantirn"}]
+          },
+          {
+            "id": "us_gbu_64_slot5",
+            "name": "2× GBU-64 JDAM-ER",
+            "roles": ["bomb"],
+            "weapons": [{"id": "us_2000lb_gbu_64_jdam_er", "name": "GBU-64 JDAM-ER", "count": 2}],
+            "mass_kg": 1974.0,
+            "cd0Delta": 0.002809,
+            "bans": [
+              {"slot": 4, "preset": "aim_7m_slot4"},
+              {"slot": 4, "preset": "aim_7m_tank_slot4"},
+              {"slot": 4, "preset": "aim_120b_slot4"},
+              {"slot": 4, "preset": "aim_120c_slot4"},
+              {"slot": 4, "preset": "aim_120b_tank_slot4"},
+              {"slot": 4, "preset": "aim_120c_tank_slot4"},
+              {"slot": 10, "preset": "aim_7m_slot10"},
+              {"slot": 10, "preset": "aim_120b_slot10"},
+              {"slot": 10, "preset": "aim_120c_slot10"}
+            ]
+          },
+          {
+            "id": "us_gbu_39_slot5",
+            "name": "8× GBU-39",
+            "roles": ["bomb"],
+            "weapons": [{"id": "us_gbu_39", "name": "GBU-39", "count": 8}],
+            "mass_kg": 1266.5,
+            "cd0Delta": 0.003642,
+            "bans": [
+              {"slot": 4, "preset": "aim_7m_slot4"},
+              {"slot": 4, "preset": "aim_7m_tank_slot4"},
+              {"slot": 4, "preset": "aim_120b_slot4"},
+              {"slot": 4, "preset": "aim_120c_slot4"},
+              {"slot": 4, "preset": "aim_120b_tank_slot4"},
+              {"slot": 4, "preset": "aim_120c_tank_slot4"},
+              {"slot": 10, "preset": "aim_7m_slot10"},
+              {"slot": 10, "preset": "aim_120b_slot10"},
+              {"slot": 10, "preset": "aim_120c_slot10"}
+            ]
+          }
+        ]
+      },
+      {
+        "index": 6,
+        "order": 11,
+        "side": "centre",
+        "presets": [
+          {
+            "id": "lantirn",
+            "name": "LANTIRN",
+            "roles": ["pod"],
+            "weapons": [{"id": "an_aaq_25_lantirn", "name": "LANTIRN", "count": 1}],
+            "mass_kg": 211.5,
+            "cd0Delta": 0.00062
+          },
+          {
+            "id": "ltc_left",
+            "name": "Flares/Chaff + Flares/Chaff",
+            "roles": ["pod"],
+            "weapons": [
+              {"id": "countermeasure_split_launcher_jet", "name": "Flares/Chaff", "count": 1},
+              {"id": "countermeasure_large_split_launcher_jet", "name": "Flares/Chaff", "count": 1}
+            ],
+            "mass_kg": 35.4,
+            "cd0Delta": 2e-06
+          }
+        ]
+      },
+      {
+        "index": 7,
+        "order": 13,
+        "side": "centre",
+        "presets": [
+          {
+            "id": "us_mk84_slot7",
+            "name": "MK84 2000 lb",
+            "roles": ["bomb"],
+            "weapons": [{"id": "us_2000lb_mk_84_ldgp", "name": "MK84 2000 lb", "count": 1}],
+            "mass_kg": 893.6,
+            "cd0Delta": 0.001405
+          },
+          {
+            "id": "us_mk84_air_slot7",
+            "name": "Mk 84 Air",
+            "roles": ["bomb"],
+            "weapons": [{"id": "us_2000lb_mk_84_ldgp_air", "name": "Mk 84 Air", "count": 1}],
+            "mass_kg": 893.6,
+            "cd0Delta": 0.001405
+          },
+          {
+            "id": "us_gbu_12_slot7",
+            "name": "GBU-12 Paveway II",
+            "roles": ["bomb"],
+            "weapons": [{"id": "us_gbu_12_paveway_2", "name": "GBU-12 Paveway II", "count": 1}],
+            "mass_kg": 277.1,
+            "cd0Delta": 0.000455,
+            "requires": [{"slot": 6, "preset": "lantirn"}]
+          },
+          {
+            "id": "us_gbu_10_slot7",
+            "name": "GBU-10 Paveway II",
+            "roles": ["bomb"],
+            "weapons": [{"id": "us_gbu_10_paveway_2", "name": "GBU-10 Paveway II", "count": 1}],
+            "mass_kg": 943.9,
+            "cd0Delta": 0.000354,
+            "requires": [{"slot": 6, "preset": "lantirn"}]
+          },
+          {
+            "id": "us_gbu_24_slot7",
+            "name": "EGBU-24B Paveway III",
+            "roles": ["bomb"],
+            "weapons": [{"id": "us_2000lb_egbu_24_paveway_3", "name": "EGBU-24B Paveway III", "count": 1}],
+            "mass_kg": 1079.5,
+            "cd0Delta": 0.000455,
+            "requires": [{"slot": 6, "preset": "lantirn"}]
+          },
+          {
+            "id": "spice_1000_slot7",
+            "name": "SPICE 1000",
+            "roles": ["bomb"],
+            "weapons": [{"id": "il_spice_1000", "name": "SPICE 1000", "count": 1}],
+            "mass_kg": 490.0,
+            "cd0Delta": 0.000354
+          },
+          {
+            "id": "spice_2000_slot7",
+            "name": "SPICE 2000",
+            "roles": ["bomb"],
+            "weapons": [{"id": "il_spice_2000", "name": "SPICE 2000", "count": 1}],
+            "mass_kg": 970.0,
+            "cd0Delta": 0.000354
+          },
+          {
+            "id": "us_gbu_38_slot7",
+            "name": "GBU-38 JDAM",
+            "roles": ["bomb"],
+            "weapons": [{"id": "us_500lb_gbu38_usaf", "name": "GBU-38 JDAM", "count": 1}],
+            "mass_kg": 253.1,
+            "cd0Delta": 0.000455
+          },
+          {
+            "id": "us_gbu_54_slot7",
+            "name": "GBU-54B LJDAM",
+            "roles": ["bomb"],
+            "weapons": [{"id": "us_500lb_gbu_54b", "name": "GBU-54B LJDAM", "count": 1}],
+            "mass_kg": 260.8,
+            "cd0Delta": 0.000455
+          },
+          {
+            "id": "us_gbu_31_slot7",
+            "name": "GBU-31 JDAM",
+            "roles": ["bomb"],
+            "weapons": [{"id": "us_2000lb_gbu31_usaf", "name": "GBU-31 JDAM", "count": 1}],
+            "mass_kg": 893.6,
+            "cd0Delta": 0.001405
+          },
+          {
+            "id": "us_gbu_62_slot7",
+            "name": "GBU-62 JDAM-ER",
+            "roles": ["bomb"],
+            "weapons": [{"id": "us_500lb_gbu_62_jdam_er", "name": "GBU-62 JDAM-ER", "count": 1}],
+            "mass_kg": 289.7,
+            "cd0Delta": 0.000455
+          },
+          {
+            "id": "us_gbu_62_ljdam_slot7",
+            "name": "GBU-62 LJDAM-ER",
+            "roles": ["bomb"],
+            "weapons": [{"id": "us_500lb_gbu_62_ljdam_er", "name": "GBU-62 LJDAM-ER", "count": 1}],
+            "mass_kg": 289.7,
+            "cd0Delta": 0.000455,
+            "requires": [{"slot": 6, "preset": "lantirn"}]
+          },
+          {
+            "id": "us_gbu_64_slot7",
+            "name": "GBU-64 JDAM-ER",
+            "roles": ["bomb"],
+            "weapons": [{"id": "us_2000lb_gbu_64_jdam_er", "name": "GBU-64 JDAM-ER", "count": 1}],
+            "mass_kg": 987.0,
+            "cd0Delta": 0.001405
+          },
+          {
+            "id": "ptb_fuse",
+            "name": "Drop tank",
+            "roles": ["fuel"],
+            "weapons": [{"id": "us_610_gal_f_15_fuse_dark", "name": "Drop tank", "count": 1}],
+            "mass_kg": 1936.2,
+            "fuel_kg": 1791.0,
+            "cd0Delta": 0.000496
+          },
+          {
+            "id": "us_gbu_39_slot7",
+            "name": "4× GBU-39",
+            "roles": ["bomb"],
+            "weapons": [{"id": "us_gbu_39", "name": "GBU-39", "count": 4}],
+            "mass_kg": 633.3,
+            "cd0Delta": 0.001821
+          },
+          {
+            "id": "is_asw_55_pod",
+            "name": "ASW-55",
+            "roles": ["pod"],
+            "weapons": [{"id": "is_asw_55_pod", "name": "ASW-55", "count": 1}],
+            "mass_kg": 55.0,
+            "cd0Delta": 0.000124
+          }
+        ]
+      },
+      {
+        "index": 8,
+        "order": 12,
+        "side": "centre",
+        "presets": [
+          {
+            "id": "ltc_right",
+            "name": "Flares/Chaff + Flares/Chaff",
+            "roles": ["pod"],
+            "weapons": [
+              {"id": "countermeasure_split_launcher_jet", "name": "Flares/Chaff", "count": 1},
+              {"id": "countermeasure_large_split_launcher_jet", "name": "Flares/Chaff", "count": 1}
+            ],
+            "mass_kg": 35.4,
+            "cd0Delta": 2e-06
+          }
+        ]
+      },
+      {
+        "index": 9,
+        "order": 10,
+        "side": "centre",
+        "presets": [
+          {
+            "id": "fueltank_fuse_slot9",
+            "name": "CFT",
+            "roles": ["fuel"],
+            "weapons": [{"id": "us_750_gal_fastpack_f_15c_right", "name": "CFT", "count": 1}],
+            "mass_kg": 2721.0,
+            "fuel_kg": 2157.0,
+            "cd0Delta": 0.000496,
+            "bans": [
+              {"slot": 4, "preset": "aim_7m_slot4"},
+              {"slot": 4, "preset": "aim_120b_slot4"},
+              {"slot": 4, "preset": "aim_120c_slot4"},
+              {"slot": 10, "preset": "aim_7m_slot10"},
+              {"slot": 10, "preset": "aim_120b_slot10"},
+              {"slot": 10, "preset": "aim_120c_slot10"}
+            ]
+          },
+          {
+            "id": "us_mk82_x6_tank_slot9_fuel_tank",
+            "name": "CFT + 6× MK82 500 lb",
+            "roles": ["bomb", "fuel"],
+            "weapons": [
+              {"id": "us_750_gal_fastpack_f_15c_right", "name": "CFT", "count": 1},
+              {"id": "us_500lb_mk_82_ldgp", "name": "MK82 500 lb", "count": 6}
+            ],
+            "mass_kg": 4166.4,
+            "fuel_kg": 2157.0,
+            "cd0Delta": 0.003227,
+            "bans": [
+              {"slot": 4, "preset": "aim_7m_slot4"},
+              {"slot": 4, "preset": "aim_120b_slot4"},
+              {"slot": 4, "preset": "aim_120c_slot4"},
+              {"slot": 10, "preset": "aim_7m_slot10"},
+              {"slot": 10, "preset": "aim_120b_slot10"},
+              {"slot": 10, "preset": "aim_120c_slot10"},
+              {"slot": 10, "preset": "aim_7m_tank_slot10"},
+              {"slot": 10, "preset": "aim_120b_tank_slot10"},
+              {"slot": 10, "preset": "aim_120c_tank_slot10"}
+            ]
+          },
+          {
+            "id": "us_mk82_x6_snakeye_tank_slot9_fuel_tank",
+            "name": "CFT + 6× Mk 82 Snakeye",
+            "roles": ["bomb", "fuel"],
+            "weapons": [
+              {"id": "us_750_gal_fastpack_f_15c_right", "name": "CFT", "count": 1},
+              {"id": "us_500lb_mk_82_ldgp_snakeye", "name": "Mk 82 Snakeye", "count": 6}
+            ],
+            "mass_kg": 4245.0,
+            "fuel_kg": 2157.0,
+            "cd0Delta": 0.003227,
+            "bans": [
+              {"slot": 4, "preset": "aim_7m_slot4"},
+              {"slot": 4, "preset": "aim_120b_slot4"},
+              {"slot": 4, "preset": "aim_120c_slot4"},
+              {"slot": 10, "preset": "aim_7m_slot10"},
+              {"slot": 10, "preset": "aim_120b_slot10"},
+              {"slot": 10, "preset": "aim_120c_slot10"},
+              {"slot": 10, "preset": "aim_7m_tank_slot10"},
+              {"slot": 10, "preset": "aim_120b_tank_slot10"},
+              {"slot": 10, "preset": "aim_120c_tank_slot10"}
+            ]
+          },
+          {
+            "id": "us_mk82_x6_tank_slot9",
+            "name": "6× MK82 500 lb",
+            "roles": ["bomb"],
+            "weapons": [{"id": "us_500lb_mk_82_ldgp", "name": "MK82 500 lb", "count": 6}],
+            "mass_kg": 1445.4,
+            "cd0Delta": 0.002731,
+            "bans": [
+              {"slot": 4, "preset": "aim_7m_slot4"},
+              {"slot": 4, "preset": "aim_120b_slot4"},
+              {"slot": 4, "preset": "aim_120c_slot4"},
+              {"slot": 10, "preset": "aim_7m_slot10"},
+              {"slot": 10, "preset": "aim_120b_slot10"},
+              {"slot": 10, "preset": "aim_120c_slot10"},
+              {"slot": 10, "preset": "aim_7m_tank_slot10"},
+              {"slot": 10, "preset": "aim_120b_tank_slot10"},
+              {"slot": 10, "preset": "aim_120c_tank_slot10"}
+            ]
+          },
+          {
+            "id": "us_mk82_x6_snakeye_tank_slot9",
+            "name": "6× Mk 82 Snakeye",
+            "roles": ["bomb"],
+            "weapons": [{"id": "us_500lb_mk_82_ldgp_snakeye", "name": "Mk 82 Snakeye", "count": 6}],
+            "mass_kg": 1524.0,
+            "cd0Delta": 0.002731,
+            "bans": [
+              {"slot": 4, "preset": "aim_7m_slot4"},
+              {"slot": 4, "preset": "aim_120b_slot4"},
+              {"slot": 4, "preset": "aim_120c_slot4"},
+              {"slot": 10, "preset": "aim_7m_slot10"},
+              {"slot": 10, "preset": "aim_120b_slot10"},
+              {"slot": 10, "preset": "aim_120c_slot10"},
+              {"slot": 10, "preset": "aim_7m_tank_slot10"},
+              {"slot": 10, "preset": "aim_120b_tank_slot10"},
+              {"slot": 10, "preset": "aim_120c_tank_slot10"}
+            ]
+          },
+          {
+            "id": "us_mk84_tank_slot9_fuel_tank",
+            "name": "CFT + 2× MK84 2000 lb",
+            "roles": ["bomb", "fuel"],
+            "weapons": [
+              {"id": "us_750_gal_fastpack_f_15c_right", "name": "CFT", "count": 1},
+              {"id": "us_2000lb_mk_84_ldgp", "name": "MK84 2000 lb", "count": 2}
+            ],
+            "mass_kg": 4508.2,
+            "fuel_kg": 2157.0,
+            "cd0Delta": 0.003305,
+            "bans": [
+              {"slot": 4, "preset": "aim_7m_slot4"},
+              {"slot": 4, "preset": "aim_120b_slot4"},
+              {"slot": 4, "preset": "aim_120c_slot4"},
+              {"slot": 10, "preset": "aim_7m_slot10"},
+              {"slot": 10, "preset": "aim_120b_slot10"},
+              {"slot": 10, "preset": "aim_120c_slot10"},
+              {"slot": 10, "preset": "aim_7m_tank_slot10"},
+              {"slot": 10, "preset": "aim_120b_tank_slot10"},
+              {"slot": 10, "preset": "aim_120c_tank_slot10"}
+            ]
+          },
+          {
+            "id": "us_mk84_tank_slot9",
+            "name": "2× MK84 2000 lb",
+            "roles": ["bomb"],
+            "weapons": [{"id": "us_2000lb_mk_84_ldgp", "name": "MK84 2000 lb", "count": 2}],
+            "mass_kg": 1787.2,
+            "cd0Delta": 0.002809,
+            "bans": [
+              {"slot": 4, "preset": "aim_7m_slot4"},
+              {"slot": 4, "preset": "aim_120b_slot4"},
+              {"slot": 4, "preset": "aim_120c_slot4"},
+              {"slot": 10, "preset": "aim_7m_slot10"},
+              {"slot": 10, "preset": "aim_120b_slot10"},
+              {"slot": 10, "preset": "aim_120c_slot10"},
+              {"slot": 10, "preset": "aim_7m_tank_slot10"},
+              {"slot": 10, "preset": "aim_120b_tank_slot10"},
+              {"slot": 10, "preset": "aim_120c_tank_slot10"}
+            ]
+          },
+          {
+            "id": "us_mk84_air_tank_slot9_fuel_tank",
+            "name": "CFT + 2× Mk 84 Air",
+            "roles": ["bomb", "fuel"],
+            "weapons": [
+              {"id": "us_750_gal_fastpack_f_15c_right", "name": "CFT", "count": 1},
+              {"id": "us_2000lb_mk_84_ldgp_air", "name": "Mk 84 Air", "count": 2}
+            ],
+            "mass_kg": 4508.2,
+            "fuel_kg": 2157.0,
+            "cd0Delta": 0.003305,
+            "bans": [
+              {"slot": 4, "preset": "aim_7m_slot4"},
+              {"slot": 4, "preset": "aim_120b_slot4"},
+              {"slot": 4, "preset": "aim_120c_slot4"},
+              {"slot": 10, "preset": "aim_7m_slot10"},
+              {"slot": 10, "preset": "aim_120b_slot10"},
+              {"slot": 10, "preset": "aim_120c_slot10"},
+              {"slot": 10, "preset": "aim_7m_tank_slot10"},
+              {"slot": 10, "preset": "aim_120b_tank_slot10"},
+              {"slot": 10, "preset": "aim_120c_tank_slot10"}
+            ]
+          },
+          {
+            "id": "us_mk84_air_tank_slot9",
+            "name": "2× Mk 84 Air",
+            "roles": ["bomb"],
+            "weapons": [{"id": "us_2000lb_mk_84_ldgp_air", "name": "Mk 84 Air", "count": 2}],
+            "mass_kg": 1787.2,
+            "cd0Delta": 0.002809,
+            "bans": [
+              {"slot": 4, "preset": "aim_7m_slot4"},
+              {"slot": 4, "preset": "aim_120b_slot4"},
+              {"slot": 4, "preset": "aim_120c_slot4"},
+              {"slot": 10, "preset": "aim_7m_slot10"},
+              {"slot": 10, "preset": "aim_120b_slot10"},
+              {"slot": 10, "preset": "aim_120c_slot10"},
+              {"slot": 10, "preset": "aim_7m_tank_slot10"},
+              {"slot": 10, "preset": "aim_120b_tank_slot10"},
+              {"slot": 10, "preset": "aim_120c_tank_slot10"}
+            ]
+          },
+          {
+            "id": "us_gbu_12_slot9_fuel_tank",
+            "name": "CFT + 4× GBU-12 Paveway II",
+            "roles": ["bomb", "fuel"],
+            "weapons": [
+              {"id": "us_750_gal_fastpack_f_15c_right", "name": "CFT", "count": 1},
+              {"id": "us_gbu_12_paveway_2", "name": "GBU-12 Paveway II", "count": 4}
+            ],
+            "mass_kg": 3829.6,
+            "fuel_kg": 2157.0,
+            "cd0Delta": 0.002317,
+            "bans": [
+              {"slot": 4, "preset": "aim_7m_slot4"},
+              {"slot": 4, "preset": "aim_120b_slot4"},
+              {"slot": 4, "preset": "aim_120c_slot4"},
+              {"slot": 10, "preset": "aim_7m_slot10"},
+              {"slot": 10, "preset": "aim_120b_slot10"},
+              {"slot": 10, "preset": "aim_120c_slot10"},
+              {"slot": 10, "preset": "aim_7m_tank_slot10"},
+              {"slot": 10, "preset": "aim_120b_tank_slot10"},
+              {"slot": 10, "preset": "aim_120c_tank_slot10"}
+            ],
+            "requires": [{"slot": 6, "preset": "lantirn"}]
+          },
+          {
+            "id": "us_gbu_10_slot9_fuel_tank",
+            "name": "CFT + GBU-10 Paveway II",
+            "roles": ["bomb", "fuel"],
+            "weapons": [
+              {"id": "us_750_gal_fastpack_f_15c_right", "name": "CFT", "count": 1},
+              {"id": "us_gbu_10_paveway_2", "name": "GBU-10 Paveway II", "count": 1}
+            ],
+            "mass_kg": 3664.9,
+            "fuel_kg": 2157.0,
+            "cd0Delta": 0.00085,
+            "bans": [
+              {"slot": 4, "preset": "aim_7m_slot4"},
+              {"slot": 4, "preset": "aim_120b_slot4"},
+              {"slot": 4, "preset": "aim_120c_slot4"},
+              {"slot": 10, "preset": "aim_7m_slot10"},
+              {"slot": 10, "preset": "aim_120b_slot10"},
+              {"slot": 10, "preset": "aim_120c_slot10"},
+              {"slot": 10, "preset": "aim_7m_tank_slot10"},
+              {"slot": 10, "preset": "aim_120b_tank_slot10"},
+              {"slot": 10, "preset": "aim_120c_tank_slot10"}
+            ],
+            "requires": [{"slot": 6, "preset": "lantirn"}]
+          },
+          {
+            "id": "us_gbu_24_slot9_fuel_tank",
+            "name": "CFT + 2× EGBU-24B Paveway III",
+            "roles": ["bomb", "fuel"],
+            "weapons": [
+              {"id": "us_750_gal_fastpack_f_15c_right", "name": "CFT", "count": 1},
+              {"id": "us_2000lb_egbu_24_paveway_3", "name": "EGBU-24B Paveway III", "count": 2}
+            ],
+            "mass_kg": 4880.1,
+            "fuel_kg": 2157.0,
+            "cd0Delta": 0.001406,
+            "bans": [
+              {"slot": 4, "preset": "aim_7m_slot4"},
+              {"slot": 4, "preset": "aim_120b_slot4"},
+              {"slot": 4, "preset": "aim_120c_slot4"},
+              {"slot": 10, "preset": "aim_7m_slot10"},
+              {"slot": 10, "preset": "aim_120b_slot10"},
+              {"slot": 10, "preset": "aim_120c_slot10"},
+              {"slot": 10, "preset": "aim_7m_tank_slot10"},
+              {"slot": 10, "preset": "aim_120b_tank_slot10"},
+              {"slot": 10, "preset": "aim_120c_tank_slot10"}
+            ],
+            "requires": [{"slot": 6, "preset": "lantirn"}]
+          },
+          {
+            "id": "il_spice_250_slot9_fuel_tank",
+            "name": "CFT + 8× SPICE 250",
+            "roles": ["bomb", "fuel"],
+            "weapons": [
+              {"id": "us_750_gal_fastpack_f_15c_right", "name": "CFT", "count": 1},
+              {"id": "il_spice_250", "name": "SPICE 250", "count": 8}
+            ],
+            "mass_kg": 4055.0,
+            "fuel_kg": 2157.0,
+            "cd0Delta": 0.004038,
+            "bans": [
+              {"slot": 4, "preset": "aim_7m_slot4"},
+              {"slot": 4, "preset": "aim_120b_slot4"},
+              {"slot": 4, "preset": "aim_120c_slot4"},
+              {"slot": 10, "preset": "aim_7m_slot10"},
+              {"slot": 10, "preset": "aim_120b_slot10"},
+              {"slot": 10, "preset": "aim_120c_slot10"},
+              {"slot": 10, "preset": "aim_7m_tank_slot10"},
+              {"slot": 10, "preset": "aim_120b_tank_slot10"},
+              {"slot": 10, "preset": "aim_120c_tank_slot10"}
+            ]
+          },
+          {
+            "id": "spice_1000_slot9_fuel_tank",
+            "name": "CFT + 2× SPICE 1000",
+            "roles": ["bomb", "fuel"],
+            "weapons": [
+              {"id": "us_750_gal_fastpack_f_15c_right", "name": "CFT", "count": 1},
+              {"id": "il_spice_1000", "name": "SPICE 1000", "count": 2}
+            ],
+            "mass_kg": 3701.0,
+            "fuel_kg": 2157.0,
+            "cd0Delta": 0.001382,
+            "bans": [
+              {"slot": 4, "preset": "aim_7m_slot4"},
+              {"slot": 4, "preset": "aim_120b_slot4"},
+              {"slot": 4, "preset": "aim_120c_slot4"},
+              {"slot": 10, "preset": "aim_7m_slot10"},
+              {"slot": 10, "preset": "aim_120b_slot10"},
+              {"slot": 10, "preset": "aim_120c_slot10"},
+              {"slot": 10, "preset": "aim_7m_tank_slot10"},
+              {"slot": 10, "preset": "aim_120b_tank_slot10"},
+              {"slot": 10, "preset": "aim_120c_tank_slot10"}
+            ]
+          },
+          {
+            "id": "spice_2000_slot9_fuel_tank",
+            "name": "CFT + SPICE 2000",
+            "roles": ["bomb", "fuel"],
+            "weapons": [
+              {"id": "us_750_gal_fastpack_f_15c_right", "name": "CFT", "count": 1},
+              {"id": "il_spice_2000", "name": "SPICE 2000", "count": 1}
+            ],
+            "mass_kg": 3691.0,
+            "fuel_kg": 2157.0,
+            "cd0Delta": 0.0019,
+            "bans": [
+              {"slot": 4, "preset": "aim_7m_slot4"},
+              {"slot": 4, "preset": "aim_120b_slot4"},
+              {"slot": 4, "preset": "aim_120c_slot4"},
+              {"slot": 10, "preset": "aim_7m_slot10"},
+              {"slot": 10, "preset": "aim_120b_slot10"},
+              {"slot": 10, "preset": "aim_120c_slot10"},
+              {"slot": 10, "preset": "aim_7m_tank_slot10"},
+              {"slot": 10, "preset": "aim_120b_tank_slot10"},
+              {"slot": 10, "preset": "aim_120c_tank_slot10"}
+            ]
+          },
+          {
+            "id": "us_gbu_38_slot9_fuel_tank",
+            "name": "CFT + 3× GBU-38 JDAM",
+            "roles": ["bomb", "fuel"],
+            "weapons": [
+              {"id": "us_750_gal_fastpack_f_15c_right", "name": "CFT", "count": 1},
+              {"id": "us_500lb_gbu38_usaf", "name": "GBU-38 JDAM", "count": 3}
+            ],
+            "mass_kg": 3480.3,
+            "fuel_kg": 2157.0,
+            "cd0Delta": 0.001861,
+            "bans": [
+              {"slot": 4, "preset": "aim_7m_slot4"},
+              {"slot": 4, "preset": "aim_120b_slot4"},
+              {"slot": 4, "preset": "aim_120c_slot4"},
+              {"slot": 10, "preset": "aim_7m_slot10"},
+              {"slot": 10, "preset": "aim_120b_slot10"},
+              {"slot": 10, "preset": "aim_120c_slot10"},
+              {"slot": 10, "preset": "aim_7m_tank_slot10"},
+              {"slot": 10, "preset": "aim_120b_tank_slot10"},
+              {"slot": 10, "preset": "aim_120c_tank_slot10"}
+            ]
+          },
+          {
+            "id": "us_gbu_54_slot9_fuel_tank",
+            "name": "CFT + 3× GBU-54B LJDAM",
+            "roles": ["bomb", "fuel"],
+            "weapons": [
+              {"id": "us_750_gal_fastpack_f_15c_right", "name": "CFT", "count": 1},
+              {"id": "us_500lb_gbu_54b", "name": "GBU-54B LJDAM", "count": 3}
+            ],
+            "mass_kg": 3503.4,
+            "fuel_kg": 2157.0,
+            "cd0Delta": 0.001861,
+            "bans": [
+              {"slot": 4, "preset": "aim_7m_slot4"},
+              {"slot": 4, "preset": "aim_120b_slot4"},
+              {"slot": 4, "preset": "aim_120c_slot4"},
+              {"slot": 10, "preset": "aim_7m_slot10"},
+              {"slot": 10, "preset": "aim_120b_slot10"},
+              {"slot": 10, "preset": "aim_120c_slot10"},
+              {"slot": 10, "preset": "aim_7m_tank_slot10"},
+              {"slot": 10, "preset": "aim_120b_tank_slot10"},
+              {"slot": 10, "preset": "aim_120c_tank_slot10"}
+            ]
+          },
+          {
+            "id": "us_gbu_31_slot9_fuel_tank",
+            "name": "CFT + 2× GBU-31 JDAM",
+            "roles": ["bomb", "fuel"],
+            "weapons": [
+              {"id": "us_750_gal_fastpack_f_15c_right", "name": "CFT", "count": 1},
+              {"id": "us_2000lb_gbu31_usaf", "name": "GBU-31 JDAM", "count": 2}
+            ],
+            "mass_kg": 4508.2,
+            "fuel_kg": 2157.0,
+            "cd0Delta": 0.003305,
+            "bans": [
+              {"slot": 4, "preset": "aim_7m_slot4"},
+              {"slot": 4, "preset": "aim_120b_slot4"},
+              {"slot": 4, "preset": "aim_120c_slot4"},
+              {"slot": 10, "preset": "aim_7m_slot10"},
+              {"slot": 10, "preset": "aim_120b_slot10"},
+              {"slot": 10, "preset": "aim_120c_slot10"},
+              {"slot": 10, "preset": "aim_7m_tank_slot10"},
+              {"slot": 10, "preset": "aim_120b_tank_slot10"},
+              {"slot": 10, "preset": "aim_120c_tank_slot10"}
+            ]
+          },
+          {
+            "id": "us_gbu_62_slot9_fuel_tank",
+            "name": "CFT + 2× GBU-62 JDAM-ER",
+            "roles": ["bomb", "fuel"],
+            "weapons": [
+              {"id": "us_750_gal_fastpack_f_15c_right", "name": "CFT", "count": 1},
+              {"id": "us_500lb_gbu_62_jdam_er", "name": "GBU-62 JDAM-ER", "count": 2}
+            ],
+            "mass_kg": 3300.4,
+            "fuel_kg": 2157.0,
+            "cd0Delta": 0.001406,
+            "bans": [
+              {"slot": 4, "preset": "aim_7m_slot4"},
+              {"slot": 4, "preset": "aim_120b_slot4"},
+              {"slot": 4, "preset": "aim_120c_slot4"},
+              {"slot": 10, "preset": "aim_7m_slot10"},
+              {"slot": 10, "preset": "aim_120b_slot10"},
+              {"slot": 10, "preset": "aim_120c_slot10"},
+              {"slot": 10, "preset": "aim_7m_tank_slot10"},
+              {"slot": 10, "preset": "aim_120b_tank_slot10"},
+              {"slot": 10, "preset": "aim_120c_tank_slot10"}
+            ]
+          },
+          {
+            "id": "us_gbu_62_ljdam_slot9_fuel_tank",
+            "name": "CFT + 2× GBU-62 LJDAM-ER",
+            "roles": ["bomb", "fuel"],
+            "weapons": [
+              {"id": "us_750_gal_fastpack_f_15c_right", "name": "CFT", "count": 1},
+              {"id": "us_500lb_gbu_62_ljdam_er", "name": "GBU-62 LJDAM-ER", "count": 2}
+            ],
+            "mass_kg": 3300.4,
+            "fuel_kg": 2157.0,
+            "cd0Delta": 0.001406,
+            "bans": [
+              {"slot": 4, "preset": "aim_7m_slot4"},
+              {"slot": 4, "preset": "aim_120b_slot4"},
+              {"slot": 4, "preset": "aim_120c_slot4"},
+              {"slot": 10, "preset": "aim_7m_slot10"},
+              {"slot": 10, "preset": "aim_120b_slot10"},
+              {"slot": 10, "preset": "aim_120c_slot10"},
+              {"slot": 10, "preset": "aim_7m_tank_slot10"},
+              {"slot": 10, "preset": "aim_120b_tank_slot10"},
+              {"slot": 10, "preset": "aim_120c_tank_slot10"}
+            ],
+            "requires": [{"slot": 6, "preset": "lantirn"}]
+          },
+          {
+            "id": "us_gbu_64_slot9_fuel_tank",
+            "name": "CFT + 2× GBU-64 JDAM-ER",
+            "roles": ["bomb", "fuel"],
+            "weapons": [
+              {"id": "us_750_gal_fastpack_f_15c_right", "name": "CFT", "count": 1},
+              {"id": "us_2000lb_gbu_64_jdam_er", "name": "GBU-64 JDAM-ER", "count": 2}
+            ],
+            "mass_kg": 4695.0,
+            "fuel_kg": 2157.0,
+            "cd0Delta": 0.003305,
+            "bans": [
+              {"slot": 4, "preset": "aim_7m_slot4"},
+              {"slot": 4, "preset": "aim_120b_slot4"},
+              {"slot": 4, "preset": "aim_120c_slot4"},
+              {"slot": 10, "preset": "aim_7m_slot10"},
+              {"slot": 10, "preset": "aim_120b_slot10"},
+              {"slot": 10, "preset": "aim_120c_slot10"},
+              {"slot": 10, "preset": "aim_7m_tank_slot10"},
+              {"slot": 10, "preset": "aim_120b_tank_slot10"},
+              {"slot": 10, "preset": "aim_120c_tank_slot10"}
+            ]
+          },
+          {
+            "id": "us_gbu_39_slot9_fuel_tank",
+            "name": "CFT + 8× GBU-39",
+            "roles": ["bomb", "fuel"],
+            "weapons": [
+              {"id": "us_750_gal_fastpack_f_15c_right", "name": "CFT", "count": 1},
+              {"id": "us_gbu_39", "name": "GBU-39", "count": 8}
+            ],
+            "mass_kg": 3987.5,
+            "fuel_kg": 2157.0,
+            "cd0Delta": 0.004137,
+            "bans": [
+              {"slot": 4, "preset": "aim_7m_slot4"},
+              {"slot": 4, "preset": "aim_120b_slot4"},
+              {"slot": 4, "preset": "aim_120c_slot4"},
+              {"slot": 10, "preset": "aim_7m_slot10"},
+              {"slot": 10, "preset": "aim_120b_slot10"},
+              {"slot": 10, "preset": "aim_120c_slot10"},
+              {"slot": 10, "preset": "aim_7m_tank_slot10"},
+              {"slot": 10, "preset": "aim_120b_tank_slot10"},
+              {"slot": 10, "preset": "aim_120c_tank_slot10"}
+            ]
+          },
+          {
+            "id": "us_gbu_12_slot9",
+            "name": "4× GBU-12 Paveway II",
+            "roles": ["bomb"],
+            "weapons": [{"id": "us_gbu_12_paveway_2", "name": "GBU-12 Paveway II", "count": 4}],
+            "mass_kg": 1108.6,
+            "cd0Delta": 0.001821,
+            "bans": [
+              {"slot": 4, "preset": "aim_7m_slot4"},
+              {"slot": 4, "preset": "aim_120b_slot4"},
+              {"slot": 4, "preset": "aim_120c_slot4"},
+              {"slot": 10, "preset": "aim_7m_slot10"},
+              {"slot": 10, "preset": "aim_120b_slot10"},
+              {"slot": 10, "preset": "aim_120c_slot10"},
+              {"slot": 10, "preset": "aim_7m_tank_slot10"},
+              {"slot": 10, "preset": "aim_120b_tank_slot10"},
+              {"slot": 10, "preset": "aim_120c_tank_slot10"}
+            ],
+            "requires": [{"slot": 6, "preset": "lantirn"}]
+          },
+          {
+            "id": "us_gbu_10_slot9",
+            "name": "GBU-10 Paveway II",
+            "roles": ["bomb"],
+            "weapons": [{"id": "us_gbu_10_paveway_2", "name": "GBU-10 Paveway II", "count": 1}],
+            "mass_kg": 943.9,
+            "cd0Delta": 0.000354,
+            "bans": [
+              {"slot": 4, "preset": "aim_7m_slot4"},
+              {"slot": 4, "preset": "aim_120b_slot4"},
+              {"slot": 4, "preset": "aim_120c_slot4"},
+              {"slot": 10, "preset": "aim_7m_slot10"},
+              {"slot": 10, "preset": "aim_120b_slot10"},
+              {"slot": 10, "preset": "aim_120c_slot10"},
+              {"slot": 10, "preset": "aim_7m_tank_slot10"},
+              {"slot": 10, "preset": "aim_120b_tank_slot10"},
+              {"slot": 10, "preset": "aim_120c_tank_slot10"}
+            ],
+            "requires": [{"slot": 6, "preset": "lantirn"}]
+          },
+          {
+            "id": "us_gbu_24_slot9",
+            "name": "2× EGBU-24B Paveway III",
+            "roles": ["bomb"],
+            "weapons": [{"id": "us_2000lb_egbu_24_paveway_3", "name": "EGBU-24B Paveway III", "count": 2}],
+            "mass_kg": 2159.1,
+            "cd0Delta": 0.00091,
+            "bans": [
+              {"slot": 4, "preset": "aim_7m_slot4"},
+              {"slot": 4, "preset": "aim_120b_slot4"},
+              {"slot": 4, "preset": "aim_120c_slot4"},
+              {"slot": 10, "preset": "aim_7m_slot10"},
+              {"slot": 10, "preset": "aim_120b_slot10"},
+              {"slot": 10, "preset": "aim_120c_slot10"},
+              {"slot": 10, "preset": "aim_7m_tank_slot10"},
+              {"slot": 10, "preset": "aim_120b_tank_slot10"},
+              {"slot": 10, "preset": "aim_120c_tank_slot10"}
+            ],
+            "requires": [{"slot": 6, "preset": "lantirn"}]
+          },
+          {
+            "id": "il_spice_250_slot9",
+            "name": "8× SPICE 250",
+            "roles": ["bomb"],
+            "weapons": [{"id": "il_spice_250", "name": "SPICE 250", "count": 8}],
+            "mass_kg": 1334.0,
+            "cd0Delta": 0.003542,
+            "bans": [
+              {"slot": 4, "preset": "aim_7m_slot4"},
+              {"slot": 4, "preset": "aim_120b_slot4"},
+              {"slot": 4, "preset": "aim_120c_slot4"},
+              {"slot": 10, "preset": "aim_7m_slot10"},
+              {"slot": 10, "preset": "aim_120b_slot10"},
+              {"slot": 10, "preset": "aim_120c_slot10"},
+              {"slot": 10, "preset": "aim_7m_tank_slot10"},
+              {"slot": 10, "preset": "aim_120b_tank_slot10"},
+              {"slot": 10, "preset": "aim_120c_tank_slot10"}
+            ]
+          },
+          {
+            "id": "spice_1000_slot9",
+            "name": "2× SPICE 1000",
+            "roles": ["bomb"],
+            "weapons": [{"id": "il_spice_1000", "name": "SPICE 1000", "count": 2}],
+            "mass_kg": 980.0,
+            "cd0Delta": 0.000886,
+            "bans": [
+              {"slot": 4, "preset": "aim_7m_slot4"},
+              {"slot": 4, "preset": "aim_120b_slot4"},
+              {"slot": 4, "preset": "aim_120c_slot4"},
+              {"slot": 10, "preset": "aim_7m_slot10"},
+              {"slot": 10, "preset": "aim_120b_slot10"},
+              {"slot": 10, "preset": "aim_120c_slot10"},
+              {"slot": 10, "preset": "aim_7m_tank_slot10"},
+              {"slot": 10, "preset": "aim_120b_tank_slot10"},
+              {"slot": 10, "preset": "aim_120c_tank_slot10"}
+            ]
+          },
+          {
+            "id": "spice_2000_slot9",
+            "name": "SPICE 2000",
+            "roles": ["bomb"],
+            "weapons": [{"id": "il_spice_2000", "name": "SPICE 2000", "count": 1}],
+            "mass_kg": 970.0,
+            "cd0Delta": 0.001405,
+            "bans": [
+              {"slot": 4, "preset": "aim_7m_slot4"},
+              {"slot": 4, "preset": "aim_120b_slot4"},
+              {"slot": 4, "preset": "aim_120c_slot4"},
+              {"slot": 10, "preset": "aim_7m_slot10"},
+              {"slot": 10, "preset": "aim_120b_slot10"},
+              {"slot": 10, "preset": "aim_120c_slot10"},
+              {"slot": 10, "preset": "aim_7m_tank_slot10"},
+              {"slot": 10, "preset": "aim_120b_tank_slot10"},
+              {"slot": 10, "preset": "aim_120c_tank_slot10"}
+            ]
+          },
+          {
+            "id": "us_gbu_38_slot9",
+            "name": "3× GBU-38 JDAM",
+            "roles": ["bomb"],
+            "weapons": [{"id": "us_500lb_gbu38_usaf", "name": "GBU-38 JDAM", "count": 3}],
+            "mass_kg": 759.3,
+            "cd0Delta": 0.001366,
+            "bans": [
+              {"slot": 4, "preset": "aim_7m_slot4"},
+              {"slot": 4, "preset": "aim_120b_slot4"},
+              {"slot": 4, "preset": "aim_120c_slot4"},
+              {"slot": 10, "preset": "aim_7m_slot10"},
+              {"slot": 10, "preset": "aim_120b_slot10"},
+              {"slot": 10, "preset": "aim_120c_slot10"},
+              {"slot": 10, "preset": "aim_7m_tank_slot10"},
+              {"slot": 10, "preset": "aim_120b_tank_slot10"},
+              {"slot": 10, "preset": "aim_120c_tank_slot10"}
+            ]
+          },
+          {
+            "id": "us_gbu_54_slot9",
+            "name": "3× GBU-54B LJDAM",
+            "roles": ["bomb"],
+            "weapons": [{"id": "us_500lb_gbu_54b", "name": "GBU-54B LJDAM", "count": 3}],
+            "mass_kg": 782.4,
+            "cd0Delta": 0.001366,
+            "bans": [
+              {"slot": 4, "preset": "aim_7m_slot4"},
+              {"slot": 4, "preset": "aim_120b_slot4"},
+              {"slot": 4, "preset": "aim_120c_slot4"},
+              {"slot": 10, "preset": "aim_7m_slot10"},
+              {"slot": 10, "preset": "aim_120b_slot10"},
+              {"slot": 10, "preset": "aim_120c_slot10"},
+              {"slot": 10, "preset": "aim_7m_tank_slot10"},
+              {"slot": 10, "preset": "aim_120b_tank_slot10"},
+              {"slot": 10, "preset": "aim_120c_tank_slot10"}
+            ]
+          },
+          {
+            "id": "us_gbu_31_slot9",
+            "name": "2× GBU-31 JDAM",
+            "roles": ["bomb"],
+            "weapons": [{"id": "us_2000lb_gbu31_usaf", "name": "GBU-31 JDAM", "count": 2}],
+            "mass_kg": 1787.2,
+            "cd0Delta": 0.002809,
+            "bans": [
+              {"slot": 4, "preset": "aim_7m_slot4"},
+              {"slot": 4, "preset": "aim_120b_slot4"},
+              {"slot": 4, "preset": "aim_120c_slot4"},
+              {"slot": 10, "preset": "aim_7m_slot10"},
+              {"slot": 10, "preset": "aim_120b_slot10"},
+              {"slot": 10, "preset": "aim_120c_slot10"},
+              {"slot": 10, "preset": "aim_7m_tank_slot10"},
+              {"slot": 10, "preset": "aim_120b_tank_slot10"},
+              {"slot": 10, "preset": "aim_120c_tank_slot10"}
+            ]
+          },
+          {
+            "id": "us_gbu_62_slot9",
+            "name": "2× GBU-62 JDAM-ER",
+            "roles": ["bomb"],
+            "weapons": [{"id": "us_500lb_gbu_62_jdam_er", "name": "GBU-62 JDAM-ER", "count": 2}],
+            "mass_kg": 579.4,
+            "cd0Delta": 0.00091,
+            "bans": [
+              {"slot": 4, "preset": "aim_7m_slot4"},
+              {"slot": 4, "preset": "aim_120b_slot4"},
+              {"slot": 4, "preset": "aim_120c_slot4"},
+              {"slot": 10, "preset": "aim_7m_slot10"},
+              {"slot": 10, "preset": "aim_120b_slot10"},
+              {"slot": 10, "preset": "aim_120c_slot10"},
+              {"slot": 10, "preset": "aim_7m_tank_slot10"},
+              {"slot": 10, "preset": "aim_120b_tank_slot10"},
+              {"slot": 10, "preset": "aim_120c_tank_slot10"}
+            ]
+          },
+          {
+            "id": "us_gbu_62_ljdam_slot9",
+            "name": "2× GBU-62 LJDAM-ER",
+            "roles": ["bomb"],
+            "weapons": [{"id": "us_500lb_gbu_62_ljdam_er", "name": "GBU-62 LJDAM-ER", "count": 2}],
+            "mass_kg": 579.4,
+            "cd0Delta": 0.00091,
+            "bans": [
+              {"slot": 4, "preset": "aim_7m_slot4"},
+              {"slot": 4, "preset": "aim_120b_slot4"},
+              {"slot": 4, "preset": "aim_120c_slot4"},
+              {"slot": 10, "preset": "aim_7m_slot10"},
+              {"slot": 10, "preset": "aim_120b_slot10"},
+              {"slot": 10, "preset": "aim_120c_slot10"},
+              {"slot": 10, "preset": "aim_7m_tank_slot10"},
+              {"slot": 10, "preset": "aim_120b_tank_slot10"},
+              {"slot": 10, "preset": "aim_120c_tank_slot10"}
+            ],
+            "requires": [{"slot": 6, "preset": "lantirn"}]
+          },
+          {
+            "id": "us_gbu_64_slot9",
+            "name": "2× GBU-64 JDAM-ER",
+            "roles": ["bomb"],
+            "weapons": [{"id": "us_2000lb_gbu_64_jdam_er", "name": "GBU-64 JDAM-ER", "count": 2}],
+            "mass_kg": 1974.0,
+            "cd0Delta": 0.002809,
+            "bans": [
+              {"slot": 4, "preset": "aim_7m_slot4"},
+              {"slot": 4, "preset": "aim_120b_slot4"},
+              {"slot": 4, "preset": "aim_120c_slot4"},
+              {"slot": 10, "preset": "aim_7m_slot10"},
+              {"slot": 10, "preset": "aim_120b_slot10"},
+              {"slot": 10, "preset": "aim_120c_slot10"},
+              {"slot": 10, "preset": "aim_7m_tank_slot10"},
+              {"slot": 10, "preset": "aim_120b_tank_slot10"},
+              {"slot": 10, "preset": "aim_120c_tank_slot10"}
+            ]
+          },
+          {
+            "id": "us_gbu_39_slot9",
+            "name": "8× GBU-39",
+            "roles": ["bomb"],
+            "weapons": [{"id": "us_gbu_39", "name": "GBU-39", "count": 8}],
+            "mass_kg": 1266.5,
+            "cd0Delta": 0.003642,
+            "bans": [
+              {"slot": 4, "preset": "aim_7m_slot4"},
+              {"slot": 4, "preset": "aim_120b_slot4"},
+              {"slot": 4, "preset": "aim_120c_slot4"},
+              {"slot": 10, "preset": "aim_7m_slot10"},
+              {"slot": 10, "preset": "aim_120b_slot10"},
+              {"slot": 10, "preset": "aim_120c_slot10"},
+              {"slot": 10, "preset": "aim_7m_tank_slot10"},
+              {"slot": 10, "preset": "aim_120b_tank_slot10"},
+              {"slot": 10, "preset": "aim_120c_tank_slot10"}
+            ]
+          }
+        ]
+      },
+      {
+        "index": 10,
+        "order": 8,
+        "side": "centre",
+        "presets": [
+          {
+            "id": "aim_7m_slot10",
+            "name": "2× AIM-7M",
+            "roles": ["aam"],
+            "weapons": [{"id": "us_aim7m_sparrow_f_15", "name": "AIM-7M", "count": 2}],
+            "mass_kg": 462.7,
+            "cd0Delta": 0.000638
+          },
+          {
+            "id": "aim_7m_tank_slot10",
+            "name": "2× AIM-7M",
+            "roles": ["aam"],
+            "weapons": [{"id": "us_aim7m_sparrow_f_15", "name": "AIM-7M", "count": 2}],
+            "mass_kg": 462.7,
+            "cd0Delta": 0.000638,
+            "bans": [
+              {"slot": 4, "preset": "aim_7m_slot4"},
+              {"slot": 4, "preset": "aim_120b_slot4"},
+              {"slot": 4, "preset": "aim_120c_slot4"}
+            ]
+          },
+          {
+            "id": "aim_120b_slot10",
+            "name": "2× AIM-120B",
+            "roles": ["aam"],
+            "weapons": [{"id": "us_aim_120b", "name": "AIM-120B", "count": 2}],
+            "mass_kg": 313.0,
+            "cd0Delta": 0.000638
+          },
+          {
+            "id": "aim_120b_tank_slot10",
+            "name": "2× AIM-120B",
+            "roles": ["aam"],
+            "weapons": [{"id": "us_aim_120b", "name": "AIM-120B", "count": 2}],
+            "mass_kg": 313.0,
+            "cd0Delta": 0.000638,
+            "bans": [
+              {"slot": 4, "preset": "aim_7m_slot4"},
+              {"slot": 4, "preset": "aim_120b_slot4"},
+              {"slot": 4, "preset": "aim_120c_slot4"}
+            ]
+          },
+          {
+            "id": "aim_120c_slot10",
+            "name": "2× AIM-120C-5",
+            "roles": ["aam"],
+            "weapons": [{"id": "us_aim_120c_5", "name": "AIM-120C-5", "count": 2}],
+            "mass_kg": 323.0,
+            "cd0Delta": 0.000638
+          },
+          {
+            "id": "aim_120c_tank_slot10",
+            "name": "2× AIM-120C-5",
+            "roles": ["aam"],
+            "weapons": [{"id": "us_aim_120c_5", "name": "AIM-120C-5", "count": 2}],
+            "mass_kg": 323.0,
+            "cd0Delta": 0.000638,
+            "bans": [
+              {"slot": 4, "preset": "aim_7m_slot4"},
+              {"slot": 4, "preset": "aim_120b_slot4"},
+              {"slot": 4, "preset": "aim_120c_slot4"}
+            ]
+          }
+        ]
+      },
+      {
+        "index": 11,
+        "order": 6,
+        "side": "right",
+        "presets": [
+          {
+            "id": "aim_9l_slot11",
+            "name": "AIM-9L",
+            "roles": ["aam"],
+            "weapons": [{"id": "us_aim9l_sidewinder", "name": "AIM-9L", "count": 1}],
+            "mass_kg": 84.5,
+            "cd0Delta": 0.000319
+          },
+          {
+            "id": "aim_9m_slot11",
+            "name": "AIM-9M",
+            "roles": ["aam"],
+            "weapons": [{"id": "us_aim9m_sidewinder", "name": "AIM-9M", "count": 1}],
+            "mass_kg": 84.5,
+            "cd0Delta": 0.000319
+          },
+          {
+            "id": "aim_120b_slot11_default",
+            "name": "AIM-120B",
+            "roles": ["aam"],
+            "weapons": [{"id": "us_aim_120b_default", "name": "AIM-120B", "count": 1}],
+            "mass_kg": 156.5,
+            "cd0Delta": 0.000319
+          },
+          {
+            "id": "aim_120c_slot11_default",
+            "name": "AIM-120C-5",
+            "roles": ["aam"],
+            "weapons": [{"id": "us_aim_120c_5_default", "name": "AIM-120C-5", "count": 1}],
+            "mass_kg": 161.5,
+            "cd0Delta": 0.000319
+          }
+        ]
+      },
+      {
+        "index": 12,
+        "order": 4,
+        "side": "right",
+        "presets": [
+          {
+            "id": "mer_mk82_x6_slot12",
+            "name": "6× MK82 500 lb",
+            "roles": ["bomb"],
+            "weapons": [{"id": "us_500lb_mk_82_ldgp", "name": "MK82 500 lb", "count": 6}],
+            "mass_kg": 1445.4,
+            "cd0Delta": 0.002731
+          },
+          {
+            "id": "mer_mk82_snakeye_x6_slot12",
+            "name": "6× Mk 82 Snakeye",
+            "roles": ["bomb"],
+            "weapons": [{"id": "us_500lb_mk_82_ldgp_snakeye", "name": "Mk 82 Snakeye", "count": 6}],
+            "mass_kg": 1524.0,
+            "cd0Delta": 0.002731
+          },
+          {
+            "id": "us_mk84_slot12",
+            "name": "MK84 2000 lb",
+            "roles": ["bomb"],
+            "weapons": [{"id": "us_2000lb_mk_84_ldgp", "name": "MK84 2000 lb", "count": 1}],
+            "mass_kg": 893.6,
+            "cd0Delta": 0.001405
+          },
+          {
+            "id": "us_mk84_air_slot12",
+            "name": "Mk 84 Air",
+            "roles": ["bomb"],
+            "weapons": [{"id": "us_2000lb_mk_84_ldgp_air", "name": "Mk 84 Air", "count": 1}],
+            "mass_kg": 893.6,
+            "cd0Delta": 0.001405
+          },
+          {
+            "id": "us_gbu_12_slot12",
+            "name": "GBU-12 Paveway II",
+            "roles": ["bomb"],
+            "weapons": [{"id": "us_gbu_12_paveway_2", "name": "GBU-12 Paveway II", "count": 1}],
+            "mass_kg": 277.1,
+            "cd0Delta": 0.000455,
+            "bans": [
+              {"slot": 11, "preset": "aim_9l_slot11"},
+              {"slot": 11, "preset": "aim_9m_slot11"},
+              {"slot": 11, "preset": "aim_120b_slot11_default"},
+              {"slot": 11, "preset": "aim_120c_slot11_default"},
+              {"slot": 13, "preset": "aim_9l_default"},
+              {"slot": 13, "preset": "aim_9m_slot13"},
+              {"slot": 13, "preset": "aim_120b_slot13"},
+              {"slot": 13, "preset": "aim_120c_slot13"}
+            ],
+            "requires": [{"slot": 6, "preset": "lantirn"}]
+          },
+          {
+            "id": "us_gbu_10_slot12",
+            "name": "GBU-10 Paveway II",
+            "roles": ["bomb"],
+            "weapons": [{"id": "us_gbu_10_paveway_2", "name": "GBU-10 Paveway II", "count": 1}],
+            "mass_kg": 943.9,
+            "cd0Delta": 0.000354,
+            "bans": [
+              {"slot": 11, "preset": "aim_9l_slot11"},
+              {"slot": 11, "preset": "aim_9m_slot11"},
+              {"slot": 11, "preset": "aim_120b_slot11_default"},
+              {"slot": 11, "preset": "aim_120c_slot11_default"},
+              {"slot": 13, "preset": "aim_9l_default"},
+              {"slot": 13, "preset": "aim_9m_slot13"},
+              {"slot": 13, "preset": "aim_120b_slot13"},
+              {"slot": 13, "preset": "aim_120c_slot13"}
+            ],
+            "requires": [{"slot": 6, "preset": "lantirn"}]
+          },
+          {
+            "id": "us_gbu_24_slot12",
+            "name": "EGBU-24B Paveway III",
+            "roles": ["bomb"],
+            "weapons": [{"id": "us_2000lb_egbu_24_paveway_3", "name": "EGBU-24B Paveway III", "count": 1}],
+            "mass_kg": 1079.5,
+            "cd0Delta": 0.000455,
+            "bans": [
+              {"slot": 11, "preset": "aim_9l_slot11"},
+              {"slot": 11, "preset": "aim_9m_slot11"},
+              {"slot": 11, "preset": "aim_120b_slot11_default"},
+              {"slot": 11, "preset": "aim_120c_slot11_default"},
+              {"slot": 13, "preset": "aim_9l_default"},
+              {"slot": 13, "preset": "aim_9m_slot13"},
+              {"slot": 13, "preset": "aim_120b_slot13"},
+              {"slot": 13, "preset": "aim_120c_slot13"}
+            ],
+            "requires": [{"slot": 6, "preset": "lantirn"}]
+          },
+          {
+            "id": "gbu15v2",
+            "name": "GBU-15(V)22/B",
+            "roles": ["bomb"],
+            "weapons": [{"id": "us_2000lb_gbu_15v22", "name": "GBU-15(V)22/B", "count": 1}],
+            "mass_kg": 1110.8,
+            "cd0Delta": 0.001405,
+            "requires": [{"slot": 7, "preset": "is_asw_55_pod"}]
+          },
+          {
+            "id": "spice_1000_slot12",
+            "name": "SPICE 1000",
+            "roles": ["bomb"],
+            "weapons": [{"id": "il_spice_1000", "name": "SPICE 1000", "count": 1}],
+            "mass_kg": 490.0,
+            "cd0Delta": 0.000354
+          },
+          {
+            "id": "spice_2000_slot12",
+            "name": "SPICE 2000",
+            "roles": ["bomb"],
+            "weapons": [{"id": "il_spice_2000", "name": "SPICE 2000", "count": 1}],
+            "mass_kg": 970.0,
+            "cd0Delta": 0.000354
+          },
+          {
+            "id": "us_gbu_38_slot12",
+            "name": "GBU-38 JDAM",
+            "roles": ["bomb"],
+            "weapons": [{"id": "us_500lb_gbu38_usaf", "name": "GBU-38 JDAM", "count": 1}],
+            "mass_kg": 253.1,
+            "cd0Delta": 0.000455
+          },
+          {
+            "id": "us_gbu_54_slot12",
+            "name": "GBU-54B LJDAM",
+            "roles": ["bomb"],
+            "weapons": [{"id": "us_500lb_gbu_54b", "name": "GBU-54B LJDAM", "count": 1}],
+            "mass_kg": 260.8,
+            "cd0Delta": 0.000455
+          },
+          {
+            "id": "us_gbu_31_slot12",
+            "name": "GBU-31 JDAM",
+            "roles": ["bomb"],
+            "weapons": [{"id": "us_2000lb_gbu31_usaf", "name": "GBU-31 JDAM", "count": 1}],
+            "mass_kg": 893.6,
+            "cd0Delta": 0.001405
+          },
+          {
+            "id": "us_gbu_62_slot12",
+            "name": "GBU-62 JDAM-ER",
+            "roles": ["bomb"],
+            "weapons": [{"id": "us_500lb_gbu_62_jdam_er", "name": "GBU-62 JDAM-ER", "count": 1}],
+            "mass_kg": 289.7,
+            "cd0Delta": 0.000455
+          },
+          {
+            "id": "us_gbu_62_ljdam_slot12",
+            "name": "GBU-62 LJDAM-ER",
+            "roles": ["bomb"],
+            "weapons": [{"id": "us_500lb_gbu_62_ljdam_er", "name": "GBU-62 LJDAM-ER", "count": 1}],
+            "mass_kg": 289.7,
+            "cd0Delta": 0.000455,
+            "requires": [{"slot": 6, "preset": "lantirn"}]
+          },
+          {
+            "id": "us_gbu_64_slot12",
+            "name": "GBU-64 JDAM-ER",
+            "roles": ["bomb"],
+            "weapons": [{"id": "us_2000lb_gbu_64_jdam_er", "name": "GBU-64 JDAM-ER", "count": 1}],
+            "mass_kg": 987.0,
+            "cd0Delta": 0.001405
+          },
+          {
+            "id": "ptb_right",
+            "name": "Drop tank",
+            "roles": ["fuel"],
+            "weapons": [{"id": "us_610_gal_f_15_right_wing_dark", "name": "Drop tank", "count": 1}],
+            "mass_kg": 1936.2,
+            "fuel_kg": 1791.0,
+            "cd0Delta": 0.000496,
+            "bans": [
+              {"slot": 4, "preset": "aim_7m_slot4"},
+              {"slot": 4, "preset": "aim_7m_tank_slot4"},
+              {"slot": 10, "preset": "aim_7m_slot10"},
+              {"slot": 10, "preset": "aim_7m_tank_slot10"}
+            ],
+            "requires": [{"slot": 2, "preset": "ptb_left"}]
+          },
+          {
+            "id": "agm_65d",
+            "name": "AGM-65D",
+            "roles": ["agm"],
+            "weapons": [{"id": "us_agm_65d", "name": "AGM-65D", "count": 1}],
+            "mass_kg": 226.8,
+            "cd0Delta": 6.2e-05
+          },
+          {
+            "id": "agm_65d_x3",
+            "name": "3× AGM-65D",
+            "roles": ["agm"],
+            "weapons": [{"id": "us_agm_65d", "name": "AGM-65D", "count": 3}],
+            "mass_kg": 680.4,
+            "cd0Delta": 0.000186
+          }
+        ]
+      },
+      {
+        "index": 13,
+        "order": 2,
+        "side": "right",
+        "presets": [
+          {
+            "id": "aim_9l_default",
+            "name": "AIM-9L",
+            "roles": ["aam"],
+            "weapons": [{"id": "us_aim9l_sidewinder_default", "name": "AIM-9L", "count": 1}],
+            "mass_kg": 84.5,
+            "cd0Delta": 0.000319
+          },
+          {
+            "id": "aim_9m_slot13",
+            "name": "AIM-9M",
+            "roles": ["aam"],
+            "weapons": [{"id": "us_aim9m_sidewinder_default", "name": "AIM-9M", "count": 1}],
+            "mass_kg": 84.5,
+            "cd0Delta": 0.000319
+          },
+          {
+            "id": "aim_120b_slot13",
+            "name": "AIM-120B",
+            "roles": ["aam"],
+            "weapons": [{"id": "us_aim_120b", "name": "AIM-120B", "count": 1}],
+            "mass_kg": 156.5,
+            "cd0Delta": 0.000319
+          },
+          {
+            "id": "aim_120c_slot13",
+            "name": "AIM-120C-5",
+            "roles": ["aam"],
+            "weapons": [{"id": "us_aim_120c_5", "name": "AIM-120C-5", "count": 1}],
+            "mass_kg": 161.5,
+            "cd0Delta": 0.000319
+          }
+        ]
+      }
+    ]
+  }
+}
