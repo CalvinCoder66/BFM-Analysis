@@ -12,6 +12,7 @@ from .blkx import load_blkx
 FLIGHTMODELS = Path('aces.vromfs.bin_u/gamedata/flightmodels')
 WPCOST = Path('char.vromfs.bin_u/config/wpcost.blkx')
 UNITS_CSV = Path('lang.vromfs.bin_u/lang/units.csv')
+WEAPONS_CSV = Path('lang.vromfs.bin_u/lang/units_weaponry.csv')
 
 
 @dataclass(frozen=True)
@@ -33,6 +34,7 @@ def clean_name(raw: str) -> str:
 class Datamine:
     def __init__(self, root: Path) -> None:
         self.root = root
+        self._game_files: dict[str, dict[str, Any]] = {}
 
     @cached_property
     def wpcost(self) -> dict[str, dict[str, Any]]:
@@ -59,6 +61,32 @@ class Datamine:
                 short = clean_name(rows.get(f'{unit_id}_shop') or rows.get(f'{unit_id}_1') or value)
                 names[unit_id] = UnitName(full=full, short=short)
         return names
+
+    @cached_property
+    def weapon_names(self) -> dict[str, str]:
+        """Short English weapon names keyed by file stem (`weapons/<stem>/short`), e.g. AIM-9M."""
+        names: dict[str, str] = {}
+        path = self.root / WEAPONS_CSV
+        if not path.is_file():
+            return names
+        with path.open(encoding='utf-8-sig', newline='') as f:
+            reader = csv.reader(f, delimiter=';')
+            english = next(reader).index('<English>')
+            for row in reader:
+                key = row[0].lower()
+                if key.startswith('weapons/') and key.endswith('/short') and len(row) > english:
+                    names[key.removeprefix('weapons/').removesuffix('/short')] = clean_name(
+                        row[english]
+                    )
+        return names
+
+    def game_file(self, blk: str) -> dict[str, Any]:
+        """A file referenced from another, e.g. `gameData/Weapons/rocketGuns/x.blk`."""
+        relative = blk.replace('\\', '/').lower().removesuffix('.blk').replace('//', '/')
+        if relative not in self._game_files:
+            path = self.root / 'aces.vromfs.bin_u' / f'{relative}.blkx'
+            self._game_files[relative] = load_blkx(path)
+        return self._game_files[relative]
 
     def unit_path(self, unit_id: str) -> Path:
         return self.root / FLIGHTMODELS / f'{unit_id}.blkx'

@@ -175,6 +175,46 @@ def render_extraction_markdown(extraction: Extraction) -> str:
             f'| {ae.cl_max[m4]:.2f} | {ae.cl_max[m8]:.2f} '
             f'| {ae.cd0[m8]:.4f} | {ae.cd0[m12]:.4f} | {ae.k[m8]:.3f} |'
         )
+    lines += [
+        '',
+        '## Loadouts',
+        '',
+        "Pylon slots and presets from the unit's `WeaponSlots`, and the game's named loadouts "
+        '(milestone 6). Masses come from the weapon files and include the fuel in drop tanks; the '
+        "game's load limits leave that fuel out. ΔCD0 takes each store's `dragCx` as a drag area "
+        'in m² over the wing area, a guess until a loaded flight checks it. Gun ammunition is the '
+        'internal gun and countermeasures, which the empty mass above leaves out. "Default" is '
+        "the game's first named loadout.",
+        '',
+        '| BR | Aircraft | Slots | Presets | Max load (kg) | Gun ammo (kg) | Game loadouts '
+        '| Default (kg) | Default ΔCD0 |',
+        '| --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |',
+    ]
+    notes: list[str] = []
+    for a in extraction.aircraft:
+        lo = a.loadouts.value
+        named = lo.loadouts[1:]
+        default = f'{named[0].mass_kg:,.0f} | {named[0].cd0Delta:.4f}' if named else '— | —'
+        slots = lo.stores.slots if lo.stores else []
+        max_load = f'{lo.stores.maxLoad_kg:,.0f}' if lo.stores else '—'
+        lines.append(
+            f'| {_br(*a.entry.br_range)} | {a.entry.name} | {len(slots)} '
+            f'| {sum(len(s.presets) for s in slots)} | {max_load} '
+            f'| {lo.gun_ammo_kg:,.0f} | {len(named)} | {default} |'
+        )
+        notes += [f'| {a.entry.name} | Left out: {d} |' for d in lo.dropped]
+        notes += [f'| {a.entry.name} | Game loadout breaks a rule: {b} |' for b in lo.rule_breaks]
+    if notes:
+        lines += [
+            '',
+            'References to presets that do not exist in the slot they name are left out, and so '
+            'are misspelt keys. A game loadout that breaks a rule as we read it suggests that '
+            'reading is wrong, or that the game does not check its own loadouts.',
+            '',
+            '| Aircraft | Note |',
+            '| --- | --- |',
+            *notes,
+        ]
     if extraction.failures:
         lines += ['', '## Failed', '', '| Entry | Error |', '| --- | --- |']
         lines += [f'| `{f.entry_id}` | {f.error} |' for f in extraction.failures]

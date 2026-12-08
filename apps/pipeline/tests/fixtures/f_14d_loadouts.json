@@ -1,0 +1,697 @@
+{
+  "_note": "Trimmed from datamine 2.59.0.65: f_14d unit WeaponSlots (some presets dropped), two weapon_presets, fm/f_14d Mass.Parts, and the weapon files they reference.",
+  "unit": {
+    "commonWeapons": {
+      "Weapon": {
+        "slot": 0,
+        "preset": "m61a1_common"
+      }
+    },
+    "weapon_presets": {
+      "preset": [
+        {
+          "name": "f_14d_default",
+          "blk": "gameData/FlightModels/weaponPresets/f_14d_default.blk"
+        },
+        {
+          "name": "f_14d_aim_54c",
+          "blk": "gameData/FlightModels/weaponPresets/f_14d_aim_54c.blk"
+        }
+      ]
+    },
+    "WeaponSlots": {
+      "maxloadMass": 6580.0,
+      "maxloadMassLeftConsoles": 1000.0,
+      "maxloadMassRightConsoles": 1000.0,
+      "maxDisbalance": 1000.0,
+      "WeaponSlot": [
+        {
+          "index": 0,
+          "notUseforDisbalanceCalculation": true,
+          "order": 9,
+          "WeaponPreset": [
+            {
+              "name": "m61a1_common",
+              "Weapon": [
+                {
+                  "blk": "gameData/Weapons/dummy_weapon.blk"
+                },
+                {
+                  "blk": "gameData/Weapons/cannonM61A1.blk",
+                  "bullets": 676
+                },
+                {
+                  "blk": "gameData/Weapons/rocketGuns/countermeasure_split_launcher_jet.blk",
+                  "bullets": 60
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 1,
+          "tier": 10,
+          "order": 1,
+          "WeaponPreset": [
+            {
+              "name": "aim_9m_default",
+              "Weapon": [
+                {
+                  "blk": "gameData/Weapons/rocketGuns/us_aim9m_sidewinder_default.blk",
+                  "bullets": 1
+                }
+              ]
+            },
+            {
+              "name": "bol_pod",
+              "Weapon": [
+                {
+                  "blk": "gameData/Weapons/rocketGuns/countermeasure_split_launcher_jet_bol.blk",
+                  "bullets": 160,
+                  "mass": 25.0
+                }
+              ]
+            },
+            {
+              "name": "aim9m_bol_default",
+              "Weapon": [
+                {
+                  "blk": "gameData/Weapons/rocketGuns/countermeasure_split_launcher_jet_bol.blk",
+                  "bullets": 160,
+                  "mass": 25.0
+                },
+                {
+                  "blk": "gameData/Weapons/rocketGuns/us_aim9m_sidewinder_default.blk",
+                  "bullets": 1
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "tier": 9,
+          "order": 3,
+          "WeaponPreset": [
+            {
+              "name": "aim_9m",
+              "Weapon": [
+                {
+                  "blk": "gameData/Weapons/rocketGuns/us_aim9m_sidewinder.blk",
+                  "bullets": 1
+                }
+              ]
+            },
+            {
+              "name": "aim_7m",
+              "Weapon": [
+                {
+                  "blk": "gameData/Weapons/rocketGuns/us_aim7m_sparrow_f_14.blk",
+                  "bullets": 1
+                }
+              ]
+            },
+            {
+              "name": "aim_54a",
+              "Weapon": [
+                {
+                  "blk": "gameData/Weapons/rocketGuns/us_aim_54a.blk",
+                  "bullets": 1
+                }
+              ],
+              "BannedWeaponPreset": {
+                "slot": 5,
+                "preset": "aim_7m_x2"
+              }
+            },
+            {
+              "name": "aim_54c",
+              "Weapon": [
+                {
+                  "blk": "gameData/Weapons/rocketGuns/us_aim_54c_plus.blk",
+                  "bullets": 1
+                }
+              ]
+            },
+            {
+              "name": "ter_lau_10a_left_wing",
+              "Weapon": [
+                {
+                  "blk": "gameData/Weapons/containers/ter_lau_10a_ffar_mighty_mouse_left_wing_x2.blk"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "tier": 8,
+          "order": 5,
+          "notUseforDisbalanceCalculation": true,
+          "WeaponPreset": [
+            {
+              "name": "ptb_slot3",
+              "Weapon": [
+                {
+                  "blk": "gameData/Weapons/drop_tank/us_280gal_drop_tank.blk",
+                  "bullets": 1
+                }
+              ],
+              "DependentWeaponPreset": {
+                "slot": 6,
+                "preset": "ptb_slot6"
+              }
+            }
+          ]
+        },
+        {
+          "index": 4,
+          "tier": 7,
+          "order": 7,
+          "notUseforDisbalanceCalculation": true,
+          "WeaponPreset": [
+            {
+              "name": "aim_7m_x2_fuse",
+              "Weapon": [
+                {
+                  "blk": "gameData/Weapons/rocketGuns/us_aim7m_sparrow_f_14.blk",
+                  "bullets": 1
+                },
+                {
+                  "blk": "gameData/Weapons/rocketGuns/us_aim7m_sparrow_f_14.blk",
+                  "bullets": 1
+                }
+              ],
+              "BannedWeaponPreset": [
+                {
+                  "slot": 5,
+                  "preset": "aim_54c_x2"
+                },
+                {
+                  "slot": 5,
+                  "preset": "us_mk82_x8"
+                },
+                {
+                  "slot": 5,
+                  "preset": "us_mk83_x2"
+                },
+                {
+                  "slot": 5,
+                  "preset": "us_mk84_x2"
+                },
+                {
+                  "slot": 5,
+                  "preset": "us_gbu_12_x2"
+                },
+                {
+                  "slot": 5,
+                  "preset": "us_gbu_16_x2"
+                },
+                {
+                  "slot": 5,
+                  "preset": "us_gbu_10_x2"
+                },
+                {
+                  "slot": 5,
+                  "preset": "us_mk82_air_x8"
+                },
+                {
+                  "slot": 5,
+                  "preset": "us_mk83_air_x2"
+                },
+                {
+                  "slot": 5,
+                  "preset": "us_gbu_24"
+                }
+              ]
+            },
+            {
+              "name": "aim_54c_x2_fuse",
+              "Weapon": [
+                {
+                  "blk": "gameData/Weapons/rocketGuns/us_aim_54c_plus.blk",
+                  "bullets": 1
+                },
+                {
+                  "blk": "gameData/Weapons/rocketGuns/us_aim_54c_plus.blk",
+                  "bullets": 1
+                }
+              ],
+              "BannedWeaponPreset": [
+                {
+                  "slot": 5,
+                  "preset": "us_mk84_x2"
+                },
+                {
+                  "slot": 5,
+                  "preset": "us_gbu_10_x2"
+                },
+                {
+                  "slot": 5,
+                  "preset": "us_gbu_24"
+                },
+                {
+                  "slot": 5,
+                  "preset": "aim_7m_x2"
+                }
+              ]
+            },
+            {
+              "name": "us_gbu_12_x2",
+              "Weapon": [
+                {
+                  "blk": "gameData/Weapons/BombGuns/us_gbu_12_paveway_2.blk",
+                  "bullets": 1
+                },
+                {
+                  "blk": "gameData/Weapons/BombGuns/us_gbu_12_paveway_2.blk",
+                  "bullets": 1
+                }
+              ],
+              "DependentWeaponPreset": {
+                "slot": 7,
+                "preset": "lantirn"
+              }
+            }
+          ]
+        },
+        {
+          "index": 5,
+          "tier": 5,
+          "order": 8,
+          "notUseforDisbalanceCalculation": true,
+          "WeaponPreset": [
+            {
+              "name": "aim_7m_x2",
+              "Weapon": [
+                {
+                  "blk": "gameData/Weapons/rocketGuns/us_aim7m_sparrow_f_14.blk",
+                  "bullets": 1
+                },
+                {
+                  "blk": "gameData/Weapons/rocketGuns/us_aim7m_sparrow_f_14.blk",
+                  "bullets": 1
+                }
+              ]
+            },
+            {
+              "name": "aim_54c_x2",
+              "Weapon": [
+                {
+                  "blk": "gameData/Weapons/rocketGuns/us_aim_54c_plus_default.blk",
+                  "bullets": 1
+                },
+                {
+                  "blk": "gameData/Weapons/rocketGuns/us_aim_54c_plus_default.blk",
+                  "bullets": 1
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 6,
+          "tier": 4,
+          "order": 6,
+          "notUseforDisbalanceCalculation": true,
+          "WeaponPreset": [
+            {
+              "name": "ptb_slot6",
+              "Weapon": [
+                {
+                  "blk": "gameData/Weapons/drop_tank/us_280gal_drop_tank_1.blk",
+                  "bullets": 1
+                }
+              ],
+              "DependentWeaponPreset": {
+                "slot": 3,
+                "preset": "ptb_slot3"
+              }
+            }
+          ]
+        },
+        {
+          "index": 7,
+          "tier": 3,
+          "order": 4,
+          "WeaponPreset": [
+            {
+              "name": "aim_9m",
+              "Weapon": [
+                {
+                  "blk": "gameData/Weapons/rocketGuns/us_aim9m_sidewinder.blk",
+                  "bullets": 1
+                }
+              ]
+            },
+            {
+              "name": "aim_54c",
+              "Weapon": [
+                {
+                  "blk": "gameData/Weapons/rocketGuns/us_aim_54c_plus.blk",
+                  "bullets": 1
+                }
+              ]
+            },
+            {
+              "name": "lantirn",
+              "Weapon": [
+                {
+                  "blk": "gameData/Weapons/equipment/an_aaq_25_lantirn.blk",
+                  "bullets": 1
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 8,
+          "tier": 2,
+          "order": 2,
+          "WeaponPreset": [
+            {
+              "name": "aim_9m_default",
+              "Weapon": [
+                {
+                  "blk": "gameData/Weapons/rocketGuns/us_aim9m_sidewinder_default.blk",
+                  "bullets": 1
+                }
+              ]
+            },
+            {
+              "name": "aim9m_bol_default",
+              "Weapon": [
+                {
+                  "blk": "gameData/Weapons/rocketGuns/countermeasure_split_launcher_jet_bol.blk",
+                  "bullets": 160,
+                  "mass": 25.0
+                },
+                {
+                  "blk": "gameData/Weapons/rocketGuns/us_aim9m_sidewinder_default.blk",
+                  "bullets": 1
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "fm": {
+    "Mass": {
+      "MaxFuelMass0": 9076.0,
+      "Parts": {
+        "tank1_capacity": 2146.0,
+        "tank1_system": 0,
+        "tank1_external": false,
+        "tank1_priority": 2,
+        "tank2_capacity": 1141.0,
+        "tank2_system": 0,
+        "tank2_external": false,
+        "tank2_priority": 3,
+        "tank3_capacity": 2150.0,
+        "tank3_system": 0,
+        "tank3_external": false,
+        "tank3_priority": 2,
+        "tank4_capacity": 956.0,
+        "tank4_system": 0,
+        "tank4_external": false,
+        "tank4_priority": 1,
+        "tank5_capacity": 956.0,
+        "tank5_system": 0,
+        "tank5_external": false,
+        "tank5_priority": 1,
+        "tank6_capacity": 863.0,
+        "tank6_system": 0,
+        "tank6_external": true,
+        "tank6_priority": 0,
+        "tank7_capacity": 863.0,
+        "tank7_system": 0,
+        "tank7_external": true,
+        "tank7_priority": 0,
+        "tailcontrol_dm": 28.6066,
+        "wingcontrol_l_dm": 10.1833,
+        "wingcontrol_r_dm": 10.448,
+        "fuse_dm": 213.742,
+        "fuse1_dm": 506.592,
+        "engine2_dm": 2200.0,
+        "engine1_dm": 2200.0,
+        "tail_dm": 317.189,
+        "cover1_dm": 81.3618,
+        "spar_r_dm": 55.1696,
+        "spar_l_dm": 55.231,
+        "cannon1_dm": 82.8106,
+        "wing_l_dm": 315.062,
+        "wing_r_dm": 316.006,
+        "wing1_r_dm": 263.574,
+        "wing1_l_dm": 266.053,
+        "wing2_r_dm": 83.848,
+        "wing2_l_dm": 83.848,
+        "spar1_l_dm": 45.5852,
+        "spar1_r_dm": 46.194,
+        "gear_r_dm": 39.2642,
+        "gear_l_dm": 39.4741,
+        "spar2_l_dm": 18.3071,
+        "spar2_r_dm": 18.3071,
+        "gear_c_dm": 16.9395,
+        "pilot_dm": 32.6744,
+        "wingcontrol_dm": 2.31895,
+        "cover2_dm": 39.4778,
+        "armor1_dm": 7.63325
+      }
+    }
+  },
+  "files": {
+    "gamedata/weapons/cannonm61a1.blk": {
+      "bullets": 250,
+      "dragCx": 0.15,
+      "mass": 229.5,
+      "bullet": [
+        {
+          "mass": 0.09979
+        },
+        {
+          "mass": 0.09979
+        },
+        {
+          "mass": 0.09979
+        }
+      ]
+    },
+    "gamedata/weapons/rocketguns/countermeasure_split_launcher_jet.blk": {
+      "bullets": 90,
+      "dragCx": 5e-5,
+      "mass": 0.0,
+      "bullet": [
+        {
+          "mass": 0.09
+        }
+      ]
+    },
+    "gamedata/weapons/rocketguns/us_aim9m_sidewinder_default.blk": {
+      "rocketGun": true,
+      "bullets": 1,
+      "rocket": {
+        "dragCx": 0.018,
+        "caliber": 0.127,
+        "mass": 84.46,
+        "guidanceType": "optical",
+        "bulletType": "aam"
+      }
+    },
+    "gamedata/weapons/rocketguns/countermeasure_split_launcher_jet_bol.blk": {
+      "bullets": 90,
+      "dragCx": 5e-5,
+      "mass": 0.0,
+      "bullet": [
+        {
+          "mass": 0.09
+        }
+      ]
+    },
+    "gamedata/weapons/rocketguns/us_aim9m_sidewinder.blk": {
+      "rocketGun": true,
+      "bullets": 1,
+      "rocket": {
+        "dragCx": 0.018,
+        "caliber": 0.127,
+        "mass": 84.46,
+        "guidanceType": "optical",
+        "bulletType": "aam"
+      }
+    },
+    "gamedata/weapons/rocketguns/us_aim7m_sparrow_f_14.blk": {
+      "rocketGun": true,
+      "bullets": 1,
+      "rocket": {
+        "dragCx": 0.018,
+        "caliber": 0.2032,
+        "mass": 231.3321,
+        "guidanceType": "radar",
+        "bulletType": "aam"
+      }
+    },
+    "gamedata/weapons/rocketguns/us_aim_54a.blk": {
+      "rocketGun": true,
+      "bullets": 1,
+      "rocket": {
+        "dragCx": 0.018,
+        "caliber": 0.381,
+        "mass": 446.562,
+        "guidanceType": "radar",
+        "bulletType": "aam"
+      }
+    },
+    "gamedata/weapons/rocketguns/us_aim_54c_plus.blk": {
+      "rocketGun": true,
+      "bullets": 1,
+      "rocket": {
+        "dragCx": 0.018,
+        "caliber": 0.381,
+        "mass": 446.788,
+        "guidanceType": "radar",
+        "bulletType": "aam"
+      }
+    },
+    "gamedata/weapons/containers/ter_lau_10a_ffar_mighty_mouse_left_wing_x2.blk": {
+      "blk": "gameData/Weapons/containers/lau_10a_zuni_wafar_mk32.blk",
+      "bullets": 2
+    },
+    "gamedata/weapons/containers/lau_10a_zuni_wafar_mk32.blk": {
+      "blk": "gameData/Weapons/rocketGuns/us_zuni_wafar_mk32.blk",
+      "bullets": 4,
+      "mass": 51.25,
+      "dragCx": 0.005
+    },
+    "gamedata/weapons/rocketguns/us_zuni_wafar_mk32.blk": {
+      "rocketGun": true,
+      "bullets": 1,
+      "rocket": {
+        "dragCx": 0.0084,
+        "caliber": 0.130175,
+        "mass": 57.25696,
+        "bulletType": "heat_fs_rocket"
+      }
+    },
+    "gamedata/weapons/drop_tank/us_280gal_drop_tank.blk": {
+      "fuelTankGun": true,
+      "payload": {
+        "mass": 90.7,
+        "dragCx": 0.001,
+        "caliber": 0.65,
+        "itemType1": "fuelTank",
+        "itemIndex1": 5
+      }
+    },
+    "gamedata/weapons/bombguns/us_gbu_12_paveway_2.blk": {
+      "bombGun": true,
+      "bullets": 1,
+      "bomb": {
+        "mass": 277.14,
+        "caliber": 0.2794,
+        "dragCx": 0.0257,
+        "bulletType": "he_bomb",
+        "guidanceType": "laser"
+      }
+    },
+    "gamedata/weapons/rocketguns/us_aim_54c_plus_default.blk": {
+      "rocketGun": true,
+      "bullets": 1,
+      "rocket": {
+        "dragCx": 0.018,
+        "caliber": 0.381,
+        "mass": 446.788,
+        "guidanceType": "radar",
+        "bulletType": "aam"
+      }
+    },
+    "gamedata/weapons/drop_tank/us_280gal_drop_tank_1.blk": {
+      "fuelTankGun": true,
+      "payload": {
+        "mass": 90.7,
+        "dragCx": 0.001,
+        "caliber": 0.65,
+        "itemType1": "fuelTank",
+        "itemIndex1": 6
+      }
+    },
+    "gamedata/weapons/equipment/an_aaq_25_lantirn.blk": {
+      "payload": {
+        "mass": 211.5,
+        "dragCx": 0.015
+      }
+    },
+    "gamedata/flightmodels/weaponpresets/f_14d_default.blk": {
+      "Weapon": [
+        {
+          "slot": 1,
+          "preset": "aim9m_bol_default"
+        },
+        {
+          "slot": 2,
+          "preset": "aim_54c"
+        },
+        {
+          "slot": 3,
+          "preset": "ptb_slot3"
+        },
+        {
+          "slot": 4,
+          "preset": "aim_54c_x2_fuse"
+        },
+        {
+          "slot": 5,
+          "preset": "aim_54c_x2"
+        },
+        {
+          "slot": 6,
+          "preset": "ptb_slot6"
+        },
+        {
+          "slot": 7,
+          "preset": "aim_54c"
+        },
+        {
+          "slot": 8,
+          "preset": "aim9m_bol_default"
+        }
+      ]
+    },
+    "gamedata/flightmodels/weaponpresets/f_14d_aim_54c.blk": {
+      "Weapon": [
+        {
+          "slot": 2,
+          "preset": "aim_54c"
+        },
+        {
+          "slot": 4,
+          "preset": "aim_54c_x2_fuse"
+        },
+        {
+          "slot": 5,
+          "preset": "aim_54c_x2"
+        },
+        {
+          "slot": 7,
+          "preset": "aim_54c"
+        }
+      ]
+    }
+  },
+  "names": {
+    "us_gbu_12_paveway_2": "GBU-12 Paveway II",
+    "an_aaq_25_lantirn": "LANTIRN",
+    "us_280gal_drop_tank": "Drop tank",
+    "us_280gal_drop_tank_1": "Drop tank",
+    "us_zuni_wafar_mk32": "Zuni Mk32",
+    "countermeasure_split_launcher_jet_bol": "Flares/Chaff (BOL)",
+    "countermeasure_split_launcher_jet": "Flares/Chaff",
+    "cannonm61a1": "M61A1",
+    "us_aim7m_sparrow_f_14": "AIM-7M",
+    "us_aim_54a": "AIM-54A",
+    "us_aim_54c_plus": "AIM-54C+",
+    "us_aim_54c_plus_default": "AIM-54C+",
+    "us_aim9m_sidewinder": "AIM-9M",
+    "us_aim9m_sidewinder_default": "AIM-9M"
+  }
+}

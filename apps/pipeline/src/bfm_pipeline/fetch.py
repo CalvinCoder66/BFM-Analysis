@@ -16,9 +16,18 @@ SPARSE_PATHS = (
     '/char.vromfs.bin_u/config/wpcost.blkx',
     '/char.vromfs.bin_u/config/modifications.blkx',
     '/lang.vromfs.bin_u/lang/units.csv',
+    '/lang.vromfs.bin_u/lang/units_weaponry.csv',
     '/aces.vromfs.bin_u/gamedata/flightmodels/*.blkx',
     '/aces.vromfs.bin_u/gamedata/flightmodels/fm/',
     '/aces.vromfs.bin_u/gamedata/flightmodels/weaponpresets/',
+    # Store files, for loadout masses and drag (the top level holds guns and gun pods).
+    '/aces.vromfs.bin_u/gamedata/weapons/*.blkx',
+    '/aces.vromfs.bin_u/gamedata/weapons/bombguns/',
+    '/aces.vromfs.bin_u/gamedata/weapons/containers/',
+    '/aces.vromfs.bin_u/gamedata/weapons/drop_tank/',
+    '/aces.vromfs.bin_u/gamedata/weapons/equipment/',
+    '/aces.vromfs.bin_u/gamedata/weapons/payloadguns/',
+    '/aces.vromfs.bin_u/gamedata/weapons/rocketguns/',
 )
 
 #: Files that must exist for a checkout to be usable, with a minimum plausible size in bytes.

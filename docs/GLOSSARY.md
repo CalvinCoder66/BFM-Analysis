@@ -78,6 +78,7 @@ Terms used in the dashboard, the code and the docs. Grouped by topic, alphabetic
 - **Flight model (FM)**: an aircraft's set of aerodynamic, engine and mass data in the game files.
 - **Fox-1 / Fox-2 / Fox-3**: NATO brevity codes for semi-active radar, infrared and active radar missiles. Used in loadout names.
 - **Game patch**: the War Thunder version a dataset matches. Mock data has no patch (`gamePatch: null`).
+- **Internal fuel**: fuel in the aircraft's own tanks, which the fuel slider sets. Fuel in drop tanks comes with the loadout: it counts towards the weight but not towards the game's store limits.
 - **Loadout**: the stores carried (missiles, pylons, tanks), adding mass and drag. Chosen as a **quick pick** (clean, the game's presets) or built in the **Customise** panel, one **preset** per pylon **slot**. The game's rules apply: a preset can **ban** a preset in another slot (both ways) or **require** one (e.g. GBU-12 needs the LANTIRN; drop tanks come in pairs), and the total and per-side store mass and left/right balance are capped. Loads are tagged **A2A**, **A2G** or **Mixed**.
 - **Data badges**: **Mock** (development values), **Unvalidated · WT 2.59** (datamine values not yet checked in flight) and **Datamine · WT 2.59** (checked against test flights).
 - **Mock data**: estimated values for building the UI, marked `source: "mock"`. Not War Thunder figures.

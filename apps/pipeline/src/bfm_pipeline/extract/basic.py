@@ -92,6 +92,24 @@ def _need(data: dict[str, Any], path: str, unit_label: str) -> Any:
         raise ExtractionError(f'{unit_label}: missing {path}') from error
 
 
+def internal_tanks(fm: dict[str, Any]) -> tuple[dict[int, float], float | None]:
+    """Fuel capacity per tank index, and the internal total (None if the file lists no tanks).
+
+    `Mass.MaxFuelMass0` includes the drop tanks (`tank<n>_external`), which only hold fuel when
+    carried: the Typhoon FGR.4 starts a clean flight with at most 4,650 kg, not 7,110 kg.
+    """
+    parts = (fm.get('Mass') or {}).get('Parts') or {}
+    tanks: dict[int, float] = {}
+    internal = 0.0
+    for key, value in parts.items():
+        if key.startswith('tank') and key.endswith('_capacity'):
+            index = int(key.removeprefix('tank').removesuffix('_capacity'))
+            tanks[index] = float(value)
+            if not parts.get(f'tank{index}_external'):
+                internal += float(value)
+    return tanks, (internal if internal > 0 else None)
+
+
 def _panel_area(areas: dict[str, Any], prefix: str = '') -> float:
     return sum(float(areas[f'{prefix}{panel}']) for panel in PANELS)
 
@@ -228,6 +246,23 @@ def extract_basic(fm: dict[str, Any], unit: dict[str, Any], label: str) -> Basic
         + CREW_MASS_KG * crew
     )
     fuel_key = 'MaxFuelMass0' if 'MaxFuelMass0' in mass else 'MaxFuelMass'
+    _, internal = internal_tanks(fm)
+    if internal is not None:
+        fuel = Sourced(
+            value=internal,
+            source='Mass.Parts.tank<n>_capacity where not tank<n>_external',
+            confidence='medium',
+            note=f'{fuel_key} ({float(mass[fuel_key]):,.0f} kg) also counts the drop tanks. '
+            'The Typhoon FGR.4 started its full-fuel flights with 4,397 kg airborne, against '
+            '4,650 kg internal and 7,110 kg in MaxFuelMass0.',
+        )
+    else:
+        fuel = Sourced(
+            value=float(_need(mass, fuel_key, label)),
+            source=f'Mass.{fuel_key}',
+            confidence='medium',
+            note='No tank list in the flight model; may include drop-tank fuel.',
+        )
     return BasicData(
         fm_format=fm_format,
         wing_area_m2=area,
@@ -237,15 +272,9 @@ def extract_basic(fm: dict[str, Any], unit: dict[str, Any], label: str) -> Basic
             value=empty,
             source='Mass.EmptyMass + OilMass + MaxNitro + 90 kg × Crew',
             confidence='medium',
-            note='Gun ammunition is added with the loadouts (milestone 6).',
+            note='Without gun ammunition, which the loadouts report as gun_ammo_kg.',
         ),
-        internal_fuel_kg=Sourced(
-            value=float(_need(mass, fuel_key, label)),
-            source=f'Mass.{fuel_key}',
-            confidence='high',
-            note="Matches the game's own full-tank mass (telemetry Mfuel0: 7,110 kg for the "
-            'Typhoon FGR.4), even where it is higher than published figures.',
-        ),
+        internal_fuel_kg=fuel,
         crit_overload_N=crit,
         wing_break_load_N=Sourced(
             value=2 * float(crit.value[1]),

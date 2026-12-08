@@ -89,6 +89,20 @@ def test_component_format_reads_the_wing_plane() -> None:
     assert (data.vne_kmh.value, data.mne.value) == (1555, 2.2)
 
 
+def test_internal_fuel_is_the_internal_tanks_when_the_file_lists_them() -> None:
+    # The real F-16C tank list: tanks 1–7 internal, 8–10 the centreline and wing drop tanks.
+    # 249 + 249 + 638 + 618 + 218 + 218 + 1,115 = 3,305 kg (the real jet: about 3,200 kg);
+    # MaxFuelMass0 (6,398 kg) is within 5 kg of that plus the drop tanks (816 + 1,136 + 1,136).
+    capacities = [249.0, 249.0, 638.0, 618.0, 218.0, 218.0, 1115.0, 816.0, 1136.0, 1136.0]
+    parts = {f'tank{i}_capacity': c for i, c in enumerate(capacities, start=1)}
+    parts |= {f'tank{i}_external': i >= 8 for i in range(1, 11)}
+    mass = {'EmptyMass': 9031.0, 'MaxFuelMass0': 6398.0, 'OilMass': 30.0, 'Parts': parts}
+    fm = {**F16C_FM, 'Mass': mass}
+    fuel = extract_basic(fm, F16C_UNIT, 'f_16c_block_50').internal_fuel_kg
+    assert fuel.value == pytest.approx(3305.0)
+    assert 'not tank<n>_external' in fuel.source
+
+
 def test_unit_file_instructor_settings_override_the_flight_model() -> None:
     data = extract_basic(F16C_FM, F16C_UNIT, 'f_16c_block_50')
     instructor = data.instructor.value
