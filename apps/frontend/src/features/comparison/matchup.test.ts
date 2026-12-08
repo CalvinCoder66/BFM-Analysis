@@ -74,7 +74,7 @@ describe('computeSide', () => {
 
   it('falls back to the first loadout when the loadout id does not exist on the aircraft', () => {
     const side = computeSide({ ...f16, loadoutId: '2xfox2-6xfox1' }, 1_000, kmhToMs(800));
-    expect(side.loadout.id).toBe('clean');
+    expect(side.loadout.id).toBe('2xfox2');
   });
 });
 

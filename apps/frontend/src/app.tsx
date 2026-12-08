@@ -1,5 +1,6 @@
 import { useMemo, useState } from 'react';
-import { type DataStatus, dataStatus, patchLabel } from './data/aircraft';
+import { type DataStatus, dataStatus, getAircraft, patchLabel } from './data/aircraft';
+import { defaultMatchup } from './data/aircraft-files';
 import { computeMatchup, type Scenario, SIDES, sideMergeCas } from './features/comparison/matchup';
 import { FocusView } from './features/focus/FocusView';
 import { type FocusId, fightResults, getFocus } from './features/focus/focus';
@@ -15,18 +16,18 @@ export const DEFAULT_SCENARIO: Scenario = {
   mergeCas: kmhToMs(800),
   turnDuration_s: 20,
   attacker: {
-    aircraftId: 'f-16c',
+    aircraftId: defaultMatchup.attacker,
     fuelFraction: 0.5,
-    loadoutId: '2xfox2',
+    loadoutId: getAircraft(defaultMatchup.attacker).loadouts[0]?.id ?? '',
     stores: null,
     pilotG: SMOOTH_PILOT_G,
     turnPlane_deg: 0,
     mergeCas: null,
   },
   defender: {
-    aircraftId: 'mig-29',
+    aircraftId: defaultMatchup.defender,
     fuelFraction: 0.5,
-    loadoutId: '2xfox2',
+    loadoutId: getAircraft(defaultMatchup.defender).loadouts[0]?.id ?? '',
     stores: null,
     pilotG: null,
     turnPlane_deg: 0,
