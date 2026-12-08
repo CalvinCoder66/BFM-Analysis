@@ -318,8 +318,9 @@ Sustained turns in afterburner, and card B (top speed at 6,000 m), have not been
 
 No missile has been fired in a test yet. The evidence so far is the launch tables in each missile
 file (`guidance.tableN`): maximum range and time of flight, which the game generated with its own
-simulation. A flyout model fitted to them reproduces 520 table shots over 41 missiles. Details
-and the model are in [the missile plan](plans/missile-flyouts.md).
+simulation. A flyout model fitted to them reproduces 520 table shots over 41 missiles. The game's
+comparison tool then checked it on shots the tables don't cover (below). Details and the model are
+in [the missile plan](plans/missile-flyouts.md).
 
 | Datamine field | Appears to mean | What the tables show | Verdict |
 | --- | --- | --- | --- |
@@ -329,6 +330,40 @@ and the model are in [the missile plan](plans/missile-flyouts.md).
 | `timeLife` | The missile self-destructs after this | Most table shots stop at it; PL-5EII shots take 30 s against 23 s | Mostly a limit, with exceptions |
 | `targetMach`, `targetMach2Mult` | Target speed per table shot | The second shot flies the other way (`targetMach2Mult` is always −1), and the R.530's tables use a negative `targetMach` | Read as signed shots |
 | `finsLatAccel` | Fin G at the reference speed (1,800 km/h IAS) | Sits next to each missile's G limit; nothing in the tables tests it | Unverified |
+
+### The comparison tool (read 8 December 2026, patch 2.59.0.65)
+
+The game's missile comparison tool (hangar, Flightpath tab) flies one shot at a target closing
+head-on in level flight, and reports time, speed and position at the end. Every shot below
+launched at 510 m/s; the target flew level, at the speed given, towards the launch aircraft. Our
+flyout is `simulateFlyout` with the shipped model, under the same conditions.
+
+| Missile | Launch → target altitude | Target speed, range | Game: time, speed | Ours: time, speed |
+| --- | --- | --- | --- | --- |
+| AIM-120C-5 | 7.9 → 3 km | 250 m/s, 30 km | 25.56 s, 716 m/s | 25.34 s (−0.9%), 728 m/s (+1.7%) |
+| AIM-120D | 7.9 → 3 km | 250 m/s, 30 km | 25.60 s, 716 m/s | 25.38 s (−0.9%), 728 m/s (+1.7%) |
+| R-77-1 | 10 → 3 km | 400 m/s, 80 km | 75.90 s, 287 m/s | 75.01 s (−1.2%), 279 m/s (−2.7%) |
+| PL-12A | 10 → 3 km | 400 m/s, 80 km | 72.65 s, 312 m/s | 72.37 s (−0.4%), 296 m/s (−5.1%) |
+| AIM-120D | 10 → 3 km | 400 m/s, 80 km | 72.17 s, 327 m/s | 72.17 s (0.0%), 309 m/s (−5.6%) |
+| AIM-120B | 10 → 3 km | 400 m/s, 80 km | 74.67 s, 319 m/s | 75.10 s (+0.6%), 299 m/s (−6.3%) |
+| AAM-4 | 10 → 3 km | 400 m/s, 80 km | 73.92 s, 323 m/s | 74.40 s (+0.7%), 302 m/s (−6.5%) |
+| MICA-EM | 10 → 3 km | 400 m/s, 50 km | 42.50 s, 377 m/s | 41.67 s (−2.0%), 389 m/s (+3.1%) |
+
+- **Radar missiles match.** Time to impact is within 2% on all eight shots, including diving
+  shots 7 km below the launch height that the level launch tables never test. Impact speed is
+  within 7%; on the 80 km shots ours arrives 3–7% slow, so the drag curve may be slightly high
+  late in a long glide. The data check holds the model to these shots.
+- **The tool does not guide infrared missiles out of seeker range.** The AIM-9M (7.9 → 3 km,
+  250 m/s, 30 km) ends at 29.98 s, 303 m/s, at 17,750 m and 4,883 m altitude, far short of the
+  target. The AAM-3 (both at 10 km, 400 m/s, 20 km) ends at 15.02 s, 795 m/s, at 8,830 m: it
+  passed 1,170 m under the target. Flown unguided, with no lift, our flyout lands within 50 m of
+  both points (AIM-9M: 17,797 m, 4,895 m, 291 m/s; AAM-3: 13,916 m, 8,798 m, 806 m/s). So the
+  drag holds for infrared missiles too, and the tool simply never locks them at these ranges.
+  The AIM-9M's 60 s is its `timeLife`; its guidance runs for `workTime` 20 s.
+- **What that means for the flyouts.** Ours assumes the seeker tracks from launch, so it shows
+  infrared hits the game could not get: the AIM-9M hits at 40 s in the shot above. The infrared
+  seeker files have lock ranges per band (AIM-9M: `rangeBand0` 11 km, `rangeBand1` 3 km,
+  `rangeBand7` 6 km); which band applies to which aspect is not settled yet.
 
 ## Telemetry lessons
 

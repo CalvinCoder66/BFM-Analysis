@@ -75,6 +75,39 @@ describe('missile data files', () => {
     expect(percentile(errors, 0.9)).toBeLessThan(0.15);
   });
 
+  it('matches the game’s missile comparison tool for radar missiles', () => {
+    // Read off the tool (docs/FINDINGS.md): launch at 510 m/s, target closing head-on.
+    const shots = [
+      ['us_aim_120c_5', 7900, 3000, 250, 30_000, 25.56, 716],
+      ['us_aim_120d', 7900, 3000, 250, 30_000, 25.6, 716],
+      ['su_r_77_1', 10_000, 3000, 400, 80_000, 75.9, 287],
+      ['cn_pl12a', 10_000, 3000, 400, 80_000, 72.65, 312],
+      ['us_aim_120d', 10_000, 3000, 400, 80_000, 72.17, 327],
+      ['us_aim_120b', 10_000, 3000, 400, 80_000, 74.67, 319],
+      ['jp_aam4', 10_000, 3000, 400, 80_000, 73.92, 323],
+      ['fr_mica_em', 10_000, 3000, 400, 50_000, 42.5, 377],
+    ] as const;
+    const index = missileIndex(shipped);
+    for (const [id, launchH, targetH, targetSpeed, range, time, speed] of shots) {
+      const m = index.get(id);
+      if (m === undefined) throw new Error(`missing ${id}`);
+      const { outcome } = simulateFlyout(
+        m,
+        { altitude_m: launchH, speed_ms: 510 },
+        {
+          range_m: range,
+          speed_ms: targetSpeed,
+          altitudeDelta_m: targetH - launchH,
+          aspect: 'head-on',
+        },
+        { model: MISSILE_MODEL },
+      );
+      if (outcome.kind !== 'hit') throw new Error(`${id} at ${range} m: ${outcome.reason}`);
+      expect(Math.abs(outcome.time_s / time - 1), `${id} time`).toBeLessThan(0.03);
+      expect(Math.abs(outcome.speed_ms / speed - 1), `${id} speed`).toBeLessThan(0.08);
+    }
+  });
+
   it('rejects a motor that burns more than the missile weighs', () => {
     const m = missile('x', 'X');
     const result = missileSchema.safeParse({
