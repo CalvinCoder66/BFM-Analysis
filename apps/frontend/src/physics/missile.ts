@@ -17,14 +17,18 @@
  * - Guidance: straight flight (holding the flight path) for `straightFlight_s`, then a loft if
  *   the missile has one, then proportional navigation with gravity compensation, for the whole
  *   flight: the game's tables have AIM-54 shots lasting 160 s against a 100 s `workTime_s`.
+ * - The loft pulls up towards `elevation_rad` and ends once the target sits `targetElevation_rad`
+ *   below the missile, or once the line of sight turns faster than `targetOmegaMax` degrees per
+ *   second, which keeps short-range lofts low. The pull-up strength (LOFT_GAIN, LOFT_MAX_G) is
+ *   fitted to the game's comparison tool (docs/FINDINGS.md).
  * - Infrared missiles launched beyond their seeker's lock range (`lockRange_m`) fly unguided,
  *   with no lift, from launch: the game's comparison tool does the same, and never locks later.
  * - It flies until it hits, its `timeLife_s` runs out, it can no longer close on the target, or
  *   it reaches the ground. `maxDistance_m` is not a limit: the game's own launch tables run
  *   well past it (AIM-9M: 18 km, yet 52 km shots at 15 km altitude).
  *
- * The lift limit, loft and guidance laws are our reading of the game's settings, not checked
- * against the game yet; the drag curve is checked against its launch tables.
+ * The lift limit and guidance laws are our reading of the game's settings; the drag curve is
+ * checked against its launch tables, and the loft against its comparison tool.
  */
 import type { Missile } from '../data/missile-schema';
 import { G0, isa } from './atmosphere';
@@ -36,6 +40,14 @@ export const FLYOUT_DT = 0.05;
 export const HIT_DISTANCE_M = 20;
 /** The game's reference speed for missile fin authority (`baseIndSpeed`, 1,800 km/h IAS). */
 const REF_Q = 0.5 * 1.225 * (1800 / 3.6) ** 2;
+/**
+ * The loft's pull-up: `angleToAccelMult` × this, in g per radian short of the loft angle, at most
+ * LOFT_MAX_G. Fitted to the comparison tool's AIM-120C-5 lofts at 10 to 60 km, which a plain
+ * `angleToAccelMult` undershoots by a third far out; the cap keeps missiles with large
+ * multipliers (R-77: 17.5) from overshooting the launch tables' tail chases.
+ */
+const LOFT_GAIN = 4;
+const LOFT_MAX_G = 5;
 
 /** What every missile shares, fitted to the game's launch tables (data/missile-model.json). */
 export interface MissileModel {
@@ -209,16 +221,18 @@ export function simulateFlyout(
     if (locked && t >= g.straightFlight_s) {
       mark(g.straightFlight_s, 'guidanceStart');
       const los = Math.atan2(dh, dx);
+      const losRate = (dx * -vh - dh * (targetVx - vx)) / (range * range);
       if (lofting && g.loft) {
-        if (los < g.loft.targetElevation_rad && gamma > 0) {
+        const tooFast = Math.abs(losRate) > (g.loft.targetOmegaMax * Math.PI) / 180;
+        if ((los < g.loft.targetElevation_rad && gamma > 0) || tooFast) {
           lofting = false;
           mark(t, 'loftEnd');
         } else {
-          nCmd += g.loft.angleToAccelMult * (g.loft.elevation_rad - gamma);
+          const pull = LOFT_GAIN * g.loft.angleToAccelMult * (g.loft.elevation_rad - gamma);
+          nCmd += Math.min(pull, LOFT_MAX_G);
         }
       }
       if (!lofting) {
-        const losRate = (dx * -vh - dh * (targetVx - vx)) / (range * range);
         nCmd += (g.navigationGain * Math.max(closing, 0) * losRate) / G0;
       }
     }

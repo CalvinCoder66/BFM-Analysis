@@ -62,15 +62,17 @@ must find the table's range. The roster's missiles give 520 such shots over 41 d
   says so (AIM-54), burning fuel at a steady rate. Speed is clamped to `maxSpeed_ms`.
 - Drag = q·S·`CxK`·Cx(M), with one Cx(M) curve shared by every missile and S = π·(calibre/2)².
 - Drag of lift = lift × the angle of attack it needs, where the fins reach `finsAoa_rad` at the
-  most lift they can make. Fitted with a free factor, this came out at 0.99, so the plain
-  "lift × angle" reading stands.
+  most lift they can make. Fitted with a free factor, this came out at 0.80 (0.99 before the loft
+  was fitted), close to the plain "lift × angle" reading.
 - Lift limit: `finsLatAccel` g at the game's reference speed of 1,800 km/h IAS (`baseIndSpeed`,
   the same for every missile), scaling with dynamic pressure, capped at `maxG`. Our reading,
   supported only by `finsLatAccel` sitting next to each missile's G limit; not checked yet.
 - Guidance: straight flight for `straightFlight_s`, then the loft (climb towards
-  `elevation_rad` with `angleToAccelMult` g per radian of error, until the target sits
-  `targetElevation_rad` below the line of sight), then proportional navigation with gravity
-  compensation. `targetOmegaMax` is not used yet.
+  `elevation_rad` at 4× `angleToAccelMult` g per radian of error, at most 5 g, until the target
+  sits `targetElevation_rad` below the line of sight or the line of sight turns faster than
+  `targetOmegaMax` degrees per second), then proportional navigation with gravity compensation.
+  The loft's strength and cut-off are fitted to the comparison tool's AIM-120C-5 lofts
+  (`FINDINGS.md`).
 - A hit is the first moment within 20 m of the target.
 
 **Fit and results** (`mise run data:fit-missiles`, stored in `data/missile-model.json`):
@@ -78,11 +80,15 @@ must find the table's range. The roster's missiles give 520 such shots over 41 d
 | Model | Time of flight, median error | 90th percentile |
 | --- | --- | --- |
 | G7 ballistic curve × `CxK`, as a community reverse-engineer described | 16% | 32% |
-| Fitted shared curve × `CxK`, with lift drag | 2.2% | 10.5% |
+| Fitted shared curve × `CxK`, with lift drag | 2.0% | 10.0% |
 
-| `maxRange` against the tables | Median error | 90th percentile | Worst |
+| `maxRange` against the tables | Median error | 90th percentile | Shots more than 20% off |
 | --- | --- | --- | --- |
-| Fitted model and end condition | 2.4% | 10.6% | about 18% |
+| Fitted model and end condition | 2.0% | 12.8% | 24 of 520 (worst: AIM-120D at 1 km, +63%) |
+
+Before the loft was fitted to the comparison tool (see the guidance notes below), these were 2.2%
+and 10.5% on time, and 2.4%, 10.6% and 19 shots on range: the steeper loft fits the medians a
+little better and the worst range shots a little worse.
 
 The fitted curve is about 2× G7 subsonic, peaks near 0.72 at Mach 1–1.1, and falls to about 1.5×
 G7 above Mach 2. Left free, the fit traded subsonic drag for lift drag and drove subsonic Cx to
@@ -174,7 +180,9 @@ launchTableShots(missile): { launch, target, time_s }[]   // the game's table sh
 
 - Whether the lift limit reading (`finsLatAccel` g at 1,800 km/h IAS) is right; the comparison
   tool's turn figures or a test shot against a turning target would tell.
-- What `loftTargetOmegaMax` does, and whether the loft rule matches the game's climb.
+- What `loftAngleToAccelMult` means. The flyouts pull up at 4× it, capped at 5 g, and end the loft
+  at a line-of-sight rate of `loftTargetOmegaMax` degrees per second: fitted to the comparison
+  tool's AIM-120C-5 lofts, but the R-77-1 still ends its loft early at 60 km (`FINDINGS.md`).
 - The game's own end condition for a maximum-range shot; ours is the median closing speed of its
   table shots.
 - Dual-pulse motors (PL-15): the autopilot decides when the second pulse lights. No roster aircraft

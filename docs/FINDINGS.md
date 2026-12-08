@@ -324,7 +324,7 @@ in [the missile plan](plans/missile-flyouts.md).
 
 | Datamine field | Appears to mean | What the tables show | Verdict |
 | --- | --- | --- | --- |
-| `CxK` | Per-missile drag multiplier | One shared Cx(M) curve × `CxK` fits time of flight to 2.2% (median); the community's "G7 × `CxK`" is 16% off | Multiplier confirmed; the curve is about 2× G7 subsonic, 1.5× above Mach 2 |
+| `CxK` | Per-missile drag multiplier | One shared Cx(M) curve × `CxK` fits time of flight to 2.0% (median); the community's "G7 × `CxK`" is 16% off | Multiplier confirmed; the curve is about 2× G7 subsonic, 1.5× above Mach 2 |
 | `maxDistance` | The missile self-destructs after this distance | Table shots run far past it (AIM-9M: 18 km, yet 52 km shots at 15 km) | Not a limit in the tables |
 | `guidance.workTime` | Guidance stops after this | AIM-54 shots last 160 s against a 100 s `workTime` | Guidance continues past it |
 | `timeLife` | The missile self-destructs after this | Most table shots stop at it; PL-5EII shots take 30 s against 23 s | Mostly a limit, with exceptions |
@@ -387,6 +387,31 @@ flyout is `simulateFlyout` with the shipped model, under the same conditions.
   `rangeMax` as `lockRange_m` and fly the missile unguided from beyond it. The R-73, R-27T and
   R-27ET families and the PL-8B have `rangeMax` 100 km, and the tool guides them like it: the
   R-73 flies level from 20 km until its 20 s `timeLife`, and the R-27ET hits from 45 km.
+- **The loft: real at every range, steeper than a plain reading of the files.** Shots with both
+  aircraft at 5 km, launched at 500 m/s at a 250 m/s target closing head-on. The tool's highest
+  point against the flyouts before and after refitting the loft:
+
+  | Shot | Game: peak | First reading | Fitted loft |
+  | --- | --- | --- | --- |
+  | AIM-120C-5, 10 km | +206 m at 5.05 s, 3,617 m out | +289 m at 6.1 s | +202 m at 4.3 s |
+  | AIM-120C-5, 20 km | +805 m at 7.54 s, 6,198 m out | +725 m at 9.5 s | +763 m at 7.5 s |
+  | AIM-120C-5, 40 km | +2,661 m at 13.75 s, 12,757 m out | +1,746 m at 16.4 s | +2,518 m at 13.7 s |
+  | AIM-120C-5, 60 km | +4,467 m at 23.2 s, 21,023 m out | +2,908 m at 24.2 s | +3,994 m at 19.9 s |
+  | R-77-1, 60 km | about +3,990 m near 19.5 s, 18,600 m out | +4,161 m at 18.1 s | +2,961 m at 15.9 s |
+  | PL-12A, 60 km | about +3,900 m near 19.5 s, 19,000 m out | +3,096 m at 17.4 s | +3,235 m at 17.0 s |
+
+  The game lofts even at 10 km, so a short-range loft is not a bug; it looks steep in our view
+  because the height scale is stretched. The loft settings (`loftElevation`,
+  `loftTargetElevation`, `loftAngleToAccelMult`, `loftTargetOmegaMax`) have no minimum range.
+  The first reading pulled up at `loftAngleToAccelMult` g per radian short of the loft angle and
+  ignored `loftTargetOmegaMax`. The fitted loft pulls up 4× harder, at most 5 g, and ends once
+  the line of sight turns faster than `loftTargetOmegaMax` read as degrees per second, which keeps
+  the 10 km loft low. Without the 5 g cap the R-77, PL-12 and SD-10 (multipliers 17.5–20 against
+  the AIM-120's 5) overshoot 34 launch-table tail chases. In the game the R-77-1 and PL-12A climb
+  a little faster than the AIM-120C-5 early on but peak lower, which neither reading reproduces:
+  the fitted loft still ends 3–4 s early at 60 km, most for the R-77-1. Times to impact barely
+  move: the refitted model fits the launch tables to 2.0% median and 10.0% p90 on time, and the
+  radar shots above stay within 2%.
 
 ## Telemetry lessons
 

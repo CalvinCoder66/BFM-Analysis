@@ -77,7 +77,7 @@ describe('missile data files', () => {
   });
 
   describe('matches the game’s missile comparison tool', () => {
-    // Read off the tool (docs/FINDINGS.md): launch at 510 m/s, target flying level.
+    // Read off the tool (docs/FINDINGS.md): launch at 510 m/s unless given, target flying level.
     const index = missileIndex(shipped);
     const fly = (
       id: string,
@@ -85,12 +85,13 @@ describe('missile data files', () => {
       targetSpeed: number,
       range_m: number,
       aspect: 'head-on' | 'going-away' = 'head-on',
+      launchSpeed = 510,
     ) => {
       const m = index.get(id);
       if (m === undefined) throw new Error(`missing ${id}`);
       return simulateFlyout(
         m,
-        { altitude_m: launchH, speed_ms: 510 },
+        { altitude_m: launchH, speed_ms: launchSpeed },
         { range_m, speed_ms: targetSpeed, altitudeDelta_m: targetH - launchH, aspect },
         { model: MISSILE_MODEL },
       );
@@ -130,6 +131,18 @@ describe('missile data files', () => {
       const at = flyout.missile.find((s) => s.t_s >= 11.65);
       expect(at?.x_m).toBeCloseTo(9031, -2);
       expect(at?.h_m).toBeCloseTo(4340, -2);
+    });
+
+    it.each([
+      [10_000, 206],
+      [20_000, 805],
+      [40_000, 2661],
+      [60_000, 4467],
+    ])('lofts an AIM-120C-5 shot from %d m as high as the game (+%d m)', (range, climb) => {
+      // Both at 5 km, launched at 500 m/s, target closing at 250 m/s: the tool's highest point.
+      const flyout = fly('us_aim_120c_5', [5000, 5000], 250, range, 'head-on', 500);
+      const peak = Math.max(...flyout.missile.map((s) => s.h_m)) - 5000;
+      expect(Math.abs(peak / climb - 1)).toBeLessThan(0.15);
     });
 
     it('guides an R-73 from 20 km until its 20 s lifetime runs out', () => {
