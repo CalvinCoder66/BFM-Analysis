@@ -5,6 +5,13 @@ import { computeMatchup, type Scenario, SIDES, sideMergeCas } from './features/c
 import { FocusView } from './features/focus/FocusView';
 import { type FocusId, fightResults, getFocus } from './features/focus/focus';
 import { Hotbar } from './features/focus/Hotbar';
+import { MissilesView } from './features/missiles/MissilesView';
+import {
+  computeShots,
+  DEFAULT_MISSILE_SETUP,
+  type MissileSetup,
+  missileHeadline,
+} from './features/missiles/shots';
 import { SMOOTH_PILOT_G } from './features/scenario/AircraftControls';
 import { ScenarioPanel } from './features/scenario/ScenarioPanel';
 import { kmhToMs } from './physics/units';
@@ -41,6 +48,11 @@ export function App() {
   const [focusId, setFocusId] = useState<FocusId>('summary');
   const matchup = useMemo(() => computeMatchup(scenario), [scenario]);
   const results = fightResults(matchup, scenario, unit);
+  const [missileSetup, setMissileSetup] = useState<MissileSetup>(DEFAULT_MISSILE_SETUP);
+  const shots = useMemo(
+    () => computeShots(matchup, scenario, missileSetup),
+    [matchup, scenario, missileSetup],
+  );
   // The header shows the least trustworthy of the two jets' data.
   const statuses = SIDES.map((side) => dataStatus(matchup[side].aircraft));
   const headerStatus = (['mock', 'unvalidated', 'validated'] as const).find((s) =>
@@ -81,15 +93,30 @@ export function App() {
           />
         </aside>
         <main className="flex min-w-0 flex-col gap-4">
-          <Hotbar matchup={matchup} results={results} active={focusId} onSelect={setFocusId} />
-          <FocusView
-            focus={getFocus(focusId)}
+          <Hotbar
             matchup={matchup}
-            scenario={scenario}
-            unit={unit}
             results={results}
+            missiles={missileHeadline(shots, unit)}
+            active={focusId}
             onSelect={setFocusId}
           />
+          {focusId === 'missiles' ? (
+            <MissilesView
+              shots={shots}
+              setup={missileSetup}
+              unit={unit}
+              onSetupChange={setMissileSetup}
+            />
+          ) : (
+            <FocusView
+              focus={getFocus(focusId)}
+              matchup={matchup}
+              scenario={scenario}
+              unit={unit}
+              results={results}
+              onSelect={setFocusId}
+            />
+          )}
         </main>
       </div>
       <footer className="px-5 pb-4 text-[11px] text-slate-600">

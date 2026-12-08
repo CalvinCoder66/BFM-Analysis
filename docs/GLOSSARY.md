@@ -66,7 +66,7 @@ Terms used in the dashboard, the code and the docs. Grouped by topic, alphabetic
 ## Charts and views
 
 - **E-M diagram (energy-manoeuvrability diagram)**: turn rate against airspeed, showing the max-turn boundary, the sustained (Ps = 0) line, Ps contours and constant-radius lines. Also called a **doghouse plot** after its shape.
-- **Hotbar**: the bar of four focus views (Summary, 1-circle, 2-circle, Energy). Each slot shows that view's winner.
+- **Hotbar**: the bar of five focus views (Summary, 1-circle, 2-circle, Energy, Missiles). Each slot shows that view's winner; Missiles shows the quickest hit.
 - **Rate advantage chart**: attacker minus defender turn rate at each speed.
 - **Turn circles**: a to-scale 3D drawing of both aircraft's flight paths from the merge, each in its own turn plane, inside a gridded box with distance scales (east, north and height above the merge, in metres). Drag to look around, right-drag to move, scroll to zoom; Top and Side give flat views.
 - **Turn timeline**: heading turned and airspeed against time for the turn from the merge.
@@ -81,7 +81,7 @@ Terms used in the dashboard, the code and the docs. Grouped by topic, alphabetic
 - **Internal fuel**: fuel in the aircraft's own tanks, which the fuel slider sets. Fuel in drop tanks comes with the loadout: it counts towards the weight but not towards the game's store limits.
 - **Loadout**: the stores carried (missiles, pylons, tanks), adding mass and drag. Chosen as a **quick pick** (clean, the game's presets) or built in the **Customise** panel, one **preset** per pylon **slot**. The game's rules apply: a preset can **ban** a preset in another slot (both ways) or **require** one (e.g. GBU-12 needs the LANTIRN; drop tanks come in pairs), and the total and per-side store mass and left/right balance are capped. Loads are tagged **A2A**, **A2G** or **Mixed**.
 - **Data badges**: **Mock** (development values), **Unvalidated · WT 2.59** (datamine values not yet checked in flight) and **Datamine · WT 2.59** (checked against test flights).
-- **Missile flyout**: the simulated flight of a missile from launch to impact (or until it gives up) against a reference target, shown as a side view and speed against time. See [the missile plan](plans/missile-flyouts.md).
+- **Missile flyout**: the simulated flight of a missile from launch to impact (or until it gives up) against a reference target, shown in the Missiles view as a side view and speed, distance to target and G against time. **G margin**: the G a missile can still pull (an estimate) against the G it is pulling to steer. See [the missile plan](plans/missile-flyouts.md).
 - **Launch table**: the game's own maximum launch ranges and times of flight for each missile, at four altitudes, two launch speeds and a target flying away or head-on (`guidance.tableN` in the missile files). The flyout physics is checked against them.
 - **CxK**: a missile's drag multiplier in the game files; drag is CxK times a drag-vs-Mach curve shared by every missile. **Loft**: a missile climbing above the line to the target after launch, to fly through thinner air and keep its speed.
 - **Maximum range (Rmax)**: the longest launch range at which a missile still reaches the target in time with enough closing speed left; the dashboard finds it by flying the shot at many ranges.

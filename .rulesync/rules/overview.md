@@ -24,8 +24,9 @@ Built by Calvin Cheung as a portfolio/learning project. The full plan lives in
 `data/aircraft/<id>.json` per roster aircraft (113, `source: "datamine"`); unit and component tests fly
 frozen mock jets in `apps/frontend/src/test/aircraft/`. The dashboard has
 scenario controls (altitude, merge speed, turn duration; per side aircraft (searchable, grouped by
-BR), loadout (quick picks plus a per-pylon-slot editor), own merge speed, fuel, pilot style, turn plane), and a **hotbar** of four focus views: Summary (who wins
-each fight, E-M diagram), 1-circle, 2-circle and Energy. Each view shows only its own charts and
+BR), loadout (quick picks plus a per-pylon-slot editor), own merge speed, fuel, pilot style, turn plane), and a **hotbar** of five focus views: Summary (who wins
+each fight, E-M diagram), 1-circle, 2-circle, Energy, and Missiles (each missile a side carries flown
+at a reference target: side view, speed, distance and G against time). Each view shows only its own charts and
 a few key stats, with the rest behind "show more". Keep it that way: add new stats to a focus view's
 `more` list rather than to the always-visible ones. What remains of phase 4 is validating more aircraft
 in flight (`docs/FINDINGS.md`). The app is built in phases:
@@ -57,10 +58,11 @@ BFM-Analysis/
 │   │   │   │   ├── scenario/   # Sidebar: altitude, merge speed, unit, per-side aircraft/own merge speed/loadout/fuel
 │   │   │   │   ├── comparison/ # matchup.ts (pure: computeMatchup, verdicts), metrics.ts, StatsPanel
 │   │   │   │   ├── focus/      # focus.ts (focus views: charts + stats), Hotbar, FocusView
+│   │   │   │   ├── missiles/   # shots.ts (which missiles, launch, target, flyouts), charts.ts (Plotly figures), MissilesView
 │   │   │   │   └── charts/     # series.ts (Plotly figures), circles.ts (3D merge tracks), camera.ts (orbit, zoom, pan), box.ts + SceneBox (3D box), labels.ts (label placement), ChartArea
 │   │   │   ├── physics/       # Pure TS: ISA atmosphere, interpolation, performance model, turn timeline, missile flyouts
 │   │   │   ├── shared/        # format.ts (display units), ui/ (Slider, Segmented)
-│   │   │   └── test/          # Vitest setup, scenario fixtures (sideConfig, testScenario), aircraft/ (fixture jets), missiles.ts (fixture missile)
+│   │   │   └── test/          # Vitest setup, scenario fixtures (sideConfig, testScenario), aircraft/ (fixture jets), missile-data/ (fixture missiles), missiles.ts (testMissile)
 │   │   ├── scripts/           # fit-missile-model.ts (data:fit-missiles)
 │   │   └── vite.config.ts     # Vite + Vitest config
 │   ├── e2e/                   # Playwright tests against the production build
@@ -185,8 +187,9 @@ schema rejects malformed tables.
   assert visible behaviour, not implementation details. Plotly does not run in jsdom: mock
   `PlotlyChart` and assert on the figure it receives; chart logic belongs in pure builders in
   `features/charts/series.ts`, which are unit-tested directly.
-- **Fixture aircraft** — unit and component tests read `src/test/aircraft/` (frozen copies of the
-  original mock jets), not the generated `data/aircraft/`, so regenerating data never breaks them.
+- **Fixture aircraft and missiles** — unit and component tests read `src/test/aircraft/` (frozen
+  copies of the original mock jets) and `src/test/missile-data/` (the five missiles the fixture
+  F-14D carries), not the generated `data/`, so regenerating data never breaks them.
   Only the data checks in `data/aircraft.test.ts` and `data/missiles.test.ts` read the shipped files. The opening matchup lives
   in `data/aircraft-files.ts` next to the file glob, and tests swap both.
 - **E2E tests** (`apps/e2e/tests/`) — Playwright against the production build and the real data;

@@ -8,12 +8,22 @@ import { Hotbar } from './Hotbar';
 const scenario = testScenario({ attacker: sideConfig('f-16c', { pilotG: 7 }) });
 const matchup = computeMatchup(scenario);
 const results = fightResults(matchup, scenario, 'kmh');
+const missiles = { lead: 'AIM-9M', detail: 'hits in 9.8 s at 2,100 km/h' };
 const tab = (name: RegExp) => screen.getByRole('tab', { name });
 
 describe('Hotbar', () => {
   it('shows each fight with its winner and why', () => {
-    render(<Hotbar matchup={matchup} results={results} active="summary" onSelect={() => {}} />);
-    expect(screen.getAllByRole('tab')).toHaveLength(4);
+    render(
+      <Hotbar
+        matchup={matchup}
+        results={results}
+        missiles={missiles}
+        active="summary"
+        onSelect={() => {}}
+      />,
+    );
+    expect(screen.getAllByRole('tab')).toHaveLength(5);
+    expect(tab(/^Missiles/)).toHaveTextContent('AIM-9M hits in 9.8 s at 2,100 km/h');
     expect(within(tab(/^1-circle/)).getByText('MiG-29 (9-12)')).toBeInTheDocument();
     expect(tab(/^1-circle/)).toHaveTextContent(/\d+ m tighter/);
     expect(within(tab(/^2-circle/)).getByText('F-16C Block 50')).toBeInTheDocument();
@@ -24,7 +34,15 @@ describe('Hotbar', () => {
   });
 
   it('summarises every fight in the summary slot', () => {
-    render(<Hotbar matchup={matchup} results={results} active="summary" onSelect={() => {}} />);
+    render(
+      <Hotbar
+        matchup={matchup}
+        results={results}
+        missiles={missiles}
+        active="summary"
+        onSelect={() => {}}
+      />,
+    );
     expect(tab(/^Summary/)).toHaveAttribute('aria-selected', 'true');
     expect(tab(/^Summary/)).toHaveTextContent(
       '1-circle MiG-29 (9-12) · 2-circle F-16C Block 50 · Energy F-16C Block 50',
@@ -33,7 +51,15 @@ describe('Hotbar', () => {
 
   it('selects a focus view', async () => {
     const onSelect = vi.fn();
-    render(<Hotbar matchup={matchup} results={results} active="summary" onSelect={onSelect} />);
+    render(
+      <Hotbar
+        matchup={matchup}
+        results={results}
+        missiles={missiles}
+        active="summary"
+        onSelect={onSelect}
+      />,
+    );
     await userEvent.click(tab(/^2-circle/));
     expect(onSelect).toHaveBeenCalledWith('two-circle');
   });
@@ -44,6 +70,7 @@ describe('Hotbar', () => {
       <Hotbar
         matchup={mirror}
         results={fightResults(mirror, testScenario(), 'kmh')}
+        missiles={missiles}
         active="summary"
         onSelect={() => {}}
       />,

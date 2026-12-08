@@ -228,3 +228,21 @@ test('switches the whole dashboard to knots', async ({ page }) => {
   await expect(page.getByText(/432 kts merge/)).toBeVisible();
   await expect(chartArea(page).getByText('Indicated airspeed (kts)')).toBeVisible();
 });
+
+test('flies the launching jet’s missiles at a reference target', async ({ page }) => {
+  const errors = collectErrors(page);
+  await page.goto('/');
+  await focusTab(page, /^Missiles/).click();
+  const stats = page.getByRole('complementary', { name: 'Missiles stats' });
+  // Every missile the jet can carry, so the check holds whatever its first quick pick is.
+  await stats.getByText('All it carries').click();
+  await expect(stats.getByText('Time to impact').first()).toBeVisible();
+  // At least one missile path and the target's.
+  expect(await chartArea(page).locator('.scatterlayer .trace').count()).toBeGreaterThanOrEqual(2);
+
+  await page.getByLabel('Target range').fill('5000');
+  await expect(stats.getByText('5.0 km')).toBeVisible();
+  await chartArea(page).getByText('Speed', { exact: true }).click();
+  await expect(chartArea(page).getByText('Mach', { exact: true }).first()).toBeVisible();
+  expect(errors).toEqual([]);
+});

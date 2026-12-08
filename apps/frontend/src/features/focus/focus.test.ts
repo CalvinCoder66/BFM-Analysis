@@ -35,14 +35,23 @@ describe('fightResults', () => {
 });
 
 describe('FOCUSES', () => {
-  it('has a summary and a drill-down for each fight, each with charts', () => {
-    expect(FOCUSES.map((f) => f.id)).toEqual(['summary', 'one-circle', 'two-circle', 'energy']);
-    for (const focus of FOCUSES) expect(focus.charts.length).toBeGreaterThan(0);
+  // The Missiles view renders its own charts and stats, so it carries none here.
+  const fights = FOCUSES.filter((f) => f.id !== 'missiles');
+
+  it('has a summary, a drill-down for each fight, each with charts, then missiles', () => {
+    expect(FOCUSES.map((f) => f.id)).toEqual([
+      'summary',
+      'one-circle',
+      'two-circle',
+      'energy',
+      'missiles',
+    ]);
+    for (const focus of fights) expect(focus.charts.length).toBeGreaterThan(0);
   });
 
   it('keeps the drill-downs short, with the rest behind "more"', () => {
     const scenario = testScenario();
-    for (const focus of FOCUSES.filter((f) => f.id !== 'summary')) {
+    for (const focus of fights.filter((f) => f.id !== 'summary')) {
       const shown = focus.sections(scenario).flatMap((s) => s.metrics);
       expect(shown.length).toBeLessThanOrEqual(4);
       expect(focus.more(scenario).length).toBeGreaterThan(0);

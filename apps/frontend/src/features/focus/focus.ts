@@ -1,6 +1,6 @@
 /**
- * The four focus views selected from the hotbar: a summary of who wins, then a drill-down for
- * each kind of fight and for energy. Each view picks its charts and the stats that matter for it;
+ * The focus views selected from the hotbar: a summary of who wins, a drill-down for each kind of
+ * fight and for energy, and the missiles each side carries. Each view picks its charts and the stats that matter for it;
  * everything else sits behind "show more".
  */
 import { formatDistance, formatRate, formatSpeed, type SpeedUnit } from '../../shared/format';
@@ -17,7 +17,7 @@ import {
 } from '../comparison/matchup';
 import { anyInclined, METRICS as M, type MetricSection } from '../comparison/metrics';
 
-export type FocusId = 'summary' | 'one-circle' | 'two-circle' | 'energy';
+export type FocusId = 'summary' | 'one-circle' | 'two-circle' | 'energy' | 'missiles';
 
 export interface Focus {
   id: FocusId;
@@ -31,7 +31,7 @@ export interface Focus {
 }
 
 export interface FightResult {
-  focus: Exclude<FocusId, 'summary'>;
+  focus: Exclude<FocusId, 'summary' | 'missiles'>;
   label: string;
   verdict: Verdict;
   /** Why the winner wins, e.g. "57 m tighter". */
@@ -178,6 +178,15 @@ export const FOCUSES: readonly Focus[] = [
         metrics: [M.heightChange, M.psPull, M.thrustToWeight, M.wingLoading, M.mass],
       },
     ],
+  },
+  {
+    // Rendered by MissilesView, which owns its charts and per-missile stats.
+    id: 'missiles',
+    label: 'Missiles',
+    question: 'What each missile does after launch, against a target flying straight and level.',
+    charts: [],
+    sections: () => [],
+    more: () => [],
   },
 ];
 
