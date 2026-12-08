@@ -1,0 +1,31 @@
+{
+  "id": "il_shafrir_2",
+  "name": "Shafrir 2",
+  "aliases": ["il_shafrir_2_default"],
+  "mass_kg": 90.0,
+  "caliber_m": 0.15,
+  "length_m": 2.8,
+  "motor": [{"start_s": 0.0, "duration_s": 5.0, "thrust_N": 11400.0, "massLost_kg": 27.0}],
+  "aero": {"cxK": 3.9, "wingAreaMult": 1.4, "finsAoa_rad": 0.18, "finsLatAccel": 18.5},
+  "maxSpeed_ms": 2000.0,
+  "timeLife_s": 30.0,
+  "maxDistance_m": 12000.0,
+  "guidance": {
+    "seeker": "ir",
+    "inertial": false,
+    "datalink": false,
+    "straightFlight_s": 0.5,
+    "workTime_s": 20.0,
+    "navigationGain": 4.0,
+    "maxG": 18.0
+  },
+  "launchTables": [],
+  "source": "datamine",
+  "gamePatch": "2.59.0.65",
+  "provenance": {
+    "datamineRef": "2.59.0.65",
+    "commit": "95071962947ba68093e0cbdca0dacc743e1ec176",
+    "validated": false
+  },
+  "notes": "Generated from the War Thunder datamine (2.59.0.65) by apps/pipeline; do not edit by hand. Launch tables are the game's own; the flyout drag model is not yet fitted to them. See docs/plans/missile-flyouts.md."
+}

@@ -67,14 +67,14 @@ description = "Build the aircraft roster from the pinned datamine (data/ROSTER.m
 run = "uv run --project apps/pipeline bfm-pipeline roster"
 
 [tasks."data:extract"]
-description = "Extract every roster aircraft: data/aircraft/*.json and data/EXTRACTION.md"
+description = "Extract every roster aircraft and its missiles: data/aircraft/*.json, data/missiles/*.json and data/EXTRACTION.md"
 run = "uv run --project apps/pipeline bfm-pipeline extract"
 
 [tasks."data:check"]
-description = "Validate data/aircraft against both schemas (Pydantic and zod); part of mise run test"
+description = "Validate data/aircraft and data/missiles against both schemas (Pydantic and zod); part of mise run test"
 run = [
   "uv run --project apps/pipeline pytest -q apps/pipeline/tests/test_output.py",
-  "cd apps/frontend && bunx vitest run src/data/aircraft.test.ts",
+  "cd apps/frontend && bunx vitest run src/data/aircraft.test.ts src/data/missiles.test.ts",
 ]
 
 [tasks."data:record"]

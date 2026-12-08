@@ -570,3 +570,79 @@ References to presets that do not exist in the slot they name are left out, and 
 | Rafale M F3-R | Left out: 10:us_gbu_22_x3_slot10 needs 5:damocles |
 | Rafale M F3-R | Left out: 10:us_gbu_49_x3_slot10 needs 5:damocles |
 | Rafale M F3-R | Left out: 10:aasm_250_sbu_54_x3_slot10 needs 5:damocles |
+
+## Missiles
+
+69 air-to-air missiles carried by the roster's loadouts, one file each in `data/missiles/`. Copies with the same name and physics (`_default` and per-aircraft files) are merged and listed as aliases. **Motor** is thrust × burn time per stage. **Tables** counts the game's launch tables with time of flight, which the flyout physics is checked against.
+
+| Missile | Id | Seeker | Mass (kg) | Motor | CxK | Max G | Max speed (m/s) | Life (s) | Tables | Aliases |
+| --- | --- | --- | ---: | --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| PL-12 | `cn_pl12` | ARH | 198 | 35.0 kN × 2.5 s + 12.9 kN × 5 s | 1.325 | 38 | 2000 | 80 | 4 | 1 |
+| PL-12A | `cn_pl12a` | ARH | 214 | 35.0 kN × 2.5 s + 14.1 kN × 6 s | 1.325 | 38 | 2000 | 120 | 4 | 1 |
+| PL-8B | `cn_pl8b` | IR | 121 | 37.7 kN × 0.785 s + 20.5 kN × 2.85 s | 3.3 | 40 | 2000 | 20 | 0 | 1 |
+| SD-10 | `cn_sd10a` | ARH | 198 | 35.0 kN × 2.5 s + 12.9 kN × 5 s | 1.325 | 38 | 2000 | 80 | 4 | 1 |
+| Matra Super 530D | `fr_matra_super_530d` | SARH | 270 | 38.7 kN × 2 s + 16.8 kN × 8 s | 1.8 | 30 | 2000 | 55 | 4 | 1 |
+| Matra Super 530F | `fr_matra_super_530f` | SARH | 245 | 38.0 kN × 2 s + 25.0 kN × 4 s | 1.8 | 20 | 2000 | 60 | 4 | 1 |
+| MICA-EM | `fr_mica_em` | ARH | 112 | 24.8 kN × 3.5 s | 1.4 | 50 | 2000 | 70 | 4 | 1 |
+| Matra R530E | `fr_r_530_matra_ir` | IR | 193.5 | 34.5 kN × 2.7 s + 4.0 kN × 6.5 s | 2 | 15 | 2000 | 100 | 3 | 0 |
+| Matra R530 | `fr_r_530_matra_radar` | SARH | 193.5 | 34.5 kN × 2.7 s + 4.0 kN × 6.5 s | 2 | 15 | 2000 | 25 | 3 | 0 |
+| Matra R550 Magic 1 | `fr_r_550_magic` | IR | 89 | 27.0 kN × 2 s | 2.515 | 35 | 2000 | 25 | 0 | 0 |
+| Matra R550 Magic 2 | `fr_r_550_magic_2` | IR | 89 | 27.9 kN × 2 s | 2.515 | 35 | 2000 | 25 | 4 | 1 |
+| Derby | `il_derby` | ARH | 118 | 20.1 kN × 2.74 s + 9.5 kN × 3.79 s | 1.55 | 40 | 2000 | 70 | 4 | 1 |
+| Python 3 | `il_pyton_3` | IR | 121 | 37.7 kN × 0.785 s + 20.5 kN × 2.85 s | 3.3 | 40 | 2000 | 20 | 0 | 1 |
+| Shafrir 2 | `il_shafrir_2` | IR | 90 | 11.4 kN × 5 s | 3.9 | 18 | 2000 | 30 | 0 | 1 |
+| Fakour-90 | `ir_fakour_90` | ARH | 637.297 | 83.9 kN × 5 s + 12.4 kN × 21 s | 1.05 | 20 | 2000 | 150 | 0 | 0 |
+| Sedjeel | `ir_sedjil` | SARH | 625 | 83.9 kN × 5 s + 12.4 kN × 21 s | 1.05 | 20 | 2000 | 105 | 0 | 0 |
+| AAM-3 | `jp_aam3` | IR | 91 | 12.0 kN × 5.2 s | 2.85 | 40 | 2000 | 45 | 4 | 1 |
+| AAM-4 | `jp_aam4` | ARH | 222 | 27.0 kN × 4 s + 9.2 kN × 5 s | 1.3 | 32 | 2000 | 100 | 4 | 1 |
+| PL-5B | `su_pl5b` | IR | 84.5 | 27.9 kN × 2 s | 3.3 | 30 | 2000 | 23 | 0 | 0 |
+| PL-5C | `su_pl5c` | IR | 84.5 | 27.9 kN × 2 s | 3.3 | 30 | 2000 | 23 | 0 | 1 |
+| PL-5EII | `su_pl5e2` | IR | 83 | 27.9 kN × 2 s | 3.3 | 35 | 2000 | 23 | 4 | 1 |
+| PL-8 | `su_pl8` | IR | 121 | 37.7 kN × 0.785 s + 20.5 kN × 2.85 s | 3.3 | 40 | 2000 | 20 | 0 | 1 |
+| R-27ER | `su_r_27er` | SARH | 350 | 55.3 kN × 3.2 s + 26.6 kN × 4.8 s | 1.455 | 35 | 1750 | 60 | 4 | 1 |
+| R-27ER1 | `su_r_27er1` | SARH | 350 | 55.3 kN × 3.2 s + 26.6 kN × 4.8 s | 1.455 | 35 | 1750 | 60 | 4 | 0 |
+| R-27ET | `su_r_27et` | IR | 343 | 55.3 kN × 3.2 s + 26.6 kN × 4.8 s | 1.85 | 35 | 1750 | 60 | 4 | 0 |
+| R-27ET1 | `su_r_27et1` | IR | 343 | 55.3 kN × 3.2 s + 26.6 kN × 4.8 s | 1.85 | 35 | 1750 | 60 | 4 | 0 |
+| R-27R | `su_r_27r` | SARH | 253 | 25.1 kN × 6 s | 1.9 | 35 | 2000 | 60 | 4 | 1 |
+| R-27R1 | `su_r_27r1` | SARH | 253 | 25.1 kN × 6 s | 1.9 | 35 | 2000 | 60 | 4 | 1 |
+| R-27T | `su_r_27t` | IR | 245.5 | 25.1 kN × 6 s | 2.425 | 35 | 2000 | 60 | 4 | 0 |
+| R-27T1 | `su_r_27t1` | IR | 245.5 | 25.1 kN × 6 s | 2.425 | 35 | 2000 | 60 | 4 | 0 |
+| R-60 | `su_r_60` | IR | 43.5 | 9.5 kN × 3 s | 3.1 | 30 | 2000 | 25 | 4 | 0 |
+| R-60M | `su_r_60m` | IR | 44 | 9.5 kN × 3 s | 3.1 | 30 | 2000 | 25 | 4 | 1 |
+| R-60MK | `su_r_60mk` | IR | 44 | 9.5 kN × 3 s | 3.1 | 30 | 2000 | 25 | 4 | 1 |
+| R-73 | `su_r_73` | IR | 105 | 13.8 kN × 5.5 s | 2.5 | 40 | 2000 | 20 | 4 | 1 |
+| R-73E | `su_r_73e` | IR | 105 | 13.8 kN × 5.5 s | 2.5 | 40 | 2000 | 20 | 4 | 1 |
+| R-77 | `su_r_77` | ARH | 175 | 23.0 kN × 6 s | 1.425 | 50 | 2000 | 90 | 4 | 1 |
+| R-77-1 | `su_r_77_1` | ARH | 190 | 23.8 kN × 7 s | 1.4 | 50 | 2000 | 120 | 4 | 1 |
+| RVV-AE | `su_rvv_ae` | ARH | 175 | 23.0 kN × 6 s | 1.425 | 50 | 2000 | 90 | 4 | 1 |
+| RVV-SD | `su_rvv_sd` | ARH | 190 | 23.8 kN × 7 s | 1.4 | 50 | 2000 | 120 | 4 | 1 |
+| RB24J | `swd_rb24j` | IR | 76.93 | 17.5 kN × 2.2 s | 3.3 | 20 | 2000 | 40 | 0 | 1 |
+| RB71 (DF) | `swd_rb71` | SARH | 195.04 | 31.1 kN × 2.8 s | 1.4125 | 25 | 2000 | 40 | 4 | 1 |
+| RB 74 | `swd_rb74` | IR | 84.46 | 10.8 kN × 5.3 s | 3.4 | 30 | 2000 | 60 | 4 | 2 |
+| RB 74(M) | `swd_rb74m` | IR | 84.46 | 10.8 kN × 5.3 s | 3.4 | 30 | 2000 | 60 | 4 | 2 |
+| RB 99 | `swd_rb99` | ARH | 156.489 | 26.7 kN × 1.4 s + 13.3 kN × 5.3 s | 1.225 | 35 | 2000 | 80 | 4 | 1 |
+| Skyflash (DF) | `uk_skyflash_aim_7_dogfight` | SARH | 195.04 | 31.1 kN × 2.8 s | 1.4125 | 25 | 2000 | 40 | 4 | 2 |
+| Skyflash SuperTEMP | `uk_skyflash_temp` | SARH | 208.2 | 29.8 kN × 3 s + 2.9 kN × 4 s | 1.4125 | 25 | 2000 | 60 | 4 | 0 |
+| AIM-7E-2 (DF) | `us_aim7e2_dogfight_sparrow` | SARH | 193.7 | 31.1 kN × 2.8 s | 1.4125 | 25 | 2000 | 40 | 4 | 0 |
+| AIM-7E | `us_aim7e_sparrow` | SARH | 195.952 | 31.1 kN × 2.8 s | 1.4125 | 25 | 2000 | 40 | 4 | 0 |
+| AIM-7F | `us_aim7f_sparrow` | SARH | 231.332 | 21.5 kN × 4.5 s + 3.8 kN × 11 s | 1.4125 | 25 | 2000 | 75 | 4 | 2 |
+| AIM-7M | `us_aim7m_sparrow` | SARH | 231.332 | 21.5 kN × 4.5 s + 3.8 kN × 11 s | 1.4125 | 25 | 2000 | 75 | 4 | 7 |
+| AIM-7P | `us_aim7p_sparrow_fa_18` | SARH | 231.332 | 21.5 kN × 4.5 s + 3.8 kN × 11 s | 1.4125 | 25 | 2000 | 75 | 4 | 1 |
+| AIM-9D | `us_aim9d_sidewinder` | IR | 88.45 | 11.0 kN × 5 s | 3.4 | 18 | 2000 | 60 | 0 | 1 |
+| AIM-9G | `us_aim9g_sidewinder` | IR | 88.45 | 11.0 kN × 5 s | 3.4 | 18 | 2000 | 60 | 0 | 0 |
+| AIM-9H | `us_aim9h_sidewinder` | IR | 88.45 | 11.0 kN × 5 s | 3.4 | 18 | 2000 | 60 | 0 | 0 |
+| AIM-9J | `us_aim9j_sidewinder` | IR | 76.93 | 17.5 kN × 2.2 s | 3.3 | 20 | 2000 | 40 | 0 | 1 |
+| AIM-9L/I-1 | `us_aim9l_i_1_sidewinder` | IR | 84.46 | 10.8 kN × 5.3 s | 3.4 | 30 | 2000 | 60 | 4 | 0 |
+| AIM-9L/I | `us_aim9l_i_sidewinder` | IR | 84.46 | 10.8 kN × 5.3 s | 3.4 | 30 | 2000 | 60 | 4 | 1 |
+| AIM-9L | `us_aim9l_sidewinder` | IR | 84.46 | 10.8 kN × 5.3 s | 3.4 | 30 | 2000 | 60 | 4 | 3 |
+| AIM-9M | `us_aim9m_sidewinder` | IR | 84.46 | 10.8 kN × 5.3 s | 3.4 | 30 | 2000 | 60 | 4 | 2 |
+| AIM-9P | `us_aim9p_sidewinder` | IR | 76.93 | 17.5 kN × 2.2 s | 3.3 | 20 | 2000 | 40 | 0 | 1 |
+| AIM-120A | `us_aim_120a` | ARH | 156.489 | 26.7 kN × 1.4 s + 13.3 kN × 5.3 s | 1.225 | 35 | 2000 | 80 | 4 | 1 |
+| AIM-120B | `us_aim_120b` | ARH | 156.489 | 26.7 kN × 1.4 s + 13.3 kN × 5.3 s | 1.225 | 35 | 2000 | 80 | 4 | 2 |
+| Flz Lwl LL 97 AMRAAM | `us_aim_120b_switzerland` | ARH | 156.489 | 26.7 kN × 1.4 s + 13.3 kN × 5.3 s | 1.225 | 35 | 2000 | 80 | 4 | 1 |
+| AIM-120C-5 | `us_aim_120c_5` | ARH | 161.479 | 15.5 kN × 7.75 s | 1.225 | 35 | 2000 | 120 | 4 | 1 |
+| Flz Lwl LL 97 AMRAAM 120C-5 | `us_aim_120c_5_switzerland` | ARH | 161.479 | 15.5 kN × 7.75 s | 1.225 | 35 | 2000 | 120 | 4 | 1 |
+| AIM-120D | `us_aim_120d` | ARH | 162.386 | 15.5 kN × 7.75 s | 1.225 | 35 | 2000 | 180 | 4 | 1 |
+| AIM-54A | `us_aim_54a` | ARH | 446.562 | 13.0 kN × 27.8 s | 1 | 22 | 2000 | 160 | 4 | 1 |
+| AIM-54C | `us_aim_54c` | ARH | 446.788 | 13.0 kN × 27.8 s | 1 | 25 | 2000 | 160 | 4 | 1 |
+| AIM-54C+ | `us_aim_54c_plus` | ARH | 446.788 | 13.0 kN × 27.8 s | 1 | 25 | 2000 | 160 | 4 | 1 |

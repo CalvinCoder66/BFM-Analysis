@@ -35,10 +35,10 @@ def test_extract_writes_a_report_and_fails_on_broken_flight_models(
     out = tmp_path / 'out'
     aircraft = out / 'aircraft'
     args = ['extract', '--datamine', str(datamine), '--out', str(out), '--scratch', str(out)]
-    args += ['--aircraft', str(aircraft)]
+    args += ['--aircraft', str(aircraft), '--missiles', str(out / 'missiles')]
     result = runner.invoke(app, args)
     assert result.exit_code == 0, result.output
-    assert '5 aircraft extracted, 0 failed' in result.output
+    assert '5 aircraft extracted, 0 failed; 0 missiles, 0 failed' in result.output
     assert len(list(aircraft.glob('*.json'))) == 5
     report = (out / 'EXTRACTION.md').read_text()
     f16c = next(line for line in report.splitlines() if 'F-16CM Block 50' in line)

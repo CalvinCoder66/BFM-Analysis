@@ -1,0 +1,68 @@
+{
+  "id": "su_pl5e2",
+  "name": "PL-5EII",
+  "aliases": ["su_pl5e2_default"],
+  "mass_kg": 83.0,
+  "caliber_m": 0.127,
+  "length_m": 2.892,
+  "motor": [{"start_s": 0.0, "duration_s": 2.0, "thrust_N": 27900.0, "massLost_kg": 24.8}],
+  "aero": {"cxK": 3.3, "wingAreaMult": 1.4, "finsAoa_rad": 0.22, "finsLatAccel": 31.0},
+  "maxSpeed_ms": 2000.0,
+  "timeLife_s": 23.0,
+  "maxDistance_m": 18000.0,
+  "guidance": {
+    "seeker": "ir",
+    "inertial": false,
+    "datalink": false,
+    "straightFlight_s": 0.5,
+    "workTime_s": 20.0,
+    "navigationGain": 4.0,
+    "maxG": 35.0
+  },
+  "launchTables": [
+    {
+      "altitude_m": 1000.0,
+      "cases": [
+        {"launchMach": 0.9, "targetMach": 0.9, "range_m": 2862.55, "time_s": 9.12501},
+        {"launchMach": 0.9, "targetMach": -0.9, "range_m": 17825.3, "time_s": 25.5358},
+        {"launchMach": 1.2, "targetMach": 0.9, "range_m": 3411.87, "time_s": 9.6875},
+        {"launchMach": 1.2, "targetMach": -0.9, "range_m": 18725.6, "time_s": 26.1044}
+      ]
+    },
+    {
+      "altitude_m": 5000.0,
+      "cases": [
+        {"launchMach": 0.9, "targetMach": 0.9, "range_m": 4577.64, "time_s": 13.9583},
+        {"launchMach": 0.9, "targetMach": -0.9, "range_m": 21838.4, "time_s": 29.8962},
+        {"launchMach": 1.2, "targetMach": 0.9, "range_m": 5374.15, "time_s": 14.8302},
+        {"launchMach": 1.2, "targetMach": -0.9, "range_m": 22723.4, "time_s": 30.0}
+      ]
+    },
+    {
+      "altitude_m": 10000.0,
+      "cases": [
+        {"launchMach": 0.9, "targetMach": 0.9, "range_m": 8718.87, "time_s": 25.5974},
+        {"launchMach": 0.9, "targetMach": -0.9, "range_m": 25262.5, "time_s": 30.0},
+        {"launchMach": 1.2, "targetMach": 0.9, "range_m": 10086.1, "time_s": 27.1877},
+        {"launchMach": 1.2, "targetMach": -0.9, "range_m": 26547.2, "time_s": 30.0}
+      ]
+    },
+    {
+      "altitude_m": 15000.0,
+      "cases": [
+        {"launchMach": 0.9, "targetMach": 0.9, "range_m": 13913.0, "time_s": 29.9969},
+        {"launchMach": 0.9, "targetMach": -0.9, "range_m": 29495.2, "time_s": 30.0},
+        {"launchMach": 1.2, "targetMach": 0.9, "range_m": 15609.7, "time_s": 29.9966},
+        {"launchMach": 1.2, "targetMach": -0.9, "range_m": 31192.0, "time_s": 30.0}
+      ]
+    }
+  ],
+  "source": "datamine",
+  "gamePatch": "2.59.0.65",
+  "provenance": {
+    "datamineRef": "2.59.0.65",
+    "commit": "95071962947ba68093e0cbdca0dacc743e1ec176",
+    "validated": false
+  },
+  "notes": "Generated from the War Thunder datamine (2.59.0.65) by apps/pipeline; do not edit by hand. Launch tables are the game's own; the flyout drag model is not yet fitted to them. See docs/plans/missile-flyouts.md."
+}

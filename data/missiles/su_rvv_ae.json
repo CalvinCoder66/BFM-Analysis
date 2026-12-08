@@ -1,0 +1,80 @@
+{
+  "id": "su_rvv_ae",
+  "name": "RVV-AE",
+  "aliases": ["su_rvv_ae_default"],
+  "mass_kg": 175.0,
+  "caliber_m": 0.2,
+  "length_m": 3.6,
+  "motor": [{"start_s": 0.0, "duration_s": 6.0, "thrust_N": 23000.0, "massLost_kg": 60.0}],
+  "aero": {
+    "cxK": 1.425,
+    "wingAreaMult": 1.5,
+    "finsAoa_rad": 0.698132,
+    "finsLatAccel": 55.0,
+    "cyMaxAoa": 1.3
+  },
+  "maxSpeed_ms": 2000.0,
+  "timeLife_s": 90.0,
+  "maxDistance_m": 80000.0,
+  "guidance": {
+    "seeker": "arh",
+    "inertial": true,
+    "datalink": true,
+    "straightFlight_s": 0.0,
+    "workTime_s": 100.0,
+    "navigationGain": 6.0,
+    "maxG": 50.0,
+    "loft": {
+      "elevation_rad": 0.418879,
+      "targetElevation_rad": -0.061087,
+      "angleToAccelMult": 17.5,
+      "targetOmegaMax": 0.5
+    }
+  },
+  "launchTables": [
+    {
+      "altitude_m": 1000.0,
+      "cases": [
+        {"launchMach": 0.9, "targetMach": 0.9, "range_m": 7217.41, "time_s": 20.736},
+        {"launchMach": 0.9, "targetMach": -0.9, "range_m": 59489.4, "time_s": 90.0},
+        {"launchMach": 1.2, "targetMach": 0.9, "range_m": 8322.14, "time_s": 21.4865},
+        {"launchMach": 1.2, "targetMach": -0.9, "range_m": 61566.5, "time_s": 90.0}
+      ]
+    },
+    {
+      "altitude_m": 5000.0,
+      "cases": [
+        {"launchMach": 0.9, "targetMach": 0.9, "range_m": 11560.1, "time_s": 31.3545},
+        {"launchMach": 0.9, "targetMach": -0.9, "range_m": 67602.2, "time_s": 90.0},
+        {"launchMach": 1.2, "targetMach": 0.9, "range_m": 13177.5, "time_s": 32.6045},
+        {"launchMach": 1.2, "targetMach": -0.9, "range_m": 71014.8, "time_s": 90.0}
+      ]
+    },
+    {
+      "altitude_m": 10000.0,
+      "cases": [
+        {"launchMach": 0.9, "targetMach": 0.9, "range_m": 23440.6, "time_s": 59.5762},
+        {"launchMach": 0.9, "targetMach": -0.9, "range_m": 85094.5, "time_s": 90.0},
+        {"launchMach": 1.2, "targetMach": 0.9, "range_m": 26532.0, "time_s": 62.2902},
+        {"launchMach": 1.2, "targetMach": -0.9, "range_m": 90131.0, "time_s": 90.0}
+      ]
+    },
+    {
+      "altitude_m": 15000.0,
+      "cases": [
+        {"launchMach": 0.9, "targetMach": 0.9, "range_m": 49606.3, "time_s": 90.0},
+        {"launchMach": 0.9, "targetMach": -0.9, "range_m": 95716.9, "time_s": 90.0},
+        {"launchMach": 1.2, "targetMach": 0.9, "range_m": 54840.9, "time_s": 90.0},
+        {"launchMach": 1.2, "targetMach": -0.9, "range_m": 100956.0, "time_s": 90.0}
+      ]
+    }
+  ],
+  "source": "datamine",
+  "gamePatch": "2.59.0.65",
+  "provenance": {
+    "datamineRef": "2.59.0.65",
+    "commit": "95071962947ba68093e0cbdca0dacc743e1ec176",
+    "validated": false
+  },
+  "notes": "Generated from the War Thunder datamine (2.59.0.65) by apps/pipeline; do not edit by hand. Launch tables are the game's own; the flyout drag model is not yet fitted to them. See docs/plans/missile-flyouts.md."
+}

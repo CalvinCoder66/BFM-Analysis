@@ -1,0 +1,31 @@
+{
+  "id": "su_pl5b",
+  "name": "PL-5B",
+  "aliases": [],
+  "mass_kg": 84.5,
+  "caliber_m": 0.127,
+  "length_m": 2.892,
+  "motor": [{"start_s": 0.0, "duration_s": 2.0, "thrust_N": 27900.0, "massLost_kg": 24.8}],
+  "aero": {"cxK": 3.3, "wingAreaMult": 1.4, "finsAoa_rad": 0.17, "finsLatAccel": 31.0},
+  "maxSpeed_ms": 2000.0,
+  "timeLife_s": 23.0,
+  "maxDistance_m": 18000.0,
+  "guidance": {
+    "seeker": "ir",
+    "inertial": false,
+    "datalink": false,
+    "straightFlight_s": 0.5,
+    "workTime_s": 20.0,
+    "navigationGain": 4.0,
+    "maxG": 30.0
+  },
+  "launchTables": [],
+  "source": "datamine",
+  "gamePatch": "2.59.0.65",
+  "provenance": {
+    "datamineRef": "2.59.0.65",
+    "commit": "95071962947ba68093e0cbdca0dacc743e1ec176",
+    "validated": false
+  },
+  "notes": "Generated from the War Thunder datamine (2.59.0.65) by apps/pipeline; do not edit by hand. Launch tables are the game's own; the flyout drag model is not yet fitted to them. See docs/plans/missile-flyouts.md."
+}

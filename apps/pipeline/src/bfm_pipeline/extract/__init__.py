@@ -8,6 +8,7 @@ from ..roster import Roster, RosterEntry
 from .aero import AeroTable, extract_aero
 from .basic import BasicData, ExtractionError, Sourced, extract_basic
 from .loadouts import LoadoutData, extract_loadouts
+from .missiles import Missile, MissileFailure, extract_missiles
 from .thrust import ThrustTable, extract_thrust
 
 __all__ = ['ExtractedAircraft', 'Extraction', 'extract_all']
@@ -30,6 +31,9 @@ class Extraction(BaseModel):
     provenance: Provenance
     aircraft: list[ExtractedAircraft]
     failures: list[Failure]
+    #: Air-to-air missiles the aircraft's loadouts carry.
+    missiles: list[Missile] = []
+    missile_failures: list[MissileFailure] = []
 
 
 def extract_all(dm: Datamine, roster: Roster) -> Extraction:
@@ -59,4 +63,18 @@ def extract_all(dm: Datamine, roster: Roster) -> Extraction:
         aircraft.append(
             ExtractedAircraft(entry=entry, basic=basic, thrust=thrust, aero=aero, loadouts=loadouts)
         )
-    return Extraction(provenance=roster.provenance, aircraft=aircraft, failures=failures)
+    carried = (
+        w.id
+        for a in aircraft
+        for slot in (a.loadouts.value.stores.slots if a.loadouts.value.stores else [])
+        for preset in slot.presets
+        for w in preset.weapons
+    )
+    missiles, missile_failures = extract_missiles(carried, dm.game_file, dm.weapon_names)
+    return Extraction(
+        provenance=roster.provenance,
+        aircraft=aircraft,
+        failures=failures,
+        missiles=missiles,
+        missile_failures=missile_failures,
+    )

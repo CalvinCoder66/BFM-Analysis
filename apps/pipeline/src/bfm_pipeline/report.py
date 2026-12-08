@@ -218,9 +218,32 @@ def render_extraction_markdown(extraction: Extraction) -> str:
             '| --- | --- |',
             *notes,
         ]
-    if extraction.failures:
+    if extraction.missiles:
+        lines += [
+            '',
+            '## Missiles',
+            '',
+            f"{len(extraction.missiles)} air-to-air missiles carried by the roster's loadouts, "
+            'one file each in `data/missiles/`. Copies with the same name and physics (`_default` '
+            'and per-aircraft files) are merged and listed as aliases. **Motor** is thrust × burn '
+            "time per stage. **Tables** counts the game's launch tables with time of flight, "
+            'which the flyout physics is checked against.',
+            '',
+            '| Missile | Id | Seeker | Mass (kg) | Motor | CxK | Max G | Max speed (m/s) '
+            '| Life (s) | Tables | Aliases |',
+            '| --- | --- | --- | ---: | --- | ---: | ---: | ---: | ---: | ---: | ---: |',
+        ]
+        for m in extraction.missiles:
+            motor = ' + '.join(f'{s.thrust_N / 1000:.1f} kN × {s.duration_s:g} s' for s in m.motor)
+            lines.append(
+                f'| {m.name} | `{m.id}` | {m.guidance.seeker.upper()} | {m.mass_kg:g} | {motor} '
+                f'| {m.aero.cxK:g} | {m.guidance.maxG:g} | {m.maxSpeed_ms:g} | {m.timeLife_s:g} '
+                f'| {len(m.launchTables)} | {len(m.aliases)} |'
+            )
+    if extraction.failures or extraction.missile_failures:
         lines += ['', '## Failed', '', '| Entry | Error |', '| --- | --- |']
         lines += [f'| `{f.entry_id}` | {f.error} |' for f in extraction.failures]
+        lines += [f'| `{f.id}` | {f.error} |' for f in extraction.missile_failures]
     return '\n'.join(lines) + '\n'
 
 

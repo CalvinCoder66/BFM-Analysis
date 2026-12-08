@@ -1,8 +1,10 @@
-"""Milestone 7: write `data/aircraft/<id>.json`, the files the dashboard loads.
+"""Write the files the dashboard loads: `data/aircraft/<id>.json` (milestone 7) and
+`data/missiles/<id>.json` (missiles milestone M1).
 
-`AircraftFile` mirrors the frontend's zod schema (apps/frontend/src/data/aircraft-schema.ts), so
-its field names follow it. Every committed file is validated against both schemas by the tests
-(`mise run data:check`), so the two can't drift apart unnoticed.
+`AircraftFile` and `MissileFile` mirror the frontend's zod schemas
+(apps/frontend/src/data/aircraft-schema.ts and missile-schema.ts), so their field names follow
+them. Every committed file is validated against both schemas by the tests (`mise run data:check`),
+so the two can't drift apart unnoticed.
 """
 
 import json
@@ -13,6 +15,7 @@ from pydantic import BaseModel, Field
 
 from .extract import ExtractedAircraft, Extraction
 from .extract.loadouts import Loadout, LoadoutData, Stores
+from .extract.missiles import Missile
 from .fetch import Provenance
 from .report import HARD_LIMIT_STRENGTH, NATIONS
 
@@ -76,6 +79,13 @@ class AircraftFile(BaseModel):
     thrust: Thrust
     loadouts: list[Loadout]
     stores: Stores | None
+
+
+class MissileFile(Missile):
+    source: Literal['datamine'] = 'datamine'
+    gamePatch: str
+    provenance: FileProvenance
+    notes: str
 
 
 def _nation(code: str) -> str:
@@ -205,16 +215,54 @@ def render(file: AircraftFile) -> str:
     return _dumps(data) + '\n'
 
 
-def write_aircraft(extraction: Extraction, out_dir: Path, validated: set[str]) -> list[Path]:
-    """Write one file per extracted aircraft and remove generated files no longer in the roster."""
+def _write_all(out_dir: Path, texts: dict[str, str]) -> list[Path]:
+    """Write `<id>.json` for each text and remove generated files no longer produced."""
     out_dir.mkdir(parents=True, exist_ok=True)
     written: list[Path] = []
-    for a in extraction.aircraft:
-        path = out_dir / f'{a.entry.id}.json'
-        file = build_file(a, extraction.provenance, a.entry.id in validated)
-        path.write_text(render(file), encoding='utf-8', newline='\n')
+    for file_id, text in texts.items():
+        path = out_dir / f'{file_id}.json'
+        path.write_text(text, encoding='utf-8', newline='\n')
         written.append(path)
     for stale in set(out_dir.glob('*.json')) - set(written):
         if json.loads(stale.read_text(encoding='utf-8')).get('source') == 'datamine':
             stale.unlink()
     return written
+
+
+def write_aircraft(extraction: Extraction, out_dir: Path, validated: set[str]) -> list[Path]:
+    """Write one file per extracted aircraft and remove generated files no longer in the roster."""
+    return _write_all(
+        out_dir,
+        {
+            a.entry.id: render(build_file(a, extraction.provenance, a.entry.id in validated))
+            for a in extraction.aircraft
+        },
+    )
+
+
+def build_missile_file(missile: Missile, provenance: Provenance) -> MissileFile:
+    return MissileFile(
+        **missile.model_dump(),
+        gamePatch=provenance.game_version,
+        provenance=FileProvenance(
+            datamineRef=provenance.ref, commit=provenance.commit, validated=False
+        ),
+        notes=f'Generated from the War Thunder datamine ({provenance.ref}) by apps/pipeline; do '
+        "not edit by hand. Launch tables are the game's own; the flyout drag model is not yet "
+        'fitted to them. See docs/plans/missile-flyouts.md.',
+    )
+
+
+def render_missile(file: MissileFile) -> str:
+    return _dumps(file.model_dump(exclude_none=True)) + '\n'
+
+
+def write_missiles(extraction: Extraction, out_dir: Path) -> list[Path]:
+    """Write one file per extracted missile and remove generated files no longer carried."""
+    return _write_all(
+        out_dir,
+        {
+            m.id: render_missile(build_missile_file(m, extraction.provenance))
+            for m in extraction.missiles
+        },
+    )
