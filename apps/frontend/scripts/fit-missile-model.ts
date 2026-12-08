@@ -36,9 +36,15 @@ const G7 = [
   0.1618, 0.1618,
 ];
 
-const missiles: Missile[] = readdirSync(join(ROOT, 'data/missiles')).map((f) =>
-  missileSchema.parse(JSON.parse(readFileSync(join(ROOT, 'data/missiles', f), 'utf8'))),
-);
+const missiles: Missile[] = readdirSync(join(ROOT, 'data/missiles'), {
+  recursive: true,
+  encoding: 'utf8',
+})
+  .filter((f) => f.endsWith('.json'))
+  .sort()
+  .map((f) =>
+    missileSchema.parse(JSON.parse(readFileSync(join(ROOT, 'data/missiles', f), 'utf8'))),
+  );
 // Differently named missiles often fly the same; fit each distinct one once.
 const distinct = new Map<string, Missile>();
 for (const m of missiles) {

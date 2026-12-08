@@ -45,7 +45,7 @@ class Variant(BaseModel):
 
 
 class RosterEntry(BaseModel):
-    #: Our id, used for the output file name (`data/aircraft/<id>.json`).
+    #: Our id, used for the output file name (`data/aircraft/<nation>/<id>.json`).
     id: str
     name: str
     short_name: str

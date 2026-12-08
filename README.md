@@ -99,7 +99,7 @@ How the code in `apps/frontend/src` is organised:
 
 ### Data pipeline
 
-`apps/pipeline` is a Python 3.14 project (uv, Pydantic, Typer; pytest, ruff and ty in CI). It reads the community [War-Thunder-Datamine](https://github.com/gszabi99/War-Thunder-Datamine) at a pinned game-version tag, picks every fixed-wing aircraft from BR 12.0 up with a unique flight model, and writes one file per aircraft and per missile. A weekly GitHub Action opens a pull request when Gaijin ships a patch. In-game test flights, recorded through the game's telemetry, check the extracted numbers.
+`apps/pipeline` is a Python 3.14 project (uv, Pydantic, Typer; pytest, ruff and ty in CI). It reads the community [War-Thunder-Datamine](https://github.com/gszabi99/War-Thunder-Datamine) at a pinned game-version tag, picks every fixed-wing aircraft from BR 12.0 up with a unique flight model, and writes one file per aircraft and per missile, in a folder per nation (`data/aircraft/usa/f-16c-block-50.json`, `data/missiles/ussr/su_r_73.json`). A weekly GitHub Action opens a pull request when Gaijin ships a patch. In-game test flights, recorded through the game's telemetry, check the extracted numbers.
 
 How it works and where each field comes from: [docs/PIPELINE.md](docs/PIPELINE.md). The missile model: [docs/MISSILES.md](docs/MISSILES.md).
 

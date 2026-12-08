@@ -16,8 +16,8 @@ modifications as penalties until each part is researched (`invertEnableLogic` in
 
 ```
 datamine tag ──fetch──▶ .cache/datamine/<tag> ──roster──▶ data/roster.json, data/ROSTER.md
-                                              ──extract─▶ data/aircraft/*.json, data/aircraft-index.json,
-                                                          data/missiles/*.json, data/EXTRACTION.md
+                                              ──extract─▶ data/aircraft/<nation>/*.json, data/aircraft-index.json,
+                                                          data/missiles/<nation>/*.json, data/EXTRACTION.md
                                     data/missiles ──fit──▶ data/missile-model.json
 ```
 
@@ -31,8 +31,11 @@ datamine tag ──fetch──▶ .cache/datamine/<tag> ──roster──▶ da
 2. **Roster.** Picks the aircraft and merges duplicates (below).
 3. **Extract.** Reads each roster aircraft's flight model, unit file, weapon presets and missile
    files into Pydantic models, then writes one file per aircraft and per missile, a small index,
-   and a report of every extracted field with its caveats. If any aircraft fails, the command
-   exits non-zero and the report lists the failures.
+   and a report of every extracted field with its caveats. Files go in a folder per nation:
+   aircraft under the representative variant's nation (`aircraft/usa/f-16c-block-50.json`),
+   missiles under their maker's country from the game's file prefix (`missiles/ussr/su_r_73.json`;
+   an unknown prefix goes to `other`). If any aircraft fails, the command exits non-zero and the
+   report lists the failures.
 4. **Fit.** `data:fit-missiles` refits the shared missile model to the missiles' own launch
    tables ([MISSILES.md](MISSILES.md)).
 5. **Check.** `data:check` validates every shipped file against both schemas, the pipeline's

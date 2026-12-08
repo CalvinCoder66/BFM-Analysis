@@ -12,7 +12,7 @@ chosen range and height difference. Everything is 2D, in the vertical plane.
 
 ## The missile data
 
-`mise run data:extract` writes `data/missiles/<id>.json` for every air-to-air missile on a roster
+`mise run data:extract` writes `data/missiles/<nation>/<id>.json` for every air-to-air missile on a roster
 loadout, from `aces.vromfs.bin_u/gamedata/weapons/rocketguns/<id>.blkx` at the same datamine tag
 as the aircraft. Missiles whose physics fields are identical (the `_default` copies,
 aircraft-specific copies such as `us_aim7m_sparrow_f_15`) share one file that lists the others as
