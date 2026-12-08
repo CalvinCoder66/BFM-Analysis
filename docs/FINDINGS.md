@@ -387,6 +387,27 @@ flyout is `simulateFlyout` with the shipped model, under the same conditions.
   `rangeMax` as `lockRange_m` and fly the missile unguided from beyond it. The R-73, R-27T and
   R-27ET families and the PL-8B have `rangeMax` 100 km, and the tool guides them like it: the
   R-73 flies level from 20 km until its 20 s `timeLife`, and the R-27ET hits from 45 km.
+- **The loft: real at every range, and ours is too gentle far out.** AIM-120C-5 shots with both
+  aircraft at 5 km, launched at 500 m/s at a 250 m/s target closing head-on. The tool's highest
+  point against ours:
+
+  | Range | Game: peak | Ours: peak |
+  | --- | --- | --- |
+  | 10 km | +206 m at 5.05 s, 3,617 m out, 946 m/s | +289 m at 6.10 s, 4,701 m out, 1,036 m/s |
+  | 20 km | +805 m at 7.54 s, 6,198 m out, 1,181 m/s | +725 m at 9.45 s, 8,535 m out, 1,133 m/s |
+  | 40 km | +2,661 m at 13.75 s, 12,757 m out, 1,004 m/s | +1,746 m at 16.40 s, 15,556 m out, 917 m/s |
+
+  The game lofts even at 10 km, so a short-range loft is not a bug in itself; it looks steep in
+  our view because the height scale is stretched. The loft settings (`loftElevation`,
+  `loftTargetElevation`, `loftAngleToAccelMult`, `loftTargetOmegaMax`) have no minimum range.
+  Two changes reproduce all three peaks within 100 m: a pull-up into the loft 4× stronger than
+  `loftAngleToAccelMult` read as g per radian, and ending the loft once the line of sight turns
+  faster than `loftTargetOmegaMax` read as degrees per second. But the same 4× makes 34 of the
+  launch tables' tail-chase shots miss, mostly R-77, PL-12 and SD-10, whose
+  `loftAngleToAccelMult` is 17.5–20 against the AIM-120's 5. So the units of
+  `loftAngleToAccelMult` are still unknown and the flyouts keep the gentler loft. Times to impact
+  are unaffected either way: the launch tables fit the same, and the radar shots above stay within
+  2%. A loft shot of an R-77 or PL-12 in the tool would tell the two readings apart.
 
 ## Telemetry lessons
 

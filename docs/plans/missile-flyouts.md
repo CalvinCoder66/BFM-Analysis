@@ -174,7 +174,9 @@ launchTableShots(missile): { launch, target, time_s }[]   // the game's table sh
 
 - Whether the lift limit reading (`finsLatAccel` g at 1,800 km/h IAS) is right; the comparison
   tool's turn figures or a test shot against a turning target would tell.
-- What `loftTargetOmegaMax` does, and whether the loft rule matches the game's climb.
+- What `loftAngleToAccelMult` and `loftTargetOmegaMax` mean. The comparison tool's AIM-120C-5
+  lofts fit a 4× stronger pull-up and a line-of-sight-rate cut-off in degrees per second, but the
+  4× breaks launch-table tail chases for missiles with gains of 17.5–20 (`FINDINGS.md`).
 - The game's own end condition for a maximum-range shot; ours is the median closing speed of its
   table shots.
 - Dual-pulse motors (PL-15): the autopilot decides when the second pulse lights. No roster aircraft
