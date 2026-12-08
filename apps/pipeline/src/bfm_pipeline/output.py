@@ -292,7 +292,7 @@ def build_missile_file(missile: Missile, provenance: Provenance) -> MissileFile:
         ),
         notes=f'Generated from the War Thunder datamine ({provenance.ref}) by apps/pipeline; do '
         "not edit by hand. Launch tables are the game's own; the shared flyout model "
-        '(data/missile-model.json) is fitted to them. See docs/plans/missile-flyouts.md.',
+        '(data/missile-model.json) is fitted to them. See docs/MISSILES.md.',
     )
 
 

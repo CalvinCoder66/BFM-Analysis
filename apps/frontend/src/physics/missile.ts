@@ -1,6 +1,6 @@
 /**
  * Missile flyout: a point-mass missile flown in the vertical plane through the launch aircraft
- * and a reference target that flies straight and level. See docs/plans/missile-flyouts.md.
+ * and a reference target that flies straight and level. See docs/MISSILES.md.
  *
  * Coordinates: x is ground range from the launch point (the target starts at x = range_m), h is
  * absolute altitude. Every sample array shares one fixed time step, FLYOUT_DT.

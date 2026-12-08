@@ -1,7 +1,7 @@
 import { z } from 'zod';
 
 // Mirrors the pipeline's MissileFile (apps/pipeline/src/bfm_pipeline/extract/missiles.py and
-// output.py). All values SI, angles in radians. See docs/plans/missile-flyouts.md.
+// output.py). All values SI, angles in radians. See docs/MISSILES.md.
 
 const increasing = (values: number[]) =>
   values.every((v, i) => i === 0 || v > (values[i - 1] ?? v));

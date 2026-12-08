@@ -42,7 +42,7 @@ with what replaced them.
 | Wing polar (`WingPlane.FlapsPolar0`), Dagor maths | Whole-aircraft lift | Measured ÷ wing-only model: median 1.03 at 10–20° | ✅ Within 5% |
 | Fuselage polar (`FuselagePlane.Polar`) lift and induced drag | Adds lift and drag | Including them (and the stabiliser's lift) overstates lift by about 20% and drag under load by 20–70% | ❌ Leave out (only its `CdMin` counts) |
 | Summed `CdMin` of all surfaces | Zero-lift drag | Measured CD0 is 1.05 × the sum, Mach 0.6–1.45 | ✅ Within 5% |
-| Dashboard model (mock data) | Instructor allows 0.85 × wing-break load | 0.98–1.04 × | ❌ Too strict; fix when the frontend switches to real data (milestone 7) |
+| Dashboard instructor limit | 1.0 × wing-break load (the mock data used 0.85) | 0.98–1.04 × | ✅ Matches |
 
 ## Second aircraft: the Gripen C against the Typhoon's rules
 
@@ -54,8 +54,8 @@ about 22% more lift than the wing-only model fitted to the Typhoon.
 | G limit = 2 × `CritOverload` ÷ weight, instructor on | Load held 0.98–1.04 × 2 × `CritOverload` | 1.03–1.10 × 0.9 MN in the 11 runs at the limit (12.7–13.5 g held at 7.1–7.7 t) | ✅ Holds, about 5% higher |
 | `overloadMult` / `instructorCritMult` as fractions of it | 0.90 / 1.05 don't apply | 0.85 / 0.92 and 0.8 would allow 10.4 / 11.3 / 9.8 g at 7.5 t; it held 12.7–13.5 g | ❌ Don't apply (two aircraft now) |
 | Angle-of-attack limit = `AoaLimits` × (1 + `AoaLimitsMargin` %) | 25.2° predicted, 25.3° flown | 22° × 1.2 = 26.4° predicted; plateau 25.1–26.5°, median 26.1° over 6 runs | ✅ Holds |
-| Thrust formula (milestone 4) | 0.992 military, 0.998 afterburner | 0.998 military, 0.997 afterburner, Mach 0.4–1.8, 1% lower above 10° AoA | ✅ Within 1% |
-| Lift from the wing polar alone (milestone 5) | Measured ÷ model 1.03 | 1.22 at 10–20°, rising from 1.19 at Mach 0.5 to 1.27 at Mach 0.9 | ❌ 22% low |
+| Thrust formula | 0.992 military, 0.998 afterburner | 0.998 military, 0.997 afterburner, Mach 0.4–1.8, 1% lower above 10° AoA | ✅ Within 1% |
+| Lift from the wing polar alone | Measured ÷ model 1.03 | 1.22 at 10–20°, rising from 1.19 at Mach 0.5 to 1.27 at Mach 0.9 | ❌ 22% low |
 | Wing plus fuselage lift | 0.87 | 1.00 | Fits the Gripen only |
 | Summed `CdMin` (CD0) | 1.05 | 1.05–1.07 above Mach 1.1; 1.14–1.22 subsonic | ✅ supersonic, ⚠️ subsonic |
 | Drag at high CL | 0.98 | 1.20 | ❌ Follows the missing lift |
@@ -210,13 +210,13 @@ G, decides the turn.
 
 `Autopilot.Pitch` also has `AoaLimitsMargin` = 20. Read as a percentage on top of `AoaLimits`, it
 gives 21° × 1.2 = **25.2°**, against a median plateau of 25.3° (95th-percentile angle of the 17
-runs that reached the limit: 23.9–26.8°). Milestone 5 uses that rule for every aircraft. The
+runs that reached the limit: 23.9–26.8°). The pipeline uses that rule for every aircraft. The
 margin varies across the roster (5–20%), so a second aircraft is the real test: the Gripen
 (22°, 20%) predicts 26.4°, the Su-30MKK (22°, 7%) 23.5° and the F/A-18F (30°, 10%) 33°. The
 Mach-dependent multipliers next to it (`AoaLimitsMult0/1`) don't show in the Typhoon data: the
 angle still reached 15–17° at Mach 0.9, where halving would allow 12.6°.
 
-## Measured performance (reference for milestones 4 and 5)
+## Measured performance
 
 These have no direct datamine counterpart. They are what the extracted thrust and aerodynamics
 must reproduce.
@@ -237,7 +237,7 @@ must reproduce.
 
 Total afterburner thrust levels off at about 218–220 kN above Mach 1.1.
 
-**The datamine reproduces it (milestone 4).** Per engine, with bilinear interpolation over
+**The datamine reproduces it.** Per engine, with bilinear interpolation over
 altitude and true airspeed:
 
 - military = `ThrustMax0` × `ThrustMaxCoeff`(h, V) × `ThrustMult` of the throttle 1.0 mode;
@@ -285,7 +285,7 @@ Ps peaks just below Mach 1 and falls through the transonic drag rise.
 | --- | --- | --- | --- | --- | --- |
 | C_N | 1.28 | 1.28 | 1.24 | 1.17 | 1.13 |
 
-### Lift and drag from the polars (milestone 5)
+### Lift and drag from the polars
 
 The polar maths is in Gaijin's open-source Dagor Engine
 (`prog/gameLibs/gamePhys/common/polares.cpp`): a linear lift curve that rounds into a parabola at
@@ -349,7 +349,7 @@ No missile has been fired in a test yet. The evidence so far is the launch table
 file (`guidance.tableN`): maximum range and time of flight, which the game generated with its own
 simulation. A flyout model fitted to them reproduces 632 table shots over 50 missiles. The game's
 comparison tool then checked it on shots the tables don't cover (below). Details and the model are
-in [the missile plan](plans/missile-flyouts.md).
+in [MISSILES.md](MISSILES.md).
 
 | Datamine field | Appears to mean | What the tables show | Verdict |
 | --- | --- | --- | --- |
@@ -472,19 +472,15 @@ Not datamine findings, but they shaped how the evidence is gathered:
 - Whether the constant-force G rule holds with a hard fly-by-wire limit (the F-16's
   `Autopilot.Pitch` strength is 1.0). It holds for the Typhoon and the Gripen, whose limiters are
   soft.
-- ~~Where the instructor's 25–26.5° angle-of-attack limit comes from~~ — `AoaLimits` ×
-  (1 + `AoaLimitsMargin` %) fits the Typhoon and the Gripen.
 - **How the game adds up lift.** Wing-only lift fits the Typhoon (1.03) but is 22% low for the
   Gripen; wing plus fuselage fits the Gripen (1.00) but is 13% high for the Typhoon. Lead: the
   wing's `DownwashCoeff` (0.4 vs 0.0). See the Gripen section.
-- ~~Whether the datamine thrust tables reproduce the logged thrust~~ — yes, within 1% (see
-  Engine thrust).
 - Where the afterburner's angle-of-attack thrust loss comes from in the files.
 - **Thrust vectoring.** The Su-30SM, SM2 and MKM have pitch thrust vectoring in the files:
   `ElevatorToThrustDeflection0` = [550, 15, 0, −15] and `…1` = [900, 1, 0, −1], read as up to
   ±15° of nozzle deflection at full stick below 550 km/h, fading to ±1° by 900 km/h. It doesn't
-  change thrust magnitude, so milestone 4 ignores it; it matters for low-speed pitch authority and
-  adds a lift component (thrust × sin of the deflection), which milestone 5 should account for.
+  change thrust magnitude, so the pipeline ignores it; it matters for low-speed pitch authority and
+  adds a lift component (thrust × sin of the deflection), which the model leaves out.
   None of these is flyable by us yet, so it is unvalidated. The Harriers' nozzle rotation
   (`HasThrustVecMainControlsMode`, VTOL) is a separate mechanism.
 
@@ -513,8 +509,9 @@ card and check `Mfuel` in the log.
   family's `overloadMult` 0.6 / 0.67. At about 2,000 kg of fuel the force rule predicts 15.3 g,
   so a fixed 10 g would show the limiter overriding it. Its flight model is separate from the
   F-16C's, but the limiter setting is the same.
-- [ ] **5. F-14D (`f_14d`).** The variable-sweep flight-model layout, with no pitch limiter. Useful
-  once the sweep extraction exists (milestone 5).
+- [ ] **5. F-14D (`f_14d`).** The variable-sweep flight-model layout, with no pitch limiter. Would
+  check the sweep extraction, which blends the wing positions by Mach as the files' auto-sweep
+  schedule sets them.
 - [ ] **6. CF-18 (`cf_188a_canada`, same flight model as the F/A-18A) and Sea Harrier FA 2.**
   Lowest priority: the Super Hornet covers the Hornet limiter, and the Harrier is subsonic.
 
