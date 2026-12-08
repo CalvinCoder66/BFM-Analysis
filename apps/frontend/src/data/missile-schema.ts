@@ -106,6 +106,8 @@ export const missileSchema = z
         .optional(),
       /** Active radar missiles: the range at which the seeker locks on by itself. */
       activeRange_m: z.number().positive().optional(),
+      /** Infrared missiles: the farthest launch that gets a seeker lock; unguided beyond it. */
+      lockRange_m: z.number().positive().optional(),
     }),
     /** The game's launch tables, by altitude; empty for missiles with range-only tables. */
     launchTables: z.array(launchTableSchema),

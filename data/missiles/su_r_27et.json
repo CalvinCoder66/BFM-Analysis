@@ -20,7 +20,8 @@
     "straightFlight_s": 0.0,
     "workTime_s": 20.0,
     "navigationGain": 4.0,
-    "maxG": 35.0
+    "maxG": 35.0,
+    "lockRange_m": 100000.0
   },
   "launchTables": [
     {

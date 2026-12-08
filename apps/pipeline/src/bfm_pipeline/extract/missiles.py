@@ -79,6 +79,9 @@ class Guidance(BaseModel):
     #: Active radar missiles: the range at which the seeker locks on by itself
     #: (`guidance.lockDistance`).
     activeRange_m: float | None = None
+    #: Infrared missiles: the farthest launch that gets a seeker lock (`opticalSeeker.rangeMax`).
+    #: The game's comparison tool flies the missile unguided from beyond it.
+    lockRange_m: float | None = None
 
 
 class LaunchCase(BaseModel):
@@ -256,6 +259,7 @@ def extract_missile(stem: str, rocket: dict[str, Any], name: str) -> Missile:
                 maxG=ap['reqAccelMax'],
                 loft=loft,
                 activeRange_m=g.get('lockDistance') if _seeker(r) == 'arh' else None,
+                lockRange_m=g.get('opticalSeeker', {}).get('rangeMax'),
             ),
             launchTables=_tables(g),
         )

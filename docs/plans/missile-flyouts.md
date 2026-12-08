@@ -167,8 +167,8 @@ launchTableShots(missile): { launch, target, time_s }[]   // the game's table sh
 4. **M4: validation.** Read the game's comparison tool for the four reference missiles and refit if
    needed. Fire timed test shots, record them in `FINDINGS.md` and mark validated missiles in the
    data. The comparison tool is read: radar missiles match within 2% on time without a refit, and
-   it shows infrared missiles flying unguided beyond seeker lock range (`FINDINGS.md`). Left: an
-   infrared lock-range limit, and test shots.
+   it shows infrared missiles flying unguided beyond seeker lock range (`opticalSeeker.rangeMax`,
+   now `lockRange_m` in the data; `FINDINGS.md`). Left: test shots.
 
 ## Open questions
 

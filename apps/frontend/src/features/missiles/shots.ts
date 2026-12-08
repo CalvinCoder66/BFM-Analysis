@@ -155,7 +155,8 @@ export function tableCheck(missile: Missile, shots: Shots) {
   const { range_m: _, ...target } = shot?.target ?? shots.target;
   return {
     game,
-    ours: shot ? maxRange(missile, shot.launch, target, MISSILE_MODEL) : null,
+    // The tables assume a seeker lock at any range.
+    ours: shot ? maxRange(missile, shot.launch, target, MISSILE_MODEL, { ignoreLock: true }) : null,
   };
 }
 
@@ -163,6 +164,7 @@ export const MISS_REASONS = {
   timeLife: 'runs out of time',
   cannotClose: 'can no longer close',
   ground: 'hits the ground',
+  noLock: 'no seeker lock at launch, flies unguided',
 } as const;
 
 /** Hotbar headline: the quickest hit, or why none hit. */
