@@ -16,6 +16,7 @@ import {
 } from './charts';
 import {
   type Aspect,
+  beyondLock,
   MISS_REASONS,
   type MissileSet,
   type MissileSetup,
@@ -28,7 +29,7 @@ import {
 const CHARTS: Record<MissileChartId, { label: string; help: string }> = {
   side: {
     label: 'Side view',
-    help: 'Altitude against ground range from the launch point; the height scale is stretched. Each missile flies from the launch triangle towards the target (grey dashed). Dots mark every few seconds on every path, labelled on the target, so points with the same time line up. ◆ motor burnout, ▼ end of the loft, ★ an active radar seeker takes over; × a hit, ○ where a miss gives up. Hover for time and Mach.',
+    help: 'Altitude against ground range from the launch point; the height scale is stretched. Each missile flies from the launch triangle towards the target (grey dashed). Dots mark every few seconds on every path, labelled on the target, so points with the same time line up. ◆ motor burnout, ▼ end of the loft, ★ an active radar seeker takes over; × a hit, ○ where a miss gives up. An infrared missile launched beyond its seeker\u2019s lock range flies unguided, with no lift, as in the game. Hover for time and Mach.',
   },
   speed: {
     label: 'Speed',
@@ -100,6 +101,11 @@ function ShotControls({
         display={km(setup.range_m)}
         onChange={(v) => set('range_m', v)}
       />
+      {beyondLock(shots).map(({ lockRange_m, names }) => (
+        <p key={lockRange_m} className="text-[11px] text-amber-300/90">
+          Beyond the {km(lockRange_m)} seeker lock range of {names.join(', ')}: launched unguided.
+        </p>
+      ))}
       <Slider
         label="Target speed"
         value={setup.targetMach}
@@ -194,6 +200,9 @@ function ShotDetails({ shot, shots, unit }: { shot: Shot; shots: Shots; unit: Sp
         <Row label="Closest approach" value={formatDistance(flyout.outcome.closest_m)} />
       )}
       <Row label="Seeker" value={seeker} />
+      {missile.guidance.lockRange_m !== undefined && (
+        <Row label="Seeker lock range" value={km(missile.guidance.lockRange_m)} />
+      )}
       <Row label="Launch mass" value={`${missile.mass_kg.toFixed(0)} kg`} />
       <Row label="Speed limit" value={formatSpeed(missile.maxSpeed_ms, unit)} />
       <Row label="Self-destructs after" value={`${missile.timeLife_s} s`} />
@@ -216,7 +225,7 @@ function ShotCard({
   return (
     <li className="rounded border border-slate-800 bg-slate-950/40 px-3 py-2">
       <p className="flex items-baseline justify-between gap-2">
-        <span className="font-semibold" style={{ color: shot.colour }}>
+        <span className="whitespace-nowrap font-semibold" style={{ color: shot.colour }}>
           {shotLabel(shot)}
         </span>
         <span

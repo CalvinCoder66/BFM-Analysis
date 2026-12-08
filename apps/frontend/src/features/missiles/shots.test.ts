@@ -1,6 +1,7 @@
 import { sideConfig, testScenario } from '../../test/scenarios';
 import { computeMatchup } from '../comparison/matchup';
 import {
+  beyondLock,
   computeShots,
   DEFAULT_MISSILE_SETUP,
   missileHeadline,
@@ -90,5 +91,24 @@ describe('nearestTableCase', () => {
       range_m: 3032.68,
       time_s: 11.1628,
     });
+  });
+});
+
+describe('beyondLock', () => {
+  it('names the infrared missiles launched past their seeker lock range, by slant range', () => {
+    const at = (range_m: number, altitudeDelta_m = 0) =>
+      beyondLock(
+        computeShots(matchup, scenario, {
+          ...DEFAULT_MISSILE_SETUP,
+          side: 'defender',
+          range_m,
+          altitudeDelta_m,
+        }),
+      );
+    // The AIM-9M locks out to 11 km; the radar-guided AIM-54C has no lock range.
+    expect(at(10_500)).toEqual([]);
+    expect(at(12_000)).toEqual([{ lockRange_m: 11_000, names: ['AIM-9M'] }]);
+    // 10.5 km away but 4 km higher: √(10.5² + 4²) = 11.2 km, past the lock range.
+    expect(at(10_500, 4_000)).toEqual([{ lockRange_m: 11_000, names: ['AIM-9M'] }]);
   });
 });

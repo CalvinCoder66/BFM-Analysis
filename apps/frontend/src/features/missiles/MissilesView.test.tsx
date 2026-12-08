@@ -59,6 +59,19 @@ describe('Missiles view', () => {
     expect(missilesTab()).toHaveTextContent('No hit at 60.0 km');
   });
 
+  it('warns when an infrared missile is launched beyond its seeker lock range', async () => {
+    await openWithTomcat();
+    expect(screen.queryByText(/seeker lock range of/)).toBeNull();
+    fireEvent.change(screen.getByLabelText('Target range'), { target: { value: '15000' } });
+    expect(
+      screen.getByText('Beyond the 11.0 km seeker lock range of AIM-9M: launched unguided.'),
+    ).toBeInTheDocument();
+    const aim9 = within(stats()).getAllByRole('listitem')[0] as HTMLElement;
+    expect(
+      within(aim9).getByText('Miss: no seeker lock at launch, flies unguided'),
+    ).toBeInTheDocument();
+  });
+
   it('switches between the side view and the time charts', async () => {
     await openWithTomcat();
     for (const chart of ['Speed', 'Distance to target', 'G margin']) {
