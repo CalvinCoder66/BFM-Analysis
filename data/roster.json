@@ -7,7 +7,6 @@
   },
   "rules": {
     "br_min": 12.0,
-    "br_max": 14.7,
     "unit_classes": [
       "exp_fighter",
       "exp_assault",
@@ -2163,6 +2162,340 @@
           "short_name": "Su-30SM",
           "nation": "ussr",
           "br": 14.7,
+          "unit_class": "exp_fighter"
+        }
+      ]
+    },
+    {
+      "id": "ef-2000-aesa",
+      "name": "EF-2000 (AESA)",
+      "short_name": "EF-2000 (AESA)",
+      "representative": "ef_2000_aesa",
+      "fm_file": "fm/ef_2000_aesa",
+      "fingerprint": "c9ed8f1e790a",
+      "variants": [
+        {
+          "unit_id": "ef_2000_aesa",
+          "name": "EF-2000 (AESA)",
+          "short_name": "EF-2000 (AESA)",
+          "nation": "germany",
+          "br": 15.0,
+          "unit_class": "exp_fighter"
+        }
+      ]
+    },
+    {
+      "id": "ef-2000-typhoon-aesa",
+      "name": "EF-2000 Typhoon (AESA)",
+      "short_name": "Typhoon (AESA)",
+      "representative": "ef_2000_typhoon_aesa",
+      "fm_file": "fm/ef_2000_typhoon_aesa",
+      "fingerprint": "22d7f73088fa",
+      "variants": [
+        {
+          "unit_id": "ef_2000_typhoon_aesa",
+          "name": "EF-2000 Typhoon (AESA)",
+          "short_name": "Typhoon (AESA)",
+          "nation": "britain",
+          "br": 15.0,
+          "unit_class": "exp_fighter"
+        }
+      ]
+    },
+    {
+      "id": "f-15c-golden-eagle",
+      "name": "F-15C Golden Eagle",
+      "short_name": "F-15C Golden Eagle",
+      "representative": "f_15c_golden_eagle",
+      "fm_file": "fm/f_15c_golden_eagle",
+      "fingerprint": "98e72a604f6e",
+      "variants": [
+        {
+          "unit_id": "f_15c_golden_eagle",
+          "name": "F-15C Golden Eagle",
+          "short_name": "F-15C Golden Eagle",
+          "nation": "usa",
+          "br": 15.0,
+          "unit_class": "exp_fighter"
+        }
+      ]
+    },
+    {
+      "id": "f-15ex",
+      "name": "F-15EX Eagle II",
+      "short_name": "F-15EX",
+      "representative": "f_15ex",
+      "fm_file": "fm/f_15ex",
+      "fingerprint": "9213debde195",
+      "variants": [
+        {
+          "unit_id": "f_15ex",
+          "name": "F-15EX Eagle II",
+          "short_name": "F-15EX",
+          "nation": "usa",
+          "br": 15.0,
+          "unit_class": "exp_assault"
+        }
+      ]
+    },
+    {
+      "id": "f-15ia",
+      "name": "F-15IA Ra’am II",
+      "short_name": "F-15IA Ra’am II",
+      "representative": "f_15ia",
+      "fm_file": "fm/f_15ia",
+      "fingerprint": "709575fb2697",
+      "variants": [
+        {
+          "unit_id": "f_15ia",
+          "name": "F-15IA Ra’am II",
+          "short_name": "F-15IA Ra’am II",
+          "nation": "israel",
+          "br": 15.0,
+          "unit_class": "exp_assault"
+        }
+      ]
+    },
+    {
+      "id": "ef-2000a-aesa",
+      "name": "F-2000A (AESA) Typhoon",
+      "short_name": "F-2000A (AESA)",
+      "representative": "ef_2000a_aesa",
+      "fm_file": "fm/ef_2000a_aesa",
+      "fingerprint": "18b5483cb217",
+      "variants": [
+        {
+          "unit_id": "ef_2000a_aesa",
+          "name": "F-2000A (AESA) Typhoon",
+          "short_name": "F-2000A (AESA)",
+          "nation": "italy",
+          "br": 15.0,
+          "unit_class": "exp_fighter"
+        }
+      ]
+    },
+    {
+      "id": "f-35a",
+      "name": "F-35A",
+      "short_name": "F-35A",
+      "representative": "f_35a",
+      "fm_file": "fm/f_35a",
+      "fingerprint": "13f565b2881d",
+      "variants": [
+        {
+          "unit_id": "f_35a",
+          "name": "F-35A",
+          "short_name": "F-35A",
+          "nation": "usa",
+          "br": 15.0,
+          "unit_class": "exp_fighter"
+        },
+        {
+          "unit_id": "f_35a_finland",
+          "name": "F-35A",
+          "short_name": "F-35A",
+          "nation": "sweden",
+          "br": 15.0,
+          "unit_class": "exp_fighter"
+        },
+        {
+          "unit_id": "f_35a_germany",
+          "name": "F-35A",
+          "short_name": "F-35A",
+          "nation": "germany",
+          "br": 15.0,
+          "unit_class": "exp_fighter"
+        },
+        {
+          "unit_id": "f_35a_italy",
+          "name": "F-35A",
+          "short_name": "F-35A",
+          "nation": "italy",
+          "br": 15.0,
+          "unit_class": "exp_fighter"
+        },
+        {
+          "unit_id": "f_35a_japan",
+          "name": "F-35A",
+          "short_name": "F-35A",
+          "nation": "japan",
+          "br": 15.0,
+          "unit_class": "exp_fighter"
+        },
+        {
+          "unit_id": "f_35a_netherlands",
+          "name": "F-35A",
+          "short_name": "F-35A",
+          "nation": "france",
+          "br": 15.0,
+          "unit_class": "exp_fighter"
+        },
+        {
+          "unit_id": "f_35a_raaf",
+          "name": "F-35A",
+          "short_name": "F-35A",
+          "nation": "britain",
+          "br": 15.0,
+          "unit_class": "exp_fighter"
+        },
+        {
+          "unit_id": "f_35i_adir",
+          "name": "F-35I Adir",
+          "short_name": "F-35I",
+          "nation": "israel",
+          "br": 15.0,
+          "unit_class": "exp_fighter"
+        }
+      ]
+    },
+    {
+      "id": "j-15t",
+      "name": "J-15T Flying Shark",
+      "short_name": "J-15T",
+      "representative": "j_15t",
+      "fm_file": "fm/j_15t",
+      "fingerprint": "0f313c9d027b",
+      "variants": [
+        {
+          "unit_id": "j_15t",
+          "name": "J-15T Flying Shark",
+          "short_name": "J-15T",
+          "nation": "china",
+          "br": 15.0,
+          "unit_class": "exp_fighter"
+        }
+      ]
+    },
+    {
+      "id": "j-16",
+      "name": "J-16 Hidden Dragon",
+      "short_name": "J-16",
+      "representative": "j_16",
+      "fm_file": "fm/j_16",
+      "fingerprint": "7b6b47b8fb31",
+      "variants": [
+        {
+          "unit_id": "j_16",
+          "name": "J-16 Hidden Dragon",
+          "short_name": "J-16",
+          "nation": "china",
+          "br": 15.0,
+          "unit_class": "exp_fighter"
+        }
+      ]
+    },
+    {
+      "id": "j-35",
+      "name": "J-35 Blue Shark",
+      "short_name": "J-35",
+      "representative": "j_35",
+      "fm_file": "fm/j_35",
+      "fingerprint": "13aca0e935c2",
+      "variants": [
+        {
+          "unit_id": "j_35",
+          "name": "J-35 Blue Shark",
+          "short_name": "J-35",
+          "nation": "china",
+          "br": 15.0,
+          "unit_class": "exp_fighter"
+        }
+      ]
+    },
+    {
+      "id": "saab-jas39e",
+      "name": "JAS39E Gripen",
+      "short_name": "JAS39E",
+      "representative": "saab_jas39e",
+      "fm_file": "fm/saab_jas39e",
+      "fingerprint": "43d38ccb7f8d",
+      "variants": [
+        {
+          "unit_id": "saab_jas39e",
+          "name": "JAS39E Gripen",
+          "short_name": "JAS39E",
+          "nation": "sweden",
+          "br": 15.0,
+          "unit_class": "exp_fighter"
+        }
+      ]
+    },
+    {
+      "id": "rafale-c-f3",
+      "name": "Rafale C F3-R",
+      "short_name": "Rafale C F3",
+      "representative": "rafale_c_f3",
+      "fm_file": "fm/rafale_c_f3",
+      "fingerprint": "36e968301a34",
+      "variants": [
+        {
+          "unit_id": "rafale_c_f3",
+          "name": "Rafale C F3-R",
+          "short_name": "Rafale C F3",
+          "nation": "france",
+          "br": 15.0,
+          "unit_class": "exp_fighter"
+        },
+        {
+          "unit_id": "rafale_eg_greece",
+          "name": "Rafale EG",
+          "short_name": "Rafale EG",
+          "nation": "israel",
+          "br": 15.0,
+          "unit_class": "exp_fighter"
+        }
+      ]
+    },
+    {
+      "id": "rafale-m-f3r",
+      "name": "Rafale M F3-R",
+      "short_name": "Rafale M F3-R",
+      "representative": "rafale_m_f3r",
+      "fm_file": "fm/rafale_m_f3r",
+      "fingerprint": "407857c40893",
+      "variants": [
+        {
+          "unit_id": "rafale_m_f3r",
+          "name": "Rafale M F3-R",
+          "short_name": "Rafale M F3-R",
+          "nation": "france",
+          "br": 15.0,
+          "unit_class": "exp_fighter"
+        }
+      ]
+    },
+    {
+      "id": "su-30sm2",
+      "name": "Su-30SM2",
+      "short_name": "Su-30SM2",
+      "representative": "su_30sm2",
+      "fm_file": "fm/su_30sm2",
+      "fingerprint": "0342876b9420",
+      "variants": [
+        {
+          "unit_id": "su_30sm2",
+          "name": "Su-30SM2",
+          "short_name": "Su-30SM2",
+          "nation": "ussr",
+          "br": 15.0,
+          "unit_class": "exp_fighter"
+        }
+      ]
+    },
+    {
+      "id": "su-35s",
+      "name": "Su-35S",
+      "short_name": "Su-35S",
+      "representative": "su_35s",
+      "fm_file": "fm/su_35s",
+      "fingerprint": "5f94040b5fdd",
+      "variants": [
+        {
+          "unit_id": "su_35s",
+          "name": "Su-35S",
+          "short_name": "Su-35S",
+          "nation": "ussr",
+          "br": 15.0,
           "unit_class": "exp_fighter"
         }
       ]

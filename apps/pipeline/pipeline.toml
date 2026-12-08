@@ -7,9 +7,9 @@ repo = "https://github.com/gszabi99/War-Thunder-Datamine.git"
 ref = "2.62.0.27"
 
 [roster]
-# Realistic Battles battle-rating range (inclusive). BR = 1.0 + economicRankHistorical / 3.
+# Lowest Realistic Battles battle rating (inclusive); there is no upper limit, so new top tiers join
+# on their own. BR = 1.0 + economicRankHistorical / 3.
 br_min = 12.0
-br_max = 14.7
 # Fixed-wing classes only: the physics model does not cover helicopters.
 unit_classes = ["exp_fighter", "exp_assault", "exp_bomber"]
 # Datamine unit ids to drop even though they match the rules above.

@@ -104,7 +104,7 @@ How the code in `apps/frontend/src` is organised:
 
 ### Backend (planned)
 
-The detailed implementation plan is in [docs/plans/backend-pipeline.md](docs/plans/backend-pipeline.md). Scope: Realistic Battles only, covering every fixed-wing aircraft at BR 12.0–14.7 with a unique flight model.
+The detailed implementation plan is in [docs/plans/backend-pipeline.md](docs/plans/backend-pipeline.md). Scope: Realistic Battles only, covering every fixed-wing aircraft from BR 12.0 up with a unique flight model.
 
 The backend's job is to replace the mock values with real War Thunder flight-model data and keep it up to date as Gaijin patches the game. The frontend stays a static site; the backend produces data rather than serving requests.
 

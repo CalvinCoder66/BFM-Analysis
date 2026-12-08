@@ -30,7 +30,6 @@ class SourceConfig(BaseModel):
 
 class RosterRules(BaseModel):
     br_min: float
-    br_max: float
     unit_classes: list[str]
     deny: list[str] = Field(default_factory=list)
     force_separate: list[str] = Field(default_factory=list)

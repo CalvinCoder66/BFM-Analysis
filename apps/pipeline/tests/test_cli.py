@@ -13,15 +13,15 @@ def test_roster_writes_json_and_markdown(datamine: Path, tmp_path: Path) -> None
     out = tmp_path / 'out'
     result = runner.invoke(app, ['roster', '--datamine', str(datamine), '--out', str(out)])
     assert result.exit_code == 0, result.output
-    assert '5 aircraft (7 units' in result.output
+    assert '6 aircraft (8 units' in result.output
 
     roster = Roster.model_validate_json((out / 'roster.json').read_text())
     assert roster.provenance.game_version == '2.59.0.65'
-    assert len(roster.entries) == 5
+    assert len(roster.entries) == 6
 
     markdown = (out / 'ROSTER.md').read_text()
     assert 'War Thunder **2.59.0.65**' in markdown
-    assert '**5 aircraft** with a unique flight model, covering 7 in-game units' in markdown
+    assert '**6 aircraft** with a unique flight model, covering 8 in-game units' in markdown
     # The merged MLU row names the copies folded into it.
     mlu = next(line for line in markdown.splitlines() if 'F-16A Block 20 MLU' in line)
     assert '13.3–13.7' in mlu
@@ -39,8 +39,8 @@ def test_extract_writes_a_report_and_fails_on_broken_flight_models(
     args += ['--index', str(out / 'aircraft-index.json')]
     result = runner.invoke(app, args)
     assert result.exit_code == 0, result.output
-    assert '5 aircraft extracted, 0 failed; 0 missiles, 0 failed' in result.output
-    assert len(list(aircraft.glob('*.json'))) == 5
+    assert '6 aircraft extracted, 0 failed; 0 missiles, 0 failed' in result.output
+    assert len(list(aircraft.glob('*.json'))) == 6
     index = json.loads((out / 'aircraft-index.json').read_text())
     assert sorted(e['id'] for e in index['aircraft']) == sorted(
         p.stem for p in aircraft.glob('*.json')

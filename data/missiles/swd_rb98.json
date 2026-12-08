@@ -1,0 +1,77 @@
+{
+  "id": "swd_rb98",
+  "name": "RB 98",
+  "aliases": ["swd_rb98_default"],
+  "mass_kg": 87.4,
+  "caliber_m": 0.127,
+  "length_m": 2.936,
+  "motor": [{"start_s": 0.0, "duration_s": 5.0, "thrust_N": 12420.0, "massLost_kg": 27.0}],
+  "aero": {
+    "cxK": 2.2,
+    "wingAreaMult": 1.45,
+    "finsAoa_rad": 0.523599,
+    "finsLatAccel": 50.0,
+    "liftEstimated": true,
+    "cyMaxAoa": 1.35,
+    "thrustVectoringAngle": 0.045
+  },
+  "maxSpeed_ms": 2000.0,
+  "timeLife_s": 40.0,
+  "maxDistance_m": 25000.0,
+  "guidance": {
+    "seeker": "ir",
+    "inertial": true,
+    "datalink": false,
+    "straightFlight_s": 0.0,
+    "workTime_s": 20.0,
+    "navigationGain": 6.0,
+    "maxG": 50.0,
+    "lockRange_m": 20000.0
+  },
+  "launchTables": [
+    {
+      "altitude_m": 1000.0,
+      "cases": [
+        {"launchMach": 0.9, "targetMach": 0.9, "range_m": 5197.14, "time_s": 16.0535},
+        {"launchMach": 0.9, "targetMach": -0.9, "range_m": 28814.7, "time_s": 40.0},
+        {"launchMach": 1.2, "targetMach": 0.9, "range_m": 6109.62, "time_s": 16.9583},
+        {"launchMach": 1.2, "targetMach": -0.9, "range_m": 29785.2, "time_s": 40.0}
+      ]
+    },
+    {
+      "altitude_m": 5000.0,
+      "cases": [
+        {"launchMach": 0.9, "targetMach": 0.9, "range_m": 8206.18, "time_s": 23.1876},
+        {"launchMach": 0.9, "targetMach": -0.9, "range_m": 31759.6, "time_s": 40.0},
+        {"launchMach": 1.2, "targetMach": 0.9, "range_m": 9384.16, "time_s": 23.5251},
+        {"launchMach": 1.2, "targetMach": -0.9, "range_m": 33075.0, "time_s": 40.0}
+      ]
+    },
+    {
+      "altitude_m": 10000.0,
+      "cases": [
+        {"launchMach": 0.9, "targetMach": 0.9, "range_m": 14004.5, "time_s": 32.1727},
+        {"launchMach": 0.9, "targetMach": -0.9, "range_m": 36984.3, "time_s": 40.0},
+        {"launchMach": 1.2, "targetMach": 0.9, "range_m": 16064.5, "time_s": 33.9104},
+        {"launchMach": 1.2, "targetMach": -0.9, "range_m": 38836.7, "time_s": 40.0}
+      ]
+    },
+    {
+      "altitude_m": 15000.0,
+      "cases": [
+        {"launchMach": 0.9, "targetMach": 0.9, "range_m": 21716.3, "time_s": 40.0},
+        {"launchMach": 0.9, "targetMach": -0.9, "range_m": 42575.1, "time_s": 40.0},
+        {"launchMach": 1.2, "targetMach": 0.9, "range_m": 24179.1, "time_s": 40.0},
+        {"launchMach": 1.2, "targetMach": -0.9, "range_m": 44949.3, "time_s": 40.0}
+      ]
+    }
+  ],
+  "source": "datamine",
+  "gamePatch": "2.62.0.27",
+  "provenance": {
+    "datamineRef": "2.62.0.27",
+    "commit": "5359b9a676cdc6ac6b055a26423a4291d198210b",
+    "validated": false
+  },
+  "notes": "Generated from the War Thunder datamine (2.62.0.27) by apps/pipeline; do not edit by hand. Launch tables are the game's own; the shared flyout model (data/missile-model.json) is fitted to them. See docs/plans/missile-flyouts.md."
+}

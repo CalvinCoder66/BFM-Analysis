@@ -125,10 +125,12 @@ describe('missile data files', () => {
     );
 
     it('flies an AIM-9M unguided from beyond its 11 km lock range', () => {
-      // Head-on from 12 km the tool's missile falls, ending at 11.65 s at (9,031 m, 4,340 m).
+      // Head-on from 12 km the tool's missile falls and passes the target at 11.65 s, at
+      // (9,031 m, 4,340 m); ours ends where it passes too.
       const flyout = fly('us_aim9m_sidewinder', [5000, 5000], 250, 12_000);
       expect(flyout.outcome).toMatchObject({ kind: 'miss', reason: 'noLock' });
-      const at = flyout.missile.find((s) => s.t_s >= 11.65);
+      const at = flyout.missile.at(-1);
+      expect(at?.t_s).toBeCloseTo(11.65, 0);
       expect(at?.x_m).toBeCloseTo(9031, -2);
       expect(at?.h_m).toBeCloseTo(4340, -2);
     });

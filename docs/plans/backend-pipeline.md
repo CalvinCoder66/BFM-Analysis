@@ -6,7 +6,8 @@
 
 Replace the mock aircraft data with War Thunder flight-model data from the community datamine,
 [gszabi99/War-Thunder-Datamine](https://github.com/gszabi99/War-Thunder-Datamine), for every
-aircraft with a unique flight model at **Realistic Battles BR 12.0–14.7**. Refreshing it after a
+aircraft with a unique flight model at **Realistic Battles BR 12.0 and up**, with no upper limit so
+new top tiers join on their own. Refreshing it after a
 game patch should be a one-command, reviewable change.
 
 The output is `data/aircraft/*.json`, which the frontend already loads, so the site stays static.
@@ -17,7 +18,7 @@ There is no API server in this phase.
 | Topic | Decision |
 | --- | --- |
 | Game mode | **Realistic Battles only**, with the instructor on (the RB default). Arcade and Simulator are out of scope. Full-real controls are allowed in RB but not modelled for now |
-| Aircraft scope | Every fixed-wing aircraft with an RB battle rating of 12.0–14.7 |
+| Aircraft scope | Every fixed-wing aircraft with an RB battle rating of 12.0 or more (no upper limit, so new top tiers need no config change) |
 | Duplicates | One entry per **unique flight model**. Nation copies that share a flight model and performance-relevant settings are merged, and their names are listed as variants (e.g. "F-16AM: Norway, Netherlands"). Aircraft with a different flight model or different performance settings stay separate (e.g. F-16A vs F-16AM) |
 | Python | 3.14. Every tool supports it (checked below) |
 | Fetching | A shallow sparse git clone pinned to a game-version tag. No HTTP client needed |
@@ -92,7 +93,7 @@ I checked these against version `2.59.0.64`:
   - Weapon presets in `flightmodels/weaponpresets/` resolve through the aircraft's `WeaponSlots`
     to files under `gamedata/weapons/`.
 - **Battle rating.** `wpcost.blkx`: `economicRankHistorical` is RB, and BR = 1.0 + rank / 3.
-  BR 12.0–14.7 is ranks 33–41. `unitClass` gives the type (`exp_fighter`, `exp_assault`,
+  BR 12.0 is rank 33. `unitClass` gives the type (`exp_fighter`, `exp_assault`,
   `exp_bomber`, `exp_helicopter`, …). `wpcost.blkx` has been published empty at least once, so the
   pipeline fails loudly if it, `units.csv` or `version` is missing or implausibly small.
 - **Names.** `units.csv` is semicolon-delimited, keyed `<id>_0` (e.g. `f_16c_block_50_0` →
@@ -134,7 +135,7 @@ model, covering 138 in-game units (see `data/ROSTER.md`).*
    each aircraft, its nations, the merged copies and its flight model, plus the excluded units and
    why. `force_separate` in `pipeline.toml` can override a merge.
 
-When a patch moves an aircraft into or out of 12.0–14.7, it shows up in the change summary of the
+When a patch moves an aircraft across BR 12.0 or adds a new one, it shows up in the change summary of the
 update PR.
 
 ## Field mapping
