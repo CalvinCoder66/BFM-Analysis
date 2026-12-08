@@ -40,10 +40,10 @@ def test_extract_writes_a_report_and_fails_on_broken_flight_models(
     result = runner.invoke(app, args)
     assert result.exit_code == 0, result.output
     assert '6 aircraft extracted, 0 failed; 0 missiles, 0 failed' in result.output
-    assert len(list(aircraft.glob('*.json'))) == 6
+    assert len(list(aircraft.rglob('*.json'))) == 6
     index = json.loads((out / 'aircraft-index.json').read_text())
     assert sorted(e['id'] for e in index['aircraft']) == sorted(
-        p.stem for p in aircraft.glob('*.json')
+        p.stem for p in aircraft.rglob('*.json')
     )
     report = (out / 'EXTRACTION.md').read_text()
     f16c = next(line for line in report.splitlines() if 'F-16CM Block 50' in line)

@@ -1,6 +1,6 @@
-"""Write the files the dashboard loads: `data/aircraft/<id>.json` (milestone 7), the
-`data/aircraft-index.json` that lists them (milestone 8) and `data/missiles/<id>.json` (missiles
-milestone M1).
+"""Write the files the dashboard loads: `data/aircraft/<nation>/<id>.json` (milestone 7), the
+`data/aircraft-index.json` that lists them (milestone 8) and `data/missiles/<nation>/<id>.json`
+(missiles milestone M1).
 
 `AircraftFile` and `MissileFile` mirror the frontend's zod schemas
 (apps/frontend/src/data/aircraft-schema.ts and missile-schema.ts), so their field names follow
@@ -216,29 +216,32 @@ def render(file: AircraftFile) -> str:
     return _dumps(data) + '\n'
 
 
-def _write_all(out_dir: Path, texts: dict[str, str]) -> list[Path]:
-    """Write `<id>.json` for each text and remove generated files no longer produced."""
+def _write_all(out_dir: Path, texts: dict[tuple[str, str], str]) -> list[Path]:
+    """Write `<nation>/<id>.json` for each text, keyed (nation, id), and remove generated files
+    no longer produced, with any nation folder left empty."""
     out_dir.mkdir(parents=True, exist_ok=True)
     written: list[Path] = []
-    for file_id, text in texts.items():
-        path = out_dir / f'{file_id}.json'
+    for (nation, file_id), text in texts.items():
+        path = out_dir / nation / f'{file_id}.json'
+        path.parent.mkdir(parents=True, exist_ok=True)
         path.write_text(text, encoding='utf-8', newline='\n')
         written.append(path)
-    for stale in set(out_dir.glob('*.json')) - set(written):
+    for stale in set(out_dir.rglob('*.json')) - set(written):
         if json.loads(stale.read_text(encoding='utf-8')).get('source') == 'datamine':
             stale.unlink()
+    for folder in out_dir.iterdir():
+        if folder.is_dir() and not any(folder.iterdir()):
+            folder.rmdir()
     return written
 
 
 def write_aircraft(extraction: Extraction, out_dir: Path, validated: set[str]) -> list[Path]:
-    """Write one file per extracted aircraft and remove generated files no longer in the roster."""
-    return _write_all(
-        out_dir,
-        {
-            a.entry.id: render(build_file(a, extraction.provenance, a.entry.id in validated))
-            for a in extraction.aircraft
-        },
-    )
+    """Write one file per extracted aircraft, in a folder per nation (`usa/f-16c-block-50.json`),
+    and remove generated files no longer in the roster."""
+    files = [
+        build_file(a, extraction.provenance, a.entry.id in validated) for a in extraction.aircraft
+    ]
+    return _write_all(out_dir, {(f.nation.lower(), f.id): render(f) for f in files})
 
 
 class IndexEntry(BaseModel):
@@ -283,6 +286,28 @@ def write_index(extraction: Extraction, path: Path, validated: set[str]) -> Path
     return path
 
 
+#: Missile files are named after their maker's country, as the game names them
+#: (`us_aim9m_sidewinder`, `su_r_73`); the folder uses the aircraft files' nation names.
+MISSILE_NATIONS = {
+    'us': 'usa',
+    'su': 'ussr',
+    'uk': 'britain',
+    'de': 'germany',
+    'cn': 'china',
+    'fr': 'france',
+    'it': 'italy',
+    'swd': 'sweden',
+    'jp': 'japan',
+    'il': 'israel',
+    'ir': 'iran',
+}
+
+
+def missile_nation(missile_id: str) -> str:
+    """The folder for a missile file: its maker's country, or `other` for an unknown prefix."""
+    return MISSILE_NATIONS.get(missile_id.split('_', 1)[0], 'other')
+
+
 def build_missile_file(missile: Missile, provenance: Provenance) -> MissileFile:
     return MissileFile(
         **missile.model_dump(),
@@ -301,11 +326,14 @@ def render_missile(file: MissileFile) -> str:
 
 
 def write_missiles(extraction: Extraction, out_dir: Path) -> list[Path]:
-    """Write one file per extracted missile and remove generated files no longer carried."""
+    """Write one file per extracted missile, in a folder per maker's country
+    (`usa/us_aim9m_sidewinder.json`), and remove generated files no longer carried."""
     return _write_all(
         out_dir,
         {
-            m.id: render_missile(build_missile_file(m, extraction.provenance))
+            (missile_nation(m.id), m.id): render_missile(
+                build_missile_file(m, extraction.provenance)
+            )
             for m in extraction.missiles
         },
     )

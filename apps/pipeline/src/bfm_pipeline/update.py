@@ -46,10 +46,10 @@ def pin_ref(config_path: Path, ref: str) -> None:
 
 
 def snapshot(folder: Path) -> dict[str, dict[str, Any]]:
-    """The generated files in `folder`, by id."""
+    """The generated files in `folder` and its nation folders, by id."""
     return {
         p.stem: data
-        for p in sorted(folder.glob('*.json'))
+        for p in sorted(folder.rglob('*.json'))
         if (data := json.loads(p.read_text(encoding='utf-8'))).get('source') == 'datamine'
     }
 
