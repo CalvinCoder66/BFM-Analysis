@@ -84,5 +84,6 @@ Terms used in the dashboard, the code and the docs. Grouped by topic, alphabetic
 - **Missile flyout**: the simulated flight of a missile from launch to impact (or until it gives up) against a reference target, shown as a side view and speed against time. See [the missile plan](plans/missile-flyouts.md).
 - **Launch table**: the game's own maximum launch ranges and times of flight for each missile, at four altitudes, two launch speeds and a target flying away or head-on (`guidance.tableN` in the missile files). The flyout physics is checked against them.
 - **CxK**: a missile's drag multiplier in the game files; drag is CxK times a drag-vs-Mach curve shared by every missile. **Loft**: a missile climbing above the line to the target after launch, to fly through thinner air and keep its speed.
+- **Maximum range (Rmax)**: the longest launch range at which a missile still reaches the target in time with enough closing speed left; the dashboard finds it by flying the shot at many ranges.
 - **Proportional navigation (PN)**: the guidance law missiles use: turn at a rate proportional to how fast the line of sight to the target rotates, times the navigation gain.
 - **Mock data**: estimated values for building the UI, marked `source: "mock"`. Not War Thunder figures.

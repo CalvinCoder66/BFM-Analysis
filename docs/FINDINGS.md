@@ -314,6 +314,22 @@ r² below 0.8 are not trusted.
 
 Sustained turns in afterburner, and card B (top speed at 6,000 m), have not been flown.
 
+## Missiles: the game's own launch tables against the datamine
+
+No missile has been fired in a test yet. The evidence so far is the launch tables in each missile
+file (`guidance.tableN`): maximum range and time of flight, which the game generated with its own
+simulation. A flyout model fitted to them reproduces 520 table shots over 41 missiles. Details
+and the model are in [the missile plan](plans/missile-flyouts.md).
+
+| Datamine field | Appears to mean | What the tables show | Verdict |
+| --- | --- | --- | --- |
+| `CxK` | Per-missile drag multiplier | One shared Cx(M) curve × `CxK` fits time of flight to 2.2% (median); the community's "G7 × `CxK`" is 16% off | Multiplier confirmed; the curve is about 2× G7 subsonic, 1.5× above Mach 2 |
+| `maxDistance` | The missile self-destructs after this distance | Table shots run far past it (AIM-9M: 18 km, yet 52 km shots at 15 km) | Not a limit in the tables |
+| `guidance.workTime` | Guidance stops after this | AIM-54 shots last 160 s against a 100 s `workTime` | Guidance continues past it |
+| `timeLife` | The missile self-destructs after this | Most table shots stop at it; PL-5EII shots take 30 s against 23 s | Mostly a limit, with exceptions |
+| `targetMach`, `targetMach2Mult` | Target speed per table shot | The second shot flies the other way (`targetMach2Mult` is always −1), and the R.530's tables use a negative `targetMach` | Read as signed shots |
+| `finsLatAccel` | Fin G at the reference speed (1,800 km/h IAS) | Sits next to each missile's G limit; nothing in the tables tests it | Unverified |
+
 ## Telemetry lessons
 
 Not datamine findings, but they shaped how the evidence is gathered:
