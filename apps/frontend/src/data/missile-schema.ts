@@ -68,6 +68,8 @@ export const missileSchema = z
       wingAreaMult: z.number().positive(),
       finsAoa_rad: z.number().positive(),
       finsLatAccel: z.number().positive(),
+      /** No `finsLatAccel` in the game files: it is the missile's G cap instead (an estimate). */
+      liftEstimated: z.boolean().optional(),
       cyK: z.number().positive().optional(),
       cyMaxAoa: z.number().positive().optional(),
       cyMach: z

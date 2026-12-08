@@ -8,8 +8,15 @@ from pathlib import Path
 import pytest
 from test_extract_loadouts import extract
 
-from bfm_pipeline.config import AIRCRAFT_DIR, MISSILES_DIR
-from bfm_pipeline.output import AircraftFile, MissileFile, ordered_loadouts, render, render_missile
+from bfm_pipeline.config import AIRCRAFT_DIR, INDEX_PATH, MISSILES_DIR
+from bfm_pipeline.output import (
+    AircraftFile,
+    AircraftIndex,
+    MissileFile,
+    ordered_loadouts,
+    render,
+    render_missile,
+)
 
 FILES = sorted(
     p
@@ -23,6 +30,21 @@ MISSILE_FILES = sorted(MISSILES_DIR.glob('*.json'))
 def test_every_roster_aircraft_has_a_file() -> None:
     roster = json.loads((AIRCRAFT_DIR.parent / 'roster.json').read_text(encoding='utf-8'))
     assert {p.stem for p in FILES} == {e['id'] for e in roster['entries']}
+
+
+def test_the_index_lists_every_aircraft_file_as_it_is() -> None:
+    index = AircraftIndex.model_validate_json(INDEX_PATH.read_text(encoding='utf-8'))
+    files = [AircraftFile.model_validate_json(p.read_text(encoding='utf-8')) for p in FILES]
+    assert [e.id for e in index.aircraft] == sorted(f.id for f in files)
+    for entry, f in zip(index.aircraft, sorted(files, key=lambda f: f.id), strict=True):
+        assert (entry.name, entry.nation, entry.br, entry.variants, entry.validated) == (
+            f.name,
+            f.nation,
+            f.br,
+            f.variants,
+            f.provenance.validated,
+        )
+        assert (index.gamePatch, index.datamineRef) == (f.gamePatch, f.provenance.datamineRef)
 
 
 @pytest.mark.parametrize('path', FILES, ids=lambda p: p.stem)

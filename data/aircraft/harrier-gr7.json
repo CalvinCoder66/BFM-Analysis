@@ -5,13 +5,13 @@
   "br": 12.3,
   "variants": [{"id": "harrier_gr7", "name": "Harrier GR.7", "nation": "Britain", "br": 12.3}],
   "source": "datamine",
-  "gamePatch": "2.59.0.65",
+  "gamePatch": "2.62.0.27",
   "provenance": {
-    "datamineRef": "2.59.0.65",
-    "commit": "95071962947ba68093e0cbdca0dacc743e1ec176",
+    "datamineRef": "2.62.0.27",
+    "commit": "5359b9a676cdc6ac6b055a26423a4291d198210b",
     "validated": false
   },
-  "notes": "Generated from the War Thunder datamine (2.59.0.65) by apps/pipeline; do not edit by hand. Lift and drag follow the polar reduction fitted to the Typhoon FGR.4 (the Gripen C makes about 22% more lift than it predicts); store drag is unvalidated. See docs/FINDINGS.md.",
+  "notes": "Generated from the War Thunder datamine (2.62.0.27) by apps/pipeline; do not edit by hand. Lift and drag follow the polar reduction fitted to the Typhoon FGR.4 (the Gripen C makes about 22% more lift than it predicts); store drag is unvalidated. See docs/FINDINGS.md.",
   "wingArea_m2": 21.6,
   "emptyMass_kg": 6062.4,
   "internalFuel_kg": 3520.0,
@@ -180,6 +180,21 @@
       }
     },
     {
+      "id": "harrier_gr7_uk_bl755",
+      "name": "7× BL755",
+      "mass_kg": 1904.0,
+      "cd0Delta": 0.031437,
+      "selection": {
+        "1": "uk_bl755",
+        "2": "uk_bl755",
+        "4": "uk_bl755",
+        "6": "uk_bl755",
+        "8": "uk_bl755",
+        "10": "uk_bl755",
+        "11": "uk_bl755"
+      }
+    },
+    {
       "id": "harrier_gr7_uk_1000lb_n117",
       "name": "5× 1000 lb Mk.13 No.117",
       "mass_kg": 2430.0,
@@ -209,7 +224,7 @@
     },
     {
       "id": "harrier_gr7_mk13",
-      "name": "4× PW2 (Mk.13), 1× TIALD",
+      "name": "4× PW2, 1× TIALD",
       "mass_kg": 2306.0,
       "cd0Delta": 0.00939,
       "selection": {
@@ -367,6 +382,14 @@
             "cd0Delta": 0.00125
           },
           {
+            "id": "uk_bl755",
+            "name": "BL755",
+            "roles": ["bomb"],
+            "weapons": [{"id": "uk_600lb_bl755", "name": "BL755", "count": 1}],
+            "mass_kg": 272.0,
+            "cd0Delta": 0.004491
+          },
+          {
             "id": "uk_500lbs_retard",
             "name": "H.E. M.C. 540 lb",
             "roles": ["bomb"],
@@ -463,6 +486,14 @@
             "cd0Delta": 0.001944
           },
           {
+            "id": "uk_bl755",
+            "name": "BL755",
+            "roles": ["bomb"],
+            "weapons": [{"id": "uk_600lb_bl755", "name": "BL755", "count": 1}],
+            "mass_kg": 272.0,
+            "cd0Delta": 0.004491
+          },
+          {
             "id": "uk_1000lbs_n117",
             "name": "1000 lb Mk.13 No.117",
             "roles": ["bomb"],
@@ -481,9 +512,9 @@
           },
           {
             "id": "uk_mk_13_18",
-            "name": "PW2 (Mk.13)",
+            "name": "PW2",
             "roles": ["bomb"],
-            "weapons": [{"id": "fr_mk13", "name": "PW2 (Mk.13)", "count": 1}],
+            "weapons": [{"id": "fr_mk13", "name": "PW2", "count": 1}],
             "mass_kg": 546.5,
             "cd0Delta": 0.00119,
             "requires": [{"slot": 5, "preset": "tiald"}]
@@ -636,6 +667,14 @@
             "cd0Delta": 0.001944
           },
           {
+            "id": "uk_bl755",
+            "name": "BL755",
+            "roles": ["bomb"],
+            "weapons": [{"id": "uk_600lb_bl755", "name": "BL755", "count": 1}],
+            "mass_kg": 272.0,
+            "cd0Delta": 0.004491
+          },
+          {
             "id": "uk_1000lbs_n117",
             "name": "1000 lb Mk.13 No.117",
             "roles": ["bomb"],
@@ -654,9 +693,9 @@
           },
           {
             "id": "uk_mk_13_18",
-            "name": "PW2 (Mk.13)",
+            "name": "PW2",
             "roles": ["bomb"],
-            "weapons": [{"id": "fr_mk13", "name": "PW2 (Mk.13)", "count": 1}],
+            "weapons": [{"id": "fr_mk13", "name": "PW2", "count": 1}],
             "mass_kg": 546.5,
             "cd0Delta": 0.00119,
             "requires": [{"slot": 5, "preset": "tiald"}]
@@ -732,6 +771,14 @@
             "weapons": [{"id": "uk_1000lbs_gp", "name": "1000 lb M.C. Mk.13", "count": 1}],
             "mass_kg": 486.0,
             "cd0Delta": 0.001944
+          },
+          {
+            "id": "uk_bl755",
+            "name": "BL755",
+            "roles": ["bomb"],
+            "weapons": [{"id": "uk_600lb_bl755", "name": "BL755", "count": 1}],
+            "mass_kg": 272.0,
+            "cd0Delta": 0.004491
           },
           {
             "id": "uk_1000lbs_n117",
@@ -828,6 +875,14 @@
             "cd0Delta": 0.001944
           },
           {
+            "id": "uk_bl755",
+            "name": "BL755",
+            "roles": ["bomb"],
+            "weapons": [{"id": "uk_600lb_bl755", "name": "BL755", "count": 1}],
+            "mass_kg": 272.0,
+            "cd0Delta": 0.004491
+          },
+          {
             "id": "uk_1000lbs_n117",
             "name": "1000 lb Mk.13 No.117",
             "roles": ["bomb"],
@@ -846,9 +901,9 @@
           },
           {
             "id": "uk_mk_13_18",
-            "name": "PW2 (Mk.13)",
+            "name": "PW2",
             "roles": ["bomb"],
-            "weapons": [{"id": "fr_mk13", "name": "PW2 (Mk.13)", "count": 1}],
+            "weapons": [{"id": "fr_mk13", "name": "PW2", "count": 1}],
             "mass_kg": 546.5,
             "cd0Delta": 0.00119,
             "requires": [{"slot": 5, "preset": "tiald"}]
@@ -1010,6 +1065,14 @@
             "cd0Delta": 0.001944
           },
           {
+            "id": "uk_bl755",
+            "name": "BL755",
+            "roles": ["bomb"],
+            "weapons": [{"id": "uk_600lb_bl755", "name": "BL755", "count": 1}],
+            "mass_kg": 272.0,
+            "cd0Delta": 0.004491
+          },
+          {
             "id": "uk_1000lbs_n117",
             "name": "1000 lb Mk.13 No.117",
             "roles": ["bomb"],
@@ -1028,9 +1091,9 @@
           },
           {
             "id": "uk_mk_13_18",
-            "name": "PW2 (Mk.13)",
+            "name": "PW2",
             "roles": ["bomb"],
-            "weapons": [{"id": "fr_mk13", "name": "PW2 (Mk.13)", "count": 1}],
+            "weapons": [{"id": "fr_mk13", "name": "PW2", "count": 1}],
             "mass_kg": 546.5,
             "cd0Delta": 0.00119,
             "requires": [{"slot": 5, "preset": "tiald"}]
@@ -1134,6 +1197,14 @@
             "weapons": [{"id": "uk_540lbs", "name": "Mk.M2 540 lb", "count": 1}],
             "mass_kg": 254.9,
             "cd0Delta": 0.00125
+          },
+          {
+            "id": "uk_bl755",
+            "name": "BL755",
+            "roles": ["bomb"],
+            "weapons": [{"id": "uk_600lb_bl755", "name": "BL755", "count": 1}],
+            "mass_kg": 272.0,
+            "cd0Delta": 0.004491
           },
           {
             "id": "uk_500lbs_retard",

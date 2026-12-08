@@ -8,7 +8,7 @@ import {
   patchLabel,
 } from './aircraft';
 import type { Aircraft } from './aircraft-schema';
-import { aircraftSchema } from './aircraft-schema';
+import { aircraftIndexSchema, aircraftSchema } from './aircraft-schema';
 import { evaluate } from './stores';
 
 const valid = getAircraft('f-16c');
@@ -23,6 +23,18 @@ describe('aircraft data files', () => {
     expect(shipped.length).toBeGreaterThanOrEqual(3);
     const ids = shipped.map((a) => a.id);
     expect(new Set(ids).size).toBe(ids.length);
+  });
+
+  it('lists every generated aircraft in the index, with its name and battle rating', async () => {
+    const index = aircraftIndexSchema.parse(
+      (await import('../../../../data/aircraft-index.json')).default,
+    );
+    const generated = shipped.filter((a) => a.source === 'datamine');
+    expect(index.aircraft.map((e) => [e.id, e.name, e.br])).toEqual(
+      generated
+        .map((a) => [a.id, a.name, a.br])
+        .sort(([x], [y]) => (String(x) < String(y) ? -1 : 1)),
+    );
   });
 
   it('marks mock data as unpatched so it cannot pass for real data', () => {

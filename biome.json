@@ -12,6 +12,7 @@
       "!bun.lock",
       "!data/roster.json",
       "!data/aircraft",
+      "!data/aircraft-index.json",
       "!data/missiles",
       "!AGENTS.md",
       "!CLAUDE.md",

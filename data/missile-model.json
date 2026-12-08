@@ -1,14 +1,14 @@
 {
-  "source": "Fitted by mise run data:fit-missiles to the launch tables of 520 shots over 42 distinct missiles. Time of flight within 2.0% (median) and 10.0% (90th percentile); maximum range within 2.0% and 12.8%.",
+  "source": "Fitted by mise run data:fit-missiles to the launch tables of 632 shots over 50 distinct missiles. Time of flight within 2.2% (median) and 8.6% (90th percentile); maximum range within 2.1% and 12.3%.",
   "gamePatch": "2.59.0.65",
   "mach": [0, 0.6, 0.8, 0.9, 1, 1.1, 1.2, 1.5, 2, 2.5, 3, 4, 5, 6],
   "cx": [
-    0.3215, 0.3, 0.2923, 0.3224, 0.7765, 0.7483, 0.6581, 0.5366, 0.4414, 0.3907, 0.3486, 0.2759,
-    0.2292, 0.2277
+    0.3261, 0.3043, 0.2962, 0.3261, 0.7827, 0.7514, 0.6589, 0.5371, 0.4411, 0.3881, 0.3416, 0.2728,
+    0.2289, 0.2296
   ],
-  "liftDragFactor": 0.801,
+  "liftDragFactor": 0.854,
   "minClosing_ms": {
-    "headOn": 528,
-    "goingAway": 108
+    "headOn": 525,
+    "goingAway": 117
   }
 }

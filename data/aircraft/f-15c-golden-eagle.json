@@ -2,16 +2,16 @@
   "id": "f-15c-golden-eagle",
   "name": "F-15C Golden Eagle",
   "nation": "USA",
-  "br": 14.3,
-  "variants": [{"id": "f_15c_golden_eagle", "name": "F-15C Golden Eagle", "nation": "USA", "br": 14.3}],
+  "br": 15.0,
+  "variants": [{"id": "f_15c_golden_eagle", "name": "F-15C Golden Eagle", "nation": "USA", "br": 15.0}],
   "source": "datamine",
-  "gamePatch": "2.59.0.65",
+  "gamePatch": "2.62.0.27",
   "provenance": {
-    "datamineRef": "2.59.0.65",
-    "commit": "95071962947ba68093e0cbdca0dacc743e1ec176",
+    "datamineRef": "2.62.0.27",
+    "commit": "5359b9a676cdc6ac6b055a26423a4291d198210b",
     "validated": false
   },
-  "notes": "Generated from the War Thunder datamine (2.59.0.65) by apps/pipeline; do not edit by hand. Lift and drag follow the polar reduction fitted to the Typhoon FGR.4 (the Gripen C makes about 22% more lift than it predicts); store drag is unvalidated. See docs/FINDINGS.md.",
+  "notes": "Generated from the War Thunder datamine (2.62.0.27) by apps/pipeline; do not edit by hand. Lift and drag follow the polar reduction fitted to the Typhoon FGR.4 (the Gripen C makes about 22% more lift than it predicts); store drag is unvalidated. See docs/FINDINGS.md.",
   "wingArea_m2": 56.46,
   "emptyMass_kg": 13754.7,
   "internalFuel_kg": 6103.0,
@@ -21,7 +21,7 @@
   "aero": {
     "mach": [0.0, 0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9, 1.0, 1.1, 1.2, 1.3, 1.4, 1.5, 1.6, 1.7, 1.8, 1.9, 2.0, 2.1, 2.2, 2.3, 2.4],
     "clMax": [1.1787, 1.1787, 1.1787, 1.1787, 1.2099, 1.2765, 1.3379, 1.3524, 1.3311, 1.3115, 1.2918, 1.2701, 1.2469, 1.2238, 1.2006, 1.1774, 1.1542, 1.1311, 1.1079, 1.0847, 1.0615, 1.0383, 1.0151, 0.992, 0.9688],
-    "cd0": [0.01914, 0.01914, 0.01914, 0.01914, 0.01914, 0.01914, 0.01914, 0.01914, 0.01914, 0.02143, 0.03452, 0.04541, 0.04665, 0.04628, 0.04591, 0.04554, 0.04517, 0.0448, 0.04443, 0.04406, 0.04369, 0.04333, 0.04296, 0.04259, 0.04222],
+    "cd0": [0.01894, 0.01894, 0.01894, 0.01894, 0.01894, 0.01894, 0.01894, 0.01894, 0.01894, 0.02021, 0.02872, 0.03959, 0.04586, 0.04601, 0.04565, 0.04528, 0.04491, 0.04454, 0.04418, 0.04381, 0.04344, 0.04307, 0.04271, 0.04234, 0.04197],
     "k": [0.1317, 0.1317, 0.1317, 0.1317, 0.1497, 0.1976, 0.1897, 0.1818, 0.1739, 0.166, 0.1581, 0.1581, 0.1581, 0.1581, 0.1581, 0.1581, 0.1581, 0.1581, 0.1581, 0.1581, 0.1581, 0.1581, 0.1581, 0.1581, 0.1581]
   },
   "thrust": {
@@ -67,14 +67,14 @@
   "loadouts": [
     {
       "id": "f_15c_golden_eagle_aim_9m_default",
-      "name": "2× AIM-9M, 2× AIM-120D",
-      "mass_kg": 493.8,
-      "cd0Delta": 0.001276,
+      "name": "2× AIM-9X-2, 2× AIM-120D",
+      "mass_kg": 495.4,
+      "cd0Delta": 0.00117,
       "selection": {
-        "1": "aim_9m_slot1",
+        "1": "aim_9x_slot1",
         "3": "aim_120d_slot3_default",
         "11": "aim_120d_slot11_default",
-        "13": "aim_9m_slot13"
+        "13": "aim_9x_slot13"
       }
     },
     {"id": "clean", "name": "Clean", "mass_kg": 0.0, "cd0Delta": 0.0, "selection": {}},
@@ -102,6 +102,13 @@
         "11": "aim_9m_slot11_bol",
         "13": "aim_9m_slot13_bol"
       }
+    },
+    {
+      "id": "f_15c_golden_eagle_aim_9x",
+      "name": "4× AIM-9X-2",
+      "mass_kg": 341.2,
+      "cd0Delta": 0.001064,
+      "selection": {"1": "aim_9x_slot1", "3": "aim_9x_slot3", "11": "aim_9x_slot11", "13": "aim_9x_slot13"}
     },
     {
       "id": "f_15c_golden_eagle_aim_120c",
@@ -209,6 +216,13 @@
       "mass_kg": 2680.8,
       "cd0Delta": 0.004215,
       "selection": {"2": "us_mk84_slot2", "7": "us_mk84_slot7", "12": "us_mk84_slot12"}
+    },
+    {
+      "id": "f_15c_golden_eagle_cbu_87b",
+      "name": "12× CBU-87/B",
+      "mass_kg": 5176.8,
+      "cd0Delta": 0.020616,
+      "selection": {"2": "mer_cbu_87b_x4_slot2", "7": "mer_cbu_87b_x4_slot7", "12": "mer_cbu_87b_x4_slot12"}
     },
     {
       "id": "f_15c_golden_eagle_gbu_8",
@@ -329,6 +343,14 @@
             "weapons": [{"id": "us_aim9m_sidewinder_default", "name": "AIM-9M", "count": 1}],
             "mass_kg": 84.5,
             "cd0Delta": 0.000319
+          },
+          {
+            "id": "aim_9x_slot1",
+            "name": "AIM-9X-2",
+            "roles": ["aam"],
+            "weapons": [{"id": "us_aim9x_block_2_sidewinder_default", "name": "AIM-9X-2", "count": 1}],
+            "mass_kg": 85.3,
+            "cd0Delta": 0.000266
           },
           {
             "id": "aim_120a_slot1",
@@ -527,6 +549,14 @@
             "cd0Delta": 0.002731
           },
           {
+            "id": "mer_cbu_87b_x4_slot2",
+            "name": "4× CBU-87/B",
+            "roles": ["bomb"],
+            "weapons": [{"id": "us_cbu_87b", "name": "CBU-87/B", "count": 4}],
+            "mass_kg": 1725.6,
+            "cd0Delta": 0.006872
+          },
+          {
             "id": "us_mk84_slot2",
             "name": "MK84 2000 lb",
             "roles": ["bomb"],
@@ -612,11 +642,13 @@
             "bans": [
               {"slot": 1, "preset": "aim_9l_default"},
               {"slot": 1, "preset": "aim_9m_slot1"},
+              {"slot": 1, "preset": "aim_9x_slot1"},
               {"slot": 1, "preset": "aim_120a_slot1"},
               {"slot": 1, "preset": "aim_120c_slot1"},
               {"slot": 1, "preset": "aim_120d_slot1"},
               {"slot": 3, "preset": "aim_9l_slot3"},
               {"slot": 3, "preset": "aim_9m_slot3"},
+              {"slot": 3, "preset": "aim_9x_slot3"},
               {"slot": 3, "preset": "aim_120a_slot3_default"},
               {"slot": 3, "preset": "aim_120c_slot3_default"},
               {"slot": 3, "preset": "aim_120d_slot3_default"}
@@ -633,11 +665,13 @@
             "bans": [
               {"slot": 1, "preset": "aim_9l_default"},
               {"slot": 1, "preset": "aim_9m_slot1"},
+              {"slot": 1, "preset": "aim_9x_slot1"},
               {"slot": 1, "preset": "aim_120a_slot1"},
               {"slot": 1, "preset": "aim_120c_slot1"},
               {"slot": 1, "preset": "aim_120d_slot1"},
               {"slot": 3, "preset": "aim_9l_slot3"},
               {"slot": 3, "preset": "aim_9m_slot3"},
+              {"slot": 3, "preset": "aim_9x_slot3"},
               {"slot": 3, "preset": "aim_120a_slot3_default"},
               {"slot": 3, "preset": "aim_120c_slot3_default"},
               {"slot": 3, "preset": "aim_120d_slot3_default"}
@@ -654,11 +688,13 @@
             "bans": [
               {"slot": 1, "preset": "aim_9l_default"},
               {"slot": 1, "preset": "aim_9m_slot1"},
+              {"slot": 1, "preset": "aim_9x_slot1"},
               {"slot": 1, "preset": "aim_120a_slot1"},
               {"slot": 1, "preset": "aim_120c_slot1"},
               {"slot": 1, "preset": "aim_120d_slot1"},
               {"slot": 3, "preset": "aim_9l_slot3"},
               {"slot": 3, "preset": "aim_9m_slot3"},
+              {"slot": 3, "preset": "aim_9x_slot3"},
               {"slot": 3, "preset": "aim_120a_slot3_default"},
               {"slot": 3, "preset": "aim_120c_slot3_default"},
               {"slot": 3, "preset": "aim_120d_slot3_default"}
@@ -715,6 +751,14 @@
             "weapons": [{"id": "us_aim9m_sidewinder", "name": "AIM-9M", "count": 1}],
             "mass_kg": 84.5,
             "cd0Delta": 0.000319
+          },
+          {
+            "id": "aim_9x_slot3",
+            "name": "AIM-9X-2",
+            "roles": ["aam"],
+            "weapons": [{"id": "us_aim9x_block_2_sidewinder", "name": "AIM-9X-2", "count": 1}],
+            "mass_kg": 85.3,
+            "cd0Delta": 0.000266
           },
           {
             "id": "aim_120a_slot3_default",
@@ -1296,6 +1340,14 @@
             "cd0Delta": 0.002731
           },
           {
+            "id": "mer_cbu_87b_x4_slot7",
+            "name": "4× CBU-87/B",
+            "roles": ["bomb"],
+            "weapons": [{"id": "us_cbu_87b", "name": "CBU-87/B", "count": 4}],
+            "mass_kg": 1725.6,
+            "cd0Delta": 0.006872
+          },
+          {
             "id": "us_mk84_slot7",
             "name": "MK84 2000 lb",
             "roles": ["bomb"],
@@ -1819,6 +1871,14 @@
             "cd0Delta": 0.000319
           },
           {
+            "id": "aim_9x_slot11",
+            "name": "AIM-9X-2",
+            "roles": ["aam"],
+            "weapons": [{"id": "us_aim9x_block_2_sidewinder", "name": "AIM-9X-2", "count": 1}],
+            "mass_kg": 85.3,
+            "cd0Delta": 0.000266
+          },
+          {
             "id": "aim_120a_slot11_default",
             "name": "AIM-120A",
             "roles": ["aam"],
@@ -2015,6 +2075,14 @@
             "cd0Delta": 0.002731
           },
           {
+            "id": "mer_cbu_87b_x4_slot12",
+            "name": "4× CBU-87/B",
+            "roles": ["bomb"],
+            "weapons": [{"id": "us_cbu_87b", "name": "CBU-87/B", "count": 4}],
+            "mass_kg": 1725.6,
+            "cd0Delta": 0.006872
+          },
+          {
             "id": "us_mk84_slot12",
             "name": "MK84 2000 lb",
             "roles": ["bomb"],
@@ -2100,11 +2168,13 @@
             "bans": [
               {"slot": 11, "preset": "aim_9l_slot11"},
               {"slot": 11, "preset": "aim_9m_slot11"},
+              {"slot": 11, "preset": "aim_9x_slot11"},
               {"slot": 11, "preset": "aim_120a_slot11_default"},
               {"slot": 11, "preset": "aim_120c_slot11_default"},
               {"slot": 11, "preset": "aim_120d_slot11_default"},
               {"slot": 13, "preset": "aim_9l_default"},
               {"slot": 13, "preset": "aim_9m_slot13"},
+              {"slot": 13, "preset": "aim_9x_slot13"},
               {"slot": 13, "preset": "aim_120a_slot13"},
               {"slot": 13, "preset": "aim_120c_slot13"},
               {"slot": 13, "preset": "aim_120d_slot13"}
@@ -2121,11 +2191,13 @@
             "bans": [
               {"slot": 11, "preset": "aim_9l_slot11"},
               {"slot": 11, "preset": "aim_9m_slot11"},
+              {"slot": 11, "preset": "aim_9x_slot11"},
               {"slot": 11, "preset": "aim_120a_slot11_default"},
               {"slot": 11, "preset": "aim_120c_slot11_default"},
               {"slot": 11, "preset": "aim_120d_slot11_default"},
               {"slot": 13, "preset": "aim_9l_default"},
               {"slot": 13, "preset": "aim_9m_slot13"},
+              {"slot": 13, "preset": "aim_9x_slot13"},
               {"slot": 13, "preset": "aim_120a_slot13"},
               {"slot": 13, "preset": "aim_120c_slot13"},
               {"slot": 13, "preset": "aim_120d_slot13"}
@@ -2142,11 +2214,13 @@
             "bans": [
               {"slot": 11, "preset": "aim_9l_slot11"},
               {"slot": 11, "preset": "aim_9m_slot11"},
+              {"slot": 11, "preset": "aim_9x_slot11"},
               {"slot": 11, "preset": "aim_120a_slot11_default"},
               {"slot": 11, "preset": "aim_120c_slot11_default"},
               {"slot": 11, "preset": "aim_120d_slot11_default"},
               {"slot": 13, "preset": "aim_9l_default"},
               {"slot": 13, "preset": "aim_9m_slot13"},
+              {"slot": 13, "preset": "aim_9x_slot13"},
               {"slot": 13, "preset": "aim_120a_slot13"},
               {"slot": 13, "preset": "aim_120c_slot13"},
               {"slot": 13, "preset": "aim_120d_slot13"}
@@ -2203,6 +2277,14 @@
             "weapons": [{"id": "us_aim9m_sidewinder_default", "name": "AIM-9M", "count": 1}],
             "mass_kg": 84.5,
             "cd0Delta": 0.000319
+          },
+          {
+            "id": "aim_9x_slot13",
+            "name": "AIM-9X-2",
+            "roles": ["aam"],
+            "weapons": [{"id": "us_aim9x_block_2_sidewinder_default", "name": "AIM-9X-2", "count": 1}],
+            "mass_kg": 85.3,
+            "cd0Delta": 0.000266
           },
           {
             "id": "aim_120a_slot13",

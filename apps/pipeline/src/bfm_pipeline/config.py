@@ -14,6 +14,8 @@ SCRATCH_DIR = REPO_ROOT / '.cache' / 'out'
 DATA_DIR = REPO_ROOT / 'data'
 #: The aircraft files the dashboard loads.
 AIRCRAFT_DIR = DATA_DIR / 'aircraft'
+#: One small file listing every aircraft file.
+INDEX_PATH = DATA_DIR / 'aircraft-index.json'
 #: The missile files, one per air-to-air missile the aircraft can carry.
 MISSILES_DIR = DATA_DIR / 'missiles'
 #: Committed in-game validation flights (raw telemetry logs and their metadata).
@@ -28,7 +30,6 @@ class SourceConfig(BaseModel):
 
 class RosterRules(BaseModel):
     br_min: float
-    br_max: float
     unit_classes: list[str]
     deny: list[str] = Field(default_factory=list)
     force_separate: list[str] = Field(default_factory=list)

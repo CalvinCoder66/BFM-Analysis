@@ -8,13 +8,13 @@
     {"id": "f_14d_vf_11", "name": "F-14D (VF-11) Super Tomcat", "nation": "USA", "br": 13.0}
   ],
   "source": "datamine",
-  "gamePatch": "2.59.0.65",
+  "gamePatch": "2.62.0.27",
   "provenance": {
-    "datamineRef": "2.59.0.65",
-    "commit": "95071962947ba68093e0cbdca0dacc743e1ec176",
+    "datamineRef": "2.62.0.27",
+    "commit": "5359b9a676cdc6ac6b055a26423a4291d198210b",
     "validated": false
   },
-  "notes": "Generated from the War Thunder datamine (2.59.0.65) by apps/pipeline; do not edit by hand. Lift and drag follow the polar reduction fitted to the Typhoon FGR.4 (the Gripen C makes about 22% more lift than it predicts); store drag is unvalidated. See docs/FINDINGS.md. Variants share this flight model; loadouts are those of F-14D Super Tomcat.",
+  "notes": "Generated from the War Thunder datamine (2.62.0.27) by apps/pipeline; do not edit by hand. Lift and drag follow the polar reduction fitted to the Typhoon FGR.4 (the Gripen C makes about 22% more lift than it predicts); store drag is unvalidated. See docs/FINDINGS.md. Variants share this flight model; loadouts are those of F-14D Super Tomcat.",
   "wingArea_m2": 52.0,
   "emptyMass_kg": 19667.9,
   "internalFuel_kg": 7349.0,

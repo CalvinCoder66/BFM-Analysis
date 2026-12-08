@@ -95,7 +95,7 @@ def build_roster(dm: Datamine, rules: RosterRules, provenance: Provenance) -> Ro
         if not isinstance(rank, int):
             continue
         br = br_from_rank(rank)
-        if not rules.br_min <= br <= rules.br_max:
+        if br < rules.br_min:
             continue
         unit_class = str(record.get('unitClass', ''))
         name = _name(dm, unit_id)

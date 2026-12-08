@@ -5,13 +5,13 @@
   "br": 12.7,
   "variants": [{"id": "yak_141", "name": "Yak-141", "nation": "USSR", "br": 12.7}],
   "source": "datamine",
-  "gamePatch": "2.59.0.65",
+  "gamePatch": "2.62.0.27",
   "provenance": {
-    "datamineRef": "2.59.0.65",
-    "commit": "95071962947ba68093e0cbdca0dacc743e1ec176",
+    "datamineRef": "2.62.0.27",
+    "commit": "5359b9a676cdc6ac6b055a26423a4291d198210b",
     "validated": false
   },
-  "notes": "Generated from the War Thunder datamine (2.59.0.65) by apps/pipeline; do not edit by hand. Lift and drag follow the polar reduction fitted to the Typhoon FGR.4 (the Gripen C makes about 22% more lift than it predicts); store drag is unvalidated. See docs/FINDINGS.md.",
+  "notes": "Generated from the War Thunder datamine (2.62.0.27) by apps/pipeline; do not edit by hand. Lift and drag follow the polar reduction fitted to the Typhoon FGR.4 (the Gripen C makes about 22% more lift than it predicts); store drag is unvalidated. See docs/FINDINGS.md.",
   "wingArea_m2": 31.72,
   "emptyMass_kg": 10982.8,
   "internalFuel_kg": 4400.0,
@@ -116,6 +116,13 @@
       "selection": {"1": "r27t", "2": "r27t", "4": "r27t", "5": "r27t"}
     },
     {
+      "id": "yak_141_4x_r_77",
+      "name": "4× R-77",
+      "mass_kg": 700.0,
+      "cd0Delta": 0.002268,
+      "selection": {"1": "r77", "2": "r77", "4": "r77", "5": "r77"}
+    },
+    {
       "id": "yak_141_4x_ub_32",
       "name": "128× S-5KP",
       "mass_kg": 1077.2,
@@ -179,6 +186,25 @@
       "selection": {"1": "fab_500sh", "2": "fab_500sh", "4": "fab_500sh", "5": "fab_500sh"}
     },
     {
+      "id": "yak_141_rbk_500_ao_2_5rtm",
+      "name": "4× RBK-500",
+      "mass_kg": 2016.0,
+      "cd0Delta": 0.012232,
+      "selection": {
+        "1": "rbk_500_ao_2_5rtm",
+        "2": "rbk_500_ao_2_5rtm",
+        "4": "rbk_500_ao_2_5rtm",
+        "5": "rbk_500_ao_2_5rtm"
+      }
+    },
+    {
+      "id": "yak_141_rbk_500_ptab",
+      "name": "4× RBK-500-PTAB",
+      "mass_kg": 1708.0,
+      "cd0Delta": 0.012232,
+      "selection": {"1": "rbk_500_ptab", "2": "rbk_500_ptab", "4": "rbk_500_ptab", "5": "rbk_500_ptab"}
+    },
+    {
       "id": "yak_141_4x_zb_500",
       "name": "4× ZB-500",
       "mass_kg": 1496.0,
@@ -222,6 +248,14 @@
             "cd0Delta": 0.000473
           },
           {
+            "id": "r77",
+            "name": "R-77",
+            "roles": ["aam"],
+            "weapons": [{"id": "su_r_77", "name": "R-77", "count": 1}],
+            "mass_kg": 175.0,
+            "cd0Delta": 0.000567
+          },
+          {
             "id": "r27r",
             "name": "R-27R",
             "roles": ["aam"],
@@ -307,6 +341,22 @@
             "roles": ["bomb"],
             "weapons": [{"id": "su_fab500sh", "name": "FAB-500Sh", "count": 1}],
             "mass_kg": 515.0,
+            "cd0Delta": 0.003058
+          },
+          {
+            "id": "rbk_500_ao_2_5rtm",
+            "name": "RBK-500",
+            "roles": ["bomb"],
+            "weapons": [{"id": "su_rbk_500_ao_2_5rtm", "name": "RBK-500", "count": 1}],
+            "mass_kg": 504.0,
+            "cd0Delta": 0.003058
+          },
+          {
+            "id": "rbk_500_ptab",
+            "name": "RBK-500-PTAB",
+            "roles": ["bomb"],
+            "weapons": [{"id": "su_rbk_500_ptab", "name": "RBK-500-PTAB", "count": 1}],
+            "mass_kg": 427.0,
             "cd0Delta": 0.003058
           },
           {
@@ -349,6 +399,14 @@
             "cd0Delta": 0.000473
           },
           {
+            "id": "r77",
+            "name": "R-77",
+            "roles": ["aam"],
+            "weapons": [{"id": "su_r_77", "name": "R-77", "count": 1}],
+            "mass_kg": 175.0,
+            "cd0Delta": 0.000567
+          },
+          {
             "id": "r27r_default",
             "name": "R-27R",
             "roles": ["aam"],
@@ -450,6 +508,22 @@
             "roles": ["bomb"],
             "weapons": [{"id": "su_fab500sh", "name": "FAB-500Sh", "count": 1}],
             "mass_kg": 515.0,
+            "cd0Delta": 0.003058
+          },
+          {
+            "id": "rbk_500_ao_2_5rtm",
+            "name": "RBK-500",
+            "roles": ["bomb"],
+            "weapons": [{"id": "su_rbk_500_ao_2_5rtm", "name": "RBK-500", "count": 1}],
+            "mass_kg": 504.0,
+            "cd0Delta": 0.003058
+          },
+          {
+            "id": "rbk_500_ptab",
+            "name": "RBK-500-PTAB",
+            "roles": ["bomb"],
+            "weapons": [{"id": "su_rbk_500_ptab", "name": "RBK-500-PTAB", "count": 1}],
+            "mass_kg": 427.0,
             "cd0Delta": 0.003058
           },
           {
@@ -492,6 +566,14 @@
             "cd0Delta": 0.000473
           },
           {
+            "id": "r77",
+            "name": "R-77",
+            "roles": ["aam"],
+            "weapons": [{"id": "su_r_77", "name": "R-77", "count": 1}],
+            "mass_kg": 175.0,
+            "cd0Delta": 0.000567
+          },
+          {
             "id": "r27r_default",
             "name": "R-27R",
             "roles": ["aam"],
@@ -596,6 +678,22 @@
             "cd0Delta": 0.003058
           },
           {
+            "id": "rbk_500_ao_2_5rtm",
+            "name": "RBK-500",
+            "roles": ["bomb"],
+            "weapons": [{"id": "su_rbk_500_ao_2_5rtm", "name": "RBK-500", "count": 1}],
+            "mass_kg": 504.0,
+            "cd0Delta": 0.003058
+          },
+          {
+            "id": "rbk_500_ptab",
+            "name": "RBK-500-PTAB",
+            "roles": ["bomb"],
+            "weapons": [{"id": "su_rbk_500_ptab", "name": "RBK-500-PTAB", "count": 1}],
+            "mass_kg": 427.0,
+            "cd0Delta": 0.003058
+          },
+          {
             "id": "zb_500",
             "name": "ZB-500",
             "roles": ["bomb"],
@@ -633,6 +731,14 @@
             "weapons": [{"id": "su_r_73", "name": "R-73", "count": 1}],
             "mass_kg": 105.0,
             "cd0Delta": 0.000473
+          },
+          {
+            "id": "r77",
+            "name": "R-77",
+            "roles": ["aam"],
+            "weapons": [{"id": "su_r_77", "name": "R-77", "count": 1}],
+            "mass_kg": 175.0,
+            "cd0Delta": 0.000567
           },
           {
             "id": "r27r",
@@ -720,6 +826,22 @@
             "roles": ["bomb"],
             "weapons": [{"id": "su_fab500sh", "name": "FAB-500Sh", "count": 1}],
             "mass_kg": 515.0,
+            "cd0Delta": 0.003058
+          },
+          {
+            "id": "rbk_500_ao_2_5rtm",
+            "name": "RBK-500",
+            "roles": ["bomb"],
+            "weapons": [{"id": "su_rbk_500_ao_2_5rtm", "name": "RBK-500", "count": 1}],
+            "mass_kg": 504.0,
+            "cd0Delta": 0.003058
+          },
+          {
+            "id": "rbk_500_ptab",
+            "name": "RBK-500-PTAB",
+            "roles": ["bomb"],
+            "weapons": [{"id": "su_rbk_500_ptab", "name": "RBK-500-PTAB", "count": 1}],
+            "mass_kg": 427.0,
             "cd0Delta": 0.003058
           },
           {

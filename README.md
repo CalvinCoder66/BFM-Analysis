@@ -51,6 +51,7 @@ The dev server hot-reloads as you edit files in `apps/frontend/src` or `data/air
 | `mise run check` | Lint, format check and type check, as CI runs them |
 | `mise run format` | Auto-format and fix lint issues |
 | `mise run data:roster` | Rebuild the aircraft roster ([data/ROSTER.md](data/ROSTER.md)) from the pinned War Thunder datamine |
+| `mise run data:update` | Move the data to the newest War Thunder datamine tag and print what changed |
 
 Before the first `mise run test:e2e`, install the test browser once:
 
@@ -103,7 +104,7 @@ How the code in `apps/frontend/src` is organised:
 
 ### Backend (planned)
 
-The detailed implementation plan is in [docs/plans/backend-pipeline.md](docs/plans/backend-pipeline.md). Scope: Realistic Battles only, covering every fixed-wing aircraft at BR 12.0–14.7 with a unique flight model.
+The detailed implementation plan is in [docs/plans/backend-pipeline.md](docs/plans/backend-pipeline.md). Scope: Realistic Battles only, covering every fixed-wing aircraft from BR 12.0 up with a unique flight model.
 
 The backend's job is to replace the mock values with real War Thunder flight-model data and keep it up to date as Gaijin patches the game. The frontend stays a static site; the backend produces data rather than serving requests.
 
@@ -112,7 +113,7 @@ The backend's job is to replace the mock values with real War Thunder flight-mod
 | Concern | Choice | Why |
 | --- | --- | --- |
 | Language | Python 3.14, managed by [uv](https://docs.astral.sh/uv/) | The datamine community tooling is Python, and it matches our other project; every tool we use supports 3.14 |
-| Location | `apps/pipeline/`, run through mise (e.g. `mise run data:update -- --patch <version>`) | Same workflow as the frontend |
+| Location | `apps/pipeline/`, run through mise (e.g. `mise run data:update -- --ref <version>`) | Same workflow as the frontend |
 | Source | [gszabi99/War-Thunder-Datamine](https://github.com/gszabi99/War-Thunder-Datamine) flight-model files (`gamedata/flightmodels/fm/*.blkx`) for a chosen game patch | The community-standard datamine, already in JSON |
 | Parsing and validation | Pydantic v2 models, mirroring the frontend's aircraft schema | Bad or changed datamine fields fail loudly instead of producing wrong charts |
 | Output | `data/aircraft/<id>.json` with `source: "datamine"` and the `gamePatch`, committed to git | Every patch's data is reviewable in a diff and reversible |

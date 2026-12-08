@@ -2,23 +2,23 @@
   "id": "f-16d-block-40-barak-2",
   "name": "F-16D Block 40 Barak II",
   "nation": "Israel",
-  "br": 13.3,
+  "br": 13.7,
   "variants": [
     {
       "id": "f_16d_block_40_barak_2",
       "name": "F-16D Block 40 Barak II",
       "nation": "Israel",
-      "br": 13.3
+      "br": 13.7
     }
   ],
   "source": "datamine",
-  "gamePatch": "2.59.0.65",
+  "gamePatch": "2.62.0.27",
   "provenance": {
-    "datamineRef": "2.59.0.65",
-    "commit": "95071962947ba68093e0cbdca0dacc743e1ec176",
+    "datamineRef": "2.62.0.27",
+    "commit": "5359b9a676cdc6ac6b055a26423a4291d198210b",
     "validated": false
   },
-  "notes": "Generated from the War Thunder datamine (2.59.0.65) by apps/pipeline; do not edit by hand. Lift and drag follow the polar reduction fitted to the Typhoon FGR.4 (the Gripen C makes about 22% more lift than it predicts); store drag is unvalidated. See docs/FINDINGS.md.",
+  "notes": "Generated from the War Thunder datamine (2.62.0.27) by apps/pipeline; do not edit by hand. Lift and drag follow the polar reduction fitted to the Typhoon FGR.4 (the Gripen C makes about 22% more lift than it predicts); store drag is unvalidated. See docs/FINDINGS.md.",
   "wingArea_m2": 27.9,
   "emptyMass_kg": 9307.6,
   "internalFuel_kg": 2690.0,
@@ -194,6 +194,13 @@
         "7": "ver_mk82_snakeye",
         "8": "ver_mk82_snakeye"
       }
+    },
+    {
+      "id": "f_16d_block_40_barak_2_cbu_58b",
+      "name": "8× CBU-58/B",
+      "mass_kg": 2904.0,
+      "cd0Delta": 0.027812,
+      "selection": {"3": "cbu_58b_x2", "4": "cbu_58b_x2", "7": "cbu_58b_x2", "8": "cbu_58b_x2"}
     },
     {
       "id": "f_16d_block_40_barak_2_gbu_12",
@@ -455,6 +462,14 @@
             "cd0Delta": 0.003685
           },
           {
+            "id": "cbu_58b_x2",
+            "name": "2× CBU-58/B",
+            "roles": ["bomb"],
+            "weapons": [{"id": "us_cbu_58b", "name": "CBU-58/B", "count": 2}],
+            "mass_kg": 726.0,
+            "cd0Delta": 0.006953
+          },
+          {
             "id": "gbu12",
             "name": "2× GBU-12 Paveway II",
             "roles": ["bomb"],
@@ -610,6 +625,14 @@
             "weapons": [{"id": "us_500lb_mk_82_ldgp_snakeye", "name": "Mk 82 Snakeye", "count": 4}],
             "mass_kg": 1016.0,
             "cd0Delta": 0.003685
+          },
+          {
+            "id": "cbu_58b_x2",
+            "name": "2× CBU-58/B",
+            "roles": ["bomb"],
+            "weapons": [{"id": "us_cbu_58b", "name": "CBU-58/B", "count": 2}],
+            "mass_kg": 726.0,
+            "cd0Delta": 0.006953
           },
           {
             "id": "gbu12",
@@ -801,6 +824,14 @@
             "cd0Delta": 0.003685
           },
           {
+            "id": "cbu_58b_x2",
+            "name": "2× CBU-58/B",
+            "roles": ["bomb"],
+            "weapons": [{"id": "us_cbu_58b", "name": "CBU-58/B", "count": 2}],
+            "mass_kg": 726.0,
+            "cd0Delta": 0.006953
+          },
+          {
             "id": "gbu12",
             "name": "2× GBU-12 Paveway II",
             "roles": ["bomb"],
@@ -981,6 +1012,14 @@
             "weapons": [{"id": "us_500lb_mk_82_ldgp_snakeye", "name": "Mk 82 Snakeye", "count": 4}],
             "mass_kg": 1016.0,
             "cd0Delta": 0.003685
+          },
+          {
+            "id": "cbu_58b_x2",
+            "name": "2× CBU-58/B",
+            "roles": ["bomb"],
+            "weapons": [{"id": "us_cbu_58b", "name": "CBU-58/B", "count": 2}],
+            "mass_kg": 726.0,
+            "cd0Delta": 0.006953
           },
           {
             "id": "gbu12",

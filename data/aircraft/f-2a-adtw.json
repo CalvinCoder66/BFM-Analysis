@@ -5,13 +5,13 @@
   "br": 13.0,
   "variants": [{"id": "f_2a_adtw", "name": "F-2A ADTW Viper Zero", "nation": "Japan", "br": 13.0}],
   "source": "datamine",
-  "gamePatch": "2.59.0.65",
+  "gamePatch": "2.62.0.27",
   "provenance": {
-    "datamineRef": "2.59.0.65",
-    "commit": "95071962947ba68093e0cbdca0dacc743e1ec176",
+    "datamineRef": "2.62.0.27",
+    "commit": "5359b9a676cdc6ac6b055a26423a4291d198210b",
     "validated": false
   },
-  "notes": "Generated from the War Thunder datamine (2.59.0.65) by apps/pipeline; do not edit by hand. Lift and drag follow the polar reduction fitted to the Typhoon FGR.4 (the Gripen C makes about 22% more lift than it predicts); store drag is unvalidated. See docs/FINDINGS.md.",
+  "notes": "Generated from the War Thunder datamine (2.62.0.27) by apps/pipeline; do not edit by hand. Lift and drag follow the polar reduction fitted to the Typhoon FGR.4 (the Gripen C makes about 22% more lift than it predicts); store drag is unvalidated. See docs/FINDINGS.md.",
   "wingArea_m2": 34.8,
   "emptyMass_kg": 9711.9,
   "internalFuel_kg": 3771.0,
@@ -108,6 +108,13 @@
       "selection": {"1": "jp_aam3_default", "2": "jp_aam3", "11": "jp_aam3", "12": "jp_aam3_default"}
     },
     {
+      "id": "f_2a_adtw_aam_4",
+      "name": "4× AAM-4",
+      "mass_kg": 888.0,
+      "cd0Delta": 0.002068,
+      "selection": {"3": "jp_aam4_default", "4": "jp_aam4", "9": "jp_aam4", "10": "jp_aam4_default"}
+    },
+    {
       "id": "f_2a_adtw_aim_7m",
       "name": "4× AAM-3, 4× AIM-7M",
       "mass_kg": 1289.2,
@@ -143,6 +150,25 @@
       }
     },
     {
+      "id": "f_2a_adtw_cbu_87b",
+      "name": "4× AAM-3, 6× CBU-87/B, 1× J/AAQ-2",
+      "mass_kg": 3097.4,
+      "cd0Delta": 0.019221,
+      "selection": {
+        "1": "jp_aam3_default",
+        "2": "jp_aam3",
+        "3": "us_cbu_87b",
+        "4": "us_cbu_87b",
+        "5": "us_cbu_87b",
+        "7": "j_aaq_2_pod",
+        "8": "us_cbu_87b",
+        "9": "us_cbu_87b",
+        "10": "us_cbu_87b",
+        "11": "jp_aam3",
+        "12": "jp_aam3_default"
+      }
+    },
+    {
       "id": "f_2a_adtw_mk82_snakeye",
       "name": "4× AAM-3, 18× Mk 82 Snakeye, 1× J/AAQ-2",
       "mass_kg": 5081.0,
@@ -159,6 +185,20 @@
         "10": "ter_mk82_snakeye",
         "11": "jp_aam3",
         "12": "jp_aam3_default"
+      }
+    },
+    {
+      "id": "f_2a_mk82_gcs_1",
+      "name": "18× GCS-1 (Type I)",
+      "mass_kg": 5781.6,
+      "cd0Delta": 0.01293,
+      "selection": {
+        "3": "ter_mk82_gcs_1",
+        "4": "ter_mk82_gcs_1",
+        "5": "ter_mk82_gcs_1",
+        "8": "ter_mk82_gcs_1",
+        "9": "ter_mk82_gcs_1",
+        "10": "ter_mk82_gcs_1"
       }
     },
     {
@@ -451,6 +491,14 @@
             "cd0Delta": 0.000517
           },
           {
+            "id": "jp_aam4_default",
+            "name": "AAM-4",
+            "roles": ["aam"],
+            "weapons": [{"id": "jp_aam4", "name": "AAM-4", "count": 1}],
+            "mass_kg": 222.0,
+            "cd0Delta": 0.000517
+          },
+          {
             "id": "lau_3a",
             "name": "19× FFAR",
             "roles": ["rocket"],
@@ -483,6 +531,14 @@
             "cd0Delta": 0.002279
           },
           {
+            "id": "us_cbu_87b",
+            "name": "CBU-87/B",
+            "roles": ["bomb"],
+            "weapons": [{"id": "us_cbu_87b", "name": "CBU-87/B", "count": 1}],
+            "mass_kg": 431.4,
+            "cd0Delta": 0.002787
+          },
+          {
             "id": "ter_mk82_snakeye",
             "name": "3× Mk 82 Snakeye",
             "roles": ["bomb"],
@@ -497,6 +553,14 @@
             "weapons": [{"id": "us_2000lb_mk_84_ldgp_air", "name": "Mk 84 Air", "count": 1}],
             "mass_kg": 893.6,
             "cd0Delta": 0.002279
+          },
+          {
+            "id": "ter_mk82_gcs_1",
+            "name": "3× GCS-1 (Type I)",
+            "roles": ["bomb"],
+            "weapons": [{"id": "jp_500lb_mk82_gcs_1", "name": "GCS-1 (Type I)", "count": 3}],
+            "mass_kg": 963.6,
+            "cd0Delta": 0.002155
           },
           {
             "id": "bru_55_gbu_38",
@@ -570,6 +634,14 @@
             "cd0Delta": 0.000517
           },
           {
+            "id": "jp_aam4",
+            "name": "AAM-4",
+            "roles": ["aam"],
+            "weapons": [{"id": "jp_aam4", "name": "AAM-4", "count": 1}],
+            "mass_kg": 222.0,
+            "cd0Delta": 0.000517
+          },
+          {
             "id": "lau_3a",
             "name": "19× FFAR",
             "roles": ["rocket"],
@@ -602,6 +674,14 @@
             "cd0Delta": 0.002279
           },
           {
+            "id": "us_cbu_87b",
+            "name": "CBU-87/B",
+            "roles": ["bomb"],
+            "weapons": [{"id": "us_cbu_87b", "name": "CBU-87/B", "count": 1}],
+            "mass_kg": 431.4,
+            "cd0Delta": 0.002787
+          },
+          {
             "id": "ter_mk82_snakeye",
             "name": "3× Mk 82 Snakeye",
             "roles": ["bomb"],
@@ -616,6 +696,14 @@
             "weapons": [{"id": "us_2000lb_mk_84_ldgp_air", "name": "Mk 84 Air", "count": 1}],
             "mass_kg": 893.6,
             "cd0Delta": 0.002279
+          },
+          {
+            "id": "ter_mk82_gcs_1",
+            "name": "3× GCS-1 (Type I)",
+            "roles": ["bomb"],
+            "weapons": [{"id": "jp_500lb_mk82_gcs_1", "name": "GCS-1 (Type I)", "count": 3}],
+            "mass_kg": 963.6,
+            "cd0Delta": 0.002155
           },
           {
             "id": "bru_55_gbu_38",
@@ -713,6 +801,14 @@
             "cd0Delta": 0.002279
           },
           {
+            "id": "us_cbu_87b",
+            "name": "CBU-87/B",
+            "roles": ["bomb"],
+            "weapons": [{"id": "us_cbu_87b", "name": "CBU-87/B", "count": 1}],
+            "mass_kg": 431.4,
+            "cd0Delta": 0.002787
+          },
+          {
             "id": "ter_mk82_snakeye",
             "name": "3× Mk 82 Snakeye",
             "roles": ["bomb"],
@@ -727,6 +823,14 @@
             "weapons": [{"id": "us_2000lb_mk_84_ldgp_air", "name": "Mk 84 Air", "count": 1}],
             "mass_kg": 893.6,
             "cd0Delta": 0.002279
+          },
+          {
+            "id": "ter_mk82_gcs_1",
+            "name": "3× GCS-1 (Type I)",
+            "roles": ["bomb"],
+            "weapons": [{"id": "jp_500lb_mk82_gcs_1", "name": "GCS-1 (Type I)", "count": 3}],
+            "mass_kg": 963.6,
+            "cd0Delta": 0.002155
           },
           {
             "id": "jp_asm1",
@@ -825,6 +929,14 @@
             "cd0Delta": 0.002279
           },
           {
+            "id": "us_cbu_87b",
+            "name": "CBU-87/B",
+            "roles": ["bomb"],
+            "weapons": [{"id": "us_cbu_87b", "name": "CBU-87/B", "count": 1}],
+            "mass_kg": 431.4,
+            "cd0Delta": 0.002787
+          },
+          {
             "id": "ter_mk82_snakeye",
             "name": "3× Mk 82 Snakeye",
             "roles": ["bomb"],
@@ -839,6 +951,14 @@
             "weapons": [{"id": "us_2000lb_mk_84_ldgp_air", "name": "Mk 84 Air", "count": 1}],
             "mass_kg": 893.6,
             "cd0Delta": 0.002279
+          },
+          {
+            "id": "ter_mk82_gcs_1",
+            "name": "3× GCS-1 (Type I)",
+            "roles": ["bomb"],
+            "weapons": [{"id": "jp_500lb_mk82_gcs_1", "name": "GCS-1 (Type I)", "count": 3}],
+            "mass_kg": 963.6,
+            "cd0Delta": 0.002155
           },
           {
             "id": "jp_asm1",
@@ -882,6 +1002,14 @@
             "cd0Delta": 0.000517
           },
           {
+            "id": "jp_aam4",
+            "name": "AAM-4",
+            "roles": ["aam"],
+            "weapons": [{"id": "jp_aam4", "name": "AAM-4", "count": 1}],
+            "mass_kg": 222.0,
+            "cd0Delta": 0.000517
+          },
+          {
             "id": "lau_3a",
             "name": "19× FFAR",
             "roles": ["rocket"],
@@ -914,6 +1042,14 @@
             "cd0Delta": 0.002279
           },
           {
+            "id": "us_cbu_87b",
+            "name": "CBU-87/B",
+            "roles": ["bomb"],
+            "weapons": [{"id": "us_cbu_87b", "name": "CBU-87/B", "count": 1}],
+            "mass_kg": 431.4,
+            "cd0Delta": 0.002787
+          },
+          {
             "id": "ter_mk82_snakeye",
             "name": "3× Mk 82 Snakeye",
             "roles": ["bomb"],
@@ -928,6 +1064,14 @@
             "weapons": [{"id": "us_2000lb_mk_84_ldgp_air", "name": "Mk 84 Air", "count": 1}],
             "mass_kg": 893.6,
             "cd0Delta": 0.002279
+          },
+          {
+            "id": "ter_mk82_gcs_1",
+            "name": "3× GCS-1 (Type I)",
+            "roles": ["bomb"],
+            "weapons": [{"id": "jp_500lb_mk82_gcs_1", "name": "GCS-1 (Type I)", "count": 3}],
+            "mass_kg": 963.6,
+            "cd0Delta": 0.002155
           },
           {
             "id": "bru_55_gbu_38",
@@ -1001,6 +1145,14 @@
             "cd0Delta": 0.000517
           },
           {
+            "id": "jp_aam4_default",
+            "name": "AAM-4",
+            "roles": ["aam"],
+            "weapons": [{"id": "jp_aam4", "name": "AAM-4", "count": 1}],
+            "mass_kg": 222.0,
+            "cd0Delta": 0.000517
+          },
+          {
             "id": "lau_3a",
             "name": "19× FFAR",
             "roles": ["rocket"],
@@ -1033,6 +1185,14 @@
             "cd0Delta": 0.002279
           },
           {
+            "id": "us_cbu_87b",
+            "name": "CBU-87/B",
+            "roles": ["bomb"],
+            "weapons": [{"id": "us_cbu_87b", "name": "CBU-87/B", "count": 1}],
+            "mass_kg": 431.4,
+            "cd0Delta": 0.002787
+          },
+          {
             "id": "ter_mk82_snakeye",
             "name": "3× Mk 82 Snakeye",
             "roles": ["bomb"],
@@ -1047,6 +1207,14 @@
             "weapons": [{"id": "us_2000lb_mk_84_ldgp_air", "name": "Mk 84 Air", "count": 1}],
             "mass_kg": 893.6,
             "cd0Delta": 0.002279
+          },
+          {
+            "id": "ter_mk82_gcs_1",
+            "name": "3× GCS-1 (Type I)",
+            "roles": ["bomb"],
+            "weapons": [{"id": "jp_500lb_mk82_gcs_1", "name": "GCS-1 (Type I)", "count": 3}],
+            "mass_kg": 963.6,
+            "cd0Delta": 0.002155
           },
           {
             "id": "bru_55_gbu_38",

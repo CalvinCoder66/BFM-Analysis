@@ -2,16 +2,16 @@
   "id": "f-15j-kai",
   "name": "F-15J(M) Eagle",
   "nation": "Japan",
-  "br": 13.7,
-  "variants": [{"id": "f_15j_kai", "name": "F-15J(M) Eagle", "nation": "Japan", "br": 13.7}],
+  "br": 14.0,
+  "variants": [{"id": "f_15j_kai", "name": "F-15J(M) Eagle", "nation": "Japan", "br": 14.0}],
   "source": "datamine",
-  "gamePatch": "2.59.0.65",
+  "gamePatch": "2.62.0.27",
   "provenance": {
-    "datamineRef": "2.59.0.65",
-    "commit": "95071962947ba68093e0cbdca0dacc743e1ec176",
+    "datamineRef": "2.62.0.27",
+    "commit": "5359b9a676cdc6ac6b055a26423a4291d198210b",
     "validated": false
   },
-  "notes": "Generated from the War Thunder datamine (2.59.0.65) by apps/pipeline; do not edit by hand. Lift and drag follow the polar reduction fitted to the Typhoon FGR.4 (the Gripen C makes about 22% more lift than it predicts); store drag is unvalidated. See docs/FINDINGS.md.",
+  "notes": "Generated from the War Thunder datamine (2.62.0.27) by apps/pipeline; do not edit by hand. Lift and drag follow the polar reduction fitted to the Typhoon FGR.4 (the Gripen C makes about 22% more lift than it predicts); store drag is unvalidated. See docs/FINDINGS.md.",
   "wingArea_m2": 56.46,
   "emptyMass_kg": 13314.7,
   "internalFuel_kg": 6103.0,
@@ -21,7 +21,7 @@
   "aero": {
     "mach": [0.0, 0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9, 1.0, 1.1, 1.2, 1.3, 1.4, 1.5, 1.6, 1.7, 1.8, 1.9, 2.0, 2.1, 2.2, 2.3, 2.4],
     "clMax": [1.1787, 1.1787, 1.1787, 1.1787, 1.2099, 1.2765, 1.3379, 1.3524, 1.3311, 1.3115, 1.2918, 1.2701, 1.2469, 1.2238, 1.2006, 1.1774, 1.1542, 1.1311, 1.1079, 1.0847, 1.0615, 1.0383, 1.0151, 0.992, 0.9688],
-    "cd0": [0.01914, 0.01914, 0.01914, 0.01914, 0.01914, 0.01914, 0.01914, 0.01914, 0.01914, 0.02143, 0.03452, 0.04541, 0.04665, 0.04628, 0.04591, 0.04554, 0.04517, 0.0448, 0.04443, 0.04406, 0.04369, 0.04333, 0.04296, 0.04259, 0.04222],
+    "cd0": [0.01894, 0.01894, 0.01894, 0.01894, 0.01894, 0.01894, 0.01894, 0.01894, 0.01894, 0.02021, 0.02872, 0.03959, 0.04586, 0.04601, 0.04565, 0.04528, 0.04491, 0.04454, 0.04418, 0.04381, 0.04344, 0.04307, 0.04271, 0.04234, 0.04197],
     "k": [0.1317, 0.1317, 0.1317, 0.1317, 0.1497, 0.1976, 0.1897, 0.1818, 0.1739, 0.166, 0.1581, 0.1581, 0.1581, 0.1581, 0.1581, 0.1581, 0.1581, 0.1581, 0.1581, 0.1581, 0.1581, 0.1581, 0.1581, 0.1581, 0.1581]
   },
   "thrust": {
@@ -167,6 +167,13 @@
       "mass_kg": 3612.6,
       "cd0Delta": 0.011157,
       "selection": {"2": "ter_us_blu_27_slot2", "6": "ter_us_blu_27_slot6", "10": "ter_us_blu_27_slot10"}
+    },
+    {
+      "id": "f_15j_kai_cbu_87b",
+      "name": "12× CBU-87/B",
+      "mass_kg": 5176.8,
+      "cd0Delta": 0.020616,
+      "selection": {"2": "mer_cbu_87b_x4_slot2", "6": "mer_cbu_87b_x4_slot6", "10": "mer_cbu_87b_x4_slot10"}
     }
   ],
   "stores": {
@@ -251,6 +258,14 @@
             "weapons": [{"id": "us_500lb_mk_82_ldgp_snakeye", "name": "Mk 82 Snakeye", "count": 6}],
             "mass_kg": 1524.0,
             "cd0Delta": 0.002731
+          },
+          {
+            "id": "mer_cbu_87b_x4_slot2",
+            "name": "4× CBU-87/B",
+            "roles": ["bomb"],
+            "weapons": [{"id": "us_cbu_87b", "name": "CBU-87/B", "count": 4}],
+            "mass_kg": 1725.6,
+            "cd0Delta": 0.006872
           },
           {
             "id": "us_mk84_slot2",
@@ -419,6 +434,14 @@
             "cd0Delta": 0.002731
           },
           {
+            "id": "mer_cbu_87b_x4_slot6",
+            "name": "4× CBU-87/B",
+            "roles": ["bomb"],
+            "weapons": [{"id": "us_cbu_87b", "name": "CBU-87/B", "count": 4}],
+            "mass_kg": 1725.6,
+            "cd0Delta": 0.006872
+          },
+          {
             "id": "us_mk84_slot6",
             "name": "MK84 2000 lb",
             "roles": ["bomb"],
@@ -582,6 +605,14 @@
             "weapons": [{"id": "us_500lb_mk_82_ldgp_snakeye", "name": "Mk 82 Snakeye", "count": 6}],
             "mass_kg": 1524.0,
             "cd0Delta": 0.002731
+          },
+          {
+            "id": "mer_cbu_87b_x4_slot10",
+            "name": "4× CBU-87/B",
+            "roles": ["bomb"],
+            "weapons": [{"id": "us_cbu_87b", "name": "CBU-87/B", "count": 4}],
+            "mass_kg": 1725.6,
+            "cd0Delta": 0.006872
           },
           {
             "id": "us_mk84_slot10",

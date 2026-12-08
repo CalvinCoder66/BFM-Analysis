@@ -2,16 +2,16 @@
   "id": "ef-2000-fgr4",
   "name": "EF-2000 Typhoon FGR.4",
   "nation": "Britain",
-  "br": 14.3,
-  "variants": [{"id": "ef_2000_fgr4", "name": "EF-2000 Typhoon FGR.4", "nation": "Britain", "br": 14.3}],
+  "br": 14.7,
+  "variants": [{"id": "ef_2000_fgr4", "name": "EF-2000 Typhoon FGR.4", "nation": "Britain", "br": 14.7}],
   "source": "datamine",
-  "gamePatch": "2.59.0.65",
+  "gamePatch": "2.62.0.27",
   "provenance": {
-    "datamineRef": "2.59.0.65",
-    "commit": "95071962947ba68093e0cbdca0dacc743e1ec176",
+    "datamineRef": "2.62.0.27",
+    "commit": "5359b9a676cdc6ac6b055a26423a4291d198210b",
     "validated": true
   },
-  "notes": "Generated from the War Thunder datamine (2.59.0.65) by apps/pipeline; do not edit by hand. Lift and drag follow the polar reduction fitted to the Typhoon FGR.4 (the Gripen C makes about 22% more lift than it predicts); store drag is unvalidated. See docs/FINDINGS.md.",
+  "notes": "Generated from the War Thunder datamine (2.62.0.27) by apps/pipeline; do not edit by hand. Lift and drag follow the polar reduction fitted to the Typhoon FGR.4 (the Gripen C makes about 22% more lift than it predicts); store drag is unvalidated. See docs/FINDINGS.md.",
   "wingArea_m2": 51.4,
   "emptyMass_kg": 11411.0,
   "internalFuel_kg": 4650.0,
@@ -22,7 +22,7 @@
     "mach": [0.0, 0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9, 1.0, 1.1, 1.2, 1.3, 1.4, 1.5, 1.6, 1.7, 1.8, 1.9, 2.0, 2.1, 2.2, 2.3, 2.4],
     "clMax": [1.1976, 1.1976, 1.1976, 1.1976, 1.1962, 1.1842, 1.162, 1.1215, 1.0651, 1.0087, 0.97, 0.9456, 0.9208, 0.8956, 0.8701, 0.8442, 0.818, 0.7915, 0.7646, 0.7375, 0.71, 0.6824, 0.6548, 0.6272, 0.5996],
     "cd0": [0.01656, 0.01656, 0.01656, 0.01656, 0.01656, 0.01656, 0.01656, 0.01656, 0.01656, 0.01658, 0.02115, 0.02744, 0.02866, 0.02859, 0.02853, 0.02846, 0.0284, 0.02833, 0.02827, 0.0282, 0.02814, 0.02807, 0.02801, 0.02794, 0.02788],
-    "k": [0.2704, 0.2704, 0.2704, 0.2664, 0.241, 0.2086, 0.1886, 0.1947, 0.2055, 0.2163, 0.2272, 0.238, 0.2488, 0.2596, 0.2704, 0.2812, 0.2921, 0.3029, 0.3137, 0.3245, 0.3245, 0.3245, 0.3245, 0.3245, 0.3245]
+    "k": [0.2729, 0.2729, 0.2729, 0.2688, 0.2432, 0.2105, 0.1904, 0.1965, 0.2074, 0.2183, 0.2292, 0.2402, 0.2511, 0.262, 0.2729, 0.2838, 0.2947, 0.3057, 0.3166, 0.3275, 0.3275, 0.3275, 0.3275, 0.3275, 0.3275]
   },
   "thrust": {
     "altitude_m": [0.0, 1000.0, 2000.0, 3000.0, 4000.0, 5000.0, 6000.0, 7000.0, 8000.0, 9000.0, 10000.0, 11000.0, 12000.0, 13000.0, 14000.0, 15000.0],
@@ -91,6 +91,20 @@
         "8": "aim_120_default_slot8",
         "11": "ptb_3",
         "13": "aim_9m_default_slot13"
+      }
+    },
+    {
+      "id": "ef_2000_fgr4_bl755",
+      "name": "8× BL755",
+      "mass_kg": 2176.0,
+      "cd0Delta": 0.015096,
+      "selection": {
+        "2": "bl755_slot2",
+        "3": "bl755_slot3",
+        "4": "bl755_slot4_x2",
+        "10": "bl755_slot10_x2",
+        "11": "bl755_slot11",
+        "12": "bl755_slot12"
       }
     },
     {
@@ -173,7 +187,7 @@
     },
     {
       "id": "typhoon_fgr4_mk18",
-      "name": "6× PW2 (Mk.18), 1× LITENING III",
+      "name": "6× PW2, 1× LITENING III",
       "mass_kg": 3487.0,
       "cd0Delta": 0.003156,
       "selection": {
@@ -350,6 +364,14 @@
             "cd0Delta": 0.000817
           },
           {
+            "id": "bl755_slot2",
+            "name": "BL755",
+            "roles": ["bomb"],
+            "weapons": [{"id": "uk_600lb_bl755", "name": "BL755", "count": 1}],
+            "mass_kg": 272.0,
+            "cd0Delta": 0.001887
+          },
+          {
             "id": "1000lbs_n117_slot2",
             "name": "1000 lb Mk.13 No.117",
             "roles": ["bomb"],
@@ -368,9 +390,9 @@
           },
           {
             "id": "mk18_slot2",
-            "name": "PW2 (Mk.18)",
+            "name": "PW2",
             "roles": ["bomb"],
-            "weapons": [{"id": "fr_mk18", "name": "PW2 (Mk.18)", "count": 1}],
+            "weapons": [{"id": "fr_mk13", "name": "PW2", "count": 1}],
             "mass_kg": 546.5,
             "cd0Delta": 0.0005,
             "requires": [{"slot": 7, "preset": "litening"}]
@@ -435,6 +457,14 @@
             "cd0Delta": 0.000817
           },
           {
+            "id": "bl755_slot3",
+            "name": "BL755",
+            "roles": ["bomb"],
+            "weapons": [{"id": "uk_600lb_bl755", "name": "BL755", "count": 1}],
+            "mass_kg": 272.0,
+            "cd0Delta": 0.001887
+          },
+          {
             "id": "1000lbs_n117_slot3",
             "name": "1000 lb Mk.13 No.117",
             "roles": ["bomb"],
@@ -470,9 +500,9 @@
           },
           {
             "id": "mk18_slot3",
-            "name": "PW2 (Mk.18)",
+            "name": "PW2",
             "roles": ["bomb"],
-            "weapons": [{"id": "fr_mk18", "name": "PW2 (Mk.18)", "count": 1}],
+            "weapons": [{"id": "fr_mk13", "name": "PW2", "count": 1}],
             "mass_kg": 546.5,
             "cd0Delta": 0.0005,
             "requires": [{"slot": 7, "preset": "litening"}]
@@ -565,10 +595,18 @@
             "requires": [{"slot": 7, "preset": "litening"}]
           },
           {
-            "id": "mk18_slot4",
-            "name": "PW2 (Mk.18)",
+            "id": "bl755_slot4_x2",
+            "name": "2× BL755",
             "roles": ["bomb"],
-            "weapons": [{"id": "fr_mk18", "name": "PW2 (Mk.18)", "count": 1}],
+            "weapons": [{"id": "uk_600lb_bl755", "name": "BL755", "count": 2}],
+            "mass_kg": 544.0,
+            "cd0Delta": 0.003774
+          },
+          {
+            "id": "mk18_slot4",
+            "name": "PW2",
+            "roles": ["bomb"],
+            "weapons": [{"id": "fr_mk13", "name": "PW2", "count": 1}],
             "mass_kg": 546.5,
             "cd0Delta": 0.0005,
             "requires": [{"slot": 7, "preset": "litening"}]
@@ -767,10 +805,18 @@
             "requires": [{"slot": 7, "preset": "litening"}]
           },
           {
-            "id": "mk18_slot10",
-            "name": "PW2 (Mk.18)",
+            "id": "bl755_slot10_x2",
+            "name": "2× BL755",
             "roles": ["bomb"],
-            "weapons": [{"id": "fr_mk18", "name": "PW2 (Mk.18)", "count": 1}],
+            "weapons": [{"id": "uk_600lb_bl755", "name": "BL755", "count": 2}],
+            "mass_kg": 544.0,
+            "cd0Delta": 0.003774
+          },
+          {
+            "id": "mk18_slot10",
+            "name": "PW2",
+            "roles": ["bomb"],
+            "weapons": [{"id": "fr_mk13", "name": "PW2", "count": 1}],
             "mass_kg": 546.5,
             "cd0Delta": 0.0005,
             "requires": [{"slot": 7, "preset": "litening"}]
@@ -827,6 +873,14 @@
             "cd0Delta": 0.000817
           },
           {
+            "id": "bl755_slot11",
+            "name": "BL755",
+            "roles": ["bomb"],
+            "weapons": [{"id": "uk_600lb_bl755", "name": "BL755", "count": 1}],
+            "mass_kg": 272.0,
+            "cd0Delta": 0.001887
+          },
+          {
             "id": "1000lbs_n117_slot11",
             "name": "1000 lb Mk.13 No.117",
             "roles": ["bomb"],
@@ -862,9 +916,9 @@
           },
           {
             "id": "mk18_slot11",
-            "name": "PW2 (Mk.18)",
+            "name": "PW2",
             "roles": ["bomb"],
-            "weapons": [{"id": "fr_mk18", "name": "PW2 (Mk.18)", "count": 1}],
+            "weapons": [{"id": "fr_mk13", "name": "PW2", "count": 1}],
             "mass_kg": 546.5,
             "cd0Delta": 0.0005,
             "requires": [{"slot": 7, "preset": "litening"}]
@@ -982,6 +1036,14 @@
             "cd0Delta": 0.000817
           },
           {
+            "id": "bl755_slot12",
+            "name": "BL755",
+            "roles": ["bomb"],
+            "weapons": [{"id": "uk_600lb_bl755", "name": "BL755", "count": 1}],
+            "mass_kg": 272.0,
+            "cd0Delta": 0.001887
+          },
+          {
             "id": "1000lbs_n117_slot12",
             "name": "1000 lb Mk.13 No.117",
             "roles": ["bomb"],
@@ -1000,9 +1062,9 @@
           },
           {
             "id": "mk18_slot12",
-            "name": "PW2 (Mk.18)",
+            "name": "PW2",
             "roles": ["bomb"],
-            "weapons": [{"id": "fr_mk18", "name": "PW2 (Mk.18)", "count": 1}],
+            "weapons": [{"id": "fr_mk13", "name": "PW2", "count": 1}],
             "mass_kg": 546.5,
             "cd0Delta": 0.0005,
             "requires": [{"slot": 7, "preset": "litening"}]

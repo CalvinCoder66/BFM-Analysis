@@ -8,7 +8,7 @@ from bfm_pipeline.fetch import Provenance
 from bfm_pipeline.roster import Roster, br_from_rank, build_roster
 
 PROVENANCE = Provenance(repo='local', ref='2.59.0.65', commit='abc', game_version='2.59.0.65')
-RULES = RosterRules(br_min=12.0, br_max=14.7, unit_classes=['exp_fighter', 'exp_assault'])
+RULES = RosterRules(br_min=12.0, unit_classes=['exp_fighter', 'exp_assault'])
 
 
 def roster_for(datamine: Path, **overrides) -> Roster:
@@ -28,13 +28,13 @@ def test_battle_rating_from_economic_rank(rank: int, br: float) -> None:
     assert br_from_rank(rank) == br
 
 
-def test_keeps_fixed_wing_aircraft_inside_the_br_range(datamine: Path) -> None:
+def test_keeps_fixed_wing_aircraft_from_the_lowest_br_up(datamine: Path) -> None:
     roster = roster_for(datamine)
     units = {v.unit_id for e in roster.entries for v in e.variants}
     assert 'f-4s' in units  # BR 12.0, lower edge
-    assert 'rafale_c_f3' in units  # BR 14.7, upper edge
+    assert 'rafale_c_f3' in units  # 14.7
+    assert 'su_57' in units  # 15.0: no upper limit
     assert 'f_4e' not in units  # 11.7
-    assert 'su_57' not in units  # 15.0
     assert 'm1a2_sep' not in units  # a tank
 
 

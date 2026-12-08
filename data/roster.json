@@ -1,13 +1,12 @@
 {
   "provenance": {
     "repo": "https://github.com/gszabi99/War-Thunder-Datamine.git",
-    "ref": "2.59.0.65",
-    "commit": "95071962947ba68093e0cbdca0dacc743e1ec176",
-    "game_version": "2.59.0.65"
+    "ref": "2.62.0.27",
+    "commit": "5359b9a676cdc6ac6b055a26423a4291d198210b",
+    "game_version": "2.62.0.27"
   },
   "rules": {
     "br_min": 12.0,
-    "br_max": 14.7,
     "unit_classes": [
       "exp_fighter",
       "exp_assault",
@@ -82,7 +81,7 @@
           "name": "JA37DI Viggen",
           "short_name": "JA37DI",
           "nation": "sweden",
-          "br": 13.0,
+          "br": 13.3,
           "unit_class": "exp_fighter"
         },
         {
@@ -90,7 +89,7 @@
           "name": "JA37DI Viggen F21",
           "short_name": "JA37DI F21",
           "nation": "sweden",
-          "br": 13.0,
+          "br": 13.3,
           "unit_class": "exp_fighter"
         }
       ]
@@ -460,6 +459,48 @@
       ]
     },
     {
+      "id": "mig-29-9-12-germany",
+      "name": "MiG-29 (9-12A)",
+      "short_name": "MiG-29 (9-12A)",
+      "representative": "mig_29_9_12_germany",
+      "fm_file": "fm/mig_29_9_12_germany",
+      "fingerprint": "5f6dfc119778",
+      "variants": [
+        {
+          "unit_id": "mig_29_9_12_germany",
+          "name": "MiG-29 (9-12A)",
+          "short_name": "MiG-29 (9-12A)",
+          "nation": "germany",
+          "br": 12.3,
+          "unit_class": "exp_fighter"
+        },
+        {
+          "unit_id": "mig_29_9_12",
+          "name": "MiG-29 (9-12)",
+          "short_name": "MiG-29 (9-12)",
+          "nation": "ussr",
+          "br": 12.3,
+          "unit_class": "exp_fighter"
+        },
+        {
+          "unit_id": "mig_29_9_12_sniper",
+          "name": "MiG-29 Sniper",
+          "short_name": "MiG-29 Sniper",
+          "nation": "italy",
+          "br": 12.3,
+          "unit_class": "exp_fighter"
+        },
+        {
+          "unit_id": "mig_29_9_12b_hungary",
+          "name": "MiG-29 (9-12B)",
+          "short_name": "MiG-29 (9-12B)",
+          "nation": "italy",
+          "br": 12.3,
+          "unit_class": "exp_fighter"
+        }
+      ]
+    },
+    {
       "id": "mirage-2000c-s5",
       "name": "Mirage 2000C-S5",
       "short_name": "Mirage 2000C-S5",
@@ -700,48 +741,6 @@
       ]
     },
     {
-      "id": "mig-29-9-12-germany",
-      "name": "MiG-29 (9-12A)",
-      "short_name": "MiG-29 (9-12A)",
-      "representative": "mig_29_9_12_germany",
-      "fm_file": "fm/mig_29_9_12_germany",
-      "fingerprint": "5f6dfc119778",
-      "variants": [
-        {
-          "unit_id": "mig_29_9_12_germany",
-          "name": "MiG-29 (9-12A)",
-          "short_name": "MiG-29 (9-12A)",
-          "nation": "germany",
-          "br": 12.7,
-          "unit_class": "exp_fighter"
-        },
-        {
-          "unit_id": "mig_29_9_12",
-          "name": "MiG-29 (9-12)",
-          "short_name": "MiG-29 (9-12)",
-          "nation": "ussr",
-          "br": 12.7,
-          "unit_class": "exp_fighter"
-        },
-        {
-          "unit_id": "mig_29_9_12_sniper",
-          "name": "MiG-29 Sniper",
-          "short_name": "MiG-29 Sniper",
-          "nation": "italy",
-          "br": 12.7,
-          "unit_class": "exp_fighter"
-        },
-        {
-          "unit_id": "mig_29_9_12b_hungary",
-          "name": "MiG-29 (9-12B)",
-          "short_name": "MiG-29 (9-12B)",
-          "nation": "italy",
-          "br": 12.7,
-          "unit_class": "exp_fighter"
-        }
-      ]
-    },
-    {
       "id": "mirage-2000d-rmv",
       "name": "Mirage 2000D-RMV",
       "short_name": "Mirage 2000D-RMV",
@@ -848,24 +847,6 @@
       ]
     },
     {
-      "id": "f-16xl",
-      "name": "F-16XL-1",
-      "short_name": "F-16XL",
-      "representative": "f_16xl",
-      "fm_file": "fm/f_16xl",
-      "fingerprint": "4c7bf3718279",
-      "variants": [
-        {
-          "unit_id": "f_16xl",
-          "name": "F-16XL-1",
-          "short_name": "F-16XL",
-          "nation": "usa",
-          "br": 13.0,
-          "unit_class": "exp_fighter"
-        }
-      ]
-    },
-    {
       "id": "f-2a-adtw",
       "name": "F-2A ADTW Viper Zero",
       "short_name": "F-2A ADTW",
@@ -878,32 +859,6 @@
           "name": "F-2A ADTW Viper Zero",
           "short_name": "F-2A ADTW",
           "nation": "japan",
-          "br": 13.0,
-          "unit_class": "exp_fighter"
-        }
-      ]
-    },
-    {
-      "id": "f-4f-kws-lv",
-      "name": "F-4F KWS LV (ICE) Phantom II",
-      "short_name": "F-4F KWS LV",
-      "representative": "f-4f_kws_lv",
-      "fm_file": "fm/f-4f_kws_lv",
-      "fingerprint": "24d5bf02077f",
-      "variants": [
-        {
-          "unit_id": "f-4f_kws_lv",
-          "name": "F-4F KWS LV (ICE) Phantom II",
-          "short_name": "F-4F KWS LV",
-          "nation": "germany",
-          "br": 13.0,
-          "unit_class": "exp_fighter"
-        },
-        {
-          "unit_id": "f_4e_aup_greece",
-          "name": "F-4E AUP Phantom II",
-          "short_name": "F-4E AUP Phantom II",
-          "nation": "israel",
           "br": 13.0,
           "unit_class": "exp_fighter"
         }
@@ -958,6 +913,24 @@
           "name": "J-8F",
           "short_name": "J-8F",
           "nation": "china",
+          "br": 13.0,
+          "unit_class": "exp_fighter"
+        }
+      ]
+    },
+    {
+      "id": "saab-jas39-pre-serie",
+      "name": "JAS39 (39-5 pre-serie)",
+      "short_name": "JAS39-5",
+      "representative": "saab_jas39_pre_serie",
+      "fm_file": "fm/saab_jas39_pre_serie",
+      "fingerprint": "a552fa29b94a",
+      "variants": [
+        {
+          "unit_id": "saab_jas39_pre_serie",
+          "name": "JAS39 (39-5 pre-serie)",
+          "short_name": "JAS39-5",
+          "nation": "sweden",
           "br": 13.0,
           "unit_class": "exp_fighter"
         }
@@ -1038,7 +1011,7 @@
           "name": "MiG-29N (9-12SD)",
           "short_name": "MiG-29N",
           "nation": "japan",
-          "br": 13.3,
+          "br": 13.7,
           "unit_class": "exp_fighter"
         }
       ]
@@ -1134,35 +1107,17 @@
       ]
     },
     {
-      "id": "tornado-f3-late",
-      "name": "Tornado F.3 Late",
-      "short_name": "Tornado F.3 Late",
-      "representative": "tornado_f3_late",
-      "fm_file": "fm/tornado_f3_late",
-      "fingerprint": "634cf74d0e98",
+      "id": "f-16xl",
+      "name": "F-16XL-1",
+      "short_name": "F-16XL",
+      "representative": "f_16xl",
+      "fm_file": "fm/f_16xl",
+      "fingerprint": "4c7bf3718279",
       "variants": [
         {
-          "unit_id": "tornado_f3_late",
-          "name": "Tornado F.3 Late",
-          "short_name": "Tornado F.3 Late",
-          "nation": "britain",
-          "br": 13.0,
-          "unit_class": "exp_fighter"
-        }
-      ]
-    },
-    {
-      "id": "f-16a-block-15-adf",
-      "name": "F-16A Block 15 ADF Fighting Falcon",
-      "short_name": "F-16A ADF",
-      "representative": "f_16a_block_15_adf",
-      "fm_file": "fm/f_16a_block_15_adf",
-      "fingerprint": "c0b27f3c379d",
-      "variants": [
-        {
-          "unit_id": "f_16a_block_15_adf",
-          "name": "F-16A Block 15 ADF Fighting Falcon",
-          "short_name": "F-16A ADF",
+          "unit_id": "f_16xl",
+          "name": "F-16XL-1",
+          "short_name": "F-16XL",
           "nation": "usa",
           "br": 13.3,
           "unit_class": "exp_fighter"
@@ -1170,88 +1125,34 @@
       ]
     },
     {
-      "id": "f-16a-block-15-adf-italy",
-      "name": "F-16A Block 15 ADF Fighting Falcon",
-      "short_name": "F-16A ADF",
-      "representative": "f_16a_block_15_adf_italy",
-      "fm_file": "fm/f_16a_block_15_adf_italy",
-      "fingerprint": "615f9fa99d25",
+      "id": "f-4f-kws-lv",
+      "name": "F-4F KWS LV (ICE) Phantom II",
+      "short_name": "F-4F KWS LV",
+      "representative": "f-4f_kws_lv",
+      "fm_file": "fm/f-4f_kws_lv",
+      "fingerprint": "24d5bf02077f",
       "variants": [
         {
-          "unit_id": "f_16a_block_15_adf_italy",
-          "name": "F-16A Block 15 ADF Fighting Falcon",
-          "short_name": "F-16A ADF",
-          "nation": "italy",
-          "br": 13.3,
-          "unit_class": "exp_fighter"
-        }
-      ]
-    },
-    {
-      "id": "f-16a-block-20-mlu",
-      "name": "F-16A Block 20 MLU Fighting Falcon",
-      "short_name": "F-16A MLU",
-      "representative": "f_16a_block_20_mlu",
-      "fm_file": "fm/f_16a_block_20_mlu",
-      "fingerprint": "9347b5985f92",
-      "variants": [
-        {
-          "unit_id": "f_16a_block_20_mlu",
-          "name": "F-16A Block 20 MLU Fighting Falcon",
-          "short_name": "F-16A MLU",
-          "nation": "china",
+          "unit_id": "f-4f_kws_lv",
+          "name": "F-4F KWS LV (ICE) Phantom II",
+          "short_name": "F-4F KWS LV",
+          "nation": "germany",
           "br": 13.3,
           "unit_class": "exp_fighter"
         },
         {
-          "unit_id": "f_16am_block_20_mlu_netherlands",
-          "name": "F-16AM Block 20 MLU Fighting Falcon",
-          "short_name": "F-16AM",
-          "nation": "france",
-          "br": 13.7,
-          "unit_class": "exp_fighter"
-        },
-        {
-          "unit_id": "f_16am_block_20_mlu_norway",
-          "name": "F-16AM Block 20 MLU Fighting Falcon",
-          "short_name": "F-16AM",
-          "nation": "sweden",
-          "br": 13.7,
-          "unit_class": "exp_fighter"
-        }
-      ]
-    },
-    {
-      "id": "f-16d-block-40-barak-2",
-      "name": "F-16D Block 40 Barak II",
-      "short_name": "F-16D Barak II",
-      "representative": "f_16d_block_40_barak_2",
-      "fm_file": "fm/f_16d_block_40_barak_2",
-      "fingerprint": "a762de70d1e6",
-      "variants": [
-        {
-          "unit_id": "f_16d_block_40_barak_2",
-          "name": "F-16D Block 40 Barak II",
-          "short_name": "F-16D Barak II",
+          "unit_id": "f_4e_aup_greece",
+          "name": "F-4E AUP Phantom II",
+          "short_name": "F-4E AUP Phantom II",
           "nation": "israel",
           "br": 13.3,
           "unit_class": "exp_fighter"
-        }
-      ]
-    },
-    {
-      "id": "j-11a",
-      "name": "J-11A Responsive Dragon",
-      "short_name": "J-11A",
-      "representative": "j_11a",
-      "fm_file": "fm/j_11a",
-      "fingerprint": "1eadf90a3862",
-      "variants": [
+        },
         {
-          "unit_id": "j_11a",
-          "name": "J-11A Responsive Dragon",
-          "short_name": "J-11A",
-          "nation": "china",
+          "unit_id": "f_4f_kws_lv_wtd61",
+          "name": "F-4F KWS LV (ICE) Phantom II WTD61",
+          "short_name": "F-4F KWS LV WTD61",
+          "nation": "germany",
           "br": 13.3,
           "unit_class": "exp_fighter"
         }
@@ -1276,72 +1177,18 @@
       ]
     },
     {
-      "id": "kfir-c10-colombia",
-      "name": "Kfir C.10 (Block 60)",
-      "short_name": "Kfir C.10",
-      "representative": "kfir_c10_colombia",
-      "fm_file": "fm/kfir_c10_colombia",
-      "fingerprint": "9c6f9e9d73cf",
+      "id": "tornado-f3-late",
+      "name": "Tornado F.3 Late",
+      "short_name": "Tornado F.3 Late",
+      "representative": "tornado_f3_late",
+      "fm_file": "fm/tornado_f3_late",
+      "fingerprint": "634cf74d0e98",
       "variants": [
         {
-          "unit_id": "kfir_c10_colombia",
-          "name": "Kfir C.10 (Block 60)",
-          "short_name": "Kfir C.10",
-          "nation": "israel",
-          "br": 13.3,
-          "unit_class": "exp_fighter"
-        }
-      ]
-    },
-    {
-      "id": "mig-29smt-9-19",
-      "name": "MiG-29SMT (9-19)",
-      "short_name": "MiG-29SMT (9-19)",
-      "representative": "mig_29smt_9_19",
-      "fm_file": "fm/mig_29smt_9_19",
-      "fingerprint": "ea78ab1cbda7",
-      "variants": [
-        {
-          "unit_id": "mig_29smt_9_19",
-          "name": "MiG-29SMT (9-19)",
-          "short_name": "MiG-29SMT (9-19)",
-          "nation": "ussr",
-          "br": 13.3,
-          "unit_class": "exp_fighter"
-        }
-      ]
-    },
-    {
-      "id": "su-30mk2v-venezuela",
-      "name": "Su-30MK2 AMV",
-      "short_name": "Su-30MK2 AMV",
-      "representative": "su_30mk2v_venezuela",
-      "fm_file": "fm/su_30mk2v_venezuela",
-      "fingerprint": "cef316320973",
-      "variants": [
-        {
-          "unit_id": "su_30mk2v_venezuela",
-          "name": "Su-30MK2 AMV",
-          "short_name": "Su-30MK2 AMV",
-          "nation": "ussr",
-          "br": 13.3,
-          "unit_class": "exp_fighter"
-        }
-      ]
-    },
-    {
-      "id": "su-30mkk",
-      "name": "Su-30MKK",
-      "short_name": "Su-30MKK",
-      "representative": "su_30mkk",
-      "fm_file": "fm/su_30mkk",
-      "fingerprint": "cc53b42e3789",
-      "variants": [
-        {
-          "unit_id": "su_30mkk",
-          "name": "Su-30MKK",
-          "short_name": "Su-30MKK",
-          "nation": "china",
+          "unit_id": "tornado_f3_late",
+          "name": "Tornado F.3 Late",
+          "short_name": "Tornado F.3 Late",
+          "nation": "britain",
           "br": 13.3,
           "unit_class": "exp_fighter"
         }
@@ -1366,35 +1213,17 @@
       ]
     },
     {
-      "id": "f-15c-baz-msip",
-      "name": "F-15C Baz (Improved) Meshupar",
-      "short_name": "Baz Meshupar",
-      "representative": "f_15c_baz_msip",
-      "fm_file": "fm/f_15c_baz_msip",
-      "fingerprint": "ec2bf196d0ff",
+      "id": "f-16a-block-15-adf",
+      "name": "F-16A Block 15 ADF Fighting Falcon",
+      "short_name": "F-16A ADF",
+      "representative": "f_16a_block_15_adf",
+      "fm_file": "fm/f_16a_block_15_adf",
+      "fingerprint": "c0b27f3c379d",
       "variants": [
         {
-          "unit_id": "f_15c_baz_msip",
-          "name": "F-15C Baz (Improved) Meshupar",
-          "short_name": "Baz Meshupar",
-          "nation": "israel",
-          "br": 13.7,
-          "unit_class": "exp_fighter"
-        }
-      ]
-    },
-    {
-      "id": "f-15c-msip2",
-      "name": "F-15C MSIP II Eagle",
-      "short_name": "F-15C MSIP II",
-      "representative": "f_15c_msip2",
-      "fm_file": "fm/f_15c_msip2",
-      "fingerprint": "ee36ce5bb5d7",
-      "variants": [
-        {
-          "unit_id": "f_15c_msip2",
-          "name": "F-15C MSIP II Eagle",
-          "short_name": "F-15C MSIP II",
+          "unit_id": "f_16a_block_15_adf",
+          "name": "F-16A Block 15 ADF Fighting Falcon",
+          "short_name": "F-16A ADF",
           "nation": "usa",
           "br": 13.7,
           "unit_class": "exp_fighter"
@@ -1402,18 +1231,18 @@
       ]
     },
     {
-      "id": "f-15j-kai",
-      "name": "F-15J(M) Eagle",
-      "short_name": "F-15J(M)",
-      "representative": "f_15j_kai",
-      "fm_file": "fm/f_15j_kai",
-      "fingerprint": "7df3bae92e21",
+      "id": "f-16a-block-15-adf-italy",
+      "name": "F-16A Block 15 ADF Fighting Falcon",
+      "short_name": "F-16A ADF",
+      "representative": "f_16a_block_15_adf_italy",
+      "fm_file": "fm/f_16a_block_15_adf_italy",
+      "fingerprint": "615f9fa99d25",
       "variants": [
         {
-          "unit_id": "f_15j_kai",
-          "name": "F-15J(M) Eagle",
-          "short_name": "F-15J(M)",
-          "nation": "japan",
+          "unit_id": "f_16a_block_15_adf_italy",
+          "name": "F-16A Block 15 ADF Fighting Falcon",
+          "short_name": "F-16A ADF",
+          "nation": "italy",
           "br": 13.7,
           "unit_class": "exp_fighter"
         }
@@ -1438,6 +1267,40 @@
       ]
     },
     {
+      "id": "f-16a-block-20-mlu",
+      "name": "F-16A Block 20 MLU Fighting Falcon",
+      "short_name": "F-16A MLU",
+      "representative": "f_16a_block_20_mlu",
+      "fm_file": "fm/f_16a_block_20_mlu",
+      "fingerprint": "9347b5985f92",
+      "variants": [
+        {
+          "unit_id": "f_16a_block_20_mlu",
+          "name": "F-16A Block 20 MLU Fighting Falcon",
+          "short_name": "F-16A MLU",
+          "nation": "china",
+          "br": 13.7,
+          "unit_class": "exp_fighter"
+        },
+        {
+          "unit_id": "f_16am_block_20_mlu_netherlands",
+          "name": "F-16AM Block 20 MLU Fighting Falcon",
+          "short_name": "F-16AM",
+          "nation": "france",
+          "br": 13.7,
+          "unit_class": "exp_fighter"
+        },
+        {
+          "unit_id": "f_16am_block_20_mlu_norway",
+          "name": "F-16AM Block 20 MLU Fighting Falcon",
+          "short_name": "F-16AM",
+          "nation": "sweden",
+          "br": 13.7,
+          "unit_class": "exp_fighter"
+        }
+      ]
+    },
+    {
       "id": "f-16am-block-15-mlu-belgium",
       "name": "F-16AM Block 15 MLU Fighting Falcon",
       "short_name": "F-16AM",
@@ -1456,17 +1319,17 @@
       ]
     },
     {
-      "id": "f-16c-block-40-barak-2",
-      "name": "F-16C Block 40 Barak II",
-      "short_name": "F-16C Barak II",
-      "representative": "f_16c_block_40_barak_2",
-      "fm_file": "fm/f_16c_block_40_barak_2",
-      "fingerprint": "5f55797e30c8",
+      "id": "f-16d-block-40-barak-2",
+      "name": "F-16D Block 40 Barak II",
+      "short_name": "F-16D Barak II",
+      "representative": "f_16d_block_40_barak_2",
+      "fm_file": "fm/f_16d_block_40_barak_2",
+      "fingerprint": "a762de70d1e6",
       "variants": [
         {
-          "unit_id": "f_16c_block_40_barak_2",
-          "name": "F-16C Block 40 Barak II",
-          "short_name": "F-16C Barak II",
+          "unit_id": "f_16d_block_40_barak_2",
+          "name": "F-16D Block 40 Barak II",
+          "short_name": "F-16D Barak II",
           "nation": "israel",
           "br": 13.7,
           "unit_class": "exp_fighter"
@@ -1474,17 +1337,25 @@
       ]
     },
     {
-      "id": "f-16c-block-50",
-      "name": "F-16CM Block 50 Fighting Falcon",
-      "short_name": "F-16CM",
-      "representative": "f_16c_block_50",
-      "fm_file": "fm/f_16c_block_50",
-      "fingerprint": "be4cdf32e252",
+      "id": "fa-18d-late-malaysia",
+      "name": "F/A-18D (Late) Hornet",
+      "short_name": "F/A-18D Late",
+      "representative": "fa_18d_late_malaysia",
+      "fm_file": "fm/fa_18d_late_malaysia",
+      "fingerprint": "578fa9b503a4",
       "variants": [
         {
-          "unit_id": "f_16c_block_50",
-          "name": "F-16CM Block 50 Fighting Falcon",
-          "short_name": "F-16CM",
+          "unit_id": "fa_18d_late_malaysia",
+          "name": "F/A-18D (Late) Hornet",
+          "short_name": "F/A-18D Late",
+          "nation": "japan",
+          "br": 14.0,
+          "unit_class": "exp_fighter"
+        },
+        {
+          "unit_id": "fa_18d_late",
+          "name": "F/A-18D Hornet",
+          "short_name": "F/A-18D",
           "nation": "usa",
           "br": 13.7,
           "unit_class": "exp_fighter"
@@ -1492,35 +1363,17 @@
       ]
     },
     {
-      "id": "f-16i-sufa",
-      "name": "F-16I Sufa",
-      "short_name": "F-16I Sufa",
-      "representative": "f_16i_sufa",
-      "fm_file": "fm/f_16i_sufa",
-      "fingerprint": "00ac440371f8",
+      "id": "f-16bm-indonesia",
+      "name": "f_16bm_indonesia",
+      "short_name": "f_16bm_indonesia",
+      "representative": "f_16bm_indonesia",
+      "fm_file": "fm/f_16bm_indonesia",
+      "fingerprint": "f46f81f62468",
       "variants": [
         {
-          "unit_id": "f_16i_sufa",
-          "name": "F-16I Sufa",
-          "short_name": "F-16I Sufa",
-          "nation": "israel",
-          "br": 13.7,
-          "unit_class": "exp_fighter"
-        }
-      ]
-    },
-    {
-      "id": "f-2a",
-      "name": "F-2A Viper Zero",
-      "short_name": "F-2A",
-      "representative": "f_2a",
-      "fm_file": "fm/f_2a",
-      "fingerprint": "521f8fb72925",
-      "variants": [
-        {
-          "unit_id": "f_2a",
-          "name": "F-2A Viper Zero",
-          "short_name": "F-2A",
+          "unit_id": "f_16bm_indonesia",
+          "name": "f_16bm_indonesia",
+          "short_name": "f_16bm_indonesia",
           "nation": "japan",
           "br": 13.7,
           "unit_class": "exp_fighter"
@@ -1528,35 +1381,17 @@
       ]
     },
     {
-      "id": "j-10a",
-      "name": "J-10A (Early) Vigorous Dragon",
-      "short_name": "J-10A",
-      "representative": "j_10a",
-      "fm_file": "fm/j_10a",
-      "fingerprint": "7442271deb60",
+      "id": "j-11a",
+      "name": "J-11A Responsive Dragon",
+      "short_name": "J-11A",
+      "representative": "j_11a",
+      "fm_file": "fm/j_11a",
+      "fingerprint": "1eadf90a3862",
       "variants": [
         {
-          "unit_id": "j_10a",
-          "name": "J-10A (Early) Vigorous Dragon",
-          "short_name": "J-10A",
-          "nation": "china",
-          "br": 13.7,
-          "unit_class": "exp_fighter"
-        }
-      ]
-    },
-    {
-      "id": "j-11b",
-      "name": "J-11B Responsive Dragon",
-      "short_name": "J-11B",
-      "representative": "j_11b",
-      "fm_file": "fm/j_11b",
-      "fingerprint": "1aaea5eadf97",
-      "variants": [
-        {
-          "unit_id": "j_11b",
-          "name": "J-11B Responsive Dragon",
-          "short_name": "J-11B",
+          "unit_id": "j_11a",
+          "name": "J-11A Responsive Dragon",
+          "short_name": "J-11A",
           "nation": "china",
           "br": 13.7,
           "unit_class": "exp_fighter"
@@ -1624,17 +1459,35 @@
       ]
     },
     {
-      "id": "mig-29kr-9-41r",
-      "name": "MiG-29KR (9-41R)",
-      "short_name": "MiG-29KR (9-41R)",
-      "representative": "mig_29kr_9_41r",
-      "fm_file": "fm/mig_29kr_9_41r",
-      "fingerprint": "4ee56971d6d0",
+      "id": "kfir-c10-colombia",
+      "name": "Kfir C.10 (Block 60)",
+      "short_name": "Kfir C.10",
+      "representative": "kfir_c10_colombia",
+      "fm_file": "fm/kfir_c10_colombia",
+      "fingerprint": "9c6f9e9d73cf",
       "variants": [
         {
-          "unit_id": "mig_29kr_9_41r",
-          "name": "MiG-29KR (9-41R)",
-          "short_name": "MiG-29KR (9-41R)",
+          "unit_id": "kfir_c10_colombia",
+          "name": "Kfir C.10 (Block 60)",
+          "short_name": "Kfir C.10",
+          "nation": "israel",
+          "br": 13.7,
+          "unit_class": "exp_fighter"
+        }
+      ]
+    },
+    {
+      "id": "mig-29smt-9-19",
+      "name": "MiG-29SMT (9-19)",
+      "short_name": "MiG-29SMT (9-19)",
+      "representative": "mig_29smt_9_19",
+      "fm_file": "fm/mig_29smt_9_19",
+      "fingerprint": "ea78ab1cbda7",
+      "variants": [
+        {
+          "unit_id": "mig_29smt_9_19",
+          "name": "MiG-29SMT (9-19)",
+          "short_name": "MiG-29SMT (9-19)",
           "nation": "ussr",
           "br": 13.7,
           "unit_class": "exp_fighter"
@@ -1642,17 +1495,17 @@
       ]
     },
     {
-      "id": "mig-29m-9-15",
-      "name": "MiG-29M (9-15)",
-      "short_name": "MiG-29M (9-15)",
-      "representative": "mig_29m_9_15",
-      "fm_file": "fm/mig_29m_9_15",
-      "fingerprint": "18aa9bc8d67a",
+      "id": "su-30mk2v-venezuela",
+      "name": "Su-30MK2 AMV",
+      "short_name": "Su-30MK2 AMV",
+      "representative": "su_30mk2v_venezuela",
+      "fm_file": "fm/su_30mk2v_venezuela",
+      "fingerprint": "cef316320973",
       "variants": [
         {
-          "unit_id": "mig_29m_9_15",
-          "name": "MiG-29M (9-15)",
-          "short_name": "MiG-29M (9-15)",
+          "unit_id": "su_30mk2v_venezuela",
+          "name": "Su-30MK2 AMV",
+          "short_name": "Su-30MK2 AMV",
           "nation": "ussr",
           "br": 13.7,
           "unit_class": "exp_fighter"
@@ -1660,38 +1513,20 @@
       ]
     },
     {
-      "id": "su-27sm",
-      "name": "Su-27SM",
-      "short_name": "Su-27SM",
-      "representative": "su_27sm",
-      "fm_file": "fm/su_27sm",
-      "fingerprint": "2934dcc901ca",
+      "id": "su-30mkk",
+      "name": "Su-30MKK",
+      "short_name": "Su-30MKK",
+      "representative": "su_30mkk",
+      "fm_file": "fm/su_30mkk",
+      "fingerprint": "cc53b42e3789",
       "variants": [
         {
-          "unit_id": "su_27sm",
-          "name": "Su-27SM",
-          "short_name": "Su-27SM",
-          "nation": "ussr",
+          "unit_id": "su_30mkk",
+          "name": "Su-30MKK",
+          "short_name": "Su-30MKK",
+          "nation": "china",
           "br": 13.7,
           "unit_class": "exp_fighter"
-        }
-      ]
-    },
-    {
-      "id": "su-34",
-      "name": "Su-34",
-      "short_name": "Su-34",
-      "representative": "su_34",
-      "fm_file": "fm/su_34",
-      "fingerprint": "10757d6ed201",
-      "variants": [
-        {
-          "unit_id": "su_34",
-          "name": "Su-34",
-          "short_name": "Su-34",
-          "nation": "ussr",
-          "br": 13.7,
-          "unit_class": "exp_assault"
         }
       ]
     },
@@ -1714,38 +1549,110 @@
       ]
     },
     {
-      "id": "f-15e",
-      "name": "F-15E Strike Eagle",
-      "short_name": "F-15E",
-      "representative": "f_15e",
-      "fm_file": "fm/f_15e",
-      "fingerprint": "d836c916734f",
+      "id": "f-15c-baz-msip",
+      "name": "F-15C Baz (Improved) Meshupar",
+      "short_name": "Baz Meshupar",
+      "representative": "f_15c_baz_msip",
+      "fm_file": "fm/f_15c_baz_msip",
+      "fingerprint": "ec2bf196d0ff",
       "variants": [
         {
-          "unit_id": "f_15e",
-          "name": "F-15E Strike Eagle",
-          "short_name": "F-15E",
-          "nation": "usa",
+          "unit_id": "f_15c_baz_msip",
+          "name": "F-15C Baz (Improved) Meshupar",
+          "short_name": "Baz Meshupar",
+          "nation": "israel",
           "br": 14.0,
-          "unit_class": "exp_assault"
+          "unit_class": "exp_fighter"
         }
       ]
     },
     {
-      "id": "f-15i-raam",
-      "name": "F-15I Ra’am",
-      "short_name": "F-15I Ra’am",
-      "representative": "f_15i_raam",
-      "fm_file": "fm/f_15i_raam",
-      "fingerprint": "ea022dfcce34",
+      "id": "f-15c-msip2",
+      "name": "F-15C MSIP II Eagle",
+      "short_name": "F-15C MSIP II",
+      "representative": "f_15c_msip2",
+      "fm_file": "fm/f_15c_msip2",
+      "fingerprint": "ee36ce5bb5d7",
       "variants": [
         {
-          "unit_id": "f_15i_raam",
-          "name": "F-15I Ra’am",
-          "short_name": "F-15I Ra’am",
+          "unit_id": "f_15c_msip2",
+          "name": "F-15C MSIP II Eagle",
+          "short_name": "F-15C MSIP II",
+          "nation": "usa",
+          "br": 14.0,
+          "unit_class": "exp_fighter"
+        }
+      ]
+    },
+    {
+      "id": "f-15j-kai",
+      "name": "F-15J(M) Eagle",
+      "short_name": "F-15J(M)",
+      "representative": "f_15j_kai",
+      "fm_file": "fm/f_15j_kai",
+      "fingerprint": "7df3bae92e21",
+      "variants": [
+        {
+          "unit_id": "f_15j_kai",
+          "name": "F-15J(M) Eagle",
+          "short_name": "F-15J(M)",
+          "nation": "japan",
+          "br": 14.0,
+          "unit_class": "exp_fighter"
+        }
+      ]
+    },
+    {
+      "id": "f-16c-block-40-barak-2",
+      "name": "F-16C Block 40 Barak II",
+      "short_name": "F-16C Barak II",
+      "representative": "f_16c_block_40_barak_2",
+      "fm_file": "fm/f_16c_block_40_barak_2",
+      "fingerprint": "5f55797e30c8",
+      "variants": [
+        {
+          "unit_id": "f_16c_block_40_barak_2",
+          "name": "F-16C Block 40 Barak II",
+          "short_name": "F-16C Barak II",
           "nation": "israel",
           "br": 14.0,
-          "unit_class": "exp_assault"
+          "unit_class": "exp_fighter"
+        }
+      ]
+    },
+    {
+      "id": "f-16c-block-50",
+      "name": "F-16CM Block 50 Fighting Falcon",
+      "short_name": "F-16CM",
+      "representative": "f_16c_block_50",
+      "fm_file": "fm/f_16c_block_50",
+      "fingerprint": "be4cdf32e252",
+      "variants": [
+        {
+          "unit_id": "f_16c_block_50",
+          "name": "F-16CM Block 50 Fighting Falcon",
+          "short_name": "F-16CM",
+          "nation": "usa",
+          "br": 14.0,
+          "unit_class": "exp_fighter"
+        }
+      ]
+    },
+    {
+      "id": "f-16i-sufa",
+      "name": "F-16I Sufa",
+      "short_name": "F-16I Sufa",
+      "representative": "f_16i_sufa",
+      "fm_file": "fm/f_16i_sufa",
+      "fingerprint": "00ac440371f8",
+      "variants": [
+        {
+          "unit_id": "f_16i_sufa",
+          "name": "F-16I Sufa",
+          "short_name": "F-16I Sufa",
+          "nation": "israel",
+          "br": 14.0,
+          "unit_class": "exp_fighter"
         }
       ]
     },
@@ -1762,6 +1669,24 @@
           "name": "F-18C Hornet",
           "short_name": "F-18C",
           "nation": "sweden",
+          "br": 14.0,
+          "unit_class": "exp_fighter"
+        }
+      ]
+    },
+    {
+      "id": "f-2a",
+      "name": "F-2A Viper Zero",
+      "short_name": "F-2A",
+      "representative": "f_2a",
+      "fm_file": "fm/f_2a",
+      "fingerprint": "521f8fb72925",
+      "variants": [
+        {
+          "unit_id": "f_2a",
+          "name": "F-2A Viper Zero",
+          "short_name": "F-2A",
+          "nation": "japan",
           "br": 14.0,
           "unit_class": "exp_fighter"
         }
@@ -1804,35 +1729,17 @@
       ]
     },
     {
-      "id": "fa-18d-late-malaysia",
-      "name": "F/A-18D (Late) Hornet",
-      "short_name": "F/A-18D Late",
-      "representative": "fa_18d_late_malaysia",
-      "fm_file": "fm/fa_18d_late_malaysia",
-      "fingerprint": "578fa9b503a4",
+      "id": "j-10a",
+      "name": "J-10A (Early) Vigorous Dragon",
+      "short_name": "J-10A",
+      "representative": "j_10a",
+      "fm_file": "fm/j_10a",
+      "fingerprint": "7442271deb60",
       "variants": [
         {
-          "unit_id": "fa_18d_late_malaysia",
-          "name": "F/A-18D (Late) Hornet",
-          "short_name": "F/A-18D Late",
-          "nation": "japan",
-          "br": 14.0,
-          "unit_class": "exp_fighter"
-        }
-      ]
-    },
-    {
-      "id": "mirage-2000-5ei",
-      "name": "Mirage 2000-5Ei",
-      "short_name": "Mirage 2000-5Ei",
-      "representative": "mirage_2000_5ei",
-      "fm_file": "fm/mirage_2000_5ei",
-      "fingerprint": "a2e38c0b9f0d",
-      "variants": [
-        {
-          "unit_id": "mirage_2000_5ei",
-          "name": "Mirage 2000-5Ei",
-          "short_name": "Mirage 2000-5Ei",
+          "unit_id": "j_10a",
+          "name": "J-10A (Early) Vigorous Dragon",
+          "short_name": "J-10A",
           "nation": "china",
           "br": 14.0,
           "unit_class": "exp_fighter"
@@ -1840,82 +1747,172 @@
       ]
     },
     {
-      "id": "mirage-2000-5f",
-      "name": "Mirage 2000-5F",
-      "short_name": "Mirage 2000-5F",
-      "representative": "mirage_2000_5f",
-      "fm_file": "fm/mirage_2000_5f",
-      "fingerprint": "64a590b4dd6d",
+      "id": "j-11b",
+      "name": "J-11B Responsive Dragon",
+      "short_name": "J-11B",
+      "representative": "j_11b",
+      "fm_file": "fm/j_11b",
+      "fingerprint": "1aaea5eadf97",
       "variants": [
         {
-          "unit_id": "mirage_2000_5f",
-          "name": "Mirage 2000-5F",
-          "short_name": "Mirage 2000-5F",
-          "nation": "france",
+          "unit_id": "j_11b",
+          "name": "J-11B Responsive Dragon",
+          "short_name": "J-11B",
+          "nation": "china",
+          "br": 14.0,
+          "unit_class": "exp_fighter"
+        }
+      ]
+    },
+    {
+      "id": "j-15",
+      "name": "J-15 Flying Shark",
+      "short_name": "J-15",
+      "representative": "j_15",
+      "fm_file": "fm/j_15",
+      "fingerprint": "c074b0d896f2",
+      "variants": [
+        {
+          "unit_id": "j_15",
+          "name": "J-15 Flying Shark",
+          "short_name": "J-15",
+          "nation": "china",
+          "br": 14.0,
+          "unit_class": "exp_fighter"
+        }
+      ]
+    },
+    {
+      "id": "mig-29kr-9-41r",
+      "name": "MiG-29KR (9-41R)",
+      "short_name": "MiG-29KR (9-41R)",
+      "representative": "mig_29kr_9_41r",
+      "fm_file": "fm/mig_29kr_9_41r",
+      "fingerprint": "4ee56971d6d0",
+      "variants": [
+        {
+          "unit_id": "mig_29kr_9_41r",
+          "name": "MiG-29KR (9-41R)",
+          "short_name": "MiG-29KR (9-41R)",
+          "nation": "ussr",
           "br": 14.0,
           "unit_class": "exp_fighter"
         },
         {
-          "unit_id": "mirage_2000_5eg_mk2_greece",
-          "name": "Mirage 2000-5EG",
-          "short_name": "Mirage 2000-5EG",
-          "nation": "israel",
+          "unit_id": "mig_29k_india",
+          "name": "MiG-29K",
+          "short_name": "MiG-29K",
+          "nation": "britain",
           "br": 14.0,
           "unit_class": "exp_fighter"
         }
       ]
     },
     {
-      "id": "ef-2000-block-10",
-      "name": "EF-2000 Typhoon (Block 10 T2)",
-      "short_name": "EF-2000",
-      "representative": "ef_2000_block_10",
-      "fm_file": "fm/ef_2000_block_10",
-      "fingerprint": "ac2ba9a3fdc8",
+      "id": "mig-29m-9-15",
+      "name": "MiG-29M (9-15)",
+      "short_name": "MiG-29M (9-15)",
+      "representative": "mig_29m_9_15",
+      "fm_file": "fm/mig_29m_9_15",
+      "fingerprint": "18aa9bc8d67a",
       "variants": [
         {
-          "unit_id": "ef_2000_block_10",
-          "name": "EF-2000 Typhoon (Block 10 T2)",
-          "short_name": "EF-2000",
-          "nation": "germany",
-          "br": 14.3,
+          "unit_id": "mig_29m_9_15",
+          "name": "MiG-29M (9-15)",
+          "short_name": "MiG-29M (9-15)",
+          "nation": "ussr",
+          "br": 14.0,
           "unit_class": "exp_fighter"
         }
       ]
     },
     {
-      "id": "ef-2000-fgr4",
-      "name": "EF-2000 Typhoon FGR.4",
-      "short_name": "Typhoon FGR.4",
-      "representative": "ef_2000_fgr4",
-      "fm_file": "fm/typhoon_fgr4",
-      "fingerprint": "4a4edc2c6790",
+      "id": "mig-29m2-egypt",
+      "name": "MiG-29M2",
+      "short_name": "MiG-29M2",
+      "representative": "mig_29m2_egypt",
+      "fm_file": "fm/mig_29m2",
+      "fingerprint": "cdc5e3df9f81",
       "variants": [
         {
-          "unit_id": "ef_2000_fgr4",
-          "name": "EF-2000 Typhoon FGR.4",
-          "short_name": "Typhoon FGR.4",
-          "nation": "britain",
-          "br": 14.3,
+          "unit_id": "mig_29m2_egypt",
+          "name": "MiG-29M2",
+          "short_name": "MiG-29M2",
+          "nation": "ussr",
+          "br": 14.0,
           "unit_class": "exp_fighter"
         }
       ]
     },
     {
-      "id": "f-15c-golden-eagle",
-      "name": "F-15C Golden Eagle",
-      "short_name": "F-15C Golden Eagle",
-      "representative": "f_15c_golden_eagle",
-      "fm_file": "fm/f_15c_golden_eagle",
-      "fingerprint": "98e72a604f6e",
+      "id": "su-27sm",
+      "name": "Su-27SM",
+      "short_name": "Su-27SM",
+      "representative": "su_27sm",
+      "fm_file": "fm/su_27sm",
+      "fingerprint": "2934dcc901ca",
       "variants": [
         {
-          "unit_id": "f_15c_golden_eagle",
-          "name": "F-15C Golden Eagle",
-          "short_name": "F-15C Golden Eagle",
+          "unit_id": "su_27sm",
+          "name": "Su-27SM",
+          "short_name": "Su-27SM",
+          "nation": "ussr",
+          "br": 14.0,
+          "unit_class": "exp_fighter"
+        }
+      ]
+    },
+    {
+      "id": "su-34",
+      "name": "Su-34",
+      "short_name": "Su-34",
+      "representative": "su_34",
+      "fm_file": "fm/su_34",
+      "fingerprint": "10757d6ed201",
+      "variants": [
+        {
+          "unit_id": "su_34",
+          "name": "Su-34",
+          "short_name": "Su-34",
+          "nation": "ussr",
+          "br": 14.0,
+          "unit_class": "exp_assault"
+        }
+      ]
+    },
+    {
+      "id": "f-15e",
+      "name": "F-15E Strike Eagle",
+      "short_name": "F-15E",
+      "representative": "f_15e",
+      "fm_file": "fm/f_15e",
+      "fingerprint": "d836c916734f",
+      "variants": [
+        {
+          "unit_id": "f_15e",
+          "name": "F-15E Strike Eagle",
+          "short_name": "F-15E",
           "nation": "usa",
           "br": 14.3,
-          "unit_class": "exp_fighter"
+          "unit_class": "exp_assault"
+        }
+      ]
+    },
+    {
+      "id": "f-15i-raam",
+      "name": "F-15I Ra’am",
+      "short_name": "F-15I Ra’am",
+      "representative": "f_15i_raam",
+      "fm_file": "fm/f_15i_raam",
+      "fingerprint": "ea022dfcce34",
+      "variants": [
+        {
+          "unit_id": "f_15i_raam",
+          "name": "F-15I Ra’am",
+          "short_name": "F-15I Ra’am",
+          "nation": "israel",
+          "br": 14.3,
+          "unit_class": "exp_assault"
         }
       ]
     },
@@ -1956,96 +1953,6 @@
       ]
     },
     {
-      "id": "ef-2000a",
-      "name": "F-2000A Typhoon",
-      "short_name": "F-2000A",
-      "representative": "ef_2000a",
-      "fm_file": "fm/f_2000a",
-      "fingerprint": "6faf7fdca715",
-      "variants": [
-        {
-          "unit_id": "ef_2000a",
-          "name": "F-2000A Typhoon",
-          "short_name": "F-2000A",
-          "nation": "italy",
-          "br": 14.3,
-          "unit_class": "exp_fighter"
-        }
-      ]
-    },
-    {
-      "id": "fa-18e-block-2",
-      "name": "F/A-18E (Block 2) Super Hornet",
-      "short_name": "F/A-18E",
-      "representative": "fa_18e_block_2",
-      "fm_file": "fm/fa_18e_block_2",
-      "fingerprint": "90142697aae3",
-      "variants": [
-        {
-          "unit_id": "fa_18e_block_2",
-          "name": "F/A-18E (Block 2) Super Hornet",
-          "short_name": "F/A-18E",
-          "nation": "usa",
-          "br": 14.3,
-          "unit_class": "exp_fighter"
-        }
-      ]
-    },
-    {
-      "id": "fa-18f-block-2-raaf",
-      "name": "F/A-18F (Block 2) Super Hornet",
-      "short_name": "F/A-18F",
-      "representative": "fa_18f_block_2_raaf",
-      "fm_file": "fm/fa_18f_block_2_raaf",
-      "fingerprint": "04daa5595eef",
-      "variants": [
-        {
-          "unit_id": "fa_18f_block_2_raaf",
-          "name": "F/A-18F (Block 2) Super Hornet",
-          "short_name": "F/A-18F",
-          "nation": "britain",
-          "br": 14.3,
-          "unit_class": "exp_fighter"
-        }
-      ]
-    },
-    {
-      "id": "j-10c",
-      "name": "J-10C Vigorous Dragon",
-      "short_name": "J-10C",
-      "representative": "j_10c",
-      "fm_file": "fm/j_10c",
-      "fingerprint": "30a93228bddc",
-      "variants": [
-        {
-          "unit_id": "j_10c",
-          "name": "J-10C Vigorous Dragon",
-          "short_name": "J-10C",
-          "nation": "china",
-          "br": 14.3,
-          "unit_class": "exp_fighter"
-        }
-      ]
-    },
-    {
-      "id": "saab-jas39e",
-      "name": "JAS39E Gripen",
-      "short_name": "JAS39E",
-      "representative": "saab_jas39e",
-      "fm_file": "fm/saab_jas39e",
-      "fingerprint": "43d38ccb7f8d",
-      "variants": [
-        {
-          "unit_id": "saab_jas39e",
-          "name": "JAS39E Gripen",
-          "short_name": "JAS39E",
-          "nation": "sweden",
-          "br": 14.3,
-          "unit_class": "exp_fighter"
-        }
-      ]
-    },
-    {
       "id": "mig-35",
       "name": "MiG-35",
       "short_name": "MiG-35",
@@ -2064,6 +1971,166 @@
       ]
     },
     {
+      "id": "mirage-2000-5ei",
+      "name": "Mirage 2000-5Ei",
+      "short_name": "Mirage 2000-5Ei",
+      "representative": "mirage_2000_5ei",
+      "fm_file": "fm/mirage_2000_5ei",
+      "fingerprint": "a2e38c0b9f0d",
+      "variants": [
+        {
+          "unit_id": "mirage_2000_5ei",
+          "name": "Mirage 2000-5Ei",
+          "short_name": "Mirage 2000-5Ei",
+          "nation": "china",
+          "br": 14.3,
+          "unit_class": "exp_fighter"
+        }
+      ]
+    },
+    {
+      "id": "mirage-2000-5f",
+      "name": "Mirage 2000-5F",
+      "short_name": "Mirage 2000-5F",
+      "representative": "mirage_2000_5f",
+      "fm_file": "fm/mirage_2000_5f",
+      "fingerprint": "64a590b4dd6d",
+      "variants": [
+        {
+          "unit_id": "mirage_2000_5f",
+          "name": "Mirage 2000-5F",
+          "short_name": "Mirage 2000-5F",
+          "nation": "france",
+          "br": 14.3,
+          "unit_class": "exp_fighter"
+        },
+        {
+          "unit_id": "mirage_2000_5eg_mk2_greece",
+          "name": "Mirage 2000-5EG",
+          "short_name": "Mirage 2000-5EG",
+          "nation": "israel",
+          "br": 14.3,
+          "unit_class": "exp_fighter"
+        },
+        {
+          "unit_id": "mirage_2000_9ead_uae",
+          "name": "Mirage 2000-9EAD",
+          "short_name": "Mirage 2000-9EAD",
+          "nation": "france",
+          "br": 14.3,
+          "unit_class": "exp_fighter"
+        }
+      ]
+    },
+    {
+      "id": "ef-2000-block-10",
+      "name": "EF-2000 Typhoon (Block 10 T2)",
+      "short_name": "EF-2000",
+      "representative": "ef_2000_block_10",
+      "fm_file": "fm/ef_2000_block_10",
+      "fingerprint": "ac2ba9a3fdc8",
+      "variants": [
+        {
+          "unit_id": "ef_2000_block_10",
+          "name": "EF-2000 Typhoon (Block 10 T2)",
+          "short_name": "EF-2000",
+          "nation": "germany",
+          "br": 14.7,
+          "unit_class": "exp_fighter"
+        }
+      ]
+    },
+    {
+      "id": "ef-2000-fgr4",
+      "name": "EF-2000 Typhoon FGR.4",
+      "short_name": "Typhoon FGR.4",
+      "representative": "ef_2000_fgr4",
+      "fm_file": "fm/typhoon_fgr4",
+      "fingerprint": "4a4edc2c6790",
+      "variants": [
+        {
+          "unit_id": "ef_2000_fgr4",
+          "name": "EF-2000 Typhoon FGR.4",
+          "short_name": "Typhoon FGR.4",
+          "nation": "britain",
+          "br": 14.7,
+          "unit_class": "exp_fighter"
+        }
+      ]
+    },
+    {
+      "id": "ef-2000a",
+      "name": "F-2000A Typhoon",
+      "short_name": "F-2000A",
+      "representative": "ef_2000a",
+      "fm_file": "fm/f_2000a",
+      "fingerprint": "6faf7fdca715",
+      "variants": [
+        {
+          "unit_id": "ef_2000a",
+          "name": "F-2000A Typhoon",
+          "short_name": "F-2000A",
+          "nation": "italy",
+          "br": 14.7,
+          "unit_class": "exp_fighter"
+        }
+      ]
+    },
+    {
+      "id": "fa-18e-block-2",
+      "name": "F/A-18E (Block 2) Super Hornet",
+      "short_name": "F/A-18E",
+      "representative": "fa_18e_block_2",
+      "fm_file": "fm/fa_18e_block_2",
+      "fingerprint": "90142697aae3",
+      "variants": [
+        {
+          "unit_id": "fa_18e_block_2",
+          "name": "F/A-18E (Block 2) Super Hornet",
+          "short_name": "F/A-18E",
+          "nation": "usa",
+          "br": 14.7,
+          "unit_class": "exp_fighter"
+        }
+      ]
+    },
+    {
+      "id": "fa-18f-block-2-raaf",
+      "name": "F/A-18F (Block 2) Super Hornet",
+      "short_name": "F/A-18F",
+      "representative": "fa_18f_block_2_raaf",
+      "fm_file": "fm/fa_18f_block_2_raaf",
+      "fingerprint": "04daa5595eef",
+      "variants": [
+        {
+          "unit_id": "fa_18f_block_2_raaf",
+          "name": "F/A-18F (Block 2) Super Hornet",
+          "short_name": "F/A-18F",
+          "nation": "britain",
+          "br": 14.7,
+          "unit_class": "exp_fighter"
+        }
+      ]
+    },
+    {
+      "id": "j-10c",
+      "name": "J-10C Vigorous Dragon",
+      "short_name": "J-10C",
+      "representative": "j_10c",
+      "fm_file": "fm/j_10c",
+      "fingerprint": "30a93228bddc",
+      "variants": [
+        {
+          "unit_id": "j_10c",
+          "name": "J-10C Vigorous Dragon",
+          "short_name": "J-10C",
+          "nation": "china",
+          "br": 14.7,
+          "unit_class": "exp_fighter"
+        }
+      ]
+    },
+    {
       "id": "su-30mkm",
       "name": "Su-30MKM",
       "short_name": "Su-30MKM",
@@ -2076,7 +2143,7 @@
           "name": "Su-30MKM",
           "short_name": "Su-30MKM",
           "nation": "japan",
-          "br": 14.3,
+          "br": 14.7,
           "unit_class": "exp_fighter"
         }
       ]
@@ -2094,7 +2161,7 @@
           "name": "Su-30SM",
           "short_name": "Su-30SM",
           "nation": "ussr",
-          "br": 14.3,
+          "br": 14.7,
           "unit_class": "exp_fighter"
         }
       ]
@@ -2112,7 +2179,7 @@
           "name": "EF-2000 (AESA)",
           "short_name": "EF-2000 (AESA)",
           "nation": "germany",
-          "br": 14.7,
+          "br": 15.0,
           "unit_class": "exp_fighter"
         }
       ]
@@ -2130,8 +2197,62 @@
           "name": "EF-2000 Typhoon (AESA)",
           "short_name": "Typhoon (AESA)",
           "nation": "britain",
-          "br": 14.7,
+          "br": 15.0,
           "unit_class": "exp_fighter"
+        }
+      ]
+    },
+    {
+      "id": "f-15c-golden-eagle",
+      "name": "F-15C Golden Eagle",
+      "short_name": "F-15C Golden Eagle",
+      "representative": "f_15c_golden_eagle",
+      "fm_file": "fm/f_15c_golden_eagle",
+      "fingerprint": "98e72a604f6e",
+      "variants": [
+        {
+          "unit_id": "f_15c_golden_eagle",
+          "name": "F-15C Golden Eagle",
+          "short_name": "F-15C Golden Eagle",
+          "nation": "usa",
+          "br": 15.0,
+          "unit_class": "exp_fighter"
+        }
+      ]
+    },
+    {
+      "id": "f-15ex",
+      "name": "F-15EX Eagle II",
+      "short_name": "F-15EX",
+      "representative": "f_15ex",
+      "fm_file": "fm/f_15ex",
+      "fingerprint": "9213debde195",
+      "variants": [
+        {
+          "unit_id": "f_15ex",
+          "name": "F-15EX Eagle II",
+          "short_name": "F-15EX",
+          "nation": "usa",
+          "br": 15.0,
+          "unit_class": "exp_assault"
+        }
+      ]
+    },
+    {
+      "id": "f-15ia",
+      "name": "F-15IA Ra’am II",
+      "short_name": "F-15IA Ra’am II",
+      "representative": "f_15ia",
+      "fm_file": "fm/f_15ia",
+      "fingerprint": "709575fb2697",
+      "variants": [
+        {
+          "unit_id": "f_15ia",
+          "name": "F-15IA Ra’am II",
+          "short_name": "F-15IA Ra’am II",
+          "nation": "israel",
+          "br": 15.0,
+          "unit_class": "exp_assault"
         }
       ]
     },
@@ -2148,7 +2269,81 @@
           "name": "F-2000A (AESA) Typhoon",
           "short_name": "F-2000A (AESA)",
           "nation": "italy",
-          "br": 14.7,
+          "br": 15.0,
+          "unit_class": "exp_fighter"
+        }
+      ]
+    },
+    {
+      "id": "f-35a",
+      "name": "F-35A",
+      "short_name": "F-35A",
+      "representative": "f_35a",
+      "fm_file": "fm/f_35a",
+      "fingerprint": "13f565b2881d",
+      "variants": [
+        {
+          "unit_id": "f_35a",
+          "name": "F-35A",
+          "short_name": "F-35A",
+          "nation": "usa",
+          "br": 15.0,
+          "unit_class": "exp_fighter"
+        },
+        {
+          "unit_id": "f_35a_finland",
+          "name": "F-35A",
+          "short_name": "F-35A",
+          "nation": "sweden",
+          "br": 15.0,
+          "unit_class": "exp_fighter"
+        },
+        {
+          "unit_id": "f_35a_germany",
+          "name": "F-35A",
+          "short_name": "F-35A",
+          "nation": "germany",
+          "br": 15.0,
+          "unit_class": "exp_fighter"
+        },
+        {
+          "unit_id": "f_35a_italy",
+          "name": "F-35A",
+          "short_name": "F-35A",
+          "nation": "italy",
+          "br": 15.0,
+          "unit_class": "exp_fighter"
+        },
+        {
+          "unit_id": "f_35a_japan",
+          "name": "F-35A",
+          "short_name": "F-35A",
+          "nation": "japan",
+          "br": 15.0,
+          "unit_class": "exp_fighter"
+        },
+        {
+          "unit_id": "f_35a_netherlands",
+          "name": "F-35A",
+          "short_name": "F-35A",
+          "nation": "france",
+          "br": 15.0,
+          "unit_class": "exp_fighter"
+        },
+        {
+          "unit_id": "f_35a_raaf",
+          "name": "F-35A",
+          "short_name": "F-35A",
+          "nation": "britain",
+          "br": 15.0,
+          "unit_class": "exp_fighter"
+        },
+        {
+          "unit_id": "f_35i_adir",
+          "name": "F-35I Adir",
+          "short_name": "F-35I",
+          "nation": "israel",
+          "br": 15.0,
           "unit_class": "exp_fighter"
         }
       ]
@@ -2166,7 +2361,7 @@
           "name": "J-15T Flying Shark",
           "short_name": "J-15T",
           "nation": "china",
-          "br": 14.7,
+          "br": 15.0,
           "unit_class": "exp_fighter"
         }
       ]
@@ -2184,7 +2379,43 @@
           "name": "J-16 Hidden Dragon",
           "short_name": "J-16",
           "nation": "china",
-          "br": 14.7,
+          "br": 15.0,
+          "unit_class": "exp_fighter"
+        }
+      ]
+    },
+    {
+      "id": "j-35",
+      "name": "J-35 Blue Shark",
+      "short_name": "J-35",
+      "representative": "j_35",
+      "fm_file": "fm/j_35",
+      "fingerprint": "13aca0e935c2",
+      "variants": [
+        {
+          "unit_id": "j_35",
+          "name": "J-35 Blue Shark",
+          "short_name": "J-35",
+          "nation": "china",
+          "br": 15.0,
+          "unit_class": "exp_fighter"
+        }
+      ]
+    },
+    {
+      "id": "saab-jas39e",
+      "name": "JAS39E Gripen",
+      "short_name": "JAS39E",
+      "representative": "saab_jas39e",
+      "fm_file": "fm/saab_jas39e",
+      "fingerprint": "43d38ccb7f8d",
+      "variants": [
+        {
+          "unit_id": "saab_jas39e",
+          "name": "JAS39E Gripen",
+          "short_name": "JAS39E",
+          "nation": "sweden",
+          "br": 15.0,
           "unit_class": "exp_fighter"
         }
       ]
@@ -2202,7 +2433,7 @@
           "name": "Rafale C F3-R",
           "short_name": "Rafale C F3",
           "nation": "france",
-          "br": 14.7,
+          "br": 15.0,
           "unit_class": "exp_fighter"
         },
         {
@@ -2210,7 +2441,7 @@
           "name": "Rafale EG",
           "short_name": "Rafale EG",
           "nation": "israel",
-          "br": 14.7,
+          "br": 15.0,
           "unit_class": "exp_fighter"
         }
       ]
@@ -2228,7 +2459,7 @@
           "name": "Rafale M F3-R",
           "short_name": "Rafale M F3-R",
           "nation": "france",
-          "br": 14.7,
+          "br": 15.0,
           "unit_class": "exp_fighter"
         }
       ]
@@ -2246,7 +2477,25 @@
           "name": "Su-30SM2",
           "short_name": "Su-30SM2",
           "nation": "ussr",
-          "br": 14.7,
+          "br": 15.0,
+          "unit_class": "exp_fighter"
+        }
+      ]
+    },
+    {
+      "id": "su-35s",
+      "name": "Su-35S",
+      "short_name": "Su-35S",
+      "representative": "su_35s",
+      "fm_file": "fm/su_35s",
+      "fingerprint": "5f94040b5fdd",
+      "variants": [
+        {
+          "unit_id": "su_35s",
+          "name": "Su-35S",
+          "short_name": "Su-35S",
+          "nation": "ussr",
+          "br": 15.0,
           "unit_class": "exp_fighter"
         }
       ]
@@ -2254,105 +2503,117 @@
   ],
   "excluded": [
     {
-      "unit_id": "a_129_d",
-      "name": "AH-129D Mangusta",
-      "br": 12.7,
-      "reason": "helicopter (the model is fixed-wing only)"
-    },
-    {
       "unit_id": "ah_1z",
       "name": "AH-1Z",
-      "br": 12.0,
+      "br": 12.3,
       "reason": "helicopter (the model is fixed-wing only)"
     },
     {
-      "unit_id": "ah_60_iaf",
-      "name": "AH-60 Battle Hawk",
-      "br": 12.7,
+      "unit_id": "ah_2_rooivalk",
+      "name": "Rooivalk Mk1F CSH",
+      "br": 12.3,
+      "reason": "helicopter (the model is fixed-wing only)"
+    },
+    {
+      "unit_id": "ah_64d",
+      "name": "AH-64D",
+      "br": 12.0,
       "reason": "helicopter (the model is fixed-wing only)"
     },
     {
       "unit_id": "ah_64d_i_saraph",
       "name": "AH-64D-I Saraph",
-      "br": 12.7,
+      "br": 13.0,
       "reason": "helicopter (the model is fixed-wing only)"
     },
     {
       "unit_id": "ah_64e",
       "name": "AH-64E",
-      "br": 13.0,
+      "br": 13.3,
       "reason": "helicopter (the model is fixed-wing only)"
     },
     {
       "unit_id": "ah_64e_britain",
       "name": "AH Mk.2 Apache",
-      "br": 13.0,
+      "br": 13.3,
       "reason": "helicopter (the model is fixed-wing only)"
     },
     {
       "unit_id": "ah_64e_china",
       "name": "AH-64E",
-      "br": 13.0,
+      "br": 13.3,
       "reason": "helicopter (the model is fixed-wing only)"
     },
     {
       "unit_id": "ah_64e_indonesia",
       "name": "AH-64E",
-      "br": 13.0,
+      "br": 13.3,
       "reason": "helicopter (the model is fixed-wing only)"
     },
     {
       "unit_id": "ah_64e_netherlands",
       "name": "AH-64E",
-      "br": 13.0,
+      "br": 13.3,
+      "reason": "helicopter (the model is fixed-wing only)"
+    },
+    {
+      "unit_id": "ah_mk1",
+      "name": "AH Mk.1 Apache",
+      "br": 12.3,
       "reason": "helicopter (the model is fixed-wing only)"
     },
     {
       "unit_id": "aw_159",
       "name": "AW159 Wildcat HMA2",
-      "br": 12.3,
+      "br": 12.0,
+      "reason": "helicopter (the model is fixed-wing only)"
+    },
+    {
+      "unit_id": "aw_249_pre_serie",
+      "name": "AW249 Fenice (pre-series)",
+      "br": 13.3,
       "reason": "helicopter (the model is fixed-wing only)"
     },
     {
       "unit_id": "f_16a_block_15_adf_britain_killstreak",
       "name": "F-16A Block 15 ADF Fighting Falcon",
-      "br": 13.3,
+      "br": 13.7,
       "reason": "not sold in the shop (killstreak or missile-test copy)"
     },
     {
       "unit_id": "f_16a_block_15_adf_france_killstreak",
       "name": "F-16A Block 15 ADF Fighting Falcon",
-      "br": 13.3,
+      "br": 13.7,
       "reason": "not sold in the shop (killstreak or missile-test copy)"
     },
     {
       "unit_id": "f_16a_block_15_adf_germany_killstreak",
       "name": "F-16A Block 15 ADF Fighting Falcon",
-      "br": 13.3,
+      "br": 13.7,
       "reason": "not sold in the shop (killstreak or missile-test copy)"
     },
     {
       "unit_id": "f_16a_block_15_adf_italy_killstreak",
       "name": "F-16A Block 15 ADF Fighting Falcon",
-      "br": 13.3,
+      "br": 13.7,
       "reason": "not sold in the shop (killstreak or missile-test copy)"
     },
     {
       "unit_id": "f_16a_block_15_adf_killstreak",
       "name": "F-16A Block 15 ADF Fighting Falcon",
-      "br": 13.3,
+      "br": 13.7,
       "reason": "not sold in the shop (killstreak or missile-test copy)"
     },
     {
       "unit_id": "f_16a_block_15_adf_sweden_killstreak",
       "name": "F-16A Block 15 ADF Fighting Falcon",
-      "br": 13.3,
+      "br": 13.7,
       "reason": "not sold in the shop (killstreak or missile-test copy)"
     },
     {
       "unit_id": "f_16a_block_20_mlu_killstreak",
       "name": "F-16A Block 20 MLU Fighting Falcon",
-      "br": 13.3,
+      "br": 13.7,
       "reason": "not sold in the shop (killstreak or missile-test copy)"
     },
     {
@@ -2364,7 +2625,7 @@
     {
       "unit_id": "f_16d_block_40_barak_2_killstreak",
       "name": "F-16D Block 40 Barak II",
-      "br": 12.7,
+      "br": 13.7,
       "reason": "not sold in the shop (killstreak or missile-test copy)"
     },
     {
@@ -2376,37 +2637,43 @@
     {
       "unit_id": "f_2a_killstreak",
       "name": "F-2A Viper Zero",
-      "br": 13.7,
+      "br": 14.0,
       "reason": "not sold in the shop (killstreak or missile-test copy)"
     },
     {
       "unit_id": "h145m",
       "name": "H145M",
-      "br": 12.7,
+      "br": 13.0,
       "reason": "helicopter (the model is fixed-wing only)"
     },
     {
       "unit_id": "j_10a_killstreak",
       "name": "J-10A Vigorous Dragon",
-      "br": 13.7,
+      "br": 14.0,
+      "reason": "not sold in the shop (killstreak or missile-test copy)"
+    },
+    {
+      "unit_id": "jh_7a_killstreak",
+      "name": "JH-7A Flying Leopard",
+      "br": 12.3,
       "reason": "not sold in the shop (killstreak or missile-test copy)"
     },
     {
       "unit_id": "ka_52",
       "name": "Ka-52",
-      "br": 12.0,
+      "br": 12.3,
       "reason": "helicopter (the model is fixed-wing only)"
     },
     {
       "unit_id": "mi_28nm",
       "name": "Mi-28NM",
-      "br": 13.0,
+      "br": 13.3,
       "reason": "helicopter (the model is fixed-wing only)"
     },
     {
       "unit_id": "mig_29smt_9_19_killstreak",
       "name": "MiG-29SMT (9-19)",
-      "br": 13.3,
+      "br": 13.7,
       "reason": "not sold in the shop (killstreak or missile-test copy)"
     },
     {
@@ -2428,27 +2695,27 @@
       "reason": "not sold in the shop (killstreak or missile-test copy)"
     },
     {
-      "unit_id": "tiger_hac_france",
-      "name": "EC-665 Tiger HAC",
-      "br": 12.7,
-      "reason": "helicopter (the model is fixed-wing only)"
-    },
-    {
       "unit_id": "tiger_had_block2_france",
       "name": "EC-665 Tiger HAD Block 2",
-      "br": 12.7,
+      "br": 13.0,
       "reason": "helicopter (the model is fixed-wing only)"
     },
     {
-      "unit_id": "tiger_uht",
-      "name": "EC-665 Tiger UHT",
-      "br": 12.7,
+      "unit_id": "z_10",
+      "name": "Z-10",
+      "br": 12.3,
+      "reason": "helicopter (the model is fixed-wing only)"
+    },
+    {
+      "unit_id": "z_10a",
+      "name": "Z-10A",
+      "br": 12.3,
       "reason": "helicopter (the model is fixed-wing only)"
     },
     {
       "unit_id": "z_10me",
       "name": "Z-10ME",
-      "br": 13.0,
+      "br": 13.3,
       "reason": "helicopter (the model is fixed-wing only)"
     }
   ]

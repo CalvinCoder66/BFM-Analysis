@@ -1,0 +1,35 @@
+{
+  "id": "il_pyton_4",
+  "name": "Python 4",
+  "aliases": [],
+  "mass_kg": 105.0,
+  "caliber_m": 0.16,
+  "length_m": 3.0,
+  "motor": [
+    {"start_s": 0.0, "duration_s": 3.0, "thrust_N": 17600.0, "massLost_kg": 24.0},
+    {"start_s": 3.0, "duration_s": 5.0, "thrust_N": 7920.0, "massLost_kg": 18.0}
+  ],
+  "aero": {"cxK": 2.65, "wingAreaMult": 1.45, "finsAoa_rad": 0.22, "finsLatAccel": 60.0},
+  "maxSpeed_ms": 2000.0,
+  "timeLife_s": 20.0,
+  "maxDistance_m": 30000.0,
+  "guidance": {
+    "seeker": "ir",
+    "inertial": false,
+    "datalink": false,
+    "straightFlight_s": 0.2,
+    "workTime_s": 20.0,
+    "navigationGain": 4.0,
+    "maxG": 50.0,
+    "lockRange_m": 100000.0
+  },
+  "launchTables": [],
+  "source": "datamine",
+  "gamePatch": "2.62.0.27",
+  "provenance": {
+    "datamineRef": "2.62.0.27",
+    "commit": "5359b9a676cdc6ac6b055a26423a4291d198210b",
+    "validated": false
+  },
+  "notes": "Generated from the War Thunder datamine (2.62.0.27) by apps/pipeline; do not edit by hand. Launch tables are the game's own; the shared flyout model (data/missile-model.json) is fitted to them. See docs/plans/missile-flyouts.md."
+}

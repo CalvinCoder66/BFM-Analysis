@@ -5,13 +5,13 @@
   "br": 12.3,
   "variants": [{"id": "f-4e_kurnass_2000", "name": "F-4E Kurnass 2000", "nation": "Israel", "br": 12.3}],
   "source": "datamine",
-  "gamePatch": "2.59.0.65",
+  "gamePatch": "2.62.0.27",
   "provenance": {
-    "datamineRef": "2.59.0.65",
-    "commit": "95071962947ba68093e0cbdca0dacc743e1ec176",
+    "datamineRef": "2.62.0.27",
+    "commit": "5359b9a676cdc6ac6b055a26423a4291d198210b",
     "validated": false
   },
-  "notes": "Generated from the War Thunder datamine (2.59.0.65) by apps/pipeline; do not edit by hand. Lift and drag follow the polar reduction fitted to the Typhoon FGR.4 (the Gripen C makes about 22% more lift than it predicts); store drag is unvalidated. See docs/FINDINGS.md.",
+  "notes": "Generated from the War Thunder datamine (2.62.0.27) by apps/pipeline; do not edit by hand. Lift and drag follow the polar reduction fitted to the Typhoon FGR.4 (the Gripen C makes about 22% more lift than it predicts); store drag is unvalidated. See docs/FINDINGS.md.",
   "wingArea_m2": 49.2,
   "emptyMass_kg": 14304.3,
   "internalFuel_kg": 5864.6,
@@ -211,6 +211,19 @@
       "mass_kg": 1369.8,
       "cd0Delta": 0.001646,
       "selection": {"6": "us_m118"}
+    },
+    {
+      "id": "kurnass_2000_cbu_58b",
+      "name": "15× CBU-58/B",
+      "mass_kg": 5445.0,
+      "cd0Delta": 0.029574,
+      "selection": {
+        "1": "cbu_58b_slot1",
+        "2": "cbu_58b_slot2",
+        "6": "cbu_58b_slot6",
+        "10": "cbu_58b_slot10",
+        "11": "cbu_58b_slot11"
+      }
     },
     {
       "id": "kurnass_2000_rockets_lau18",
@@ -445,6 +458,14 @@
             "cd0Delta": 0.001612
           },
           {
+            "id": "cbu_58b_slot1",
+            "name": "3× CBU-58/B",
+            "roles": ["bomb"],
+            "weapons": [{"id": "us_cbu_58b", "name": "CBU-58/B", "count": 3}],
+            "mass_kg": 1089.0,
+            "cd0Delta": 0.005915
+          },
+          {
             "id": "us_gbu_12_external",
             "name": "GBU-12 Paveway II",
             "roles": ["bomb"],
@@ -563,6 +584,15 @@
             "weapons": [{"id": "us_blu_1", "name": "BLU-1", "count": 2}],
             "mass_kg": 802.8,
             "cd0Delta": 0.002846,
+            "bans": [{"slot": 3, "preset": "python3"}]
+          },
+          {
+            "id": "cbu_58b_slot2",
+            "name": "2× CBU-58/B",
+            "roles": ["bomb"],
+            "weapons": [{"id": "us_cbu_58b", "name": "CBU-58/B", "count": 2}],
+            "mass_kg": 726.0,
+            "cd0Delta": 0.003943,
             "bans": [{"slot": 3, "preset": "python3"}]
           },
           {
@@ -913,6 +943,14 @@
             "cd0Delta": 0.001646
           },
           {
+            "id": "cbu_58b_slot6",
+            "name": "5× CBU-58/B",
+            "roles": ["bomb"],
+            "weapons": [{"id": "us_cbu_58b", "name": "CBU-58/B", "count": 5}],
+            "mass_kg": 1815.0,
+            "cd0Delta": 0.009858
+          },
+          {
             "id": "suu_23a_gunpod",
             "name": "GAU-4",
             "roles": ["pod"],
@@ -1115,6 +1153,15 @@
             "weapons": [{"id": "us_blu_1", "name": "BLU-1", "count": 2}],
             "mass_kg": 802.8,
             "cd0Delta": 0.002846,
+            "bans": [{"slot": 9, "preset": "python3"}]
+          },
+          {
+            "id": "cbu_58b_slot10",
+            "name": "2× CBU-58/B",
+            "roles": ["bomb"],
+            "weapons": [{"id": "us_cbu_58b", "name": "CBU-58/B", "count": 2}],
+            "mass_kg": 726.0,
+            "cd0Delta": 0.003943,
             "bans": [{"slot": 9, "preset": "python3"}]
           },
           {
@@ -1349,6 +1396,14 @@
             "weapons": [{"id": "us_2000lb_mk_84_ldgp", "name": "MK84 2000 lb", "count": 1}],
             "mass_kg": 893.6,
             "cd0Delta": 0.001612
+          },
+          {
+            "id": "cbu_58b_slot11",
+            "name": "3× CBU-58/B",
+            "roles": ["bomb"],
+            "weapons": [{"id": "us_cbu_58b", "name": "CBU-58/B", "count": 3}],
+            "mass_kg": 1089.0,
+            "cd0Delta": 0.005915
           },
           {
             "id": "us_gbu_12_external",

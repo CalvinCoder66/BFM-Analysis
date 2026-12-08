@@ -5,13 +5,13 @@
   "br": 12.3,
   "variants": [{"id": "mig-21_bison", "name": "MiG-21 Bison", "nation": "Britain", "br": 12.3}],
   "source": "datamine",
-  "gamePatch": "2.59.0.65",
+  "gamePatch": "2.62.0.27",
   "provenance": {
-    "datamineRef": "2.59.0.65",
-    "commit": "95071962947ba68093e0cbdca0dacc743e1ec176",
+    "datamineRef": "2.62.0.27",
+    "commit": "5359b9a676cdc6ac6b055a26423a4291d198210b",
     "validated": false
   },
-  "notes": "Generated from the War Thunder datamine (2.59.0.65) by apps/pipeline; do not edit by hand. Lift and drag follow the polar reduction fitted to the Typhoon FGR.4 (the Gripen C makes about 22% more lift than it predicts); store drag is unvalidated. See docs/FINDINGS.md.",
+  "notes": "Generated from the War Thunder datamine (2.62.0.27) by apps/pipeline; do not edit by hand. Lift and drag follow the polar reduction fitted to the Typhoon FGR.4 (the Gripen C makes about 22% more lift than it predicts); store drag is unvalidated. See docs/FINDINGS.md.",
   "wingArea_m2": 22.98,
   "emptyMass_kg": 6227.0,
   "internalFuel_kg": 2400.0,
@@ -137,6 +137,13 @@
       "selection": {"1": "r73", "2": "r27t", "4": "r27t", "5": "r73"}
     },
     {
+      "id": "mig_21_bison_r_77",
+      "name": "4× RVV-AE",
+      "mass_kg": 700.0,
+      "cd0Delta": 0.003132,
+      "selection": {"1": "r77", "2": "r77", "4": "r77", "5": "r77"}
+    },
+    {
       "id": "mig_21_bison_ofab100",
       "name": "2× R-73E, 8× OFAB-100",
       "mass_kg": 1122.0,
@@ -214,6 +221,14 @@
             "cd0Delta": 0.000653
           },
           {
+            "id": "r77",
+            "name": "RVV-AE",
+            "roles": ["aam"],
+            "weapons": [{"id": "su_rvv_ae", "name": "RVV-AE", "count": 1}],
+            "mass_kg": 175.0,
+            "cd0Delta": 0.000783
+          },
+          {
             "id": "s24",
             "name": "S-24",
             "roles": ["rocket"],
@@ -276,6 +291,14 @@
             "roles": ["aam"],
             "weapons": [{"id": "su_r_27t1", "name": "R-27T1", "count": 1}],
             "mass_kg": 245.5,
+            "cd0Delta": 0.000783
+          },
+          {
+            "id": "r77",
+            "name": "RVV-AE",
+            "roles": ["aam"],
+            "weapons": [{"id": "su_rvv_ae", "name": "RVV-AE", "count": 1}],
+            "mass_kg": 175.0,
             "cd0Delta": 0.000783
           },
           {
@@ -406,6 +429,14 @@
             "cd0Delta": 0.000783
           },
           {
+            "id": "r77",
+            "name": "RVV-AE",
+            "roles": ["aam"],
+            "weapons": [{"id": "su_rvv_ae", "name": "RVV-AE", "count": 1}],
+            "mass_kg": 175.0,
+            "cd0Delta": 0.000783
+          },
+          {
             "id": "s24",
             "name": "S-24",
             "roles": ["rocket"],
@@ -507,6 +538,14 @@
             "weapons": [{"id": "su_r_73e", "name": "R-73E", "count": 1}],
             "mass_kg": 105.0,
             "cd0Delta": 0.000653
+          },
+          {
+            "id": "r77",
+            "name": "RVV-AE",
+            "roles": ["aam"],
+            "weapons": [{"id": "su_rvv_ae", "name": "RVV-AE", "count": 1}],
+            "mass_kg": 175.0,
+            "cd0Delta": 0.000783
           },
           {
             "id": "s24",

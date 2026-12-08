@@ -2,16 +2,19 @@
   "id": "mig-29kr-9-41r",
   "name": "MiG-29KR (9-41R)",
   "nation": "USSR",
-  "br": 13.7,
-  "variants": [{"id": "mig_29kr_9_41r", "name": "MiG-29KR (9-41R)", "nation": "USSR", "br": 13.7}],
+  "br": 14.0,
+  "variants": [
+    {"id": "mig_29kr_9_41r", "name": "MiG-29KR (9-41R)", "nation": "USSR", "br": 14.0},
+    {"id": "mig_29k_india", "name": "MiG-29K", "nation": "Britain", "br": 14.0}
+  ],
   "source": "datamine",
-  "gamePatch": "2.59.0.65",
+  "gamePatch": "2.62.0.27",
   "provenance": {
-    "datamineRef": "2.59.0.65",
-    "commit": "95071962947ba68093e0cbdca0dacc743e1ec176",
+    "datamineRef": "2.62.0.27",
+    "commit": "5359b9a676cdc6ac6b055a26423a4291d198210b",
     "validated": false
   },
-  "notes": "Generated from the War Thunder datamine (2.59.0.65) by apps/pipeline; do not edit by hand. Lift and drag follow the polar reduction fitted to the Typhoon FGR.4 (the Gripen C makes about 22% more lift than it predicts); store drag is unvalidated. See docs/FINDINGS.md.",
+  "notes": "Generated from the War Thunder datamine (2.62.0.27) by apps/pipeline; do not edit by hand. Lift and drag follow the polar reduction fitted to the Typhoon FGR.4 (the Gripen C makes about 22% more lift than it predicts); store drag is unvalidated. See docs/FINDINGS.md. Variants share this flight model; loadouts are those of MiG-29KR (9-41R).",
   "wingArea_m2": 45.0,
   "emptyMass_kg": 12743.2,
   "internalFuel_kg": 5435.0,
@@ -241,6 +244,25 @@
       "selection": {"3": "kab_500kr", "4": "kab_500kr", "6": "kab_500kr", "7": "kab_500kr"}
     },
     {
+      "id": "mig_29kr_9_41r_rbk_500_ao_2_5rtm",
+      "name": "6× RBK-500",
+      "mass_kg": 3024.0,
+      "cd0Delta": 0.012934,
+      "selection": {
+        "3": "rbk_500_ao_2_5rtm",
+        "4": "rbk_500_ao_2_5rtm_x2",
+        "6": "rbk_500_ao_2_5rtm_x2",
+        "7": "rbk_500_ao_2_5rtm"
+      }
+    },
+    {
+      "id": "mig_29kr_9_41r_rbk_500_ptab",
+      "name": "6× RBK-500-PTAB",
+      "mass_kg": 2562.0,
+      "cd0Delta": 0.012934,
+      "selection": {"3": "rbk_500_ptab", "4": "rbk_500_ptab_x2", "6": "rbk_500_ptab_x2", "7": "rbk_500_ptab"}
+    },
+    {
       "id": "mig_29kr_9_41r_zb500",
       "name": "4× ZB-500",
       "mass_kg": 1496.0,
@@ -443,12 +465,20 @@
             "cd0Delta": 0.002156
           },
           {
-            "id": "kab_500kr",
-            "name": "KAB-500Kr-E",
+            "id": "rbk_500_ao_2_5rtm",
+            "name": "RBK-500",
             "roles": ["bomb"],
-            "weapons": [{"id": "su_kab_500kr_e", "name": "KAB-500Kr-E", "count": 1}],
-            "mass_kg": 520.0,
-            "cd0Delta": 0.000556
+            "weapons": [{"id": "su_rbk_500_ao_2_5rtm", "name": "RBK-500", "count": 1}],
+            "mass_kg": 504.0,
+            "cd0Delta": 0.002156
+          },
+          {
+            "id": "rbk_500_ptab",
+            "name": "RBK-500-PTAB",
+            "roles": ["bomb"],
+            "weapons": [{"id": "su_rbk_500_ptab", "name": "RBK-500-PTAB", "count": 1}],
+            "mass_kg": 427.0,
+            "cd0Delta": 0.002156
           },
           {
             "id": "zb_500",
@@ -457,6 +487,14 @@
             "weapons": [{"id": "su_zb_500", "name": "ZB-500", "count": 1}],
             "mass_kg": 374.0,
             "cd0Delta": 0.001556
+          },
+          {
+            "id": "kab_500kr",
+            "name": "KAB-500Kr-E",
+            "roles": ["bomb"],
+            "weapons": [{"id": "su_kab_500kr_e", "name": "KAB-500Kr-E", "count": 1}],
+            "mass_kg": 520.0,
+            "cd0Delta": 0.000556
           },
           {
             "id": "kh_29td_slot3",
@@ -692,12 +730,36 @@
             "cd0Delta": 0.004311
           },
           {
-            "id": "kab_500kr",
-            "name": "KAB-500Kr-E",
+            "id": "rbk_500_ao_2_5rtm",
+            "name": "RBK-500",
             "roles": ["bomb"],
-            "weapons": [{"id": "su_kab_500kr_e", "name": "KAB-500Kr-E", "count": 1}],
-            "mass_kg": 520.0,
-            "cd0Delta": 0.000556
+            "weapons": [{"id": "su_rbk_500_ao_2_5rtm", "name": "RBK-500", "count": 1}],
+            "mass_kg": 504.0,
+            "cd0Delta": 0.002156
+          },
+          {
+            "id": "rbk_500_ptab",
+            "name": "RBK-500-PTAB",
+            "roles": ["bomb"],
+            "weapons": [{"id": "su_rbk_500_ptab", "name": "RBK-500-PTAB", "count": 1}],
+            "mass_kg": 427.0,
+            "cd0Delta": 0.002156
+          },
+          {
+            "id": "rbk_500_ao_2_5rtm_x2",
+            "name": "2× RBK-500",
+            "roles": ["bomb"],
+            "weapons": [{"id": "su_rbk_500_ao_2_5rtm", "name": "RBK-500", "count": 2}],
+            "mass_kg": 1008.0,
+            "cd0Delta": 0.004311
+          },
+          {
+            "id": "rbk_500_ptab_x2",
+            "name": "2× RBK-500-PTAB",
+            "roles": ["bomb"],
+            "weapons": [{"id": "su_rbk_500_ptab", "name": "RBK-500-PTAB", "count": 2}],
+            "mass_kg": 854.0,
+            "cd0Delta": 0.004311
           },
           {
             "id": "zb_500",
@@ -706,6 +768,14 @@
             "weapons": [{"id": "su_zb_500", "name": "ZB-500", "count": 1}],
             "mass_kg": 374.0,
             "cd0Delta": 0.001556
+          },
+          {
+            "id": "kab_500kr",
+            "name": "KAB-500Kr-E",
+            "roles": ["bomb"],
+            "weapons": [{"id": "su_kab_500kr_e", "name": "KAB-500Kr-E", "count": 1}],
+            "mass_kg": 520.0,
+            "cd0Delta": 0.000556
           },
           {
             "id": "kh_29td_slot4",
@@ -957,12 +1027,36 @@
             "cd0Delta": 0.004311
           },
           {
-            "id": "kab_500kr",
-            "name": "KAB-500Kr-E",
+            "id": "rbk_500_ao_2_5rtm",
+            "name": "RBK-500",
             "roles": ["bomb"],
-            "weapons": [{"id": "su_kab_500kr_e", "name": "KAB-500Kr-E", "count": 1}],
-            "mass_kg": 520.0,
-            "cd0Delta": 0.000556
+            "weapons": [{"id": "su_rbk_500_ao_2_5rtm", "name": "RBK-500", "count": 1}],
+            "mass_kg": 504.0,
+            "cd0Delta": 0.002156
+          },
+          {
+            "id": "rbk_500_ptab",
+            "name": "RBK-500-PTAB",
+            "roles": ["bomb"],
+            "weapons": [{"id": "su_rbk_500_ptab", "name": "RBK-500-PTAB", "count": 1}],
+            "mass_kg": 427.0,
+            "cd0Delta": 0.002156
+          },
+          {
+            "id": "rbk_500_ao_2_5rtm_x2",
+            "name": "2× RBK-500",
+            "roles": ["bomb"],
+            "weapons": [{"id": "su_rbk_500_ao_2_5rtm", "name": "RBK-500", "count": 2}],
+            "mass_kg": 1008.0,
+            "cd0Delta": 0.004311
+          },
+          {
+            "id": "rbk_500_ptab_x2",
+            "name": "2× RBK-500-PTAB",
+            "roles": ["bomb"],
+            "weapons": [{"id": "su_rbk_500_ptab", "name": "RBK-500-PTAB", "count": 2}],
+            "mass_kg": 854.0,
+            "cd0Delta": 0.004311
           },
           {
             "id": "zb_500",
@@ -971,6 +1065,14 @@
             "weapons": [{"id": "su_zb_500", "name": "ZB-500", "count": 1}],
             "mass_kg": 374.0,
             "cd0Delta": 0.001556
+          },
+          {
+            "id": "kab_500kr",
+            "name": "KAB-500Kr-E",
+            "roles": ["bomb"],
+            "weapons": [{"id": "su_kab_500kr_e", "name": "KAB-500Kr-E", "count": 1}],
+            "mass_kg": 520.0,
+            "cd0Delta": 0.000556
           },
           {
             "id": "kh_29td_slot6",
@@ -1182,12 +1284,20 @@
             "cd0Delta": 0.002156
           },
           {
-            "id": "kab_500kr",
-            "name": "KAB-500Kr-E",
+            "id": "rbk_500_ao_2_5rtm",
+            "name": "RBK-500",
             "roles": ["bomb"],
-            "weapons": [{"id": "su_kab_500kr_e", "name": "KAB-500Kr-E", "count": 1}],
-            "mass_kg": 520.0,
-            "cd0Delta": 0.000556
+            "weapons": [{"id": "su_rbk_500_ao_2_5rtm", "name": "RBK-500", "count": 1}],
+            "mass_kg": 504.0,
+            "cd0Delta": 0.002156
+          },
+          {
+            "id": "rbk_500_ptab",
+            "name": "RBK-500-PTAB",
+            "roles": ["bomb"],
+            "weapons": [{"id": "su_rbk_500_ptab", "name": "RBK-500-PTAB", "count": 1}],
+            "mass_kg": 427.0,
+            "cd0Delta": 0.002156
           },
           {
             "id": "zb_500",
@@ -1196,6 +1306,14 @@
             "weapons": [{"id": "su_zb_500", "name": "ZB-500", "count": 1}],
             "mass_kg": 374.0,
             "cd0Delta": 0.001556
+          },
+          {
+            "id": "kab_500kr",
+            "name": "KAB-500Kr-E",
+            "roles": ["bomb"],
+            "weapons": [{"id": "su_kab_500kr_e", "name": "KAB-500Kr-E", "count": 1}],
+            "mass_kg": 520.0,
+            "cd0Delta": 0.000556
           },
           {
             "id": "kh_29td_slot7",

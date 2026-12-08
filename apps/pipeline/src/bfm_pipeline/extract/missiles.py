@@ -50,6 +50,10 @@ class MissileAero(BaseModel):
     wingAreaMult: float
     finsAoa_rad: float
     finsLatAccel: float
+    #: True when the file has no `finsLatAccel` (some missiles from 2.62 on) and `finsLatAccel`
+    #: is the missile's G cap (`loadFactorMax`) instead: in files that have both, it is a median
+    #: 1.03x the cap.
+    liftEstimated: bool | None = None
     cyK: float | None = None
     cyMaxAoa: float | None = None
     cyMach: MachTable | None = None
@@ -67,7 +71,7 @@ class Guidance(BaseModel):
     seeker: Seeker
     inertial: bool
     datalink: bool
-    #: Straight flight after launch before the autopilot steers (`guidanceAutopilot.timeOut`).
+    #: Straight flight after launch before the autopilot steers (`selfHomingAutopilot.timeOut`).
     straightFlight_s: float
     #: How long guidance works (`guidance.workTime`); the missile flies on unguided after.
     workTime_s: float
@@ -172,7 +176,10 @@ def _seeker(r: dict[str, Any]) -> Seeker:
         case 'optical':
             return 'ir'
         case 'radar':
-            return 'arh' if r['guidance'].get('radarSeeker', {}).get('active') else 'sarh'
+            # `active: true` until 2.59; `semiActive: false` from 2.62.
+            seeker = r['guidance'].get('radarSeeker', {})
+            active = not seeker['semiActive'] if 'semiActive' in seeker else seeker.get('active')
+            return 'arh' if active else 'sarh'
         case other:
             raise ExtractionError(f'guidance type {other!r} is not an air-to-air seeker')
 
@@ -216,7 +223,8 @@ def _tables(g: dict[str, Any]) -> list[LaunchTable]:
 def extract_missile(stem: str, rocket: dict[str, Any], name: str) -> Missile:
     r = rocket
     g = r.get('guidance', {})
-    ap = g.get('guidanceAutopilot', {})
+    # `guidanceAutopilot` until 2.59; `selfHomingAutopilot` from 2.62, with the same fields.
+    ap = g.get('selfHomingAutopilot') or g.get('guidanceAutopilot', {})
     try:
         loft = (
             Loft(
@@ -240,7 +248,8 @@ def extract_missile(stem: str, rocket: dict[str, Any], name: str) -> Missile:
                 cxK=r['CxK'],
                 wingAreaMult=r['wingAreaMult'],
                 finsAoa_rad=r['finsAoaHor'],
-                finsLatAccel=r['finsLatAccel'],
+                finsLatAccel=r.get('finsLatAccel', r['loadFactorMax']),
+                liftEstimated=True if 'finsLatAccel' not in r else None,
                 cyK=r.get('CyK'),
                 cyMaxAoa=r.get('CyMaxAoA'),
                 cyMach=_cy_mach(r.get('CyMachMult')),
