@@ -1,0 +1,71 @@
+{
+  "id": "fr_matra_super_530d",
+  "name": "Matra Super 530D",
+  "aliases": ["fr_matra_super_530d_default"],
+  "mass_kg": 270.0,
+  "caliber_m": 0.263,
+  "length_m": 3.8,
+  "motor": [
+    {"start_s": 0.0, "duration_s": 2.0, "thrust_N": 38700.0, "massLost_kg": 36.0},
+    {"start_s": 2.0, "duration_s": 8.0, "thrust_N": 16800.0, "massLost_kg": 62.5}
+  ],
+  "aero": {"cxK": 1.8, "wingAreaMult": 1.4, "finsAoa_rad": 0.25, "finsLatAccel": 36.8},
+  "maxSpeed_ms": 2000.0,
+  "timeLife_s": 55.0,
+  "maxDistance_m": 40000.0,
+  "guidance": {
+    "seeker": "sarh",
+    "inertial": false,
+    "datalink": false,
+    "straightFlight_s": 0.0,
+    "workTime_s": 100.0,
+    "navigationGain": 4.0,
+    "maxG": 30.0
+  },
+  "launchTables": [
+    {
+      "altitude_m": 1000.0,
+      "cases": [
+        {"launchMach": 0.9, "targetMach": 0.9, "range_m": 5267.33, "time_s": 17.4166},
+        {"launchMach": 0.9, "targetMach": -0.9, "range_m": 26107.8, "time_s": 35.0088},
+        {"launchMach": 1.2, "targetMach": 0.9, "range_m": 6103.52, "time_s": 17.8125},
+        {"launchMach": 1.2, "targetMach": -0.9, "range_m": 27490.2, "time_s": 36.0001}
+      ]
+    },
+    {
+      "altitude_m": 5000.0,
+      "cases": [
+        {"launchMach": 0.9, "targetMach": 0.9, "range_m": 8462.52, "time_s": 24.3925},
+        {"launchMach": 0.9, "targetMach": -0.9, "range_m": 33728.0, "time_s": 43.7705},
+        {"launchMach": 1.2, "targetMach": 0.9, "range_m": 9603.88, "time_s": 25.0658},
+        {"launchMach": 1.2, "targetMach": -0.9, "range_m": 35403.4, "time_s": 44.7245}
+      ]
+    },
+    {
+      "altitude_m": 10000.0,
+      "cases": [
+        {"launchMach": 0.9, "targetMach": 0.9, "range_m": 15908.8, "time_s": 41.2168},
+        {"launchMach": 0.9, "targetMach": -0.9, "range_m": 45654.3, "time_s": 54.0199},
+        {"launchMach": 1.2, "targetMach": 0.9, "range_m": 17752.1, "time_s": 42.5953},
+        {"launchMach": 1.2, "targetMach": -0.9, "range_m": 48034.7, "time_s": 55.0}
+      ]
+    },
+    {
+      "altitude_m": 15000.0,
+      "cases": [
+        {"launchMach": 0.9, "targetMach": 0.9, "range_m": 27774.0, "time_s": 55.0106},
+        {"launchMach": 0.9, "targetMach": -0.9, "range_m": 56320.6, "time_s": 55.0166},
+        {"launchMach": 1.2, "targetMach": 0.9, "range_m": 30517.6, "time_s": 55.0},
+        {"launchMach": 1.2, "targetMach": -0.9, "range_m": 59094.6, "time_s": 55.0179}
+      ]
+    }
+  ],
+  "source": "datamine",
+  "gamePatch": "2.59.0.65",
+  "provenance": {
+    "datamineRef": "2.59.0.65",
+    "commit": "95071962947ba68093e0cbdca0dacc743e1ec176",
+    "validated": false
+  },
+  "notes": "Generated from the War Thunder datamine (2.59.0.65) by apps/pipeline; do not edit by hand. Launch tables are the game's own; the flyout drag model is not yet fitted to them. See docs/plans/missile-flyouts.md."
+}

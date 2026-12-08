@@ -7,11 +7,19 @@ from typing import Annotated
 import typer
 
 from .blkx import get_path
-from .config import AIRCRAFT_DIR, CACHE_DIR, DATA_DIR, FLIGHTS_DIR, SCRATCH_DIR, load_config
+from .config import (
+    AIRCRAFT_DIR,
+    CACHE_DIR,
+    DATA_DIR,
+    FLIGHTS_DIR,
+    MISSILES_DIR,
+    SCRATCH_DIR,
+    load_config,
+)
 from .datamine import Datamine
 from .extract import extract_all
 from .fetch import Checkout, DatamineError, fetch, open_checkout
-from .output import write_aircraft
+from .output import write_aircraft, write_missiles
 from .report import write_extraction, write_roster
 from .roster import build_roster
 from .telemetry.analysis import analyse_run, load_run, summarise
@@ -72,21 +80,30 @@ def extract(
     out: Annotated[Path, typer.Option(help='Folder for the EXTRACTION.md report.')] = DATA_DIR,
     scratch: Annotated[Path, typer.Option(help='Folder for extraction.json.')] = SCRATCH_DIR,
     aircraft: Annotated[Path, typer.Option(help='Folder for the aircraft files.')] = AIRCRAFT_DIR,
+    missiles: Annotated[Path, typer.Option(help='Folder for the missile files.')] = MISSILES_DIR,
 ) -> None:
-    """Extract every roster aircraft: EXTRACTION.md and the dashboard's aircraft files."""
+    """Extract every roster aircraft and the missiles they carry: EXTRACTION.md and the
+    dashboard's aircraft and missile files."""
     checkout = _checkout(ref, datamine)
     dm = Datamine(checkout.path)
     config = load_config()
     result = extract_all(dm, build_roster(dm, config.roster, checkout.provenance))
     report = write_extraction(result, out, scratch)
     files = write_aircraft(result, aircraft, set(config.validation.validated))
-    typer.echo(f'{len(result.aircraft)} aircraft extracted, {len(result.failures)} failed')
+    missile_files = write_missiles(result, missiles)
     typer.echo(
-        f'wrote {report}, {scratch / "extraction.json"} and {len(files)} files in {aircraft}'
+        f'{len(result.aircraft)} aircraft extracted, {len(result.failures)} failed; '
+        f'{len(result.missiles)} missiles, {len(result.missile_failures)} failed'
+    )
+    typer.echo(
+        f'wrote {report}, {scratch / "extraction.json"}, {len(files)} files in {aircraft} and '
+        f'{len(missile_files)} in {missiles}'
     )
     for failure in result.failures:
         typer.secho(f'  {failure.entry_id}: {failure.error}', fg='red', err=True)
-    if result.failures:
+    for failure in result.missile_failures:
+        typer.secho(f'  {failure.id}: {failure.error}', fg='red', err=True)
+    if result.failures or result.missile_failures:
         raise typer.Exit(1)
 
 

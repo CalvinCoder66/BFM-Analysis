@@ -1,5 +1,6 @@
-"""The committed aircraft files: valid against the pipeline's model of the frontend schema,
-written exactly as the pipeline renders them, and starting on an air-to-air loadout."""
+"""The committed aircraft and missile files: valid against the pipeline's model of the frontend
+schemas, written exactly as the pipeline renders them, aircraft starting on an air-to-air loadout
+and every missile carried by one."""
 
 import json
 from pathlib import Path
@@ -7,14 +8,16 @@ from pathlib import Path
 import pytest
 from test_extract_loadouts import extract
 
-from bfm_pipeline.config import AIRCRAFT_DIR
-from bfm_pipeline.output import AircraftFile, ordered_loadouts, render
+from bfm_pipeline.config import AIRCRAFT_DIR, MISSILES_DIR
+from bfm_pipeline.output import AircraftFile, MissileFile, ordered_loadouts, render, render_missile
 
 FILES = sorted(
     p
     for p in AIRCRAFT_DIR.glob('*.json')
     if json.loads(p.read_text(encoding='utf-8')).get('source') == 'datamine'
 )
+
+MISSILE_FILES = sorted(MISSILES_DIR.glob('*.json'))
 
 
 def test_every_roster_aircraft_has_a_file() -> None:
@@ -46,3 +49,24 @@ def test_the_first_loadout_is_the_games_first_air_to_air_load() -> None:
     # air-to-air one, so the dashboard starts there, then clean, then the rest.
     order = [lo.id for lo in ordered_loadouts(extract())]
     assert order == ['f_14d_aim_54c', 'clean', 'f_14d_default']
+
+
+@pytest.mark.parametrize('path', MISSILE_FILES, ids=lambda p: p.stem)
+def test_missile_file_validates_and_matches_the_renderer(path: Path) -> None:
+    text = path.read_text(encoding='utf-8')
+    assert render_missile(MissileFile.model_validate_json(text)) == text
+
+
+def test_every_missile_file_is_carried_and_the_typhoons_missiles_have_files() -> None:
+    carried = {
+        w['id']
+        for p in FILES
+        for slot in (json.loads(p.read_text(encoding='utf-8')).get('stores') or {})['slots']
+        for preset in slot['presets']
+        for w in preset['weapons']
+    }
+    missiles = [MissileFile.model_validate_json(p.read_text()) for p in MISSILE_FILES]
+    names = {stem: m.name for m in missiles for stem in [m.id, *m.aliases]}
+    assert set(names) <= carried
+    assert names['us_aim_120c_5'] == 'AIM-120C-5'
+    assert names['us_aim9m_sidewinder_default'] == 'AIM-9M'

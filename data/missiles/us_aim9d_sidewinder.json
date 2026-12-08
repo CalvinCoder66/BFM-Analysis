@@ -1,0 +1,31 @@
+{
+  "id": "us_aim9d_sidewinder",
+  "name": "AIM-9D",
+  "aliases": ["us_aim9d_sidewinder_default"],
+  "mass_kg": 88.45,
+  "caliber_m": 0.127,
+  "length_m": 3.0,
+  "motor": [{"start_s": 0.0, "duration_s": 5.0, "thrust_N": 11000.0, "massLost_kg": 32.65}],
+  "aero": {"cxK": 3.4, "wingAreaMult": 1.4, "finsAoa_rad": 0.17, "finsLatAccel": 19.8},
+  "maxSpeed_ms": 2000.0,
+  "timeLife_s": 60.0,
+  "maxDistance_m": 18000.0,
+  "guidance": {
+    "seeker": "ir",
+    "inertial": false,
+    "datalink": false,
+    "straightFlight_s": 0.4,
+    "workTime_s": 20.0,
+    "navigationGain": 4.0,
+    "maxG": 18.0
+  },
+  "launchTables": [],
+  "source": "datamine",
+  "gamePatch": "2.59.0.65",
+  "provenance": {
+    "datamineRef": "2.59.0.65",
+    "commit": "95071962947ba68093e0cbdca0dacc743e1ec176",
+    "validated": false
+  },
+  "notes": "Generated from the War Thunder datamine (2.59.0.65) by apps/pipeline; do not edit by hand. Launch tables are the game's own; the flyout drag model is not yet fitted to them. See docs/plans/missile-flyouts.md."
+}

@@ -12,6 +12,7 @@
       "!bun.lock",
       "!data/roster.json",
       "!data/aircraft",
+      "!data/missiles",
       "!AGENTS.md",
       "!CLAUDE.md",
       "!.amp/plugins/rulesync-hooks.ts",
