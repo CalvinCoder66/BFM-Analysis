@@ -160,6 +160,21 @@ export function tableCheck(missile: Missile, shots: Shots) {
   };
 }
 
+/**
+ * Infrared missiles in the shot launched beyond their seeker's lock range, so flying unguided,
+ * grouped by lock range: e.g. AIM-9L and AIM-9M at 11 km.
+ */
+export function beyondLock(shots: Shots): { lockRange_m: number; names: string[] }[] {
+  const slant = Math.hypot(shots.target.range_m, shots.target.altitudeDelta_m);
+  const groups = new Map<number, string[]>();
+  for (const { missile } of shots.shots) {
+    const lock = missile.guidance.lockRange_m;
+    if (lock !== undefined && slant > lock)
+      groups.set(lock, [...(groups.get(lock) ?? []), missile.name]);
+  }
+  return [...groups].map(([lockRange_m, names]) => ({ lockRange_m, names }));
+}
+
 export const MISS_REASONS = {
   timeLife: 'runs out of time',
   cannotClose: 'can no longer close',
