@@ -5,13 +5,13 @@
   "br": 13.0,
   "variants": [{"id": "sea_harrier_fa2", "name": "Sea Harrier FA 2", "nation": "Britain", "br": 13.0}],
   "source": "datamine",
-  "gamePatch": "2.59.0.65",
+  "gamePatch": "2.62.0.27",
   "provenance": {
-    "datamineRef": "2.59.0.65",
-    "commit": "95071962947ba68093e0cbdca0dacc743e1ec176",
+    "datamineRef": "2.62.0.27",
+    "commit": "5359b9a676cdc6ac6b055a26423a4291d198210b",
     "validated": false
   },
-  "notes": "Generated from the War Thunder datamine (2.59.0.65) by apps/pipeline; do not edit by hand. Lift and drag follow the polar reduction fitted to the Typhoon FGR.4 (the Gripen C makes about 22% more lift than it predicts); store drag is unvalidated. See docs/FINDINGS.md.",
+  "notes": "Generated from the War Thunder datamine (2.62.0.27) by apps/pipeline; do not edit by hand. Lift and drag follow the polar reduction fitted to the Typhoon FGR.4 (the Gripen C makes about 22% more lift than it predicts); store drag is unvalidated. See docs/FINDINGS.md.",
   "wingArea_m2": 18.6,
   "emptyMass_kg": 6413.4,
   "internalFuel_kg": 2293.0,
@@ -209,6 +209,19 @@
       }
     },
     {
+      "id": "sea_harrier_fa2_bomb_bl755",
+      "name": "5× BL755",
+      "mass_kg": 1360.0,
+      "cd0Delta": 0.026075,
+      "selection": {
+        "1": "bl755_slot1",
+        "2": "bl755_slot2",
+        "4": "bl755_slot4",
+        "6": "bl755_slot6",
+        "7": "bl755_slot7"
+      }
+    },
+    {
       "id": "sea_harrier_fa2_bomb_1000lbs_n117",
       "name": "5× 1000 lb Mk.13 No.117",
       "mass_kg": 2430.0,
@@ -234,6 +247,13 @@
       "mass_kg": 1944.0,
       "cd0Delta": 0.009032,
       "selection": {"2": "1000lbs_x2_left_wing_slot2", "6": "1000lbs_x2_right_wing_slot6"}
+    },
+    {
+      "id": "sea_harrier_fa2_bomb_bl755_dlt",
+      "name": "4× BL755",
+      "mass_kg": 1088.0,
+      "cd0Delta": 0.02086,
+      "selection": {"2": "bl755_x2_left_wing_slot2", "6": "bl755_x2_right_wing_slot6"}
     },
     {
       "id": "sea_harrier_fa2_bomb_1000lbs_n117_dlt",
@@ -387,6 +407,14 @@
             "cd0Delta": 0.002258
           },
           {
+            "id": "bl755_slot1",
+            "name": "BL755",
+            "roles": ["bomb"],
+            "weapons": [{"id": "uk_600lb_bl755", "name": "BL755", "count": 1}],
+            "mass_kg": 272.0,
+            "cd0Delta": 0.005215
+          },
+          {
             "id": "1000lbs_n117_slot1",
             "name": "1000 lb Mk.13 No.117",
             "roles": ["bomb"],
@@ -458,12 +486,28 @@
             "cd0Delta": 0.002258
           },
           {
+            "id": "bl755_slot2",
+            "name": "BL755",
+            "roles": ["bomb"],
+            "weapons": [{"id": "uk_600lb_bl755", "name": "BL755", "count": 1}],
+            "mass_kg": 272.0,
+            "cd0Delta": 0.005215
+          },
+          {
             "id": "1000lbs_x2_left_wing_slot2",
             "name": "2× 1000 lb M.C. Mk.13",
             "roles": ["bomb"],
             "weapons": [{"id": "uk_1000lbs_gp", "name": "1000 lb M.C. Mk.13", "count": 2}],
             "mass_kg": 972.0,
             "cd0Delta": 0.004516
+          },
+          {
+            "id": "bl755_x2_left_wing_slot2",
+            "name": "2× BL755",
+            "roles": ["bomb"],
+            "weapons": [{"id": "uk_600lb_bl755", "name": "BL755", "count": 2}],
+            "mass_kg": 544.0,
+            "cd0Delta": 0.01043
           },
           {
             "id": "1000lbs_n117_slot2",
@@ -526,6 +570,14 @@
             "weapons": [{"id": "uk_1000lbs_gp", "name": "1000 lb M.C. Mk.13", "count": 1}],
             "mass_kg": 486.0,
             "cd0Delta": 0.002258
+          },
+          {
+            "id": "bl755_slot4",
+            "name": "BL755",
+            "roles": ["bomb"],
+            "weapons": [{"id": "uk_600lb_bl755", "name": "BL755", "count": 1}],
+            "mass_kg": 272.0,
+            "cd0Delta": 0.005215
           },
           {
             "id": "1000lbs_n117_slot4",
@@ -622,12 +674,28 @@
             "cd0Delta": 0.002258
           },
           {
+            "id": "bl755_slot6",
+            "name": "BL755",
+            "roles": ["bomb"],
+            "weapons": [{"id": "uk_600lb_bl755", "name": "BL755", "count": 1}],
+            "mass_kg": 272.0,
+            "cd0Delta": 0.005215
+          },
+          {
             "id": "1000lbs_x2_right_wing_slot6",
             "name": "2× 1000 lb M.C. Mk.13",
             "roles": ["bomb"],
             "weapons": [{"id": "uk_1000lbs_gp", "name": "1000 lb M.C. Mk.13", "count": 2}],
             "mass_kg": 972.0,
             "cd0Delta": 0.004516
+          },
+          {
+            "id": "bl755_x2_right_wing_slot6",
+            "name": "2× BL755",
+            "roles": ["bomb"],
+            "weapons": [{"id": "uk_600lb_bl755", "name": "BL755", "count": 2}],
+            "mass_kg": 544.0,
+            "cd0Delta": 0.01043
           },
           {
             "id": "1000lbs_n117_slot6",
@@ -782,6 +850,14 @@
             "weapons": [{"id": "uk_1000lbs_gp", "name": "1000 lb M.C. Mk.13", "count": 1}],
             "mass_kg": 486.0,
             "cd0Delta": 0.002258
+          },
+          {
+            "id": "bl755_slot7",
+            "name": "BL755",
+            "roles": ["bomb"],
+            "weapons": [{"id": "uk_600lb_bl755", "name": "BL755", "count": 1}],
+            "mass_kg": 272.0,
+            "cd0Delta": 0.005215
           },
           {
             "id": "1000lbs_n117_slot7",

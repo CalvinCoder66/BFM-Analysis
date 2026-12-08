@@ -5,13 +5,13 @@
   "br": 13.0,
   "variants": [{"id": "jh_7a2", "name": "JH-7A2 Flying Leopard", "nation": "China", "br": 13.0}],
   "source": "datamine",
-  "gamePatch": "2.59.0.65",
+  "gamePatch": "2.62.0.27",
   "provenance": {
-    "datamineRef": "2.59.0.65",
-    "commit": "95071962947ba68093e0cbdca0dacc743e1ec176",
+    "datamineRef": "2.62.0.27",
+    "commit": "5359b9a676cdc6ac6b055a26423a4291d198210b",
     "validated": false
   },
-  "notes": "Generated from the War Thunder datamine (2.59.0.65) by apps/pipeline; do not edit by hand. Lift and drag follow the polar reduction fitted to the Typhoon FGR.4 (the Gripen C makes about 22% more lift than it predicts); store drag is unvalidated. See docs/FINDINGS.md.",
+  "notes": "Generated from the War Thunder datamine (2.62.0.27) by apps/pipeline; do not edit by hand. Lift and drag follow the polar reduction fitted to the Typhoon FGR.4 (the Gripen C makes about 22% more lift than it predicts); store drag is unvalidated. See docs/FINDINGS.md.",
   "wingArea_m2": 51.9,
   "emptyMass_kg": 14983.8,
   "internalFuel_kg": 6510.0,
@@ -131,8 +131,8 @@
     },
     {
       "id": "jh_7a2_type130_rockets",
-      "name": "16× Type 130-2",
-      "mass_kg": 940.8,
+      "name": "16× Type 130-1",
+      "mass_kg": 936.4,
       "cd0Delta": 0.000384,
       "selection": {"4": "hf14_slot4", "5": "hf14_slot5", "8": "hf14_slot8", "9": "hf14_slot9"}
     },
@@ -190,6 +190,18 @@
         "8": "250_4_x6_slot8",
         "9": "250_4_x4_slot9",
         "11": "250_4_slot11"
+      }
+    },
+    {
+      "id": "jh_7a2_bomb250_3_cluster",
+      "name": "8× 250-3",
+      "mass_kg": 2216.0,
+      "cd0Delta": 0.014952,
+      "selection": {
+        "4": "250_3_cluster_x2_slot4",
+        "5": "250_3_cluster_x2_slot5",
+        "8": "250_3_cluster_x2_slot8",
+        "9": "250_3_cluster_x2_slot9"
       }
     },
     {
@@ -517,10 +529,10 @@
           },
           {
             "id": "hf14_slot4",
-            "name": "4× Type 130-2",
+            "name": "4× Type 130-1",
             "roles": ["rocket"],
-            "weapons": [{"id": "cn_type130_ap", "name": "Type 130-2", "count": 4}],
-            "mass_kg": 235.2,
+            "weapons": [{"id": "cn_type130_ap", "name": "Type 130-1", "count": 4}],
+            "mass_kg": 234.1,
             "cd0Delta": 9.6e-05
           },
           {
@@ -628,6 +640,14 @@
             "cd0Delta": 0.003738
           },
           {
+            "id": "250_3_cluster_x2_slot4",
+            "name": "2× 250-3",
+            "roles": ["bomb"],
+            "weapons": [{"id": "cn_250_3_cluster", "name": "250-3", "count": 2}],
+            "mass_kg": 554.0,
+            "cd0Delta": 0.003738
+          },
+          {
             "id": "ls250_slot4",
             "name": "GB250",
             "roles": ["bomb"],
@@ -705,10 +725,10 @@
           },
           {
             "id": "hf14_slot5",
-            "name": "4× Type 130-2",
+            "name": "4× Type 130-1",
             "roles": ["rocket"],
-            "weapons": [{"id": "cn_type130_ap", "name": "Type 130-2", "count": 4}],
-            "mass_kg": 235.2,
+            "weapons": [{"id": "cn_type130_ap", "name": "Type 130-1", "count": 4}],
+            "mass_kg": 234.1,
             "cd0Delta": 9.6e-05
           },
           {
@@ -816,6 +836,14 @@
             "cd0Delta": 0.003738
           },
           {
+            "id": "250_3_cluster_x2_slot5",
+            "name": "2× 250-3",
+            "roles": ["bomb"],
+            "weapons": [{"id": "cn_250_3_cluster", "name": "250-3", "count": 2}],
+            "mass_kg": 554.0,
+            "cd0Delta": 0.003738
+          },
+          {
             "id": "ls250_slot5",
             "name": "GB250",
             "roles": ["bomb"],
@@ -914,10 +942,10 @@
           },
           {
             "id": "hf14_slot8",
-            "name": "4× Type 130-2",
+            "name": "4× Type 130-1",
             "roles": ["rocket"],
-            "weapons": [{"id": "cn_type130_ap", "name": "Type 130-2", "count": 4}],
-            "mass_kg": 235.2,
+            "weapons": [{"id": "cn_type130_ap", "name": "Type 130-1", "count": 4}],
+            "mass_kg": 234.1,
             "cd0Delta": 9.6e-05
           },
           {
@@ -1025,6 +1053,14 @@
             "cd0Delta": 0.003738
           },
           {
+            "id": "250_3_cluster_x2_slot8",
+            "name": "2× 250-3",
+            "roles": ["bomb"],
+            "weapons": [{"id": "cn_250_3_cluster", "name": "250-3", "count": 2}],
+            "mass_kg": 554.0,
+            "cd0Delta": 0.003738
+          },
+          {
             "id": "ls250_slot8",
             "name": "GB250",
             "roles": ["bomb"],
@@ -1092,10 +1128,10 @@
           },
           {
             "id": "hf14_slot9",
-            "name": "4× Type 130-2",
+            "name": "4× Type 130-1",
             "roles": ["rocket"],
-            "weapons": [{"id": "cn_type130_ap", "name": "Type 130-2", "count": 4}],
-            "mass_kg": 235.2,
+            "weapons": [{"id": "cn_type130_ap", "name": "Type 130-1", "count": 4}],
+            "mass_kg": 234.1,
             "cd0Delta": 9.6e-05
           },
           {
@@ -1200,6 +1236,14 @@
             "roles": ["bomb"],
             "weapons": [{"id": "cn_gp_500_4", "name": "500-4", "count": 2}],
             "mass_kg": 1016.6,
+            "cd0Delta": 0.003738
+          },
+          {
+            "id": "250_3_cluster_x2_slot9",
+            "name": "2× 250-3",
+            "roles": ["bomb"],
+            "weapons": [{"id": "cn_250_3_cluster", "name": "250-3", "count": 2}],
+            "mass_kg": 554.0,
             "cd0Delta": 0.003738
           },
           {

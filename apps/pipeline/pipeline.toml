@@ -4,7 +4,7 @@
 [source]
 repo = "https://github.com/gszabi99/War-Thunder-Datamine.git"
 # A game-version tag in the datamine repo. Pin a tag, never a branch, so output is reproducible.
-ref = "2.59.0.65"
+ref = "2.62.0.27"
 
 [roster]
 # Realistic Battles battle-rating range (inclusive). BR = 1.0 + economicRankHistorical / 3.

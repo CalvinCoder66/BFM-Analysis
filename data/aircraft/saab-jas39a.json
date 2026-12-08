@@ -5,13 +5,13 @@
   "br": 13.0,
   "variants": [{"id": "saab_jas39a", "name": "JAS39A Gripen", "nation": "Sweden", "br": 13.0}],
   "source": "datamine",
-  "gamePatch": "2.59.0.65",
+  "gamePatch": "2.62.0.27",
   "provenance": {
-    "datamineRef": "2.59.0.65",
-    "commit": "95071962947ba68093e0cbdca0dacc743e1ec176",
+    "datamineRef": "2.62.0.27",
+    "commit": "5359b9a676cdc6ac6b055a26423a4291d198210b",
     "validated": false
   },
-  "notes": "Generated from the War Thunder datamine (2.59.0.65) by apps/pipeline; do not edit by hand. Lift and drag follow the polar reduction fitted to the Typhoon FGR.4 (the Gripen C makes about 22% more lift than it predicts); store drag is unvalidated. See docs/FINDINGS.md.",
+  "notes": "Generated from the War Thunder datamine (2.62.0.27) by apps/pipeline; do not edit by hand. Lift and drag follow the polar reduction fitted to the Typhoon FGR.4 (the Gripen C makes about 22% more lift than it predicts); store drag is unvalidated. See docs/FINDINGS.md.",
   "wingArea_m2": 30.0,
   "emptyMass_kg": 6976.2,
   "internalFuel_kg": 2340.0,
@@ -130,11 +130,25 @@
       "selection": {"2": "rb71_default", "3": "rb71", "6": "rb71", "7": "rb71_default"}
     },
     {
+      "id": "saab_jas39a_rockets_rb_99",
+      "name": "4× RB 99",
+      "mass_kg": 626.0,
+      "cd0Delta": 0.0024,
+      "selection": {"2": "rb99", "3": "rb99", "6": "rb99", "7": "rb99"}
+    },
+    {
       "id": "saab_jas39a_bol",
       "name": "4× Flares/Chaff (BOL)",
       "mass_kg": 105.6,
       "cd0Delta": 8e-06,
       "selection": {"2": "bol_pod", "3": "bol_pod", "6": "bol_pod", "7": "bol_pod"}
+    },
+    {
+      "id": "saab_jas39a_rockets_rb_99_bol",
+      "name": "4× Flares/Chaff (BOL), 4× RB 99",
+      "mass_kg": 731.6,
+      "cd0Delta": 0.002408,
+      "selection": {"2": "rb99_bol", "3": "rb99_bol", "6": "rb99_bol", "7": "rb99_bol"}
     },
     {
       "id": "saab_jas39a_rocket_135mm_psrak_m70",
@@ -167,7 +181,7 @@
     {
       "id": "saab_jas39a_120kg_m71",
       "name": "16× m/71",
-      "mass_kg": 1920.0,
+      "mass_kg": 2420.0,
       "cd0Delta": 0.021332,
       "selection": {"2": "m71", "3": "m71", "6": "m71", "7": "m71"}
     },
@@ -181,7 +195,7 @@
     {
       "id": "saab_jas39a_120kg_sb_m71_retarded",
       "name": "16× m/71",
-      "mass_kg": 1920.0,
+      "mass_kg": 2420.0,
       "cd0Delta": 0.021332,
       "selection": {"2": "m71_retarded", "3": "m71_retarded", "6": "m71_retarded", "7": "m71_retarded"}
     },
@@ -323,6 +337,29 @@
             "cd0Delta": 0.0006
           },
           {
+            "id": "rb99",
+            "name": "RB 99",
+            "roles": ["aam"],
+            "weapons": [{"id": "swd_rb99", "name": "RB 99", "count": 1}],
+            "mass_kg": 156.5,
+            "cd0Delta": 0.0006
+          },
+          {
+            "id": "rb99_bol",
+            "name": "Flares/Chaff (BOL) + RB 99",
+            "roles": ["aam", "pod"],
+            "weapons": [
+              {
+                "id": "countermeasure_split_launcher_jet_bol",
+                "name": "Flares/Chaff (BOL)",
+                "count": 1
+              },
+              {"id": "swd_rb99", "name": "RB 99", "count": 1}
+            ],
+            "mass_kg": 182.9,
+            "cd0Delta": 0.000602
+          },
+          {
             "id": "m70b",
             "name": "6× m/70",
             "roles": ["rocket"],
@@ -351,7 +388,7 @@
             "name": "4× m/71",
             "roles": ["bomb"],
             "weapons": [{"id": "swd_120kg_sb_m71", "name": "m/71", "count": 4}],
-            "mass_kg": 480.0,
+            "mass_kg": 605.0,
             "cd0Delta": 0.005333
           },
           {
@@ -359,7 +396,7 @@
             "name": "4× m/71",
             "roles": ["bomb"],
             "weapons": [{"id": "swd_120kg_sb_m71_retarded", "name": "m/71", "count": 4}],
-            "mass_kg": 480.0,
+            "mass_kg": 605.0,
             "cd0Delta": 0.005333
           },
           {
@@ -472,6 +509,29 @@
             "cd0Delta": 0.0006
           },
           {
+            "id": "rb99",
+            "name": "RB 99",
+            "roles": ["aam"],
+            "weapons": [{"id": "swd_rb99", "name": "RB 99", "count": 1}],
+            "mass_kg": 156.5,
+            "cd0Delta": 0.0006
+          },
+          {
+            "id": "rb99_bol",
+            "name": "Flares/Chaff (BOL) + RB 99",
+            "roles": ["aam", "pod"],
+            "weapons": [
+              {
+                "id": "countermeasure_split_launcher_jet_bol",
+                "name": "Flares/Chaff (BOL)",
+                "count": 1
+              },
+              {"id": "swd_rb99", "name": "RB 99", "count": 1}
+            ],
+            "mass_kg": 182.9,
+            "cd0Delta": 0.000602
+          },
+          {
             "id": "m70b",
             "name": "6× m/70",
             "roles": ["rocket"],
@@ -508,7 +568,7 @@
             "name": "4× m/71",
             "roles": ["bomb"],
             "weapons": [{"id": "swd_120kg_sb_m71", "name": "m/71", "count": 4}],
-            "mass_kg": 480.0,
+            "mass_kg": 605.0,
             "cd0Delta": 0.005333
           },
           {
@@ -516,7 +576,7 @@
             "name": "4× m/71",
             "roles": ["bomb"],
             "weapons": [{"id": "swd_120kg_sb_m71_retarded", "name": "m/71", "count": 4}],
-            "mass_kg": 480.0,
+            "mass_kg": 605.0,
             "cd0Delta": 0.005333
           },
           {
@@ -688,6 +748,29 @@
             "cd0Delta": 0.0006
           },
           {
+            "id": "rb99",
+            "name": "RB 99",
+            "roles": ["aam"],
+            "weapons": [{"id": "swd_rb99", "name": "RB 99", "count": 1}],
+            "mass_kg": 156.5,
+            "cd0Delta": 0.0006
+          },
+          {
+            "id": "rb99_bol",
+            "name": "Flares/Chaff (BOL) + RB 99",
+            "roles": ["aam", "pod"],
+            "weapons": [
+              {
+                "id": "countermeasure_split_launcher_jet_bol",
+                "name": "Flares/Chaff (BOL)",
+                "count": 1
+              },
+              {"id": "swd_rb99", "name": "RB 99", "count": 1}
+            ],
+            "mass_kg": 182.9,
+            "cd0Delta": 0.000602
+          },
+          {
             "id": "m70b",
             "name": "6× m/70",
             "roles": ["rocket"],
@@ -724,7 +807,7 @@
             "name": "4× m/71",
             "roles": ["bomb"],
             "weapons": [{"id": "swd_120kg_sb_m71", "name": "m/71", "count": 4}],
-            "mass_kg": 480.0,
+            "mass_kg": 605.0,
             "cd0Delta": 0.005333
           },
           {
@@ -732,7 +815,7 @@
             "name": "4× m/71",
             "roles": ["bomb"],
             "weapons": [{"id": "swd_120kg_sb_m71_retarded", "name": "m/71", "count": 4}],
-            "mass_kg": 480.0,
+            "mass_kg": 605.0,
             "cd0Delta": 0.005333
           },
           {
@@ -873,6 +956,29 @@
             "cd0Delta": 0.0006
           },
           {
+            "id": "rb99",
+            "name": "RB 99",
+            "roles": ["aam"],
+            "weapons": [{"id": "swd_rb99", "name": "RB 99", "count": 1}],
+            "mass_kg": 156.5,
+            "cd0Delta": 0.0006
+          },
+          {
+            "id": "rb99_bol",
+            "name": "Flares/Chaff (BOL) + RB 99",
+            "roles": ["aam", "pod"],
+            "weapons": [
+              {
+                "id": "countermeasure_split_launcher_jet_bol",
+                "name": "Flares/Chaff (BOL)",
+                "count": 1
+              },
+              {"id": "swd_rb99", "name": "RB 99", "count": 1}
+            ],
+            "mass_kg": 182.9,
+            "cd0Delta": 0.000602
+          },
+          {
             "id": "m70b",
             "name": "6× m/70",
             "roles": ["rocket"],
@@ -901,7 +1007,7 @@
             "name": "4× m/71",
             "roles": ["bomb"],
             "weapons": [{"id": "swd_120kg_sb_m71", "name": "m/71", "count": 4}],
-            "mass_kg": 480.0,
+            "mass_kg": 605.0,
             "cd0Delta": 0.005333
           },
           {
@@ -909,7 +1015,7 @@
             "name": "4× m/71",
             "roles": ["bomb"],
             "weapons": [{"id": "swd_120kg_sb_m71_retarded", "name": "m/71", "count": 4}],
-            "mass_kg": 480.0,
+            "mass_kg": 605.0,
             "cd0Delta": 0.005333
           },
           {

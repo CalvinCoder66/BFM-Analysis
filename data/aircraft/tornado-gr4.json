@@ -5,13 +5,13 @@
   "br": 12.3,
   "variants": [{"id": "tornado_gr4", "name": "Tornado GR.4", "nation": "Britain", "br": 12.3}],
   "source": "datamine",
-  "gamePatch": "2.59.0.65",
+  "gamePatch": "2.62.0.27",
   "provenance": {
-    "datamineRef": "2.59.0.65",
-    "commit": "95071962947ba68093e0cbdca0dacc743e1ec176",
+    "datamineRef": "2.62.0.27",
+    "commit": "5359b9a676cdc6ac6b055a26423a4291d198210b",
     "validated": false
   },
-  "notes": "Generated from the War Thunder datamine (2.59.0.65) by apps/pipeline; do not edit by hand. Lift and drag follow the polar reduction fitted to the Typhoon FGR.4 (the Gripen C makes about 22% more lift than it predicts); store drag is unvalidated. See docs/FINDINGS.md.",
+  "notes": "Generated from the War Thunder datamine (2.62.0.27) by apps/pipeline; do not edit by hand. Lift and drag follow the polar reduction fitted to the Typhoon FGR.4 (the Gripen C makes about 22% more lift than it predicts); store drag is unvalidated. See docs/FINDINGS.md.",
   "wingArea_m2": 30.0,
   "emptyMass_kg": 14605.8,
   "internalFuel_kg": 5090.0,
@@ -164,7 +164,7 @@
     },
     {
       "id": "tornado_gr4_fr_mk13",
-      "name": "5× PW2 (Mk.13), 1× LITENING III",
+      "name": "5× PW2, 1× LITENING III",
       "mass_kg": 2940.5,
       "cd0Delta": 0.004552,
       "selection": {
@@ -243,6 +243,21 @@
       }
     },
     {
+      "id": "tornado_gr4_bl755",
+      "name": "7× BL755",
+      "mass_kg": 1904.0,
+      "cd0Delta": 0.022631,
+      "selection": {
+        "3": "bl755_slot3",
+        "5": "bl755_slot5",
+        "6": "bl755_slot6",
+        "7": "bl755_slot7",
+        "8": "bl755_slot8",
+        "9": "bl755_slot9",
+        "11": "bl755_slot11"
+      }
+    },
+    {
       "id": "tornado_gr4_1000lb_mk83",
       "name": "7× MK83 1000 lb",
       "mass_kg": 3127.6,
@@ -269,6 +284,20 @@
         "8": "1000lbs_x2_slot8",
         "9": "1000lbs_x2_slot9",
         "11": "1000lbs_x2_slot11"
+      }
+    },
+    {
+      "id": "tornado_gr4_bl755_tsc",
+      "name": "12× BL755",
+      "mass_kg": 3264.0,
+      "cd0Delta": 0.038802,
+      "selection": {
+        "3": "bl755_x2_slot3",
+        "5": "bl755_x2_slot5",
+        "6": "bl755_x2_slot6",
+        "8": "bl755_x2_slot8",
+        "9": "bl755_x2_slot9",
+        "11": "bl755_x2_slot11"
       }
     },
     {
@@ -467,6 +496,14 @@
             "cd0Delta": 0.0014
           },
           {
+            "id": "bl755_slot3",
+            "name": "BL755",
+            "roles": ["bomb"],
+            "weapons": [{"id": "uk_600lb_bl755", "name": "BL755", "count": 1}],
+            "mass_kg": 272.0,
+            "cd0Delta": 0.003233
+          },
+          {
             "id": "1000lbs_mk83_slot3",
             "name": "MK83 1000 lb",
             "roles": ["bomb"],
@@ -481,6 +518,14 @@
             "weapons": [{"id": "uk_1000lbs_gp", "name": "1000 lb M.C. Mk.13", "count": 2}],
             "mass_kg": 972.0,
             "cd0Delta": 0.0028
+          },
+          {
+            "id": "bl755_x2_slot3",
+            "name": "2× BL755",
+            "roles": ["bomb"],
+            "weapons": [{"id": "uk_600lb_bl755", "name": "BL755", "count": 2}],
+            "mass_kg": 544.0,
+            "cd0Delta": 0.006467
           },
           {
             "id": "1000lbs_mk83_x2_slot3",
@@ -508,9 +553,9 @@
           },
           {
             "id": "fr_mk13_slot3",
-            "name": "PW2 (Mk.13)",
+            "name": "PW2",
             "roles": ["bomb"],
-            "weapons": [{"id": "fr_mk13", "name": "PW2 (Mk.13)", "count": 1}],
+            "weapons": [{"id": "fr_mk13", "name": "PW2", "count": 1}],
             "mass_kg": 546.5,
             "cd0Delta": 0.000857,
             "requires": [{"slot": 5, "preset": "litening_slot5"}]
@@ -724,6 +769,14 @@
             "cd0Delta": 0.0014
           },
           {
+            "id": "bl755_slot5",
+            "name": "BL755",
+            "roles": ["bomb"],
+            "weapons": [{"id": "uk_600lb_bl755", "name": "BL755", "count": 1}],
+            "mass_kg": 272.0,
+            "cd0Delta": 0.003233
+          },
+          {
             "id": "1000lbs_mk83_slot5",
             "name": "MK83 1000 lb",
             "roles": ["bomb"],
@@ -738,6 +791,14 @@
             "weapons": [{"id": "uk_1000lbs_gp", "name": "1000 lb M.C. Mk.13", "count": 2}],
             "mass_kg": 972.0,
             "cd0Delta": 0.0028
+          },
+          {
+            "id": "bl755_x2_slot5",
+            "name": "2× BL755",
+            "roles": ["bomb"],
+            "weapons": [{"id": "uk_600lb_bl755", "name": "BL755", "count": 2}],
+            "mass_kg": 544.0,
+            "cd0Delta": 0.006467
           },
           {
             "id": "1000lbs_n117_slot5",
@@ -778,7 +839,9 @@
               {"slot": 6, "preset": "1000lbs_x2_n117_slot6"},
               {"slot": 6, "preset": "1000lbs_n117_slot6"},
               {"slot": 6, "preset": "1000lbs_mk83_x2_slot6"},
+              {"slot": 6, "preset": "bl755_x2_slot6"},
               {"slot": 6, "preset": "1000lbs_default_slot6"},
+              {"slot": 6, "preset": "bl755_slot6"},
               {"slot": 6, "preset": "1000lbs_mk83_slot6"},
               {"slot": 6, "preset": "1000lbs_x2_slot6"},
               {"slot": 9, "preset": "pgm_2000_slot9"},
@@ -804,7 +867,9 @@
               {"slot": 6, "preset": "1000lbs_x2_n117_slot6"},
               {"slot": 6, "preset": "1000lbs_n117_slot6"},
               {"slot": 6, "preset": "1000lbs_mk83_x2_slot6"},
+              {"slot": 6, "preset": "bl755_x2_slot6"},
               {"slot": 6, "preset": "1000lbs_default_slot6"},
+              {"slot": 6, "preset": "bl755_slot6"},
               {"slot": 6, "preset": "1000lbs_mk83_slot6"},
               {"slot": 6, "preset": "1000lbs_x2_slot6"},
               {"slot": 7, "preset": "fr_mk13_slot7"},
@@ -862,6 +927,14 @@
             "cd0Delta": 0.0014
           },
           {
+            "id": "bl755_slot6",
+            "name": "BL755",
+            "roles": ["bomb"],
+            "weapons": [{"id": "uk_600lb_bl755", "name": "BL755", "count": 1}],
+            "mass_kg": 272.0,
+            "cd0Delta": 0.003233
+          },
+          {
             "id": "1000lbs_mk83_slot6",
             "name": "MK83 1000 lb",
             "roles": ["bomb"],
@@ -876,6 +949,14 @@
             "weapons": [{"id": "uk_1000lbs_gp", "name": "1000 lb M.C. Mk.13", "count": 2}],
             "mass_kg": 972.0,
             "cd0Delta": 0.0028
+          },
+          {
+            "id": "bl755_x2_slot6",
+            "name": "2× BL755",
+            "roles": ["bomb"],
+            "weapons": [{"id": "uk_600lb_bl755", "name": "BL755", "count": 2}],
+            "mass_kg": 544.0,
+            "cd0Delta": 0.006467
           },
           {
             "id": "1000lbs_mk83_x2_slot6",
@@ -912,9 +993,9 @@
           },
           {
             "id": "fr_mk13_slot6",
-            "name": "PW2 (Mk.13)",
+            "name": "PW2",
             "roles": ["bomb"],
-            "weapons": [{"id": "fr_mk13", "name": "PW2 (Mk.13)", "count": 1}],
+            "weapons": [{"id": "fr_mk13", "name": "PW2", "count": 1}],
             "mass_kg": 546.5,
             "cd0Delta": 0.000857,
             "requires": [{"slot": 5, "preset": "litening_slot5"}]
@@ -937,7 +1018,9 @@
             "cd0Delta": 0.000833,
             "bans": [
               {"slot": 5, "preset": "1000lbs_mk83_slot5"},
+              {"slot": 5, "preset": "bl755_slot5"},
               {"slot": 5, "preset": "1000lbs_mk83_x2_slot5"},
+              {"slot": 5, "preset": "bl755_x2_slot5"},
               {"slot": 5, "preset": "pgm_2000_slot5"},
               {"slot": 5, "preset": "alarm_slot5"},
               {"slot": 9, "preset": "pgm_2000_slot9"},
@@ -953,7 +1036,9 @@
             "cd0Delta": 0.000833,
             "bans": [
               {"slot": 5, "preset": "1000lbs_mk83_slot5"},
+              {"slot": 5, "preset": "bl755_slot5"},
               {"slot": 5, "preset": "1000lbs_mk83_x2_slot5"},
+              {"slot": 5, "preset": "bl755_x2_slot5"},
               {"slot": 5, "preset": "pgm_2000_slot5"},
               {"slot": 5, "preset": "alarm_slot5"},
               {"slot": 9, "preset": "pgm_2000_slot9"},
@@ -970,6 +1055,7 @@
             "cd0Delta": 0.00035,
             "bans": [
               {"slot": 7, "preset": "1000lbs_slot7"},
+              {"slot": 7, "preset": "bl755_slot7"},
               {"slot": 7, "preset": "1000lbs_n117_slot7"},
               {"slot": 7, "preset": "1000lbs_mk83_slot7"},
               {"slot": 7, "preset": "fr_mk13_slot7"},
@@ -993,10 +1079,12 @@
             "cd0Delta": 0.000857,
             "bans": [
               {"slot": 5, "preset": "1000lbs_x2_slot5"},
+              {"slot": 5, "preset": "bl755_x2_slot5"},
               {"slot": 5, "preset": "1000lbs_x2_n117_slot5"},
               {"slot": 5, "preset": "1000lbs_mk83_x2_slot5"},
               {"slot": 5, "preset": "pgm_2000_slot5"},
               {"slot": 9, "preset": "1000lbs_x2_slot9"},
+              {"slot": 9, "preset": "bl755_x2_slot9"},
               {"slot": 9, "preset": "1000lbs_x2_n117_slot9"},
               {"slot": 9, "preset": "1000lbs_mk83_x2_slot9"},
               {"slot": 9, "preset": "us_2000lb_gbu_24_slot9"},
@@ -1019,10 +1107,12 @@
             "cd0Delta": 0.000857,
             "bans": [
               {"slot": 5, "preset": "1000lbs_x2_slot5"},
+              {"slot": 5, "preset": "bl755_x2_slot5"},
               {"slot": 5, "preset": "1000lbs_x2_n117_slot5"},
               {"slot": 5, "preset": "1000lbs_mk83_x2_slot5"},
               {"slot": 5, "preset": "pgm_2000_slot5"},
               {"slot": 9, "preset": "1000lbs_x2_slot9"},
+              {"slot": 9, "preset": "bl755_x2_slot9"},
               {"slot": 9, "preset": "1000lbs_x2_n117_slot9"},
               {"slot": 9, "preset": "1000lbs_mk83_x2_slot9"},
               {"slot": 9, "preset": "us_2000lb_gbu_24_slot9"},
@@ -1045,10 +1135,12 @@
             "cd0Delta": 0.0014,
             "bans": [
               {"slot": 5, "preset": "1000lbs_x2_slot5"},
+              {"slot": 5, "preset": "bl755_x2_slot5"},
               {"slot": 5, "preset": "1000lbs_x2_n117_slot5"},
               {"slot": 5, "preset": "1000lbs_mk83_x2_slot5"},
               {"slot": 5, "preset": "pgm_2000_slot5"},
               {"slot": 9, "preset": "1000lbs_x2_slot9"},
+              {"slot": 9, "preset": "bl755_x2_slot9"},
               {"slot": 9, "preset": "1000lbs_x2_n117_slot9"},
               {"slot": 9, "preset": "1000lbs_mk83_x2_slot9"},
               {"slot": 9, "preset": "us_2000lb_gbu_24_slot9"},
@@ -1063,6 +1155,46 @@
             ]
           },
           {
+            "id": "bl755_slot7",
+            "name": "BL755",
+            "roles": ["bomb"],
+            "weapons": [{"id": "uk_600lb_bl755", "name": "BL755", "count": 1}],
+            "mass_kg": 272.0,
+            "cd0Delta": 0.003233,
+            "bans": [
+              {"slot": 5, "preset": "1000lbs_x2_slot5"},
+              {"slot": 5, "preset": "bl755_x2_slot5"},
+              {"slot": 5, "preset": "1000lbs_x2_n117_slot5"},
+              {"slot": 5, "preset": "1000lbs_mk83_x2_slot5"},
+              {"slot": 5, "preset": "pgm_2000_slot5"},
+              {"slot": 9, "preset": "1000lbs_x2_slot9"},
+              {"slot": 9, "preset": "bl755_x2_slot9"},
+              {"slot": 9, "preset": "1000lbs_x2_n117_slot9"},
+              {"slot": 9, "preset": "1000lbs_mk83_x2_slot9"},
+              {"slot": 9, "preset": "us_2000lb_gbu_24_slot9"},
+              {"slot": 9, "preset": "pgm_500_slot9"},
+              {"slot": 9, "preset": "pgm_500_laser_slot9"},
+              {"slot": 9, "preset": "pgm_2000_slot9"},
+              {"slot": 9, "preset": "pgm_2000_laser_slot9"},
+              {"slot": 5, "preset": "500lbs_mk82_x2_slot5"},
+              {"slot": 9, "preset": "500lbs_mk82_x2_slot9"},
+              {"slot": 5, "preset": "500lbs_mk82_snakeye_x2_slot5"},
+              {"slot": 9, "preset": "500lbs_mk82_snakeye_x2_slot9"},
+              {"slot": 6, "preset": "1000lbs_mk83_x2_slot6"},
+              {"slot": 6, "preset": "1000lbs_x2_n117_slot6"},
+              {"slot": 6, "preset": "1000lbs_x2_slot6"},
+              {"slot": 6, "preset": "500lbs_mk82_snakeye_x2_slot6"},
+              {"slot": 6, "preset": "500lbs_mk82_x2_slot6"},
+              {"slot": 6, "preset": "bl755_x2_slot6"},
+              {"slot": 8, "preset": "1000lbs_mk83_x2_slot8"},
+              {"slot": 8, "preset": "1000lbs_x2_n117_slot8"},
+              {"slot": 8, "preset": "1000lbs_x2_slot8"},
+              {"slot": 8, "preset": "500lbs_mk82_snakeye_x2_slot8"},
+              {"slot": 8, "preset": "500lbs_mk82_x2_slot8"},
+              {"slot": 8, "preset": "bl755_x2_slot8"}
+            ]
+          },
+          {
             "id": "1000lbs_n117_slot7",
             "name": "1000 lb Mk.13 No.117",
             "roles": ["bomb"],
@@ -1071,10 +1203,12 @@
             "cd0Delta": 0.0014,
             "bans": [
               {"slot": 5, "preset": "1000lbs_x2_slot5"},
+              {"slot": 5, "preset": "bl755_x2_slot5"},
               {"slot": 5, "preset": "1000lbs_x2_n117_slot5"},
               {"slot": 5, "preset": "1000lbs_mk83_x2_slot5"},
               {"slot": 5, "preset": "pgm_2000_slot5"},
               {"slot": 9, "preset": "1000lbs_x2_slot9"},
+              {"slot": 9, "preset": "bl755_x2_slot9"},
               {"slot": 9, "preset": "1000lbs_x2_n117_slot9"},
               {"slot": 9, "preset": "1000lbs_mk83_x2_slot9"},
               {"slot": 9, "preset": "us_2000lb_gbu_24_slot9"},
@@ -1097,10 +1231,12 @@
             "cd0Delta": 0.0014,
             "bans": [
               {"slot": 5, "preset": "1000lbs_x2_slot5"},
+              {"slot": 5, "preset": "bl755_x2_slot5"},
               {"slot": 5, "preset": "1000lbs_x2_n117_slot5"},
               {"slot": 5, "preset": "1000lbs_mk83_x2_slot5"},
               {"slot": 5, "preset": "pgm_2000_slot5"},
               {"slot": 9, "preset": "1000lbs_x2_slot9"},
+              {"slot": 9, "preset": "bl755_x2_slot9"},
               {"slot": 9, "preset": "1000lbs_x2_n117_slot9"},
               {"slot": 9, "preset": "1000lbs_mk83_x2_slot9"},
               {"slot": 9, "preset": "us_2000lb_gbu_24_slot9"},
@@ -1116,17 +1252,19 @@
           },
           {
             "id": "fr_mk13_slot7",
-            "name": "PW2 (Mk.13)",
+            "name": "PW2",
             "roles": ["bomb"],
-            "weapons": [{"id": "fr_mk13", "name": "PW2 (Mk.13)", "count": 1}],
+            "weapons": [{"id": "fr_mk13", "name": "PW2", "count": 1}],
             "mass_kg": 546.5,
             "cd0Delta": 0.000857,
             "bans": [
               {"slot": 5, "preset": "1000lbs_x2_slot5"},
+              {"slot": 5, "preset": "bl755_x2_slot5"},
               {"slot": 5, "preset": "1000lbs_x2_n117_slot5"},
               {"slot": 5, "preset": "1000lbs_mk83_x2_slot5"},
               {"slot": 5, "preset": "pgm_2000_slot5"},
               {"slot": 9, "preset": "1000lbs_x2_slot9"},
+              {"slot": 9, "preset": "bl755_x2_slot9"},
               {"slot": 9, "preset": "1000lbs_x2_n117_slot9"},
               {"slot": 9, "preset": "1000lbs_mk83_x2_slot9"},
               {"slot": 9, "preset": "us_2000lb_gbu_24_slot9"},
@@ -1150,10 +1288,12 @@
             "cd0Delta": 0.000857,
             "bans": [
               {"slot": 5, "preset": "1000lbs_x2_slot5"},
+              {"slot": 5, "preset": "bl755_x2_slot5"},
               {"slot": 5, "preset": "1000lbs_x2_n117_slot5"},
               {"slot": 5, "preset": "1000lbs_mk83_x2_slot5"},
               {"slot": 5, "preset": "pgm_2000_slot5"},
               {"slot": 9, "preset": "1000lbs_x2_slot9"},
+              {"slot": 9, "preset": "bl755_x2_slot9"},
               {"slot": 9, "preset": "1000lbs_x2_n117_slot9"},
               {"slot": 9, "preset": "1000lbs_mk83_x2_slot9"},
               {"slot": 9, "preset": "us_2000lb_gbu_24_slot9"},
@@ -1177,10 +1317,12 @@
             "cd0Delta": 0.000857,
             "bans": [
               {"slot": 5, "preset": "1000lbs_x2_slot5"},
+              {"slot": 5, "preset": "bl755_x2_slot5"},
               {"slot": 5, "preset": "1000lbs_x2_n117_slot5"},
               {"slot": 5, "preset": "1000lbs_mk83_x2_slot5"},
               {"slot": 5, "preset": "pgm_2000_slot5"},
               {"slot": 9, "preset": "1000lbs_x2_slot9"},
+              {"slot": 9, "preset": "bl755_x2_slot9"},
               {"slot": 9, "preset": "1000lbs_x2_n117_slot9"},
               {"slot": 9, "preset": "1000lbs_mk83_x2_slot9"},
               {"slot": 9, "preset": "us_2000lb_gbu_24_slot9"},
@@ -1204,12 +1346,14 @@
             "cd0Delta": 0.0006,
             "bans": [
               {"slot": 5, "preset": "1000lbs_x2_slot5"},
+              {"slot": 5, "preset": "bl755_x2_slot5"},
               {"slot": 5, "preset": "1000lbs_x2_n117_slot5"},
               {"slot": 5, "preset": "1000lbs_mk83_x2_slot5"},
               {"slot": 6, "preset": "pgm_500_slot6"},
               {"slot": 6, "preset": "pgm_500_laser_slot6"},
               {"slot": 5, "preset": "pgm_2000_slot5"},
               {"slot": 9, "preset": "1000lbs_x2_slot9"},
+              {"slot": 9, "preset": "bl755_x2_slot9"},
               {"slot": 9, "preset": "1000lbs_x2_n117_slot9"},
               {"slot": 9, "preset": "1000lbs_mk83_x2_slot9"},
               {"slot": 9, "preset": "us_2000lb_gbu_24_slot9"},
@@ -1273,6 +1417,14 @@
             "cd0Delta": 0.0014
           },
           {
+            "id": "bl755_slot8",
+            "name": "BL755",
+            "roles": ["bomb"],
+            "weapons": [{"id": "uk_600lb_bl755", "name": "BL755", "count": 1}],
+            "mass_kg": 272.0,
+            "cd0Delta": 0.003233
+          },
+          {
             "id": "1000lbs_mk83_slot8",
             "name": "MK83 1000 lb",
             "roles": ["bomb"],
@@ -1287,6 +1439,14 @@
             "weapons": [{"id": "uk_1000lbs_gp", "name": "1000 lb M.C. Mk.13", "count": 2}],
             "mass_kg": 972.0,
             "cd0Delta": 0.0028
+          },
+          {
+            "id": "bl755_x2_slot8",
+            "name": "2× BL755",
+            "roles": ["bomb"],
+            "weapons": [{"id": "uk_600lb_bl755", "name": "BL755", "count": 2}],
+            "mass_kg": 544.0,
+            "cd0Delta": 0.006467
           },
           {
             "id": "1000lbs_mk83_x2_slot8",
@@ -1321,8 +1481,10 @@
             "cd0Delta": 0.000857,
             "bans": [
               {"slot": 9, "preset": "1000lbs_default_slot9"},
+              {"slot": 9, "preset": "bl755_slot9"},
               {"slot": 9, "preset": "1000lbs_mk83_slot9"},
               {"slot": 9, "preset": "1000lbs_x2_slot9"},
+              {"slot": 9, "preset": "bl755_x2_slot9"},
               {"slot": 9, "preset": "1000lbs_mk83_x2_slot9"},
               {"slot": 9, "preset": "1000lbs_n117_slot9"},
               {"slot": 9, "preset": "1000lbs_x2_n117_slot9"},
@@ -1345,6 +1507,7 @@
             "cd0Delta": 0.00035,
             "bans": [
               {"slot": 7, "preset": "1000lbs_slot7"},
+              {"slot": 7, "preset": "bl755_slot7"},
               {"slot": 7, "preset": "1000lbs_n117_slot7"},
               {"slot": 7, "preset": "1000lbs_mk83_slot7"},
               {"slot": 7, "preset": "fr_mk13_slot7"},
@@ -1376,8 +1539,10 @@
               {"slot": 9, "preset": "500lbs_mk82_snakeye_slot9"},
               {"slot": 9, "preset": "500lbs_mk82_snakeye_x2_slot9"},
               {"slot": 9, "preset": "1000lbs_default_slot9"},
+              {"slot": 9, "preset": "bl755_slot9"},
               {"slot": 9, "preset": "1000lbs_mk83_slot9"},
               {"slot": 9, "preset": "1000lbs_x2_slot9"},
+              {"slot": 9, "preset": "bl755_x2_slot9"},
               {"slot": 9, "preset": "1000lbs_mk83_x2_slot9"},
               {"slot": 9, "preset": "1000lbs_n117_slot9"},
               {"slot": 9, "preset": "1000lbs_x2_n117_slot9"},
@@ -1432,6 +1597,14 @@
             "cd0Delta": 0.0014
           },
           {
+            "id": "bl755_slot9",
+            "name": "BL755",
+            "roles": ["bomb"],
+            "weapons": [{"id": "uk_600lb_bl755", "name": "BL755", "count": 1}],
+            "mass_kg": 272.0,
+            "cd0Delta": 0.003233
+          },
+          {
             "id": "1000lbs_mk83_slot9",
             "name": "MK83 1000 lb",
             "roles": ["bomb"],
@@ -1446,6 +1619,14 @@
             "weapons": [{"id": "uk_1000lbs_gp", "name": "1000 lb M.C. Mk.13", "count": 2}],
             "mass_kg": 972.0,
             "cd0Delta": 0.0028
+          },
+          {
+            "id": "bl755_x2_slot9",
+            "name": "2× BL755",
+            "roles": ["bomb"],
+            "weapons": [{"id": "uk_600lb_bl755", "name": "BL755", "count": 2}],
+            "mass_kg": 544.0,
+            "cd0Delta": 0.006467
           },
           {
             "id": "1000lbs_mk83_x2_slot9",
@@ -1473,9 +1654,9 @@
           },
           {
             "id": "fr_mk13_slot9",
-            "name": "PW2 (Mk.13)",
+            "name": "PW2",
             "roles": ["bomb"],
-            "weapons": [{"id": "fr_mk13", "name": "PW2 (Mk.13)", "count": 1}],
+            "weapons": [{"id": "fr_mk13", "name": "PW2", "count": 1}],
             "mass_kg": 546.5,
             "cd0Delta": 0.000857,
             "requires": [{"slot": 5, "preset": "litening_slot5"}]
@@ -1527,7 +1708,9 @@
               {"slot": 8, "preset": "1000lbs_x2_n117_slot8"},
               {"slot": 8, "preset": "1000lbs_n117_slot8"},
               {"slot": 8, "preset": "1000lbs_mk83_x2_slot8"},
+              {"slot": 8, "preset": "bl755_x2_slot8"},
               {"slot": 8, "preset": "1000lbs_default_slot8"},
+              {"slot": 8, "preset": "bl755_slot8"},
               {"slot": 8, "preset": "1000lbs_mk83_slot8"},
               {"slot": 8, "preset": "1000lbs_x2_slot8"},
               {"slot": 6, "preset": "pgm_500_slot6"},
@@ -1551,7 +1734,9 @@
               {"slot": 8, "preset": "1000lbs_x2_n117_slot8"},
               {"slot": 8, "preset": "1000lbs_n117_slot8"},
               {"slot": 8, "preset": "1000lbs_mk83_x2_slot8"},
+              {"slot": 8, "preset": "bl755_x2_slot8"},
               {"slot": 8, "preset": "1000lbs_default_slot8"},
+              {"slot": 8, "preset": "bl755_slot8"},
               {"slot": 8, "preset": "1000lbs_mk83_slot8"},
               {"slot": 8, "preset": "1000lbs_x2_slot8"},
               {"slot": 6, "preset": "pgm_500_slot6"},
@@ -1574,9 +1759,11 @@
             "cd0Delta": 0.000857,
             "bans": [
               {"slot": 8, "preset": "1000lbs_default_slot8"},
+              {"slot": 8, "preset": "bl755_slot8"},
               {"slot": 8, "preset": "1000lbs_n117_slot8"},
               {"slot": 8, "preset": "1000lbs_mk83_slot8"},
               {"slot": 8, "preset": "1000lbs_x2_slot8"},
+              {"slot": 8, "preset": "bl755_x2_slot8"},
               {"slot": 8, "preset": "1000lbs_mk83_x2_slot8"},
               {"slot": 8, "preset": "1000lbs_x2_n117_slot8"},
               {"slot": 8, "preset": "500lbs_mk82_slot8"},
@@ -1606,6 +1793,7 @@
             "cd0Delta": 0.00035,
             "bans": [
               {"slot": 7, "preset": "1000lbs_slot7"},
+              {"slot": 7, "preset": "bl755_slot7"},
               {"slot": 7, "preset": "1000lbs_n117_slot7"},
               {"slot": 7, "preset": "1000lbs_mk83_slot7"},
               {"slot": 7, "preset": "fr_mk13_slot7"},
@@ -1737,6 +1925,14 @@
             "cd0Delta": 0.0014
           },
           {
+            "id": "bl755_slot11",
+            "name": "BL755",
+            "roles": ["bomb"],
+            "weapons": [{"id": "uk_600lb_bl755", "name": "BL755", "count": 1}],
+            "mass_kg": 272.0,
+            "cd0Delta": 0.003233
+          },
+          {
             "id": "1000lbs_mk83_slot11",
             "name": "MK83 1000 lb",
             "roles": ["bomb"],
@@ -1751,6 +1947,14 @@
             "weapons": [{"id": "uk_1000lbs_gp", "name": "1000 lb M.C. Mk.13", "count": 2}],
             "mass_kg": 972.0,
             "cd0Delta": 0.0028
+          },
+          {
+            "id": "bl755_x2_slot11",
+            "name": "2× BL755",
+            "roles": ["bomb"],
+            "weapons": [{"id": "uk_600lb_bl755", "name": "BL755", "count": 2}],
+            "mass_kg": 544.0,
+            "cd0Delta": 0.006467
           },
           {
             "id": "1000lbs_mk83_x2_slot11",
@@ -1778,9 +1982,9 @@
           },
           {
             "id": "fr_mk13_slot11",
-            "name": "PW2 (Mk.13)",
+            "name": "PW2",
             "roles": ["bomb"],
-            "weapons": [{"id": "fr_mk13", "name": "PW2 (Mk.13)", "count": 1}],
+            "weapons": [{"id": "fr_mk13", "name": "PW2", "count": 1}],
             "mass_kg": 546.5,
             "cd0Delta": 0.000857,
             "requires": [{"slot": 5, "preset": "litening_slot5"}]

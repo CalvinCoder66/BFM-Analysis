@@ -2,16 +2,16 @@
   "id": "f-2a",
   "name": "F-2A Viper Zero",
   "nation": "Japan",
-  "br": 13.7,
-  "variants": [{"id": "f_2a", "name": "F-2A Viper Zero", "nation": "Japan", "br": 13.7}],
+  "br": 14.0,
+  "variants": [{"id": "f_2a", "name": "F-2A Viper Zero", "nation": "Japan", "br": 14.0}],
   "source": "datamine",
-  "gamePatch": "2.59.0.65",
+  "gamePatch": "2.62.0.27",
   "provenance": {
-    "datamineRef": "2.59.0.65",
-    "commit": "95071962947ba68093e0cbdca0dacc743e1ec176",
+    "datamineRef": "2.62.0.27",
+    "commit": "5359b9a676cdc6ac6b055a26423a4291d198210b",
     "validated": false
   },
-  "notes": "Generated from the War Thunder datamine (2.59.0.65) by apps/pipeline; do not edit by hand. Lift and drag follow the polar reduction fitted to the Typhoon FGR.4 (the Gripen C makes about 22% more lift than it predicts); store drag is unvalidated. See docs/FINDINGS.md.",
+  "notes": "Generated from the War Thunder datamine (2.62.0.27) by apps/pipeline; do not edit by hand. Lift and drag follow the polar reduction fitted to the Typhoon FGR.4 (the Gripen C makes about 22% more lift than it predicts); store drag is unvalidated. See docs/FINDINGS.md.",
   "wingArea_m2": 34.8,
   "emptyMass_kg": 9711.9,
   "internalFuel_kg": 3771.0,
@@ -131,20 +131,6 @@
       }
     },
     {
-      "id": "f_2a_mk82_snakeye",
-      "name": "18× Mk 82 Snakeye",
-      "mass_kg": 4572.0,
-      "cd0Delta": 0.013296,
-      "selection": {
-        "3": "ter_mk82_snakeye",
-        "4": "ter_mk82_snakeye",
-        "5": "ter_mk82_snakeye",
-        "8": "ter_mk82_snakeye",
-        "9": "ter_mk82_snakeye",
-        "10": "ter_mk82_snakeye"
-      }
-    },
-    {
       "id": "f_2a_mk84",
       "name": "6× MK84 2000 lb",
       "mass_kg": 5361.6,
@@ -159,6 +145,34 @@
       }
     },
     {
+      "id": "f_2a_cbu_87b",
+      "name": "6× CBU-87/B",
+      "mass_kg": 2588.4,
+      "cd0Delta": 0.016722,
+      "selection": {
+        "3": "us_cbu_87b",
+        "4": "us_cbu_87b",
+        "5": "us_cbu_87b",
+        "8": "us_cbu_87b",
+        "9": "us_cbu_87b",
+        "10": "us_cbu_87b"
+      }
+    },
+    {
+      "id": "f_2a_mk82_snakeye",
+      "name": "18× Mk 82 Snakeye",
+      "mass_kg": 4572.0,
+      "cd0Delta": 0.013296,
+      "selection": {
+        "3": "ter_mk82_snakeye",
+        "4": "ter_mk82_snakeye",
+        "5": "ter_mk82_snakeye",
+        "8": "ter_mk82_snakeye",
+        "9": "ter_mk82_snakeye",
+        "10": "ter_mk82_snakeye"
+      }
+    },
+    {
       "id": "f_2a_mk84_air",
       "name": "6× Mk 84 Air",
       "mass_kg": 5361.6,
@@ -170,6 +184,20 @@
         "8": "us_mk84_air",
         "9": "us_mk84_air",
         "10": "us_mk84_air"
+      }
+    },
+    {
+      "id": "f_2a_mk82_gcs_1",
+      "name": "18× GCS-1 (Type I)",
+      "mass_kg": 5781.6,
+      "cd0Delta": 0.01293,
+      "selection": {
+        "3": "ter_mk82_gcs_1",
+        "4": "ter_mk82_gcs_1",
+        "5": "ter_mk82_gcs_1",
+        "8": "ter_mk82_gcs_1",
+        "9": "ter_mk82_gcs_1",
+        "10": "ter_mk82_gcs_1"
       }
     },
     {
@@ -399,6 +427,14 @@
             "cd0Delta": 0.002279
           },
           {
+            "id": "us_cbu_87b",
+            "name": "CBU-87/B",
+            "roles": ["bomb"],
+            "weapons": [{"id": "us_cbu_87b", "name": "CBU-87/B", "count": 1}],
+            "mass_kg": 431.4,
+            "cd0Delta": 0.002787
+          },
+          {
             "id": "ter_mk82_snakeye",
             "name": "3× Mk 82 Snakeye",
             "roles": ["bomb"],
@@ -413,6 +449,14 @@
             "weapons": [{"id": "us_2000lb_mk_84_ldgp_air", "name": "Mk 84 Air", "count": 1}],
             "mass_kg": 893.6,
             "cd0Delta": 0.002279
+          },
+          {
+            "id": "ter_mk82_gcs_1",
+            "name": "3× GCS-1 (Type I)",
+            "roles": ["bomb"],
+            "weapons": [{"id": "jp_500lb_mk82_gcs_1", "name": "GCS-1 (Type I)", "count": 3}],
+            "mass_kg": 963.6,
+            "cd0Delta": 0.002155
           },
           {
             "id": "bru_55_gbu_38",
@@ -544,6 +588,14 @@
             "cd0Delta": 0.002279
           },
           {
+            "id": "us_cbu_87b",
+            "name": "CBU-87/B",
+            "roles": ["bomb"],
+            "weapons": [{"id": "us_cbu_87b", "name": "CBU-87/B", "count": 1}],
+            "mass_kg": 431.4,
+            "cd0Delta": 0.002787
+          },
+          {
             "id": "ter_mk82_snakeye",
             "name": "3× Mk 82 Snakeye",
             "roles": ["bomb"],
@@ -558,6 +610,14 @@
             "weapons": [{"id": "us_2000lb_mk_84_ldgp_air", "name": "Mk 84 Air", "count": 1}],
             "mass_kg": 893.6,
             "cd0Delta": 0.002279
+          },
+          {
+            "id": "ter_mk82_gcs_1",
+            "name": "3× GCS-1 (Type I)",
+            "roles": ["bomb"],
+            "weapons": [{"id": "jp_500lb_mk82_gcs_1", "name": "GCS-1 (Type I)", "count": 3}],
+            "mass_kg": 963.6,
+            "cd0Delta": 0.002155
           },
           {
             "id": "bru_55_gbu_38",
@@ -673,6 +733,14 @@
             "cd0Delta": 0.002279
           },
           {
+            "id": "us_cbu_87b",
+            "name": "CBU-87/B",
+            "roles": ["bomb"],
+            "weapons": [{"id": "us_cbu_87b", "name": "CBU-87/B", "count": 1}],
+            "mass_kg": 431.4,
+            "cd0Delta": 0.002787
+          },
+          {
             "id": "ter_mk82_snakeye",
             "name": "3× Mk 82 Snakeye",
             "roles": ["bomb"],
@@ -687,6 +755,14 @@
             "weapons": [{"id": "us_2000lb_mk_84_ldgp_air", "name": "Mk 84 Air", "count": 1}],
             "mass_kg": 893.6,
             "cd0Delta": 0.002279
+          },
+          {
+            "id": "ter_mk82_gcs_1",
+            "name": "3× GCS-1 (Type I)",
+            "roles": ["bomb"],
+            "weapons": [{"id": "jp_500lb_mk82_gcs_1", "name": "GCS-1 (Type I)", "count": 3}],
+            "mass_kg": 963.6,
+            "cd0Delta": 0.002155
           },
           {
             "id": "jp_asm1",
@@ -785,6 +861,14 @@
             "cd0Delta": 0.002279
           },
           {
+            "id": "us_cbu_87b",
+            "name": "CBU-87/B",
+            "roles": ["bomb"],
+            "weapons": [{"id": "us_cbu_87b", "name": "CBU-87/B", "count": 1}],
+            "mass_kg": 431.4,
+            "cd0Delta": 0.002787
+          },
+          {
             "id": "ter_mk82_snakeye",
             "name": "3× Mk 82 Snakeye",
             "roles": ["bomb"],
@@ -799,6 +883,14 @@
             "weapons": [{"id": "us_2000lb_mk_84_ldgp_air", "name": "Mk 84 Air", "count": 1}],
             "mass_kg": 893.6,
             "cd0Delta": 0.002279
+          },
+          {
+            "id": "ter_mk82_gcs_1",
+            "name": "3× GCS-1 (Type I)",
+            "roles": ["bomb"],
+            "weapons": [{"id": "jp_500lb_mk82_gcs_1", "name": "GCS-1 (Type I)", "count": 3}],
+            "mass_kg": 963.6,
+            "cd0Delta": 0.002155
           },
           {
             "id": "jp_asm1",
@@ -882,6 +974,14 @@
             "cd0Delta": 0.002279
           },
           {
+            "id": "us_cbu_87b",
+            "name": "CBU-87/B",
+            "roles": ["bomb"],
+            "weapons": [{"id": "us_cbu_87b", "name": "CBU-87/B", "count": 1}],
+            "mass_kg": 431.4,
+            "cd0Delta": 0.002787
+          },
+          {
             "id": "ter_mk82_snakeye",
             "name": "3× Mk 82 Snakeye",
             "roles": ["bomb"],
@@ -896,6 +996,14 @@
             "weapons": [{"id": "us_2000lb_mk_84_ldgp_air", "name": "Mk 84 Air", "count": 1}],
             "mass_kg": 893.6,
             "cd0Delta": 0.002279
+          },
+          {
+            "id": "ter_mk82_gcs_1",
+            "name": "3× GCS-1 (Type I)",
+            "roles": ["bomb"],
+            "weapons": [{"id": "jp_500lb_mk82_gcs_1", "name": "GCS-1 (Type I)", "count": 3}],
+            "mass_kg": 963.6,
+            "cd0Delta": 0.002155
           },
           {
             "id": "bru_55_gbu_38",
@@ -1027,6 +1135,14 @@
             "cd0Delta": 0.002279
           },
           {
+            "id": "us_cbu_87b",
+            "name": "CBU-87/B",
+            "roles": ["bomb"],
+            "weapons": [{"id": "us_cbu_87b", "name": "CBU-87/B", "count": 1}],
+            "mass_kg": 431.4,
+            "cd0Delta": 0.002787
+          },
+          {
             "id": "ter_mk82_snakeye",
             "name": "3× Mk 82 Snakeye",
             "roles": ["bomb"],
@@ -1041,6 +1157,14 @@
             "weapons": [{"id": "us_2000lb_mk_84_ldgp_air", "name": "Mk 84 Air", "count": 1}],
             "mass_kg": 893.6,
             "cd0Delta": 0.002279
+          },
+          {
+            "id": "ter_mk82_gcs_1",
+            "name": "3× GCS-1 (Type I)",
+            "roles": ["bomb"],
+            "weapons": [{"id": "jp_500lb_mk82_gcs_1", "name": "GCS-1 (Type I)", "count": 3}],
+            "mass_kg": 963.6,
+            "cd0Delta": 0.002155
           },
           {
             "id": "bru_55_gbu_38",

@@ -5,13 +5,13 @@
   "br": 13.0,
   "variants": [{"id": "mirage_4000", "name": "Mirage 4000", "nation": "France", "br": 13.0}],
   "source": "datamine",
-  "gamePatch": "2.59.0.65",
+  "gamePatch": "2.62.0.27",
   "provenance": {
-    "datamineRef": "2.59.0.65",
-    "commit": "95071962947ba68093e0cbdca0dacc743e1ec176",
+    "datamineRef": "2.62.0.27",
+    "commit": "5359b9a676cdc6ac6b055a26423a4291d198210b",
     "validated": false
   },
-  "notes": "Generated from the War Thunder datamine (2.59.0.65) by apps/pipeline; do not edit by hand. Lift and drag follow the polar reduction fitted to the Typhoon FGR.4 (the Gripen C makes about 22% more lift than it predicts); store drag is unvalidated. See docs/FINDINGS.md.",
+  "notes": "Generated from the War Thunder datamine (2.62.0.27) by apps/pipeline; do not edit by hand. Lift and drag follow the polar reduction fitted to the Typhoon FGR.4 (the Gripen C makes about 22% more lift than it predicts); store drag is unvalidated. See docs/FINDINGS.md.",
   "wingArea_m2": 72.0,
   "emptyMass_kg": 13062.9,
   "internalFuel_kg": 8800.0,
@@ -214,6 +214,23 @@
       "selection": {"2": "mk84", "3": "mk84", "6": "mk84_x2", "9": "mk84", "10": "mk84"}
     },
     {
+      "id": "mirage_4000_blg66",
+      "name": "10× BLG66",
+      "mass_kg": 3050.0,
+      "cd0Delta": 0.01347,
+      "selection": {
+        "2": "blg66_slot2",
+        "3": "blg66_slot3",
+        "4": "blg66_slot4",
+        "5": "blg66_slot5",
+        "6": "blg66_x2_slot6",
+        "7": "blg66_slot7",
+        "8": "blg66_slot8",
+        "9": "blg66_slot9",
+        "10": "blg66_slot10"
+      }
+    },
+    {
       "id": "mirage_4000_bgl1000",
       "name": "1× ATLIS II, 2× BGL-1000",
       "mass_kg": 2060.0,
@@ -229,10 +246,10 @@
     },
     {
       "id": "mirage_4000_as37",
-      "name": "4× AS-37 ARMAT",
-      "mass_kg": 2128.0,
-      "cd0Delta": 0.001388,
-      "selection": {"2": "as_37", "3": "as_37", "9": "as_37", "10": "as_37"}
+      "name": "2× AS-37 ARMAT",
+      "mass_kg": 1064.0,
+      "cd0Delta": 0.000694,
+      "selection": {"3": "as_37", "9": "as_37"}
     }
   ],
   "stores": {
@@ -319,6 +336,14 @@
             "cd0Delta": 0.001101
           },
           {
+            "id": "blg66_slot2",
+            "name": "BLG66",
+            "roles": ["bomb"],
+            "weapons": [{"id": "fr_blg66_belouga", "name": "BLG66", "count": 1}],
+            "mass_kg": 305.0,
+            "cd0Delta": 0.001347
+          },
+          {
             "id": "lr_f4",
             "name": "18× Type 23 SNEB",
             "roles": ["rocket"],
@@ -334,14 +359,6 @@
             "mass_kg": 520.0,
             "cd0Delta": 0.000278,
             "requires": [{"slot": 5, "preset": "atlis2"}]
-          },
-          {
-            "id": "as_37",
-            "name": "AS-37 ARMAT",
-            "roles": ["agm"],
-            "weapons": [{"id": "fr_as37_armat", "name": "AS-37 ARMAT", "count": 1}],
-            "mass_kg": 532.0,
-            "cd0Delta": 0.000347
           }
         ]
       },
@@ -415,6 +432,14 @@
             "cd0Delta": 0.001101
           },
           {
+            "id": "blg66_slot3",
+            "name": "BLG66",
+            "roles": ["bomb"],
+            "weapons": [{"id": "fr_blg66_belouga", "name": "BLG66", "count": 1}],
+            "mass_kg": 305.0,
+            "cd0Delta": 0.001347
+          },
+          {
             "id": "lr_f4",
             "name": "18× Type 23 SNEB",
             "roles": ["rocket"],
@@ -484,6 +509,14 @@
             "cd0Delta": 0.000357
           },
           {
+            "id": "blg66_slot4",
+            "name": "BLG66",
+            "roles": ["bomb"],
+            "weapons": [{"id": "fr_blg66_belouga", "name": "BLG66", "count": 1}],
+            "mass_kg": 305.0,
+            "cd0Delta": 0.001347
+          },
+          {
             "id": "ltc",
             "name": "Flares/Chaff + Chaff",
             "roles": ["pod"],
@@ -516,6 +549,14 @@
             "weapons": [{"id": "fr_250_samp_type_25_200", "name": "250 kg Type 25 200", "count": 1}],
             "mass_kg": 264.0,
             "cd0Delta": 0.000357
+          },
+          {
+            "id": "blg66_slot5",
+            "name": "BLG66",
+            "roles": ["bomb"],
+            "weapons": [{"id": "fr_blg66_belouga", "name": "BLG66", "count": 1}],
+            "mass_kg": 305.0,
+            "cd0Delta": 0.001347
           },
           {
             "id": "atlis2",
@@ -565,6 +606,14 @@
             "cd0Delta": 0.002203
           },
           {
+            "id": "blg66_x2_slot6",
+            "name": "2× BLG66",
+            "roles": ["bomb"],
+            "weapons": [{"id": "fr_blg66_belouga", "name": "BLG66", "count": 2}],
+            "mass_kg": 610.0,
+            "cd0Delta": 0.002694
+          },
+          {
             "id": "fr_bgl1000_x2",
             "name": "2× BGL-1000",
             "roles": ["bomb"],
@@ -595,6 +644,14 @@
             "weapons": [{"id": "fr_250_samp_type_25_200", "name": "250 kg Type 25 200", "count": 1}],
             "mass_kg": 264.0,
             "cd0Delta": 0.000357
+          },
+          {
+            "id": "blg66_slot7",
+            "name": "BLG66",
+            "roles": ["bomb"],
+            "weapons": [{"id": "fr_blg66_belouga", "name": "BLG66", "count": 1}],
+            "mass_kg": 305.0,
+            "cd0Delta": 0.001347
           }
         ]
       },
@@ -618,6 +675,14 @@
             "weapons": [{"id": "fr_250_samp_type_25_200", "name": "250 kg Type 25 200", "count": 1}],
             "mass_kg": 264.0,
             "cd0Delta": 0.000357
+          },
+          {
+            "id": "blg66_slot8",
+            "name": "BLG66",
+            "roles": ["bomb"],
+            "weapons": [{"id": "fr_blg66_belouga", "name": "BLG66", "count": 1}],
+            "mass_kg": 305.0,
+            "cd0Delta": 0.001347
           },
           {
             "id": "ltc",
@@ -700,6 +765,14 @@
             "weapons": [{"id": "fr_1000kg_samp_mk84", "name": "MK84 2000 lb", "count": 1}],
             "mass_kg": 893.6,
             "cd0Delta": 0.001101
+          },
+          {
+            "id": "blg66_slot9",
+            "name": "BLG66",
+            "roles": ["bomb"],
+            "weapons": [{"id": "fr_blg66_belouga", "name": "BLG66", "count": 1}],
+            "mass_kg": 305.0,
+            "cd0Delta": 0.001347
           },
           {
             "id": "lr_f4",
@@ -811,6 +884,14 @@
             "cd0Delta": 0.001101
           },
           {
+            "id": "blg66_slot10",
+            "name": "BLG66",
+            "roles": ["bomb"],
+            "weapons": [{"id": "fr_blg66_belouga", "name": "BLG66", "count": 1}],
+            "mass_kg": 305.0,
+            "cd0Delta": 0.001347
+          },
+          {
             "id": "lr_f4",
             "name": "18× Type 23 SNEB",
             "roles": ["rocket"],
@@ -826,14 +907,6 @@
             "mass_kg": 520.0,
             "cd0Delta": 0.000278,
             "requires": [{"slot": 5, "preset": "atlis2"}]
-          },
-          {
-            "id": "as_37",
-            "name": "AS-37 ARMAT",
-            "roles": ["agm"],
-            "weapons": [{"id": "fr_as37_armat", "name": "AS-37 ARMAT", "count": 1}],
-            "mass_kg": 532.0,
-            "cd0Delta": 0.000347
           }
         ]
       },

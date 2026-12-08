@@ -10,13 +10,13 @@
     {"id": "saab_jas39c_thailand", "name": "JAS39C Gripen", "nation": "Japan", "br": 13.7}
   ],
   "source": "datamine",
-  "gamePatch": "2.59.0.65",
+  "gamePatch": "2.62.0.27",
   "provenance": {
-    "datamineRef": "2.59.0.65",
-    "commit": "95071962947ba68093e0cbdca0dacc743e1ec176",
+    "datamineRef": "2.62.0.27",
+    "commit": "5359b9a676cdc6ac6b055a26423a4291d198210b",
     "validated": false
   },
-  "notes": "Generated from the War Thunder datamine (2.59.0.65) by apps/pipeline; do not edit by hand. Lift and drag follow the polar reduction fitted to the Typhoon FGR.4 (the Gripen C makes about 22% more lift than it predicts); store drag is unvalidated. See docs/FINDINGS.md. Variants share this flight model; loadouts are those of JAS39C Gripen.",
+  "notes": "Generated from the War Thunder datamine (2.62.0.27) by apps/pipeline; do not edit by hand. Lift and drag follow the polar reduction fitted to the Typhoon FGR.4 (the Gripen C makes about 22% more lift than it predicts); store drag is unvalidated. See docs/FINDINGS.md. Variants share this flight model; loadouts are those of JAS39C Gripen.",
   "wingArea_m2": 30.0,
   "emptyMass_kg": 6988.2,
   "internalFuel_kg": 2340.0,
@@ -193,7 +193,7 @@
     {
       "id": "saab_jas39c_120kg_m71",
       "name": "16× m/71",
-      "mass_kg": 1920.0,
+      "mass_kg": 2420.0,
       "cd0Delta": 0.021332,
       "selection": {"2": "m71", "3": "m71", "6": "m71", "7": "m71"}
     },
@@ -214,7 +214,7 @@
     {
       "id": "saab_jas39c_120kg_sb_m71_retarded",
       "name": "16× m/71",
-      "mass_kg": 1920.0,
+      "mass_kg": 2420.0,
       "cd0Delta": 0.021332,
       "selection": {"2": "m71_retarded", "3": "m71_retarded", "6": "m71_retarded", "7": "m71_retarded"}
     },
@@ -495,7 +495,7 @@
             "name": "4× m/71",
             "roles": ["bomb"],
             "weapons": [{"id": "swd_120kg_sb_m71", "name": "m/71", "count": 4}],
-            "mass_kg": 480.0,
+            "mass_kg": 605.0,
             "cd0Delta": 0.005333
           },
           {
@@ -503,7 +503,7 @@
             "name": "4× m/71",
             "roles": ["bomb"],
             "weapons": [{"id": "swd_120kg_sb_m71_retarded", "name": "m/71", "count": 4}],
-            "mass_kg": 480.0,
+            "mass_kg": 605.0,
             "cd0Delta": 0.005333
           },
           {
@@ -716,7 +716,7 @@
             "name": "4× m/71",
             "roles": ["bomb"],
             "weapons": [{"id": "swd_120kg_sb_m71", "name": "m/71", "count": 4}],
-            "mass_kg": 480.0,
+            "mass_kg": 605.0,
             "cd0Delta": 0.005333
           },
           {
@@ -724,7 +724,7 @@
             "name": "4× m/71",
             "roles": ["bomb"],
             "weapons": [{"id": "swd_120kg_sb_m71_retarded", "name": "m/71", "count": 4}],
-            "mass_kg": 480.0,
+            "mass_kg": 605.0,
             "cd0Delta": 0.005333
           },
           {
@@ -1113,7 +1113,7 @@
             "name": "4× m/71",
             "roles": ["bomb"],
             "weapons": [{"id": "swd_120kg_sb_m71", "name": "m/71", "count": 4}],
-            "mass_kg": 480.0,
+            "mass_kg": 605.0,
             "cd0Delta": 0.005333
           },
           {
@@ -1121,7 +1121,7 @@
             "name": "4× m/71",
             "roles": ["bomb"],
             "weapons": [{"id": "swd_120kg_sb_m71_retarded", "name": "m/71", "count": 4}],
-            "mass_kg": 480.0,
+            "mass_kg": 605.0,
             "cd0Delta": 0.005333
           },
           {
@@ -1370,7 +1370,7 @@
             "name": "4× m/71",
             "roles": ["bomb"],
             "weapons": [{"id": "swd_120kg_sb_m71", "name": "m/71", "count": 4}],
-            "mass_kg": 480.0,
+            "mass_kg": 605.0,
             "cd0Delta": 0.005333
           },
           {
@@ -1378,7 +1378,7 @@
             "name": "4× m/71",
             "roles": ["bomb"],
             "weapons": [{"id": "swd_120kg_sb_m71_retarded", "name": "m/71", "count": 4}],
-            "mass_kg": 480.0,
+            "mass_kg": 605.0,
             "cd0Delta": 0.005333
           },
           {

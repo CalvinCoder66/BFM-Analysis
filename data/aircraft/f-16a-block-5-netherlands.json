@@ -12,13 +12,13 @@
     }
   ],
   "source": "datamine",
-  "gamePatch": "2.59.0.65",
+  "gamePatch": "2.62.0.27",
   "provenance": {
-    "datamineRef": "2.59.0.65",
-    "commit": "95071962947ba68093e0cbdca0dacc743e1ec176",
+    "datamineRef": "2.62.0.27",
+    "commit": "5359b9a676cdc6ac6b055a26423a4291d198210b",
     "validated": false
   },
-  "notes": "Generated from the War Thunder datamine (2.59.0.65) by apps/pipeline; do not edit by hand. Lift and drag follow the polar reduction fitted to the Typhoon FGR.4 (the Gripen C makes about 22% more lift than it predicts); store drag is unvalidated. See docs/FINDINGS.md.",
+  "notes": "Generated from the War Thunder datamine (2.62.0.27) by apps/pipeline; do not edit by hand. Lift and drag follow the polar reduction fitted to the Typhoon FGR.4 (the Gripen C makes about 22% more lift than it predicts); store drag is unvalidated. See docs/FINDINGS.md.",
   "wingArea_m2": 27.9,
   "emptyMass_kg": 7758.8,
   "internalFuel_kg": 3305.0,
@@ -136,6 +136,19 @@
       }
     },
     {
+      "id": "f_16a_block_5_netherlands_cbu_58b",
+      "name": "13× CBU-58/B",
+      "mass_kg": 4719.0,
+      "cd0Delta": 0.045197,
+      "selection": {
+        "3": "ter_cbu_58b_x2_left",
+        "4": "mer_cbu_58b_x4_left",
+        "5": "us_cbu_58b",
+        "6": "mer_cbu_58b_x4_right",
+        "7": "ter_cbu_58b_x2_right"
+      }
+    },
+    {
       "id": "f_16a_block_10_mk84",
       "name": "4× MK84 2000 lb",
       "mass_kg": 3574.4,
@@ -148,6 +161,13 @@
       "mass_kg": 3574.4,
       "cd0Delta": 0.011368,
       "selection": {"3": "us_mk84_air", "4": "us_mk84_air", "6": "us_mk84_air", "7": "us_mk84_air"}
+    },
+    {
+      "id": "f_16a_block_5_netherlands_bl755",
+      "name": "8× BL755",
+      "mass_kg": 2176.0,
+      "cd0Delta": 0.027814,
+      "selection": {"3": "ter_bl755", "4": "bl755", "6": "bl755", "7": "ter_bl755"}
     },
     {
       "id": "f_16a_block_10_blu_27",
@@ -286,12 +306,28 @@
             "cd0Delta": 0.002763
           },
           {
+            "id": "ter_bl755",
+            "name": "3× BL755",
+            "roles": ["bomb"],
+            "weapons": [{"id": "uk_600lb_bl755", "name": "BL755", "count": 3}],
+            "mass_kg": 816.0,
+            "cd0Delta": 0.01043
+          },
+          {
             "id": "ter_mk82_snakeye",
             "name": "3× Mk 82 Snakeye",
             "roles": ["bomb"],
             "weapons": [{"id": "us_500lb_mk_82_ldgp_snakeye", "name": "Mk 82 Snakeye", "count": 3}],
             "mass_kg": 762.0,
             "cd0Delta": 0.002763
+          },
+          {
+            "id": "ter_cbu_58b_x2_left",
+            "name": "2× CBU-58/B",
+            "roles": ["bomb"],
+            "weapons": [{"id": "us_cbu_58b", "name": "CBU-58/B", "count": 2}],
+            "mass_kg": 726.0,
+            "cd0Delta": 0.006953
           },
           {
             "id": "us_mk84",
@@ -341,6 +377,14 @@
             "cd0Delta": 0.002763
           },
           {
+            "id": "ter_cbu_58b_x2_left",
+            "name": "2× CBU-58/B",
+            "roles": ["bomb"],
+            "weapons": [{"id": "us_cbu_58b", "name": "CBU-58/B", "count": 2}],
+            "mass_kg": 726.0,
+            "cd0Delta": 0.006953
+          },
+          {
             "id": "mer_mk82_x6",
             "name": "6× MK82 500 lb",
             "roles": ["bomb"],
@@ -357,12 +401,28 @@
             "cd0Delta": 0.005527
           },
           {
+            "id": "mer_cbu_58b_x4_left",
+            "name": "4× CBU-58/B",
+            "roles": ["bomb"],
+            "weapons": [{"id": "us_cbu_58b", "name": "CBU-58/B", "count": 4}],
+            "mass_kg": 1452.0,
+            "cd0Delta": 0.013907
+          },
+          {
             "id": "us_mk84",
             "name": "MK84 2000 lb",
             "roles": ["bomb"],
             "weapons": [{"id": "us_2000lb_mk_84_ldgp", "name": "MK84 2000 lb", "count": 1}],
             "mass_kg": 893.6,
             "cd0Delta": 0.002842
+          },
+          {
+            "id": "bl755",
+            "name": "BL755",
+            "roles": ["bomb"],
+            "weapons": [{"id": "uk_600lb_bl755", "name": "BL755", "count": 1}],
+            "mass_kg": 272.0,
+            "cd0Delta": 0.003477
           },
           {
             "id": "us_mk84_air",
@@ -406,6 +466,14 @@
             "cd0Delta": 0.000921
           },
           {
+            "id": "us_cbu_58b",
+            "name": "CBU-58/B",
+            "roles": ["bomb"],
+            "weapons": [{"id": "us_cbu_58b", "name": "CBU-58/B", "count": 1}],
+            "mass_kg": 363.0,
+            "cd0Delta": 0.003477
+          },
+          {
             "id": "ptb",
             "name": "Drop tank",
             "roles": ["fuel"],
@@ -446,6 +514,14 @@
             "cd0Delta": 0.002763
           },
           {
+            "id": "ter_cbu_58b_x2_right",
+            "name": "2× CBU-58/B",
+            "roles": ["bomb"],
+            "weapons": [{"id": "us_cbu_58b", "name": "CBU-58/B", "count": 2}],
+            "mass_kg": 726.0,
+            "cd0Delta": 0.006953
+          },
+          {
             "id": "mer_mk82_x6",
             "name": "6× MK82 500 lb",
             "roles": ["bomb"],
@@ -462,12 +538,28 @@
             "cd0Delta": 0.005527
           },
           {
+            "id": "mer_cbu_58b_x4_right",
+            "name": "4× CBU-58/B",
+            "roles": ["bomb"],
+            "weapons": [{"id": "us_cbu_58b", "name": "CBU-58/B", "count": 4}],
+            "mass_kg": 1452.0,
+            "cd0Delta": 0.013907
+          },
+          {
             "id": "us_mk84",
             "name": "MK84 2000 lb",
             "roles": ["bomb"],
             "weapons": [{"id": "us_2000lb_mk_84_ldgp", "name": "MK84 2000 lb", "count": 1}],
             "mass_kg": 893.6,
             "cd0Delta": 0.002842
+          },
+          {
+            "id": "bl755",
+            "name": "BL755",
+            "roles": ["bomb"],
+            "weapons": [{"id": "uk_600lb_bl755", "name": "BL755", "count": 1}],
+            "mass_kg": 272.0,
+            "cd0Delta": 0.003477
           },
           {
             "id": "us_mk84_air",
@@ -551,12 +643,28 @@
             "cd0Delta": 0.002763
           },
           {
+            "id": "ter_bl755",
+            "name": "3× BL755",
+            "roles": ["bomb"],
+            "weapons": [{"id": "uk_600lb_bl755", "name": "BL755", "count": 3}],
+            "mass_kg": 816.0,
+            "cd0Delta": 0.01043
+          },
+          {
             "id": "ter_mk82_snakeye",
             "name": "3× Mk 82 Snakeye",
             "roles": ["bomb"],
             "weapons": [{"id": "us_500lb_mk_82_ldgp_snakeye", "name": "Mk 82 Snakeye", "count": 3}],
             "mass_kg": 762.0,
             "cd0Delta": 0.002763
+          },
+          {
+            "id": "ter_cbu_58b_x2_right",
+            "name": "2× CBU-58/B",
+            "roles": ["bomb"],
+            "weapons": [{"id": "us_cbu_58b", "name": "CBU-58/B", "count": 2}],
+            "mass_kg": 726.0,
+            "cd0Delta": 0.006953
           },
           {
             "id": "us_mk84",

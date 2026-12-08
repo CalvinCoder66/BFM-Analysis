@@ -2,16 +2,16 @@
   "id": "su-27sm",
   "name": "Su-27SM",
   "nation": "USSR",
-  "br": 13.7,
-  "variants": [{"id": "su_27sm", "name": "Su-27SM", "nation": "USSR", "br": 13.7}],
+  "br": 14.0,
+  "variants": [{"id": "su_27sm", "name": "Su-27SM", "nation": "USSR", "br": 14.0}],
   "source": "datamine",
-  "gamePatch": "2.59.0.65",
+  "gamePatch": "2.62.0.27",
   "provenance": {
-    "datamineRef": "2.59.0.65",
-    "commit": "95071962947ba68093e0cbdca0dacc743e1ec176",
+    "datamineRef": "2.62.0.27",
+    "commit": "5359b9a676cdc6ac6b055a26423a4291d198210b",
     "validated": false
   },
-  "notes": "Generated from the War Thunder datamine (2.59.0.65) by apps/pipeline; do not edit by hand. Lift and drag follow the polar reduction fitted to the Typhoon FGR.4 (the Gripen C makes about 22% more lift than it predicts); store drag is unvalidated. See docs/FINDINGS.md.",
+  "notes": "Generated from the War Thunder datamine (2.62.0.27) by apps/pipeline; do not edit by hand. Lift and drag follow the polar reduction fitted to the Typhoon FGR.4 (the Gripen C makes about 22% more lift than it predicts); store drag is unvalidated. See docs/FINDINGS.md.",
   "wingArea_m2": 61.98,
   "emptyMass_kg": 16975.2,
   "internalFuel_kg": 9390.0,
@@ -264,6 +264,34 @@
         "6": "fab_500sh_slot6",
         "7": "fab_500sh_slot7",
         "8": "fab_500sh_slot8_x2"
+      }
+    },
+    {
+      "id": "su_27sm_rbk_500_ao_2_5rtm",
+      "name": "8× RBK-500",
+      "mass_kg": 4032.0,
+      "cd0Delta": 0.01252,
+      "selection": {
+        "3": "rbk_500_ao_2_5rtm_slot3_x2",
+        "4": "rbk_500_ao_2_5rtm_slot4",
+        "5": "rbk_500_ao_2_5rtm_slot5",
+        "6": "rbk_500_ao_2_5rtm_slot6",
+        "7": "rbk_500_ao_2_5rtm_slot7",
+        "8": "rbk_500_ao_2_5rtm_slot8_x2"
+      }
+    },
+    {
+      "id": "su_27sm_rbk_500_ptab",
+      "name": "8× RBK-500-PTAB",
+      "mass_kg": 3416.0,
+      "cd0Delta": 0.01252,
+      "selection": {
+        "3": "rbk_500_ptab_slot3_x2",
+        "4": "rbk_500_ptab_slot4",
+        "5": "rbk_500_ptab_slot5",
+        "6": "rbk_500_ptab_slot6",
+        "7": "rbk_500_ptab_slot7",
+        "8": "rbk_500_ptab_slot8_x2"
       }
     },
     {
@@ -527,6 +555,22 @@
             "cd0Delta": 0.001565
           },
           {
+            "id": "rbk_500_ao_2_5rtm_slot3",
+            "name": "RBK-500",
+            "roles": ["bomb"],
+            "weapons": [{"id": "su_rbk_500_ao_2_5rtm", "name": "RBK-500", "count": 1}],
+            "mass_kg": 504.0,
+            "cd0Delta": 0.001565
+          },
+          {
+            "id": "rbk_500_ptab_slot3",
+            "name": "RBK-500-PTAB",
+            "roles": ["bomb"],
+            "weapons": [{"id": "su_rbk_500_ptab", "name": "RBK-500-PTAB", "count": 1}],
+            "mass_kg": 427.0,
+            "cd0Delta": 0.001565
+          },
+          {
             "id": "zb_500_slot3",
             "name": "ZB-500",
             "roles": ["bomb"],
@@ -580,6 +624,22 @@
             "roles": ["bomb"],
             "weapons": [{"id": "su_fab500sh", "name": "FAB-500Sh", "count": 2}],
             "mass_kg": 1030.0,
+            "cd0Delta": 0.00313
+          },
+          {
+            "id": "rbk_500_ao_2_5rtm_slot3_x2",
+            "name": "2× RBK-500",
+            "roles": ["bomb"],
+            "weapons": [{"id": "su_rbk_500_ao_2_5rtm", "name": "RBK-500", "count": 2}],
+            "mass_kg": 1008.0,
+            "cd0Delta": 0.00313
+          },
+          {
+            "id": "rbk_500_ptab_slot3_x2",
+            "name": "2× RBK-500-PTAB",
+            "roles": ["bomb"],
+            "weapons": [{"id": "su_rbk_500_ptab", "name": "RBK-500-PTAB", "count": 2}],
+            "mass_kg": 854.0,
             "cd0Delta": 0.00313
           },
           {
@@ -742,6 +802,22 @@
             "cd0Delta": 0.001565
           },
           {
+            "id": "rbk_500_ao_2_5rtm_slot4",
+            "name": "RBK-500",
+            "roles": ["bomb"],
+            "weapons": [{"id": "su_rbk_500_ao_2_5rtm", "name": "RBK-500", "count": 1}],
+            "mass_kg": 504.0,
+            "cd0Delta": 0.001565
+          },
+          {
+            "id": "rbk_500_ptab_slot4",
+            "name": "RBK-500-PTAB",
+            "roles": ["bomb"],
+            "weapons": [{"id": "su_rbk_500_ptab", "name": "RBK-500-PTAB", "count": 1}],
+            "mass_kg": 427.0,
+            "cd0Delta": 0.001565
+          },
+          {
             "id": "zb_500_slot4",
             "name": "ZB-500",
             "roles": ["bomb"],
@@ -853,6 +929,22 @@
             "cd0Delta": 0.001565
           },
           {
+            "id": "rbk_500_ao_2_5rtm_slot5",
+            "name": "RBK-500",
+            "roles": ["bomb"],
+            "weapons": [{"id": "su_rbk_500_ao_2_5rtm", "name": "RBK-500", "count": 1}],
+            "mass_kg": 504.0,
+            "cd0Delta": 0.001565
+          },
+          {
+            "id": "rbk_500_ptab_slot5",
+            "name": "RBK-500-PTAB",
+            "roles": ["bomb"],
+            "weapons": [{"id": "su_rbk_500_ptab", "name": "RBK-500-PTAB", "count": 1}],
+            "mass_kg": 427.0,
+            "cd0Delta": 0.001565
+          },
+          {
             "id": "zb_500_slot5",
             "name": "ZB-500",
             "roles": ["bomb"],
@@ -945,6 +1037,22 @@
             "roles": ["bomb"],
             "weapons": [{"id": "su_fab500sh", "name": "FAB-500Sh", "count": 1}],
             "mass_kg": 515.0,
+            "cd0Delta": 0.001565
+          },
+          {
+            "id": "rbk_500_ao_2_5rtm_slot6",
+            "name": "RBK-500",
+            "roles": ["bomb"],
+            "weapons": [{"id": "su_rbk_500_ao_2_5rtm", "name": "RBK-500", "count": 1}],
+            "mass_kg": 504.0,
+            "cd0Delta": 0.001565
+          },
+          {
+            "id": "rbk_500_ptab_slot6",
+            "name": "RBK-500-PTAB",
+            "roles": ["bomb"],
+            "weapons": [{"id": "su_rbk_500_ptab", "name": "RBK-500-PTAB", "count": 1}],
+            "mass_kg": 427.0,
             "cd0Delta": 0.001565
           },
           {
@@ -1072,6 +1180,22 @@
             "roles": ["bomb"],
             "weapons": [{"id": "su_fab500sh", "name": "FAB-500Sh", "count": 1}],
             "mass_kg": 515.0,
+            "cd0Delta": 0.001565
+          },
+          {
+            "id": "rbk_500_ao_2_5rtm_slot7",
+            "name": "RBK-500",
+            "roles": ["bomb"],
+            "weapons": [{"id": "su_rbk_500_ao_2_5rtm", "name": "RBK-500", "count": 1}],
+            "mass_kg": 504.0,
+            "cd0Delta": 0.001565
+          },
+          {
+            "id": "rbk_500_ptab_slot7",
+            "name": "RBK-500-PTAB",
+            "roles": ["bomb"],
+            "weapons": [{"id": "su_rbk_500_ptab", "name": "RBK-500-PTAB", "count": 1}],
+            "mass_kg": 427.0,
             "cd0Delta": 0.001565
           },
           {
@@ -1306,6 +1430,22 @@
             "cd0Delta": 0.001565
           },
           {
+            "id": "rbk_500_ao_2_5rtm_slot8",
+            "name": "RBK-500",
+            "roles": ["bomb"],
+            "weapons": [{"id": "su_rbk_500_ao_2_5rtm", "name": "RBK-500", "count": 1}],
+            "mass_kg": 504.0,
+            "cd0Delta": 0.001565
+          },
+          {
+            "id": "rbk_500_ptab_slot8",
+            "name": "RBK-500-PTAB",
+            "roles": ["bomb"],
+            "weapons": [{"id": "su_rbk_500_ptab", "name": "RBK-500-PTAB", "count": 1}],
+            "mass_kg": 427.0,
+            "cd0Delta": 0.001565
+          },
+          {
             "id": "zb_500_slot8",
             "name": "ZB-500",
             "roles": ["bomb"],
@@ -1359,6 +1499,22 @@
             "roles": ["bomb"],
             "weapons": [{"id": "su_fab500sh", "name": "FAB-500Sh", "count": 2}],
             "mass_kg": 1030.0,
+            "cd0Delta": 0.00313
+          },
+          {
+            "id": "rbk_500_ao_2_5rtm_slot8_x2",
+            "name": "2× RBK-500",
+            "roles": ["bomb"],
+            "weapons": [{"id": "su_rbk_500_ao_2_5rtm", "name": "RBK-500", "count": 2}],
+            "mass_kg": 1008.0,
+            "cd0Delta": 0.00313
+          },
+          {
+            "id": "rbk_500_ptab_slot8_x2",
+            "name": "2× RBK-500-PTAB",
+            "roles": ["bomb"],
+            "weapons": [{"id": "su_rbk_500_ptab", "name": "RBK-500-PTAB", "count": 2}],
+            "mass_kg": 854.0,
             "cd0Delta": 0.00313
           },
           {

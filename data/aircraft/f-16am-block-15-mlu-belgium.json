@@ -12,13 +12,13 @@
     }
   ],
   "source": "datamine",
-  "gamePatch": "2.59.0.65",
+  "gamePatch": "2.62.0.27",
   "provenance": {
-    "datamineRef": "2.59.0.65",
-    "commit": "95071962947ba68093e0cbdca0dacc743e1ec176",
+    "datamineRef": "2.62.0.27",
+    "commit": "5359b9a676cdc6ac6b055a26423a4291d198210b",
     "validated": false
   },
-  "notes": "Generated from the War Thunder datamine (2.59.0.65) by apps/pipeline; do not edit by hand. Lift and drag follow the polar reduction fitted to the Typhoon FGR.4 (the Gripen C makes about 22% more lift than it predicts); store drag is unvalidated. See docs/FINDINGS.md.",
+  "notes": "Generated from the War Thunder datamine (2.62.0.27) by apps/pipeline; do not edit by hand. Lift and drag follow the polar reduction fitted to the Typhoon FGR.4 (the Gripen C makes about 22% more lift than it predicts); store drag is unvalidated. See docs/FINDINGS.md.",
   "wingArea_m2": 27.9,
   "emptyMass_kg": 8038.8,
   "internalFuel_kg": 3305.0,
@@ -248,6 +248,44 @@
       "mass_kg": 3590.6,
       "cd0Delta": 0.011372,
       "selection": {"3": "us_mk84_air_pids", "4": "us_mk84_air", "7": "us_mk84_air", "8": "us_mk84_air_pids"}
+    },
+    {
+      "id": "f_16am_block_15_mlu_belgium_bl755",
+      "name": "8× BL755",
+      "mass_kg": 2176.0,
+      "cd0Delta": 0.027814,
+      "selection": {"3": "ter_bl755", "4": "bl755", "7": "bl755", "8": "ter_bl755"}
+    },
+    {
+      "id": "f_16am_block_15_mlu_belgium_bl755_ltc_maws",
+      "name": "8× BL755, 2× Flares/Chaff",
+      "mass_kg": 2192.2,
+      "cd0Delta": 0.027818,
+      "selection": {"3": "ter_bl755_left_pids", "4": "bl755", "7": "bl755", "8": "ter_bl755_right_pids"}
+    },
+    {
+      "id": "f_16am_block_15_mlu_belgium_cbu_87b",
+      "name": "8× CBU-87/B",
+      "mass_kg": 3451.2,
+      "cd0Delta": 0.027812,
+      "selection": {
+        "3": "ter_cbu_87b_x2_left",
+        "4": "ter_cbu_87b_x2_left",
+        "7": "ter_cbu_87b_x2_right",
+        "8": "ter_cbu_87b_x2_right"
+      }
+    },
+    {
+      "id": "f_16am_block_15_mlu_belgium_cbu_87b_pids",
+      "name": "8× CBU-87/B, 2× Flares/Chaff",
+      "mass_kg": 3467.4,
+      "cd0Delta": 0.027816,
+      "selection": {
+        "3": "ter_cbu_87b_x2_left_pids",
+        "4": "ter_cbu_87b_x2_left",
+        "7": "ter_cbu_87b_x2_right",
+        "8": "ter_cbu_87b_x2_right_pids"
+      }
     },
     {
       "id": "f_16am_block_15_mlu_belgium_gbu_12",
@@ -585,6 +623,14 @@
             "cd0Delta": 0.002763
           },
           {
+            "id": "ter_bl755",
+            "name": "3× BL755",
+            "roles": ["bomb"],
+            "weapons": [{"id": "uk_600lb_bl755", "name": "BL755", "count": 3}],
+            "mass_kg": 816.0,
+            "cd0Delta": 0.01043
+          },
+          {
             "id": "us_mk84",
             "name": "MK84 2000 lb",
             "roles": ["bomb"],
@@ -707,6 +753,44 @@
             ],
             "mass_kg": 770.1,
             "cd0Delta": 0.002765
+          },
+          {
+            "id": "ter_cbu_87b_x2_left",
+            "name": "2× CBU-87/B",
+            "roles": ["bomb"],
+            "weapons": [{"id": "us_cbu_87b", "name": "CBU-87/B", "count": 2}],
+            "mass_kg": 862.8,
+            "cd0Delta": 0.006953
+          },
+          {
+            "id": "ter_cbu_87b_x2_left_pids",
+            "name": "2× CBU-87/B + Flares/Chaff",
+            "roles": ["bomb", "pod"],
+            "weapons": [
+              {"id": "us_cbu_87b", "name": "CBU-87/B", "count": 2},
+              {
+                "id": "countermeasure_split_launcher_jet_add_pod",
+                "name": "Flares/Chaff",
+                "count": 1
+              }
+            ],
+            "mass_kg": 870.9,
+            "cd0Delta": 0.006955
+          },
+          {
+            "id": "ter_bl755_left_pids",
+            "name": "3× BL755 + Flares/Chaff",
+            "roles": ["bomb", "pod"],
+            "weapons": [
+              {"id": "uk_600lb_bl755", "name": "BL755", "count": 3},
+              {
+                "id": "countermeasure_split_launcher_jet_add_pod",
+                "name": "Flares/Chaff",
+                "count": 1
+              }
+            ],
+            "mass_kg": 824.1,
+            "cd0Delta": 0.010432
           },
           {
             "id": "gbu12_slot3_pids",
@@ -1026,6 +1110,14 @@
             "cd0Delta": 0.002842
           },
           {
+            "id": "bl755",
+            "name": "BL755",
+            "roles": ["bomb"],
+            "weapons": [{"id": "uk_600lb_bl755", "name": "BL755", "count": 1}],
+            "mass_kg": 272.0,
+            "cd0Delta": 0.003477
+          },
+          {
             "id": "us_mk84_air",
             "name": "Mk 84 Air",
             "roles": ["bomb"],
@@ -1048,6 +1140,14 @@
             "weapons": [{"id": "us_500lb_mk_82_ldgp_snakeye", "name": "Mk 82 Snakeye", "count": 6}],
             "mass_kg": 1524.0,
             "cd0Delta": 0.005527
+          },
+          {
+            "id": "ter_cbu_87b_x2_left",
+            "name": "2× CBU-87/B",
+            "roles": ["bomb"],
+            "weapons": [{"id": "us_cbu_87b", "name": "CBU-87/B", "count": 2}],
+            "mass_kg": 862.8,
+            "cd0Delta": 0.006953
           },
           {
             "id": "gbu24",
@@ -1213,6 +1313,14 @@
             "cd0Delta": 0.002842
           },
           {
+            "id": "bl755",
+            "name": "BL755",
+            "roles": ["bomb"],
+            "weapons": [{"id": "uk_600lb_bl755", "name": "BL755", "count": 1}],
+            "mass_kg": 272.0,
+            "cd0Delta": 0.003477
+          },
+          {
             "id": "us_mk84_air",
             "name": "Mk 84 Air",
             "roles": ["bomb"],
@@ -1235,6 +1343,14 @@
             "weapons": [{"id": "us_500lb_mk_82_ldgp_snakeye", "name": "Mk 82 Snakeye", "count": 6}],
             "mass_kg": 1524.0,
             "cd0Delta": 0.005527
+          },
+          {
+            "id": "ter_cbu_87b_x2_right",
+            "name": "2× CBU-87/B",
+            "roles": ["bomb"],
+            "weapons": [{"id": "us_cbu_87b", "name": "CBU-87/B", "count": 2}],
+            "mass_kg": 862.8,
+            "cd0Delta": 0.006953
           },
           {
             "id": "gbu24",
@@ -1349,6 +1465,14 @@
             "weapons": [{"id": "us_500lb_mk_82_ldgp", "name": "MK82 500 lb", "count": 3}],
             "mass_kg": 722.7,
             "cd0Delta": 0.002763
+          },
+          {
+            "id": "ter_bl755",
+            "name": "3× BL755",
+            "roles": ["bomb"],
+            "weapons": [{"id": "uk_600lb_bl755", "name": "BL755", "count": 3}],
+            "mass_kg": 816.0,
+            "cd0Delta": 0.01043
           },
           {
             "id": "us_mk84",
@@ -1473,6 +1597,44 @@
             ],
             "mass_kg": 770.1,
             "cd0Delta": 0.002765
+          },
+          {
+            "id": "ter_cbu_87b_x2_right",
+            "name": "2× CBU-87/B",
+            "roles": ["bomb"],
+            "weapons": [{"id": "us_cbu_87b", "name": "CBU-87/B", "count": 2}],
+            "mass_kg": 862.8,
+            "cd0Delta": 0.006953
+          },
+          {
+            "id": "ter_cbu_87b_x2_right_pids",
+            "name": "2× CBU-87/B + Flares/Chaff",
+            "roles": ["bomb", "pod"],
+            "weapons": [
+              {"id": "us_cbu_87b", "name": "CBU-87/B", "count": 2},
+              {
+                "id": "countermeasure_split_launcher_jet_add_pod",
+                "name": "Flares/Chaff",
+                "count": 1
+              }
+            ],
+            "mass_kg": 870.9,
+            "cd0Delta": 0.006955
+          },
+          {
+            "id": "ter_bl755_right_pids",
+            "name": "3× BL755 + Flares/Chaff",
+            "roles": ["bomb", "pod"],
+            "weapons": [
+              {"id": "uk_600lb_bl755", "name": "BL755", "count": 3},
+              {
+                "id": "countermeasure_split_launcher_jet_add_pod",
+                "name": "Flares/Chaff",
+                "count": 1
+              }
+            ],
+            "mass_kg": 824.1,
+            "cd0Delta": 0.010432
           },
           {
             "id": "gbu12_slot8_pids",

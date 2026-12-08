@@ -1,0 +1,32 @@
+{
+  "id": "us_aim9p5_sidewinder",
+  "name": "AIM-9P-5",
+  "aliases": ["us_aim9p5_sidewinder_default"],
+  "mass_kg": 76.93,
+  "caliber_m": 0.127,
+  "length_m": 3.05,
+  "motor": [{"start_s": 0.0, "duration_s": 2.2, "thrust_N": 17498.36, "massLost_kg": 18.93}],
+  "aero": {"cxK": 3.3, "wingAreaMult": 1.4, "finsAoa_rad": 0.18, "finsLatAccel": 17.6},
+  "maxSpeed_ms": 2000.0,
+  "timeLife_s": 40.0,
+  "maxDistance_m": 18000.0,
+  "guidance": {
+    "seeker": "ir",
+    "inertial": false,
+    "datalink": false,
+    "straightFlight_s": 0.5,
+    "workTime_s": 20.0,
+    "navigationGain": 4.0,
+    "maxG": 20.0,
+    "lockRange_m": 11000.0
+  },
+  "launchTables": [],
+  "source": "datamine",
+  "gamePatch": "2.62.0.27",
+  "provenance": {
+    "datamineRef": "2.62.0.27",
+    "commit": "5359b9a676cdc6ac6b055a26423a4291d198210b",
+    "validated": false
+  },
+  "notes": "Generated from the War Thunder datamine (2.62.0.27) by apps/pipeline; do not edit by hand. Launch tables are the game's own; the shared flyout model (data/missile-model.json) is fitted to them. See docs/plans/missile-flyouts.md."
+}

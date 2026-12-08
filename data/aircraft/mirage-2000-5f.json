@@ -2,19 +2,20 @@
   "id": "mirage-2000-5f",
   "name": "Mirage 2000-5F",
   "nation": "France",
-  "br": 14.0,
+  "br": 14.3,
   "variants": [
-    {"id": "mirage_2000_5f", "name": "Mirage 2000-5F", "nation": "France", "br": 14.0},
-    {"id": "mirage_2000_5eg_mk2_greece", "name": "Mirage 2000-5EG", "nation": "Israel", "br": 14.0}
+    {"id": "mirage_2000_5f", "name": "Mirage 2000-5F", "nation": "France", "br": 14.3},
+    {"id": "mirage_2000_5eg_mk2_greece", "name": "Mirage 2000-5EG", "nation": "Israel", "br": 14.3},
+    {"id": "mirage_2000_9ead_uae", "name": "Mirage 2000-9EAD", "nation": "France", "br": 14.3}
   ],
   "source": "datamine",
-  "gamePatch": "2.59.0.65",
+  "gamePatch": "2.62.0.27",
   "provenance": {
-    "datamineRef": "2.59.0.65",
-    "commit": "95071962947ba68093e0cbdca0dacc743e1ec176",
+    "datamineRef": "2.62.0.27",
+    "commit": "5359b9a676cdc6ac6b055a26423a4291d198210b",
     "validated": false
   },
-  "notes": "Generated from the War Thunder datamine (2.59.0.65) by apps/pipeline; do not edit by hand. Lift and drag follow the polar reduction fitted to the Typhoon FGR.4 (the Gripen C makes about 22% more lift than it predicts); store drag is unvalidated. See docs/FINDINGS.md. Variants share this flight model; loadouts are those of Mirage 2000-5F.",
+  "notes": "Generated from the War Thunder datamine (2.62.0.27) by apps/pipeline; do not edit by hand. Lift and drag follow the polar reduction fitted to the Typhoon FGR.4 (the Gripen C makes about 22% more lift than it predicts); store drag is unvalidated. See docs/FINDINGS.md. Variants share this flight model; loadouts are those of Mirage 2000-5F.",
   "wingArea_m2": 40.8,
   "emptyMass_kg": 7628.9,
   "internalFuel_kg": 3165.0,
@@ -194,6 +195,21 @@
         "7": "us_500lb_mk_82_ldgp_snakeye",
         "8": "us_500lb_mk_82_ldgp_snakeye",
         "9": "us_500lb_mk_82_ldgp_snakeye"
+      }
+    },
+    {
+      "id": "mirage_2000_5f_blg66",
+      "name": "7× BLG66",
+      "mass_kg": 2135.0,
+      "cd0Delta": 0.016639,
+      "selection": {
+        "2": "blg66_slot2",
+        "3": "blg66_slot3",
+        "4": "blg66_slot4",
+        "5": "blg66_slot5",
+        "6": "blg66_slot6",
+        "7": "blg66_slot7",
+        "8": "blg66_slot8"
       }
     },
     {
@@ -413,6 +429,14 @@
             "cd0Delta": 0.00063
           },
           {
+            "id": "blg66_slot2",
+            "name": "BLG66",
+            "roles": ["bomb"],
+            "weapons": [{"id": "fr_blg66_belouga", "name": "BLG66", "count": 1}],
+            "mass_kg": 305.0,
+            "cd0Delta": 0.002377
+          },
+          {
             "id": "lr_f4",
             "name": "18× Type 23 SNEB",
             "roles": ["rocket"],
@@ -521,6 +545,14 @@
             "weapons": [{"id": "fr_samp_mk_82_250_ldgp_snakeye", "name": "SAMP Mk 82 250 Snakeye", "count": 1}],
             "mass_kg": 254.0,
             "cd0Delta": 0.00063
+          },
+          {
+            "id": "blg66_slot3",
+            "name": "BLG66",
+            "roles": ["bomb"],
+            "weapons": [{"id": "fr_blg66_belouga", "name": "BLG66", "count": 1}],
+            "mass_kg": 305.0,
+            "cd0Delta": 0.002377
           }
         ]
       },
@@ -568,6 +600,14 @@
             "weapons": [{"id": "fr_samp_mk_82_250_ldgp_snakeye", "name": "SAMP Mk 82 250 Snakeye", "count": 1}],
             "mass_kg": 254.0,
             "cd0Delta": 0.00063
+          },
+          {
+            "id": "blg66_slot4",
+            "name": "BLG66",
+            "roles": ["bomb"],
+            "weapons": [{"id": "fr_blg66_belouga", "name": "BLG66", "count": 1}],
+            "mass_kg": 305.0,
+            "cd0Delta": 0.002377
           },
           {
             "id": "pgm_500",
@@ -630,7 +670,8 @@
             "roles": ["bomb"],
             "weapons": [{"id": "us_500lb_mk_82_ldgp", "name": "MK82 500 lb", "count": 2}],
             "mass_kg": 481.8,
-            "cd0Delta": 0.00126
+            "cd0Delta": 0.00126,
+            "bans": [{"slot": 4, "preset": "pgm_500"}, {"slot": 4, "preset": "pgm_500_laser"}]
           },
           {
             "id": "bomb_250_200",
@@ -654,7 +695,16 @@
             "roles": ["bomb"],
             "weapons": [{"id": "fr_samp_mk_82_250_ldgp_snakeye", "name": "SAMP Mk 82 250 Snakeye", "count": 2}],
             "mass_kg": 508.0,
-            "cd0Delta": 0.00126
+            "cd0Delta": 0.00126,
+            "bans": [{"slot": 4, "preset": "pgm_500"}, {"slot": 4, "preset": "pgm_500_laser"}]
+          },
+          {
+            "id": "blg66_slot5",
+            "name": "BLG66",
+            "roles": ["bomb"],
+            "weapons": [{"id": "fr_blg66_belouga", "name": "BLG66", "count": 1}],
+            "mass_kg": 305.0,
+            "cd0Delta": 0.002377
           },
           {
             "id": "us_gbu_12_x2",
@@ -666,6 +716,7 @@
             "bans": [
               {"slot": 2, "preset": "pgm_500"},
               {"slot": 4, "preset": "pgm_500"},
+              {"slot": 4, "preset": "pgm_500_laser"},
               {"slot": 8, "preset": "pgm_500"}
             ],
             "requires": [{"slot": 6, "preset": "damocles"}]
@@ -694,6 +745,7 @@
             "bans": [
               {"slot": 2, "preset": "pgm_500"},
               {"slot": 4, "preset": "pgm_500"},
+              {"slot": 4, "preset": "pgm_500_laser"},
               {"slot": 8, "preset": "pgm_500"}
             ],
             "requires": [{"slot": 6, "preset": "damocles"}]
@@ -708,6 +760,7 @@
             "bans": [
               {"slot": 2, "preset": "pgm_500"},
               {"slot": 4, "preset": "pgm_500"},
+              {"slot": 4, "preset": "pgm_500_laser"},
               {"slot": 8, "preset": "pgm_500"}
             ],
             "requires": [{"slot": 6, "preset": "damocles"}]
@@ -758,7 +811,7 @@
             "mass_kg": 1145.0,
             "fuel_kg": 1040.0,
             "cd0Delta": 2.5e-05,
-            "bans": [{"slot": 4, "preset": "pgm_500"}]
+            "bans": [{"slot": 4, "preset": "pgm_500"}, {"slot": 4, "preset": "pgm_500_laser"}]
           },
           {
             "id": "cc_630_gunpod",
@@ -767,7 +820,7 @@
             "weapons": [{"id": "cannondefa554_gunpod", "name": "DEFA 554", "count": 2}],
             "mass_kg": 916.0,
             "cd0Delta": 4.9e-05,
-            "bans": [{"slot": 4, "preset": "pgm_500"}]
+            "bans": [{"slot": 4, "preset": "pgm_500"}, {"slot": 4, "preset": "pgm_500_laser"}]
           }
         ]
       },
@@ -815,6 +868,14 @@
             "weapons": [{"id": "fr_samp_mk_82_250_ldgp_snakeye", "name": "SAMP Mk 82 250 Snakeye", "count": 1}],
             "mass_kg": 254.0,
             "cd0Delta": 0.00063
+          },
+          {
+            "id": "blg66_slot6",
+            "name": "BLG66",
+            "roles": ["bomb"],
+            "weapons": [{"id": "fr_blg66_belouga", "name": "BLG66", "count": 1}],
+            "mass_kg": 305.0,
+            "cd0Delta": 0.002377
           },
           {
             "id": "damocles",
@@ -870,6 +931,14 @@
             "weapons": [{"id": "fr_samp_mk_82_250_ldgp_snakeye", "name": "SAMP Mk 82 250 Snakeye", "count": 1}],
             "mass_kg": 254.0,
             "cd0Delta": 0.00063
+          },
+          {
+            "id": "blg66_slot7",
+            "name": "BLG66",
+            "roles": ["bomb"],
+            "weapons": [{"id": "fr_blg66_belouga", "name": "BLG66", "count": 1}],
+            "mass_kg": 305.0,
+            "cd0Delta": 0.002377
           }
         ]
       },
@@ -933,6 +1002,14 @@
             "weapons": [{"id": "fr_samp_mk_82_250_ldgp_snakeye", "name": "SAMP Mk 82 250 Snakeye", "count": 1}],
             "mass_kg": 254.0,
             "cd0Delta": 0.00063
+          },
+          {
+            "id": "blg66_slot8",
+            "name": "BLG66",
+            "roles": ["bomb"],
+            "weapons": [{"id": "fr_blg66_belouga", "name": "BLG66", "count": 1}],
+            "mass_kg": 305.0,
+            "cd0Delta": 0.002377
           },
           {
             "id": "lr_f4",

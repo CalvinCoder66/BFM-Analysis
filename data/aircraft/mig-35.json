@@ -5,13 +5,13 @@
   "br": 14.3,
   "variants": [{"id": "mig_35", "name": "MiG-35", "nation": "USSR", "br": 14.3}],
   "source": "datamine",
-  "gamePatch": "2.59.0.65",
+  "gamePatch": "2.62.0.27",
   "provenance": {
-    "datamineRef": "2.59.0.65",
-    "commit": "95071962947ba68093e0cbdca0dacc743e1ec176",
+    "datamineRef": "2.62.0.27",
+    "commit": "5359b9a676cdc6ac6b055a26423a4291d198210b",
     "validated": false
   },
-  "notes": "Generated from the War Thunder datamine (2.59.0.65) by apps/pipeline; do not edit by hand. Lift and drag follow the polar reduction fitted to the Typhoon FGR.4 (the Gripen C makes about 22% more lift than it predicts); store drag is unvalidated. See docs/FINDINGS.md.",
+  "notes": "Generated from the War Thunder datamine (2.62.0.27) by apps/pipeline; do not edit by hand. Lift and drag follow the polar reduction fitted to the Typhoon FGR.4 (the Gripen C makes about 22% more lift than it predicts); store drag is unvalidated. See docs/FINDINGS.md.",
   "wingArea_m2": 45.0,
   "emptyMass_kg": 11523.5,
   "internalFuel_kg": 5435.0,
@@ -101,6 +101,22 @@
       "mass_kg": 5753.6,
       "cd0Delta": 0.00011,
       "selection": {"3": "ptb_slot3", "4": "ptb_slot4", "6": "ptb_slot6", "8": "ptb_slot8", "9": "ptb_slot9"}
+    },
+    {
+      "id": "mig_35_8x_r74m",
+      "name": "8× R-74M",
+      "mass_kg": 848.0,
+      "cd0Delta": 0.002664,
+      "selection": {
+        "1": "r74m",
+        "2": "r74m",
+        "3": "r74m",
+        "4": "r74m",
+        "8": "r74m",
+        "9": "r74m",
+        "10": "r74m",
+        "11": "r74m"
+      }
     },
     {
       "id": "mig_35_4x_r27t",
@@ -301,6 +317,13 @@
       "selection": {"3": "kab_500l", "4": "kab_500l", "7": "t220", "8": "kab_500l", "9": "kab_500l"}
     },
     {
+      "id": "mig_35_kab500l_k",
+      "name": "4× KAB-500L-K, 1× T220",
+      "mass_kg": 2365.0,
+      "cd0Delta": 0.002462,
+      "selection": {"3": "kab_500l_k", "4": "kab_500l_k", "7": "t220", "8": "kab_500l_k", "9": "kab_500l_k"}
+    },
+    {
       "id": "mig_35_kab500s",
       "name": "4× KAB-500S",
       "mass_kg": 2240.0,
@@ -329,6 +352,25 @@
       "selection": {"3": "grom2", "4": "grom2", "8": "grom2", "9": "grom2"}
     },
     {
+      "id": "mig_35_rbk_500_ao_2_5rtm",
+      "name": "6× RBK-500",
+      "mass_kg": 3024.0,
+      "cd0Delta": 0.012934,
+      "selection": {
+        "3": "rbk_500_ao_2_5rtm",
+        "4": "rbk_500_ao_2_5rtm_x2",
+        "8": "rbk_500_ao_2_5rtm_x2",
+        "9": "rbk_500_ao_2_5rtm"
+      }
+    },
+    {
+      "id": "mig_35_rbk_500_ptab",
+      "name": "6× RBK-500-PTAB",
+      "mass_kg": 2562.0,
+      "cd0Delta": 0.012934,
+      "selection": {"3": "rbk_500_ptab", "4": "rbk_500_ptab_x2", "8": "rbk_500_ptab_x2", "9": "rbk_500_ptab"}
+    },
+    {
       "id": "mig_35_4x_zb500",
       "name": "4× ZB-500",
       "mass_kg": 1496.0,
@@ -354,6 +396,14 @@
             "roles": ["aam"],
             "weapons": [{"id": "su_r_73_default", "name": "R-73", "count": 1}],
             "mass_kg": 105.0,
+            "cd0Delta": 0.000333
+          },
+          {
+            "id": "r74m",
+            "name": "R-74M",
+            "roles": ["aam"],
+            "weapons": [{"id": "su_r_74m", "name": "R-74M", "count": 1}],
+            "mass_kg": 106.0,
             "cd0Delta": 0.000333
           },
           {
@@ -386,6 +436,14 @@
             "weapons": [{"id": "su_r_73", "name": "R-73", "count": 1}],
             "mass_kg": 105.0,
             "cd0Delta": 0.000333
+          },
+          {
+            "id": "r74m",
+            "name": "R-74M",
+            "roles": ["aam"],
+            "weapons": [{"id": "su_r_74m", "name": "R-74M", "count": 1}],
+            "mass_kg": 106.0,
+            "cd0Delta": 0.000333
           }
         ]
       },
@@ -400,6 +458,14 @@
             "roles": ["aam"],
             "weapons": [{"id": "su_r_73", "name": "R-73", "count": 1}],
             "mass_kg": 105.0,
+            "cd0Delta": 0.000333
+          },
+          {
+            "id": "r74m",
+            "name": "R-74M",
+            "roles": ["aam"],
+            "weapons": [{"id": "su_r_74m", "name": "R-74M", "count": 1}],
+            "mass_kg": 106.0,
             "cd0Delta": 0.000333
           },
           {
@@ -555,6 +621,30 @@
             "cd0Delta": 0.002156
           },
           {
+            "id": "rbk_500_ao_2_5rtm",
+            "name": "RBK-500",
+            "roles": ["bomb"],
+            "weapons": [{"id": "su_rbk_500_ao_2_5rtm", "name": "RBK-500", "count": 1}],
+            "mass_kg": 504.0,
+            "cd0Delta": 0.002156
+          },
+          {
+            "id": "rbk_500_ptab",
+            "name": "RBK-500-PTAB",
+            "roles": ["bomb"],
+            "weapons": [{"id": "su_rbk_500_ptab", "name": "RBK-500-PTAB", "count": 1}],
+            "mass_kg": 427.0,
+            "cd0Delta": 0.002156
+          },
+          {
+            "id": "zb_500",
+            "name": "ZB-500",
+            "roles": ["bomb"],
+            "weapons": [{"id": "su_zb_500", "name": "ZB-500", "count": 1}],
+            "mass_kg": 374.0,
+            "cd0Delta": 0.001556
+          },
+          {
             "id": "kab_500kr",
             "name": "KAB-500Kr-E",
             "roles": ["bomb"],
@@ -568,6 +658,15 @@
             "roles": ["bomb"],
             "weapons": [{"id": "su_kab_500lg", "name": "KAB-500LG", "count": 1}],
             "mass_kg": 560.0,
+            "cd0Delta": 0.000571,
+            "requires": [{"slot": 7, "preset": "t220"}]
+          },
+          {
+            "id": "kab_500l_k",
+            "name": "KAB-500L-K",
+            "roles": ["bomb"],
+            "weapons": [{"id": "su_kab_500l_k", "name": "KAB-500L-K", "count": 1}],
+            "mass_kg": 525.0,
             "cd0Delta": 0.000571,
             "requires": [{"slot": 7, "preset": "t220"}]
           },
@@ -586,14 +685,6 @@
             "weapons": [{"id": "su_grom_2", "name": "Grom-2", "count": 1}],
             "mass_kg": 598.0,
             "cd0Delta": 0.000571
-          },
-          {
-            "id": "zb_500",
-            "name": "ZB-500",
-            "roles": ["bomb"],
-            "weapons": [{"id": "su_zb_500", "name": "ZB-500", "count": 1}],
-            "mass_kg": 374.0,
-            "cd0Delta": 0.001556
           },
           {
             "id": "s25l_slot3",
@@ -698,6 +789,14 @@
             "roles": ["aam"],
             "weapons": [{"id": "su_r_73", "name": "R-73", "count": 1}],
             "mass_kg": 105.0,
+            "cd0Delta": 0.000333
+          },
+          {
+            "id": "r74m",
+            "name": "R-74M",
+            "roles": ["aam"],
+            "weapons": [{"id": "su_r_74m", "name": "R-74M", "count": 1}],
+            "mass_kg": 106.0,
             "cd0Delta": 0.000333
           },
           {
@@ -893,6 +992,46 @@
             "cd0Delta": 0.004311
           },
           {
+            "id": "rbk_500_ao_2_5rtm",
+            "name": "RBK-500",
+            "roles": ["bomb"],
+            "weapons": [{"id": "su_rbk_500_ao_2_5rtm", "name": "RBK-500", "count": 1}],
+            "mass_kg": 504.0,
+            "cd0Delta": 0.002156
+          },
+          {
+            "id": "rbk_500_ptab",
+            "name": "RBK-500-PTAB",
+            "roles": ["bomb"],
+            "weapons": [{"id": "su_rbk_500_ptab", "name": "RBK-500-PTAB", "count": 1}],
+            "mass_kg": 427.0,
+            "cd0Delta": 0.002156
+          },
+          {
+            "id": "rbk_500_ao_2_5rtm_x2",
+            "name": "2× RBK-500",
+            "roles": ["bomb"],
+            "weapons": [{"id": "su_rbk_500_ao_2_5rtm", "name": "RBK-500", "count": 2}],
+            "mass_kg": 1008.0,
+            "cd0Delta": 0.004311
+          },
+          {
+            "id": "rbk_500_ptab_x2",
+            "name": "2× RBK-500-PTAB",
+            "roles": ["bomb"],
+            "weapons": [{"id": "su_rbk_500_ptab", "name": "RBK-500-PTAB", "count": 2}],
+            "mass_kg": 854.0,
+            "cd0Delta": 0.004311
+          },
+          {
+            "id": "zb_500",
+            "name": "ZB-500",
+            "roles": ["bomb"],
+            "weapons": [{"id": "su_zb_500", "name": "ZB-500", "count": 1}],
+            "mass_kg": 374.0,
+            "cd0Delta": 0.001556
+          },
+          {
             "id": "kab_500kr",
             "name": "KAB-500Kr-E",
             "roles": ["bomb"],
@@ -906,6 +1045,15 @@
             "roles": ["bomb"],
             "weapons": [{"id": "su_kab_500lg", "name": "KAB-500LG", "count": 1}],
             "mass_kg": 560.0,
+            "cd0Delta": 0.000571,
+            "requires": [{"slot": 7, "preset": "t220"}]
+          },
+          {
+            "id": "kab_500l_k",
+            "name": "KAB-500L-K",
+            "roles": ["bomb"],
+            "weapons": [{"id": "su_kab_500l_k", "name": "KAB-500L-K", "count": 1}],
+            "mass_kg": 525.0,
             "cd0Delta": 0.000571,
             "requires": [{"slot": 7, "preset": "t220"}]
           },
@@ -941,14 +1089,6 @@
             "weapons": [{"id": "su_grom_2", "name": "Grom-2", "count": 1}],
             "mass_kg": 598.0,
             "cd0Delta": 0.000571
-          },
-          {
-            "id": "zb_500",
-            "name": "ZB-500",
-            "roles": ["bomb"],
-            "weapons": [{"id": "su_zb_500", "name": "ZB-500", "count": 1}],
-            "mass_kg": 374.0,
-            "cd0Delta": 0.001556
           },
           {
             "id": "s25l_slot4",
@@ -1091,6 +1231,14 @@
             "roles": ["aam"],
             "weapons": [{"id": "su_r_73", "name": "R-73", "count": 1}],
             "mass_kg": 105.0,
+            "cd0Delta": 0.000333
+          },
+          {
+            "id": "r74m",
+            "name": "R-74M",
+            "roles": ["aam"],
+            "weapons": [{"id": "su_r_74m", "name": "R-74M", "count": 1}],
+            "mass_kg": 106.0,
             "cd0Delta": 0.000333
           },
           {
@@ -1286,6 +1434,46 @@
             "cd0Delta": 0.004311
           },
           {
+            "id": "rbk_500_ao_2_5rtm",
+            "name": "RBK-500",
+            "roles": ["bomb"],
+            "weapons": [{"id": "su_rbk_500_ao_2_5rtm", "name": "RBK-500", "count": 1}],
+            "mass_kg": 504.0,
+            "cd0Delta": 0.002156
+          },
+          {
+            "id": "rbk_500_ptab",
+            "name": "RBK-500-PTAB",
+            "roles": ["bomb"],
+            "weapons": [{"id": "su_rbk_500_ptab", "name": "RBK-500-PTAB", "count": 1}],
+            "mass_kg": 427.0,
+            "cd0Delta": 0.002156
+          },
+          {
+            "id": "rbk_500_ao_2_5rtm_x2",
+            "name": "2× RBK-500",
+            "roles": ["bomb"],
+            "weapons": [{"id": "su_rbk_500_ao_2_5rtm", "name": "RBK-500", "count": 2}],
+            "mass_kg": 1008.0,
+            "cd0Delta": 0.004311
+          },
+          {
+            "id": "rbk_500_ptab_x2",
+            "name": "2× RBK-500-PTAB",
+            "roles": ["bomb"],
+            "weapons": [{"id": "su_rbk_500_ptab", "name": "RBK-500-PTAB", "count": 2}],
+            "mass_kg": 854.0,
+            "cd0Delta": 0.004311
+          },
+          {
+            "id": "zb_500",
+            "name": "ZB-500",
+            "roles": ["bomb"],
+            "weapons": [{"id": "su_zb_500", "name": "ZB-500", "count": 1}],
+            "mass_kg": 374.0,
+            "cd0Delta": 0.001556
+          },
+          {
             "id": "kab_500kr",
             "name": "KAB-500Kr-E",
             "roles": ["bomb"],
@@ -1299,6 +1487,15 @@
             "roles": ["bomb"],
             "weapons": [{"id": "su_kab_500lg", "name": "KAB-500LG", "count": 1}],
             "mass_kg": 560.0,
+            "cd0Delta": 0.000571,
+            "requires": [{"slot": 7, "preset": "t220"}]
+          },
+          {
+            "id": "kab_500l_k",
+            "name": "KAB-500L-K",
+            "roles": ["bomb"],
+            "weapons": [{"id": "su_kab_500l_k", "name": "KAB-500L-K", "count": 1}],
+            "mass_kg": 525.0,
             "cd0Delta": 0.000571,
             "requires": [{"slot": 7, "preset": "t220"}]
           },
@@ -1334,14 +1531,6 @@
             "weapons": [{"id": "su_grom_2", "name": "Grom-2", "count": 1}],
             "mass_kg": 598.0,
             "cd0Delta": 0.000571
-          },
-          {
-            "id": "zb_500",
-            "name": "ZB-500",
-            "roles": ["bomb"],
-            "weapons": [{"id": "su_zb_500", "name": "ZB-500", "count": 1}],
-            "mass_kg": 374.0,
-            "cd0Delta": 0.001556
           },
           {
             "id": "s25l_slot8",
@@ -1454,6 +1643,14 @@
             "roles": ["aam"],
             "weapons": [{"id": "su_r_73", "name": "R-73", "count": 1}],
             "mass_kg": 105.0,
+            "cd0Delta": 0.000333
+          },
+          {
+            "id": "r74m",
+            "name": "R-74M",
+            "roles": ["aam"],
+            "weapons": [{"id": "su_r_74m", "name": "R-74M", "count": 1}],
+            "mass_kg": 106.0,
             "cd0Delta": 0.000333
           },
           {
@@ -1609,6 +1806,30 @@
             "cd0Delta": 0.002156
           },
           {
+            "id": "rbk_500_ao_2_5rtm",
+            "name": "RBK-500",
+            "roles": ["bomb"],
+            "weapons": [{"id": "su_rbk_500_ao_2_5rtm", "name": "RBK-500", "count": 1}],
+            "mass_kg": 504.0,
+            "cd0Delta": 0.002156
+          },
+          {
+            "id": "rbk_500_ptab",
+            "name": "RBK-500-PTAB",
+            "roles": ["bomb"],
+            "weapons": [{"id": "su_rbk_500_ptab", "name": "RBK-500-PTAB", "count": 1}],
+            "mass_kg": 427.0,
+            "cd0Delta": 0.002156
+          },
+          {
+            "id": "zb_500",
+            "name": "ZB-500",
+            "roles": ["bomb"],
+            "weapons": [{"id": "su_zb_500", "name": "ZB-500", "count": 1}],
+            "mass_kg": 374.0,
+            "cd0Delta": 0.001556
+          },
+          {
             "id": "kab_500kr",
             "name": "KAB-500Kr-E",
             "roles": ["bomb"],
@@ -1622,6 +1843,15 @@
             "roles": ["bomb"],
             "weapons": [{"id": "su_kab_500lg", "name": "KAB-500LG", "count": 1}],
             "mass_kg": 560.0,
+            "cd0Delta": 0.000571,
+            "requires": [{"slot": 7, "preset": "t220"}]
+          },
+          {
+            "id": "kab_500l_k",
+            "name": "KAB-500L-K",
+            "roles": ["bomb"],
+            "weapons": [{"id": "su_kab_500l_k", "name": "KAB-500L-K", "count": 1}],
+            "mass_kg": 525.0,
             "cd0Delta": 0.000571,
             "requires": [{"slot": 7, "preset": "t220"}]
           },
@@ -1640,14 +1870,6 @@
             "weapons": [{"id": "su_grom_2", "name": "Grom-2", "count": 1}],
             "mass_kg": 598.0,
             "cd0Delta": 0.000571
-          },
-          {
-            "id": "zb_500",
-            "name": "ZB-500",
-            "roles": ["bomb"],
-            "weapons": [{"id": "su_zb_500", "name": "ZB-500", "count": 1}],
-            "mass_kg": 374.0,
-            "cd0Delta": 0.001556
           },
           {
             "id": "s25l_slot9",
@@ -1761,6 +1983,14 @@
             "weapons": [{"id": "su_r_73", "name": "R-73", "count": 1}],
             "mass_kg": 105.0,
             "cd0Delta": 0.000333
+          },
+          {
+            "id": "r74m",
+            "name": "R-74M",
+            "roles": ["aam"],
+            "weapons": [{"id": "su_r_74m", "name": "R-74M", "count": 1}],
+            "mass_kg": 106.0,
+            "cd0Delta": 0.000333
           }
         ]
       },
@@ -1775,6 +2005,14 @@
             "roles": ["aam"],
             "weapons": [{"id": "su_r_73_default", "name": "R-73", "count": 1}],
             "mass_kg": 105.0,
+            "cd0Delta": 0.000333
+          },
+          {
+            "id": "r74m",
+            "name": "R-74M",
+            "roles": ["aam"],
+            "weapons": [{"id": "su_r_74m", "name": "R-74M", "count": 1}],
+            "mass_kg": 106.0,
             "cd0Delta": 0.000333
           },
           {

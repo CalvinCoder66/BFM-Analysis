@@ -77,6 +77,32 @@ peaks reached 14.6 g only briefly at 1,100 km/h.
 so the Gripen is thrust-limited just short of its 1,543 km/h VNE. Card B reached Mach 1.77 at
 6,100 m (MNE 2.0).
 
+## Patch 2.62: the flight findings still hold
+
+The data moved from datamine tag `2.59.0.65` to `2.62.0.27`, the first major patch since the
+flights. Nothing the flights tested changed, so every finding above carries over unchanged.
+
+- **Gripen C:** its flight model file (`fm/saab_jas39c`) is identical on both tags. Only its
+  loadouts and pylon rules changed.
+- **Typhoon FGR.4:** one flight-model value changed: wing span went from 11.0 to 10.95 m, which
+  raises induced drag (`k`) by (11 / 10.95)² = 0.9%. Mass, fuel, `CritOverload`, the angle-of-attack
+  limits, the polars and the engine are unchanged (its fuselage length, 19.4 → 15.96 m, feeds
+  nothing the pipeline reads). BR went from 14.3 to 14.7.
+- **Missiles:** the R-60 and R-73 families were reworked. The R-73 now pulls 60 g instead of 40,
+  uses navigation constant 6 instead of 4 and a shorter, stronger motor (4.8 s at 15,600 N instead
+  of 5.5 s at 13,750 N). The R-77 family's motors now light at 0.25 s. New: Python 4, R-74M, RVV-MD
+  and AIM-9P-5.
+- **File layout:** 2.62 renamed `guidanceAutopilot` to `selfHomingAutopilot` and marks radar
+  seekers `semiActive` (no longer `active: true`). Many missiles, the R-73 among them, no longer
+  have `finsLatAccel`; for those the pipeline uses `loadFactorMax`, which sits within 15% of
+  `finsLatAccel` on 146 of the 211 missiles that have both (median ratio 1.03), and marks the
+  missile `liftEstimated`.
+- **Roster:** top-tier BR now reaches 15.0, so ten aircraft left the 12.0–14.7 range: the three
+  AESA Typhoons, F-15C Golden Eagle, J-15T, J-16, both Rafale F3-R, JAS39E and Su-30SM2. Four
+  joined: an Indonesian F-16 (`f_16bm_indonesia`; no display name in the game files yet, so it
+  shows its id), J-15, MiG-29M2 (Egypt) and JAS39 (39-5 pre-serie). The roster went from 113 to
+  107 aircraft.
+
 ## Values that match
 
 ### Speed limit (VNE)
@@ -331,23 +357,25 @@ in [the missile plan](plans/missile-flyouts.md).
 | `targetMach`, `targetMach2Mult` | Target speed per table shot | The second shot flies the other way (`targetMach2Mult` is always −1), and the R.530's tables use a negative `targetMach` | Read as signed shots |
 | `finsLatAccel` | Fin G at the reference speed (1,800 km/h IAS) | Sits next to each missile's G limit; nothing in the tables tests it | Unverified |
 
-### The comparison tool (read 8 December 2026, patch 2.59.0.65)
+### The comparison tool (read 8 December 2026, on game patch 2.62)
 
 The game's missile comparison tool (hangar, Flightpath tab) flies one shot at a target closing
 head-on in level flight, and reports time, speed and position at the end. Every shot below
 launched at 510 m/s; the target flew level, at the speed given, towards the launch aircraft. Our
-flyout is `simulateFlyout` with the shipped model, under the same conditions.
+flyout is `simulateFlyout` with the shipped model, under the same conditions, on the 2.62.0.27
+data. The tool showed patch 2.62, which reworked the R-60 and R-73 families: on the 2.59 data our
+R-73 below ended 177 m short of the tool's, on 2.62 data 6 m past it.
 
 | Missile | Launch → target altitude | Target speed, range | Game: time, speed | Ours: time, speed |
 | --- | --- | --- | --- | --- |
 | AIM-120C-5 | 7.9 → 3 km | 250 m/s, 30 km | 25.56 s, 716 m/s | 25.34 s (−0.9%), 728 m/s (+1.7%) |
-| AIM-120D | 7.9 → 3 km | 250 m/s, 30 km | 25.60 s, 716 m/s | 25.38 s (−0.9%), 728 m/s (+1.7%) |
-| R-77-1 | 10 → 3 km | 400 m/s, 80 km | 75.90 s, 287 m/s | 75.01 s (−1.2%), 279 m/s (−2.7%) |
-| PL-12A | 10 → 3 km | 400 m/s, 80 km | 72.65 s, 312 m/s | 72.37 s (−0.4%), 296 m/s (−5.1%) |
-| AIM-120D | 10 → 3 km | 400 m/s, 80 km | 72.17 s, 327 m/s | 72.17 s (0.0%), 309 m/s (−5.6%) |
-| AIM-120B | 10 → 3 km | 400 m/s, 80 km | 74.67 s, 319 m/s | 75.10 s (+0.6%), 299 m/s (−6.3%) |
-| AAM-4 | 10 → 3 km | 400 m/s, 80 km | 73.92 s, 323 m/s | 74.40 s (+0.7%), 302 m/s (−6.5%) |
-| MICA-EM | 10 → 3 km | 400 m/s, 50 km | 42.50 s, 377 m/s | 41.67 s (−2.0%), 389 m/s (+3.1%) |
+| AIM-120D | 7.9 → 3 km | 250 m/s, 30 km | 25.60 s, 716 m/s | 25.38 s (−0.9%), 729 m/s (+1.7%) |
+| R-77-1 | 10 → 3 km | 400 m/s, 80 km | 75.90 s, 287 m/s | 75.11 s (−1.0%), 276 m/s (−3.9%) |
+| PL-12A | 10 → 3 km | 400 m/s, 80 km | 72.65 s, 312 m/s | 72.38 s (−0.4%), 294 m/s (−5.6%) |
+| AIM-120D | 10 → 3 km | 400 m/s, 80 km | 72.17 s, 327 m/s | 72.10 s (−0.1%), 308 m/s (−5.9%) |
+| AIM-120B | 10 → 3 km | 400 m/s, 80 km | 74.67 s, 319 m/s | 75.04 s (+0.5%), 298 m/s (−6.7%) |
+| AAM-4 | 10 → 3 km | 400 m/s, 80 km | 73.92 s, 323 m/s | 74.33 s (+0.6%), 301 m/s (−6.8%) |
+| MICA-EM | 10 → 3 km | 400 m/s, 50 km | 42.50 s, 377 m/s | 41.65 s (−2.0%), 390 m/s (+3.5%) |
 
 - **Radar missiles match.** Time to impact is within 2% on all eight shots, including diving
   shots 7 km below the launch height that the level launch tables never test. Impact speed is
@@ -368,15 +396,15 @@ flyout is `simulateFlyout` with the shipped model, under the same conditions.
   | Tail chase, 2 km | Hit, 4.23 s, 930 m/s | Hit, 4.18 s, 926 m/s |
   | Tail chase, 4 km | Hit, 7.04 s, 875 m/s | Hit, 6.99 s, 879 m/s |
   | Tail chase, 6 km | Hit, 11.15 s, 619 m/s | Hit, 11.09 s, 622 m/s |
-  | Tail chase, 8 km | Hit, 23.33 s, 290 m/s | Hit, 24.02 s, 280 m/s |
+  | Tail chase, 8 km | Hit, 23.33 s, 290 m/s | Hit, 23.93 s, 279 m/s |
   | Head-on, 8 km | Hit, 7.48 s, 841 m/s | Hit, 7.45 s, 844 m/s |
   | Head-on, 10 km | Hit, 9.44 s, 711 m/s | Hit, 9.40 s, 713 m/s |
   | Head-on, 12 km | Unguided: at 11.65 s, 587 m/s, 9,031 m, 4,340 m | Unguided: 586 m/s, 9,031 m, 4,315 m |
   | AIM-9P (F-14A IRIAF), head-on, 6 km | Hit, 5.73 s, 719 m/s | Hit, 5.71 s, 719 m/s |
   | AIM-9P, head-on, 9 km | Hit, 9.13 s, 556 m/s | Hit, 9.11 s, 555 m/s |
-  | R-73 (Su-30SM2), head-on, 20 km | Guided, `timeLife` at 20 s: 12,997 m, 326 m/s | Guided, `timeLife` at 20 s: 12,820 m, 315 m/s |
-  | R-27ET, head-on, 30 km | Hit, 28.69 s, 411 m/s | Hit, 28.24 s, 426 m/s |
-  | R-27ET, head-on, 45 km | Hit, 56.83 s, 215 m/s | Hit, 56.11 s, 227 m/s |
+  | R-73 (Su-30SM2), head-on, 20 km | Guided, `timeLife` at 20 s: 12,997 m, 326 m/s | Guided, `timeLife` at 20 s: 13,003 m, 319 m/s |
+  | R-27ET, head-on, 30 km | Hit, 28.69 s, 411 m/s | Hit, 28.23 s, 428 m/s |
+  | R-27ET, head-on, 45 km | Hit, 56.83 s, 215 m/s | Hit, 56.21 s, 222 m/s |
 
   The AIM-9M guides at 10 km head-on and not at 12 km. Its bands 0, 2 and 3 and `rangeMax` are
   all 11 km, so the AIM-9P told them apart: its `rangeBand0` is 5.5 km and bands 2 and 3 are
@@ -395,9 +423,9 @@ flyout is `simulateFlyout` with the shipped model, under the same conditions.
   | --- | --- | --- | --- |
   | AIM-120C-5, 10 km | +206 m at 5.05 s, 3,617 m out | +289 m at 6.1 s | +202 m at 4.3 s |
   | AIM-120C-5, 20 km | +805 m at 7.54 s, 6,198 m out | +725 m at 9.5 s | +763 m at 7.5 s |
-  | AIM-120C-5, 40 km | +2,661 m at 13.75 s, 12,757 m out | +1,746 m at 16.4 s | +2,518 m at 13.7 s |
+  | AIM-120C-5, 40 km | +2,661 m at 13.75 s, 12,757 m out | +1,746 m at 16.4 s | +2,519 m at 13.7 s |
   | AIM-120C-5, 60 km | +4,467 m at 23.2 s, 21,023 m out | +2,908 m at 24.2 s | +3,994 m at 19.9 s |
-  | R-77-1, 60 km | about +3,990 m near 19.5 s, 18,600 m out | +4,161 m at 18.1 s | +2,961 m at 15.9 s |
+  | R-77-1, 60 km | about +3,990 m near 19.5 s, 18,600 m out | +4,161 m at 18.1 s | +3,059 m at 16.0 s |
   | PL-12A, 60 km | about +3,900 m near 19.5 s, 19,000 m out | +3,096 m at 17.4 s | +3,235 m at 17.0 s |
 
   The game lofts even at 10 km, so a short-range loft is not a bug; it looks steep in our view
