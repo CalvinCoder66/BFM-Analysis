@@ -8,12 +8,37 @@ const CONFIG: Partial<Plotly.Config> = {
   modeBarButtonsToRemove: ['select2d', 'lasso2d', 'autoScale2d'],
 };
 
-/** Thin wrapper over Plotly.react; the figure is rebuilt by the parent when inputs change. */
-export function PlotlyChart({ figure, label }: { figure: Figure; label: string }) {
+/**
+ * Thin wrapper over Plotly.react; the figure is rebuilt by the parent when inputs change.
+ * `onRender` gets the chart element after every draw, including zooms and resizes.
+ */
+export function PlotlyChart({
+  figure,
+  label,
+  onRender,
+}: {
+  figure: Figure;
+  label: string;
+  onRender?: (chart: HTMLDivElement) => void;
+}) {
   const ref = useRef<HTMLDivElement>(null);
+  const latest = useRef(onRender);
+  latest.current = onRender;
 
   useEffect(() => {
-    if (ref.current) void Plotly.react(ref.current, figure.data, figure.layout, CONFIG);
+    const el = ref.current;
+    if (!el) return;
+    void Plotly.react(el, figure.data, figure.layout, CONFIG).then(() => {
+      if (!latest.current) return;
+      // Listen once per element; Plotly keeps listeners across reacts.
+      if (!el.dataset.renderListener) {
+        el.dataset.renderListener = 'true';
+        (el as unknown as Plotly.PlotlyHTMLElement).on('plotly_afterplot', () =>
+          latest.current?.(el),
+        );
+      }
+      latest.current(el);
+    });
   }, [figure]);
 
   useEffect(() => {

@@ -240,6 +240,20 @@ test('flies the launching jet’s missiles at a reference target', async ({ page
   // At least one missile path and the target's.
   expect(await chartArea(page).locator('.scatterlayer .trace').count()).toBeGreaterThanOrEqual(2);
 
+  // The side view says how much it stretches heights, and goes full screen on its own.
+  await expect(chartArea(page).getByText(/^heights ×\d/)).toBeVisible();
+  await chartArea(page).getByRole('button', { name: 'Full screen' }).click();
+  await expect
+    .poll(() => page.evaluate(() => document.fullscreenElement?.getAttribute('aria-label')))
+    .toBe('Chart');
+  expect(
+    await page.evaluate(() => document.fullscreenElement?.textContent?.includes('Time to impact')),
+  ).toBe(false);
+  await chartArea(page).getByText('True scale', { exact: true }).click();
+  await expect(chartArea(page).getByText(/^heights ×/)).toHaveCount(0);
+  await page.getByRole('button', { name: 'Exit full screen' }).click();
+  await expect.poll(() => page.evaluate(() => document.fullscreenElement)).toBeNull();
+
   await page.getByLabel('Target range').fill('5000');
   await expect(stats.getByText('5.0 km')).toBeVisible();
   await chartArea(page).getByText('Speed', { exact: true }).click();

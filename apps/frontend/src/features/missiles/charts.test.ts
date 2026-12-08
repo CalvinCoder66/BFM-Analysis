@@ -1,7 +1,7 @@
 import type { Data, PlotData } from 'plotly.js';
 import { sideConfig, testScenario } from '../../test/scenarios';
 import { computeMatchup } from '../comparison/matchup';
-import { pointAt, sideViewChart, speedChart, tickStep } from './charts';
+import { heightStretch, pointAt, sideViewChart, speedChart, tickStep } from './charts';
 import { computeShots, DEFAULT_MISSILE_SETUP } from './shots';
 
 const scenario = testScenario({ defender: sideConfig('f-14d', { loadoutId: 'phoenix' }) });
@@ -82,6 +82,30 @@ describe('sideViewChart', () => {
       expect(end.marker?.symbol).toBe(kind === 'hit' ? 'x-thin-open' : 'circle-open');
       expect(end.x?.[0]).toBeCloseTo((shot.flyout.missile.at(-1)?.x_m ?? 0) / 1000, 9);
     }
+  });
+});
+
+describe('height scale', () => {
+  it('measures how many times heights are stretched against range', () => {
+    // 16 km over 800 px is 0.05 px/m along; 1,700 m over 500 px is 0.294 px/m up: ×5.88.
+    expect(
+      heightStretch({ range: [0, 16], length_px: 800 }, { range: [900, 2600], length_px: 500 }),
+    ).toBeCloseTo(500 / 1700 / 0.05, 9);
+    // 10 km by 1 km in a 1,000 × 100 px plot is true scale.
+    expect(
+      heightStretch({ range: [-2, 8], length_px: 1000 }, { range: [0, 1000], length_px: 100 }),
+    ).toBeCloseTo(1, 12);
+  });
+
+  it('locks a metre of height to a metre of range at true scale, growing up from the ground', () => {
+    expect(sideViewChart(shots).layout.yaxis?.scaleanchor).toBeUndefined();
+    // x is in km and y in m, so one y unit is a thousandth of an x unit on screen.
+    expect(sideViewChart(shots, { trueScale: true }).layout.yaxis).toMatchObject({
+      scaleanchor: 'x',
+      scaleratio: 0.001,
+      rangemode: 'tozero',
+      constraintoward: 'bottom',
+    });
   });
 });
 
