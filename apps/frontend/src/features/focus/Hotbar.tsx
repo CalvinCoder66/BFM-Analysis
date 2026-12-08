@@ -9,22 +9,29 @@ function Winner({ result, matchup }: { result: FightResult; matchup: Matchup }) 
 }
 
 /**
- * Always-visible bar of the four focus views. Each slot carries its headline result, so the bar
+ * Always-visible bar of the focus views. Each slot carries its headline result, so the bar
  * doubles as the at-a-glance summary.
  */
 export function Hotbar({
   matchup,
   results,
+  missiles,
   active,
   onSelect,
 }: {
   matchup: Matchup;
   results: readonly FightResult[];
+  /** Headline for the Missiles view: the quickest hit, or why none hit. */
+  missiles: { lead: string; detail: string };
   active: FocusId;
   onSelect: (id: FocusId) => void;
 }) {
   return (
-    <div role="tablist" aria-label="Focus" className="grid grid-cols-2 gap-2 xl:grid-cols-4">
+    <div
+      role="tablist"
+      aria-label="Focus"
+      className="grid grid-cols-2 gap-2 md:grid-cols-3 xl:grid-cols-5"
+    >
       {FOCUSES.map((focus) => {
         const result = results.find((r) => r.focus === focus.id);
         const selected = focus.id === active;
@@ -46,7 +53,12 @@ export function Hotbar({
             <span className="block text-[11px] font-semibold uppercase tracking-widest text-slate-400">
               {focus.label}
             </span>
-            {result ? (
+            {focus.id === 'missiles' ? (
+              <span className="block truncate text-sm font-semibold text-slate-200">
+                {missiles.lead}{' '}
+                <span className="ml-1.5 font-normal text-slate-400">{missiles.detail}</span>
+              </span>
+            ) : result ? (
               <span className="block truncate text-sm font-semibold">
                 <Winner result={result} matchup={matchup} />
                 {result.verdict.winner !== 'even' && (

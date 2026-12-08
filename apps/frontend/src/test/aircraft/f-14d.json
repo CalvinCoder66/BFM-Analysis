@@ -127,7 +127,7 @@
             "roles": ["aam"],
             "weapons": [
               {
-                "id": "aim-9m",
+                "id": "us_aim9m_sidewinder",
                 "name": "AIM-9M",
                 "count": 1
               }
@@ -141,7 +141,7 @@
             "roles": ["aam"],
             "weapons": [
               {
-                "id": "aim-9l",
+                "id": "us_aim9l_sidewinder",
                 "name": "AIM-9L",
                 "count": 1
               }
@@ -155,7 +155,7 @@
             "roles": ["aam", "pod"],
             "weapons": [
               {
-                "id": "aim-9m",
+                "id": "us_aim9m_sidewinder",
                 "name": "AIM-9M",
                 "count": 1
               },
@@ -181,7 +181,7 @@
             "roles": ["aam"],
             "weapons": [
               {
-                "id": "aim-9m",
+                "id": "us_aim9m_sidewinder",
                 "name": "AIM-9M",
                 "count": 1
               }
@@ -195,7 +195,7 @@
             "roles": ["aam"],
             "weapons": [
               {
-                "id": "aim-9l",
+                "id": "us_aim9l_sidewinder",
                 "name": "AIM-9L",
                 "count": 1
               }
@@ -209,7 +209,7 @@
             "roles": ["aam"],
             "weapons": [
               {
-                "id": "aim-7m",
+                "id": "us_aim7m_sparrow",
                 "name": "AIM-7M",
                 "count": 1
               }
@@ -223,7 +223,7 @@
             "roles": ["aam"],
             "weapons": [
               {
-                "id": "aim-54a",
+                "id": "us_aim_54a",
                 "name": "AIM-54A",
                 "count": 1
               }
@@ -243,7 +243,7 @@
             "roles": ["aam"],
             "weapons": [
               {
-                "id": "aim-54c",
+                "id": "us_aim_54c",
                 "name": "AIM-54C",
                 "count": 1
               }
@@ -306,7 +306,7 @@
             "roles": ["aam"],
             "weapons": [
               {
-                "id": "aim-7m",
+                "id": "us_aim7m_sparrow",
                 "name": "AIM-7M",
                 "count": 1
               }
@@ -320,7 +320,7 @@
             "roles": ["aam"],
             "weapons": [
               {
-                "id": "aim-7m",
+                "id": "us_aim7m_sparrow",
                 "name": "AIM-7M",
                 "count": 2
               }
@@ -344,7 +344,7 @@
             "roles": ["aam"],
             "weapons": [
               {
-                "id": "aim-54a",
+                "id": "us_aim_54a",
                 "name": "AIM-54A",
                 "count": 2
               }
@@ -364,7 +364,7 @@
             "roles": ["aam"],
             "weapons": [
               {
-                "id": "aim-54c",
+                "id": "us_aim_54c",
                 "name": "AIM-54C",
                 "count": 2
               }
@@ -453,7 +453,7 @@
             "roles": ["aam"],
             "weapons": [
               {
-                "id": "aim-7m",
+                "id": "us_aim7m_sparrow",
                 "name": "AIM-7M",
                 "count": 2
               }
@@ -467,7 +467,7 @@
             "roles": ["aam"],
             "weapons": [
               {
-                "id": "aim-54a",
+                "id": "us_aim_54a",
                 "name": "AIM-54A",
                 "count": 2
               }
@@ -481,7 +481,7 @@
             "roles": ["aam"],
             "weapons": [
               {
-                "id": "aim-54c",
+                "id": "us_aim_54c",
                 "name": "AIM-54C",
                 "count": 2
               }
@@ -544,7 +544,7 @@
             "roles": ["aam"],
             "weapons": [
               {
-                "id": "aim-9m",
+                "id": "us_aim9m_sidewinder",
                 "name": "AIM-9M",
                 "count": 1
               }
@@ -558,7 +558,7 @@
             "roles": ["aam"],
             "weapons": [
               {
-                "id": "aim-9l",
+                "id": "us_aim9l_sidewinder",
                 "name": "AIM-9L",
                 "count": 1
               }
@@ -572,7 +572,7 @@
             "roles": ["aam"],
             "weapons": [
               {
-                "id": "aim-7m",
+                "id": "us_aim7m_sparrow",
                 "name": "AIM-7M",
                 "count": 1
               }
@@ -586,7 +586,7 @@
             "roles": ["aam"],
             "weapons": [
               {
-                "id": "aim-54a",
+                "id": "us_aim_54a",
                 "name": "AIM-54A",
                 "count": 1
               }
@@ -606,7 +606,7 @@
             "roles": ["aam"],
             "weapons": [
               {
-                "id": "aim-54c",
+                "id": "us_aim_54c",
                 "name": "AIM-54C",
                 "count": 1
               }
@@ -655,7 +655,7 @@
             "roles": ["aam"],
             "weapons": [
               {
-                "id": "aim-9m",
+                "id": "us_aim9m_sidewinder",
                 "name": "AIM-9M",
                 "count": 1
               }
@@ -669,7 +669,7 @@
             "roles": ["aam"],
             "weapons": [
               {
-                "id": "aim-9l",
+                "id": "us_aim9l_sidewinder",
                 "name": "AIM-9L",
                 "count": 1
               }
@@ -683,7 +683,7 @@
             "roles": ["aam", "pod"],
             "weapons": [
               {
-                "id": "aim-9m",
+                "id": "us_aim9m_sidewinder",
                 "name": "AIM-9M",
                 "count": 1
               },

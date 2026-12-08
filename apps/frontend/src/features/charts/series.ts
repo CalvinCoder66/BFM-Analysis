@@ -41,8 +41,8 @@ export interface Figure {
   layout: Partial<Layout>;
 }
 
-const AXIS = { gridcolor: '#1e293b', zerolinecolor: '#334155', linecolor: '#334155' };
-const FONT_FAMILY = 'ui-monospace, SFMono-Regular, Menlo, monospace';
+export const AXIS = { gridcolor: '#1e293b', zerolinecolor: '#334155', linecolor: '#334155' };
+export const FONT_FAMILY = 'ui-monospace, SFMono-Regular, Menlo, monospace';
 /** Dark hover boxes; Plotly's default unified hover box is white. */
 export const HOVER_LABEL: Partial<Layout['hoverlabel']> = {
   bgcolor: '#0f172a',
