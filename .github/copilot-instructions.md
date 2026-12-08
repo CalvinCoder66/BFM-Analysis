@@ -140,7 +140,8 @@ and get a portal URL.
   F-16 family) caps it. Realistic Battles only: there is no instructor-off option.
 - Loadouts: a quick pick (`loadouts`, mass + ΔCD0), or custom pylon-slot picks evaluated by
   `data/stores.ts` against the aircraft's `stores` rules (bans both ways, requirements, total and
-  per-side load, left/right balance).
+  per-side load, left/right balance). As in the game, the limits leave drop-tank fuel (`fuel_kg`)
+  out; the physics still flies the full mass.
 - Scenario inputs: altitude, fuel, loadout or custom store load, optional pilot G (smooth
   flying; null = yank to the instructor limit), turn-plane inclination θ.
 - Point-performance turn rate is the circle average in the turn plane at constant speed:

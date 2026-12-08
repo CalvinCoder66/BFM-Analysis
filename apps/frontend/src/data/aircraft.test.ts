@@ -123,6 +123,15 @@ describe('aircraftSchema', () => {
       loadouts: [{ id: 'x', name: 'X', mass_kg: 0, cd0Delta: 0, selection: { 4: 'nope' } }],
     };
     expect(aircraftSchema.safeParse(badPick).success).toBe(false);
+    const withFuel = (fuel_kg: number) => ({
+      ...f14,
+      stores: {
+        ...f14.stores,
+        slots: [{ ...first, presets: [{ ...first?.presets[0], mass_kg: 980, fuel_kg }] }, ...rest],
+      },
+    });
+    expect(aircraftSchema.safeParse(withFuel(800)).success).toBe(true);
+    expect(aircraftSchema.safeParse(withFuel(981)).success).toBe(false);
   });
 
   it('rejects duplicate loadout ids', () => {

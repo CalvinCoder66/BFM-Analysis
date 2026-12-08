@@ -12,9 +12,12 @@ export interface Violation {
 }
 
 export interface LoadSummary {
+  /** Everything the jet carries, drop-tank fuel included; what the physics flies. */
   mass_kg: number;
+  /** Mass counted against the load limits: `mass_kg` less drop-tank fuel, as in the game. */
+  load_kg: number;
   cd0Delta: number;
-  /** Store mass on each side of the aircraft (slots without a side count as centre). */
+  /** Counted store mass on each side of the aircraft (slots without a side count as centre). */
   left_kg: number;
   right_kg: number;
   /** Weapons in the load, totalled by name, in slot order. */
@@ -102,14 +105,16 @@ export function evaluate(stores: Stores, selection: Selection): LoadSummary {
     chosen
       .filter(({ slot }) => side === undefined || slot.side === side)
       .reduce((total, { preset }) => total + pick(preset), 0);
-  const mass_kg = sum((p) => p.mass_kg);
-  const left_kg = sum((p) => p.mass_kg, 'left');
-  const right_kg = sum((p) => p.mass_kg, 'right');
+  // The game's load limits leave drop-tank fuel out; the physics still carries it.
+  const counted = (p: StorePreset) => p.mass_kg - p.fuel_kg;
+  const load_kg = sum(counted);
+  const left_kg = sum(counted, 'left');
+  const right_kg = sum(counted, 'right');
 
-  if (mass_kg > stores.maxLoad_kg) {
+  if (load_kg > stores.maxLoad_kg) {
     violations.push({
       slot: null,
-      reason: `${kg(mass_kg)} is over the ${kg(stores.maxLoad_kg)} maximum load`,
+      reason: `${kg(load_kg)} is over the ${kg(stores.maxLoad_kg)} maximum load`,
     });
   }
   for (const [side, mass, limit] of [
@@ -137,7 +142,8 @@ export function evaluate(stores: Stores, selection: Selection): LoadSummary {
   }
 
   return {
-    mass_kg,
+    mass_kg: sum((p) => p.mass_kg),
+    load_kg,
     cd0Delta: sum((p) => p.cd0Delta),
     left_kg,
     right_kg,

@@ -13,6 +13,7 @@ const preset = (
   roles,
   weapons: [{ id, name: name.replace(/ ×\d$/, ''), count: Number(name.match(/×(\d)$/)?.[1] ?? 1) }],
   mass_kg,
+  fuel_kg: 0,
   cd0Delta: 0.0005,
   bans: [],
   requires: [],
@@ -115,6 +116,38 @@ describe('evaluate', () => {
     expect(reasons({ 1: 'mk84' })).toEqual([
       'Left and right differ by 925 kg, more than the 500 kg allowed',
     ]);
+  });
+
+  it('leaves drop-tank fuel out of the load limits but keeps it in the mass', () => {
+    // The same tanks holding 800 kg of fuel each: 180 kg of tank and pylon count.
+    const fuelled: Stores = {
+      ...stores,
+      slots: stores.slots.map((s) =>
+        s.index >= 5 ? { ...s, presets: s.presets.map((p) => ({ ...p, fuel_kg: 800 })) } : s,
+      ),
+    };
+    // Over the 3,000 kg limit above with the fuel; 1,458 kg counted without it.
+    const heavy = evaluate(fuelled, { 1: 'aim9', 2: 'phoenix2', 3: 'aim9', 5: 'tank', 6: 'tank' });
+    expect(heavy.mass_kg).toBe(3_058);
+    expect(heavy.load_kg).toBe(1_458);
+    expect(heavy.violations).toEqual([]);
+    // Left 277 + 180 = 457 kg and right 236 + 180 = 416 kg, both inside their limits now.
+    const strike = evaluate(fuelled, { 1: 'gbu12', 3: 'pod', 5: 'tank', 6: 'tank' });
+    expect([strike.left_kg, strike.right_kg]).toEqual([457, 416]);
+    expect(strike.violations).toEqual([]);
+    // A limit below the counted load still applies, and the message quotes the counted load.
+    const tight = evaluate(
+      { ...fuelled, maxLoad_kg: 1_400 },
+      { 2: 'phoenix2', 5: 'tank', 6: 'tank' },
+    );
+    // 926 + 180 × 2 = 1,286 kg fits; adding two AIM-9M (172 kg) does not.
+    expect(tight.violations).toEqual([]);
+    expect(
+      evaluate(
+        { ...fuelled, maxLoad_kg: 1_400 },
+        { 1: 'aim9', 2: 'phoenix2', 3: 'aim9', 5: 'tank', 6: 'tank' },
+      ).violations.map((v) => v.reason),
+    ).toEqual(['1,458 kg is over the 1,400 kg maximum load']);
   });
 });
 
