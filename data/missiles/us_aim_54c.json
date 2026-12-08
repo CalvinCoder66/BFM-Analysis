@@ -72,5 +72,5 @@
     "commit": "5359b9a676cdc6ac6b055a26423a4291d198210b",
     "validated": false
   },
-  "notes": "Generated from the War Thunder datamine (2.62.0.27) by apps/pipeline; do not edit by hand. Launch tables are the game's own; the shared flyout model (data/missile-model.json) is fitted to them. See docs/plans/missile-flyouts.md."
+  "notes": "Generated from the War Thunder datamine (2.62.0.27) by apps/pipeline; do not edit by hand. Launch tables are the game's own; the shared flyout model (data/missile-model.json) is fitted to them. See docs/MISSILES.md."
 }

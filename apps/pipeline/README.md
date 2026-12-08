@@ -1,13 +1,14 @@
 # bfm-pipeline
 
-Extracts War Thunder flight-model data from the community
-[War-Thunder-Datamine](https://github.com/gszabi99/War-Thunder-Datamine) for BFM Analysis.
-The full plan is in [docs/plans/backend-pipeline.md](../../docs/plans/backend-pipeline.md).
+Extracts War Thunder flight-model and missile data from the community
+[War-Thunder-Datamine](https://github.com/gszabi99/War-Thunder-Datamine) for BFM Analysis. How it
+works and where each field comes from: [docs/PIPELINE.md](../../docs/PIPELINE.md).
 
 Run it through mise from the repo root:
 
 ```bash
-mise run data:roster                                 # which aircraft are in scope → data/ROSTER.md
+mise run data:update                                 # move to the newest datamine tag, print what changed
+mise run data:extract                                # rebuild data/ from the pinned tag
 mise run data:inspect -- f_16c_block_50 --path Mass  # look at raw datamine fields
 ```
 

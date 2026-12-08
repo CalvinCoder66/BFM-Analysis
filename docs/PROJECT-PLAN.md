@@ -1,68 +1,54 @@
-# Project Plan: War Thunder 4th-Gen BFM & Turn Performance Comparator
+# Project plan
 
-## 1. Executive Summary
+The MVP is complete: the dashboard compares any two War Thunder top-tier jets on real datamine
+data, and flies their missiles. What remains is checking more of that data against the game.
 
-This project aims to build an interactive web-based dashboard that bridges the gap between raw War Thunder flight data and practical, real-time Basic Fighter Manoeuvres (BFM) decision-making post-merge. It translates complex Energy-Manoeuvrability (E-M) theory and turn performance across 1-circle (radius) and 2-circle (rate) fights into intuitive, slider-driven visual comparisons for 4th-generation aircraft.
+## Goal
 
-## 2. Data Sourcing & Patch Management
+Turn raw War Thunder flight data into practical Basic Fighter Manoeuvres (BFM) decisions after
+the merge. Energy-Manoeuvrability theory and turn performance in 1-circle (radius) and 2-circle
+(rate) fights become slider-driven comparisons of two aircraft, so a player can see which fight
+to take and by how much it wins.
 
-War Thunder's flight models are updated frequently via minor and major patches. Managing data sustainability requires a tiered approach:
+Two choices shaped the build:
 
-- **The Gold Standard (Datamining):** Use community-maintained repositories like wt-datamine (e.g. the GitHub community dumper by gszabi99) to track changes to engine thrust tables, empty/fuel weights, and aerodynamic coefficients (`.blk` file values).
-- **The Pragmatic MVP Approach:** Do not attempt to run a real-time aerodynamic differential equation solver in the web app on day one. Instead:
-  - Extract baseline performance markers: corner velocity, maximum Instantaneous Turn Rate (ITR), maximum Sustained Turn Rate (STR), weight, and thrust-to-weight ratio.
-  - Store these in version-controlled JSON files.
-  - Build a Python script or datamine parser utility to automate pulling updates when Gaijin tweaks a flight model.
-- **Community Validation:** Cross-reference data with trusted community performance spreadsheets and data compilations standard in the WT realistic air battles community.
+- **UI first.** The layout and interactions were built against mock data before any pipeline, so
+  the way the data is shown could be settled cheaply.
+- **No real-time aerodynamics solver.** The physics is an algebraic point-performance model fed by
+  tables (CLmax, CD0, k and thrust against Mach and altitude), plus a simple time simulation of the
+  turn from the merge and of missile flyouts.
 
-## 3. Architecture Strategy: UI-First vs. Backend-First
+## What was built
 
-**Verdict: UI-first with mock data.**
+| Phase | Delivered |
+| --- | --- |
+| 1. Foundation | React, Tailwind and Plotly dashboard; mock aircraft JSON with E-M curves |
+| 2. Interactive controls | Altitude, merge speed, fuel and loadout sliders; the TypeScript physics layer that shifts the curves |
+| 3. 1-circle vs 2-circle | Verdicts per fight, the turn timeline, 3D turn circles, the turn plane (flat to vertical, with gravity), the RB instructor's G limit and pilot style (yank or smooth) |
+| 4. Real data | The datamine pipeline ([PIPELINE.md](PIPELINE.md)): every aircraft from BR 12.0 up, loadouts with the game's pylon rules, a weekly update job; in-game flight tests ([FINDINGS.md](FINDINGS.md)); the dark HUD styling |
+| Missiles | Missile data from the datamine and a flyout model fitted to the game's launch tables, shown in the Missiles view ([MISSILES.md](MISSILES.md)) |
 
-- **Phase 1 (Mock UI):** Hardcode 2–3 iconic matchup profiles (e.g. F-16C vs. MiG-29) using estimated or realistic theoretical values. Build out the React/Tailwind dashboard layout, sliders, and charts first. This allows rapid iteration on user experience and visual clarity.
-- **Phase 2 (Interpolation Engine):** Build the maths layer in TypeScript to handle user inputs (altitude, weight, G-limiters, pitch angle) and interpolate performance changes dynamically.
-- **Phase 3 (Data Pipeline):** Connect the UI to a structured JSON data layer or an automated datamine ingestion script once the layout and interactions feel right.
+The dashboard today:
 
-## 4. UI & Feature Blueprint
+- **Scenario sidebar:** altitude, merge speed (IAS) and turn duration, then per side the aircraft
+  (searchable, grouped by BR), own merge speed, fuel, loadout (quick picks or a per-slot editor
+  that enforces the game's rules), pilot style and turn plane.
+- **Hotbar of focus views:** Summary (who wins each fight, E-M diagram), 1-circle, 2-circle,
+  Energy and Missiles. Each view shows its own charts and a few key stats, with the rest behind
+  "show more".
+- **Data badges:** each aircraft shows whether its data has been checked against test flights.
 
-### A. Setup & Scenario Panel (sidebar / top bar)
+## What's next
 
-- **Aircraft selectors:** Attacker vs. Defender (e.g. F-15C vs. Su-27).
-- **State sliders:**
-  - Altitude: sea level to 12,000 m.
-  - Fuel & loadout: internal fuel percentage (e.g. 20% vs. 100%) + weapon pylons (clean vs. heavy Fox-1/Fox-3 loadout, impacting wing loading).
-  - Initial airspeed: Mach number or IAS (knots / km/h).
+- **Fly more aircraft.** Only the Typhoon FGR.4 is validated. The Gripen C confirmed the G and
+  thrust rules but makes 22% more lift than the model, so lift for other aircraft is uncertain by
+  about ±20%. The F/A-18F is the next flight; the ranked list is in
+  [FINDINGS.md](FINDINGS.md#next-flights-to-do).
+- **Store drag.** A loaded acceleration run (card A) settles how the game reads `dragCx`.
+- **Missile test shots.** Timed in-game shots, and the lift limit against a turning target.
+- **Model gaps.** Thrust vectoring, the afterburner's thrust loss at high angle of attack, and the
+  thrust component in lift-limited turns are left out of the physics.
 
-### B. Manoeuvre & Physics Sliders
-
-- **G-limiter toggle:** Accounts for structural limits vs. manual override / instructor behaviour in War Thunder.
-- **Flight path angle / turn vector slider:** Controls the vector orientation relative to the horizon (e.g. 0° for a flat horizontal turn vs. a vertical loop / climbing spiral).
-- **Turn duration / energy bleed timeline:** Shows how energy state changes over time (seconds) into the merge.
-
-### C. Core Comparison Dashboard
-
-- **Card 1 — The 1-Circle (Radius) Verdict:** Who wins a nose-to-nose pitch fight? Highlights minimum turn radius, nose-authority speed, and point-blank snap-shot opportunity.
-- **Card 2 — The 2-Circle (Rate) Verdict:** Who wins the sustained rate war? Compares STR and rate of turn over time without excessive speed loss.
-- **Card 3 — Energy State & Ps (Specific Excess Power) Overlay:** Interactive scatter plot or chart showing turn rate vs. airspeed, clearly indicating where each aircraft bleeds or gains energy.
-
-## 5. Phased Development Roadmap
-
-### Phase 1: Foundation & Mock Data
-
-- Set up React, Tailwind CSS, and Chart.js or Plotly.js.
-- Create static JSON structures for two aircraft with mock E-M curves.
-
-### Phase 2: Interactive Controls
-
-- Implement sliders for altitude, speed, and loadout weight.
-- Wire up the interpolation logic to dynamically shift curve outputs.
-
-### Phase 3: 1-Circle vs. 2-Circle Visualiser
-
-- Build comparative scorecard components and distinct turn-circle graphics.
-- Add the vertical/flat turn angle and G-limiter modifiers.
-
-### Phase 4: Real Data Integration
-
-- Refine JSON datasets using accurate community datamine references.
-- Polish the UI into a sleek, dark-mode aviation HUD aesthetic.
+An API server is not planned. A feature that needs one (comparing patches, saved scenarios,
+community corrections) would add a small FastAPI service; until then static JSON is simpler and
+free to host.

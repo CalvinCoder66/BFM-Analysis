@@ -10,37 +10,30 @@ description: 'Project overview, conventions, and development guidelines'
 # BFM Analysis
 
 Interactive web dashboard that turns War Thunder flight-model data into practical Basic Fighter
-Manoeuvres (BFM) decisions for 4th-generation jets. It compares two aircraft (attacker vs.
+Manoeuvres (BFM) decisions for top-tier jets. It compares two aircraft (attacker vs.
 defender) across 1-circle (radius) and 2-circle (rate) fights using Energy-Manoeuvrability (E-M)
 theory, driven by sliders for altitude, fuel/loadout, airspeed, flight path angle, turn duration,
 and pilot style.
 
-Built by Calvin Cheung as a portfolio/learning project. The full plan lives in
-`docs/PROJECT-PLAN.md`; read it before starting a new phase.
+Built by Calvin Cheung as a portfolio/learning project. `docs/PROJECT-PLAN.md` has the goal, what
+was built and what's next; read it before starting new work.
 
 ## Current Status
 
-**UI design complete (phases 1–3 and the phase 4 HUD polish); real data is in.** The pipeline writes one
-`data/aircraft/<id>.json` per roster aircraft (122, `source: "datamine"`); unit and component tests fly
-frozen mock jets in `apps/frontend/src/test/aircraft/`. The dashboard has
-scenario controls (altitude, merge speed, turn duration; per side aircraft (searchable, grouped by
-BR), loadout (quick picks plus a per-pylon-slot editor), own merge speed, fuel, pilot style, turn plane), and a **hotbar** of five focus views: Summary (who wins
-each fight, E-M diagram), 1-circle, 2-circle, Energy, and Missiles (each missile a side carries flown
-at a reference target: side view, speed, distance and G against time). Each view shows only its own charts and
-a few key stats, with the rest behind "show more". Keep it that way: add new stats to a focus view's
-`more` list rather than to the always-visible ones. What remains of phase 4 is validating more aircraft
-in flight (`docs/FINDINGS.md`). The app is built in phases:
+**The MVP is complete.** All four phases (mock UI, interactive controls, 1-circle vs. 2-circle
+visualiser, real data with the HUD styling) and missile flyouts are built. The pipeline writes one
+`data/aircraft/<id>.json` per roster aircraft (122, `source: "datamine"`) and one
+`data/missiles/<id>.json` per missile; unit and component tests fly frozen fixture jets in
+`apps/frontend/src/test/aircraft/`. The dashboard has scenario controls (altitude, merge speed,
+turn duration; per side aircraft (searchable, grouped by BR), loadout (quick picks plus a
+per-pylon-slot editor), own merge speed, fuel, pilot style, turn plane), and a **hotbar** of five
+focus views: Summary (who wins each fight, E-M diagram), 1-circle, 2-circle, Energy, and Missiles
+(each missile a side carries flown at a reference target: side view, speed, distance and G against
+time). Each view shows only its own charts and a few key stats, with the rest behind "show more".
+Keep it that way: add new stats to a focus view's `more` list rather than to the always-visible
+ones. HUD styling lives in `styles.css` (`.hud-panel`, background grid).
 
-1. **Foundation & mock data** — React + Tailwind dashboard, charting library, 2–3 hardcoded
-   matchups (e.g. F-16C vs. MiG-29) with mock E-M curves in JSON.
-2. **Interactive controls** — sliders for altitude, speed, and loadout; TypeScript interpolation
-   layer that shifts the curves.
-3. **1-circle vs. 2-circle visualiser** — scorecards, turn-circle graphics, flight path angle and
-   G-limiter modifiers.
-4. **Real data** — replace mock values with community datamine data; dark-mode aviation HUD
-   polish. HUD styling lives in `styles.css` (`.hud-panel`, background grid).
-
-UI-first: build the layout and interactions against mock data before any data pipeline.
+What remains is validating more aircraft and missiles in game (`docs/FINDINGS.md`, "Next flights").
 
 When you scaffold or restructure the project, update the structure, commands, and stack sections
 below in the same change.
@@ -79,10 +72,11 @@ BFM-Analysis/
 │   ├── ROSTER.md              # Generated: human-readable roster with merges and exclusions
 │   └── EXTRACTION.md          # Generated: extracted fields per aircraft, with interpretation caveats
 ├── docs/
-│   ├── PROJECT-PLAN.md        # Product plan, feature blueprint, phased roadmap
+│   ├── PROJECT-PLAN.md        # Goal, what was built, what's next
 │   ├── GLOSSARY.md            # Definitions of every domain and project term
-│   ├── FINDINGS.md            # In-game flight results vs. the datamine (what matches, what doesn't)
-│   └── plans/                 # Implementation plans (backend-pipeline.md, missile-flyouts.md)
+│   ├── PIPELINE.md            # How the data pipeline works and where each field comes from
+│   ├── MISSILES.md            # Missile data, the flyout model and its fit
+│   └── FINDINGS.md            # In-game flight results vs. the datamine (what matches, what doesn't)
 ├── .rulesync/                 # AI config source of truth → generates AGENTS.md, CLAUDE.md, etc.
 │   ├── rules/overview.md      # This file
 │   └── mcp.json               # MCP servers shared by all agents
@@ -139,8 +133,8 @@ and get a portal URL.
 | --------- | ----------------------------------------------------- |
 | Frontend  | React 19 + Vite 8 + TypeScript 7 + Tailwind CSS 4     |
 | Charts    | Plotly.js basic bundle via a thin `PlotlyChart` wrapper |
-| Physics   | Pure TypeScript module (interpolation, E-M maths)     |
-| Data      | Version-controlled JSON validated with zod; generated by the Python pipeline (in progress) |
+| Physics   | Pure TypeScript module (interpolation, E-M maths, missile flyouts) |
+| Data      | Version-controlled JSON generated by the Python pipeline, validated with zod and Pydantic |
 | Pipeline  | Python 3.14, uv, Pydantic, Typer; pytest, ruff, ty                    |
 | Tests     | Vitest + Testing Library (jsdom); Playwright (e2e)    |
 | Lint      | Biome                                                 |
@@ -232,7 +226,7 @@ Physics reference formulas (level turn, SI units):
 - **Physics is pure TypeScript** — no React, DOM, or charting imports in the maths layer, so it
   can be unit-tested in isolation. Components consume its outputs.
 - **Aircraft data is versioned JSON** — every dataset records its War Thunder patch version, its
-  source (datamine, community spreadsheet, or `mock`), and units. Mock values must be marked
+  source (`datamine` or `mock`), and units. Mock values must be marked
   `mock` so they are never mistaken for real data.
 - **Test the maths** — interpolation and E-M calculations need unit tests with independently
   derived expected values (hand calculation or published figures), not values copied from the
@@ -251,9 +245,8 @@ Physics reference formulas (level turn, SI units):
 
 ## Anti-Patterns
 
-- Don't build a real-time aerodynamic differential-equation solver for the MVP — interpolate from
-  baseline performance markers instead.
-- Don't start the data pipeline before the UI and interactions are settled (UI-first).
+- Don't build a real-time aerodynamic differential-equation solver — the physics interpolates
+  tables and integrates only the simple time simulations (turn from the merge, missile flyouts).
 - Don't mix unit systems inside the physics layer.
 - Don't install JS deps with npm/yarn — use `bun add` in the relevant `apps/*` package (root
   `package.json` is for repo-wide tooling only).

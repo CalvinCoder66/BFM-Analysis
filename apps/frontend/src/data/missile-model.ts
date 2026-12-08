@@ -8,7 +8,7 @@ const increasing = (values: number[]) =>
 /**
  * What every missile shares: the drag curve (times each missile's `cxK`), the lift-drag factor
  * and the end condition of a maximum-range shot, fitted to the game's launch tables by
- * `mise run data:fit-missiles`. See docs/plans/missile-flyouts.md.
+ * `mise run data:fit-missiles`. See docs/MISSILES.md.
  */
 export const missileModelSchema = z
   .object({

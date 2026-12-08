@@ -3,7 +3,7 @@
 Each missile is the `rocket` block of `gamedata/weapons/rocketguns/<stem>.blkx`, the file the
 loadouts already name. We keep what a flyout needs: mass, motor, drag, limits, guidance and the
 game's own launch tables, which the flyout physics is checked against. See
-docs/plans/missile-flyouts.md.
+docs/MISSILES.md.
 
 The models mirror the frontend's zod schema (apps/frontend/src/data/missile-schema.ts), so their
 field names follow it. Values are SI; angles are radians.
