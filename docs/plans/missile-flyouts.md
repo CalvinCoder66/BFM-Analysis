@@ -74,6 +74,42 @@ own physics, for launch conditions we choose. A handful of readings (speed at 5 
 AIM-9M, AIM-120C-5, AIM-7M and R-27ER, at 1 km and 10 km) pin the curve shape, especially between
 Mach 1 and 2, where the tables say least. In-game test shots confirm the result.
 
+## Flyout interface (agreed with the frontend thread)
+
+`physics/missile.ts` exports two pure functions. The view builds on these, so changes go through
+both threads.
+
+```ts
+simulateFlyout(missile, launch: { altitude_m, speed_ms }, target: {
+  range_m, speed_ms, altitudeDelta_m, aspect: 'head-on' | 'going-away'
+}): {
+  missile: { t_s, x_m, h_m, speed_ms, mach, gPulled, gAvailable, rangeToTarget_m, closing_ms }[];
+  target: { t_s, x_m, h_m }[];
+  events: { t_s, kind: 'ignition' | 'burnout' | 'stage2' | 'guidanceStart' | 'loftEnd' | 'terminal' }[];
+  outcome:
+    | { kind: 'hit'; time_s; speed_ms; mach }
+    | { kind: 'miss'; reason: 'timeLife' | 'maxDistance' | 'cannotClose' | 'ground'; closest_m };
+}
+
+maxRange(missile, launch, target: Omit<Target, 'range_m'>): { range_m, time_s }
+```
+
+- **Coordinates.** `x_m` is ground range from the launch point; the target starts at
+  `x = range_m`. `h_m` is absolute altitude. `altitudeDelta_m` is target altitude minus launch
+  altitude.
+- **Time.** `missile` and `target` share one fixed time step and the same length, so the view can
+  interpolate time ticks.
+- **G.** `gPulled` is the load the missile pulls at that step; `gAvailable` is the most it could
+  pull there (the lesser of its lift limit and `maxG`). The gap is its margin.
+- **Events.** `ignition` and `stage2` when a motor stage lights, `burnout` when the last one ends,
+  `guidanceStart` when the straight-flight time ends, `loftEnd` when a lofting missile turns down
+  towards the target, `terminal` when it starts its final homing (an active radar seeker takes
+  over, or the loft ends for the others). Events the missile never reaches are left out.
+- **Maximum range.** `maxRange` is the longest launch range that still ends in a hit, under the
+  same end conditions the game's launch tables use. M2 works out those end conditions from the
+  table cases. Its committed test checks `maxRange` against `range_m` and `time_s` for every table
+  case, and the view can show that check next to Rmax.
+
 ## Milestones (one PR each, on `feat/backend-pipeline` unless noted)
 
 1. **M1: missile data.** `extract` writes `data/missiles/<id>.json` for every air-to-air missile
@@ -83,10 +119,10 @@ Mach 1 and 2, where the tables say least. In-game test shots confirm the result.
 2. **M2: flyout physics.** `physics/missile.ts` holds a vertical-plane point mass with thrust
    stages, the speed cap, drag = q·S·`CxK`·Cx(M) plus lift drag, gravity and proportional
    navigation with the game's loft settings. It runs against a straight-flying target and stops at
-   impact, `timeLife`, `maxDistance`, or when the missile can no longer close. Output: the
-   trajectory and per-step time, range, altitude, speed, Mach, available G, closing speed and
-   distance to the target. The shared drag curve is fitted to the launch tables and stored in
-   `data/missiles/drag.json` with its provenance. A committed test replays the tables and holds the
+   impact, `timeLife`, `maxDistance`, or when the missile can no longer close. It exports
+   `simulateFlyout` and `maxRange` as set out in the flyout interface above. The shared drag
+   curve is fitted to the launch tables and stored in `data/missiles/drag.json` with its
+   provenance. A committed test replays the tables and holds the
    error inside a stated tolerance.
 3. **M3: the Missiles view** (frontend thread, its own branch). A new hotbar view. The launch
    aircraft and its loadout's missiles come from the selected side; the target's range, speed,
