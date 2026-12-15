@@ -1,9 +1,9 @@
 {
   "provenance": {
     "repo": "https://github.com/gszabi99/War-Thunder-Datamine.git",
-    "ref": "2.62.0.27",
-    "commit": "5359b9a676cdc6ac6b055a26423a4291d198210b",
-    "game_version": "2.62.0.27"
+    "ref": "2.62.0.35",
+    "commit": "d1bd9152c86a232aad6b5ed360757cccff8f5e63",
+    "game_version": "2.62.0.35"
   },
   "rules": {
     "br_min": 12.0,
@@ -1319,6 +1319,24 @@
       ]
     },
     {
+      "id": "f-16bm-indonesia",
+      "name": "F-16BM Block 20 eMLU Fighting Falcon",
+      "short_name": "F-16BM",
+      "representative": "f_16bm_indonesia",
+      "fm_file": "fm/f_16bm_indonesia",
+      "fingerprint": "f46f81f62468",
+      "variants": [
+        {
+          "unit_id": "f_16bm_indonesia",
+          "name": "F-16BM Block 20 eMLU Fighting Falcon",
+          "short_name": "F-16BM",
+          "nation": "japan",
+          "br": 13.7,
+          "unit_class": "exp_fighter"
+        }
+      ]
+    },
+    {
       "id": "f-16d-block-40-barak-2",
       "name": "F-16D Block 40 Barak II",
       "short_name": "F-16D Barak II",
@@ -1357,24 +1375,6 @@
           "name": "F/A-18D Hornet",
           "short_name": "F/A-18D",
           "nation": "usa",
-          "br": 13.7,
-          "unit_class": "exp_fighter"
-        }
-      ]
-    },
-    {
-      "id": "f-16bm-indonesia",
-      "name": "f_16bm_indonesia",
-      "short_name": "f_16bm_indonesia",
-      "representative": "f_16bm_indonesia",
-      "fm_file": "fm/f_16bm_indonesia",
-      "fingerprint": "f46f81f62468",
-      "variants": [
-        {
-          "unit_id": "f_16bm_indonesia",
-          "name": "f_16bm_indonesia",
-          "short_name": "f_16bm_indonesia",
-          "nation": "japan",
           "br": 13.7,
           "unit_class": "exp_fighter"
         }

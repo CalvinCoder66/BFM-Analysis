@@ -5,13 +5,13 @@
   "br": 12.0,
   "variants": [{"id": "mirage_f1c_200", "name": "Mirage F1C-200", "nation": "France", "br": 12.0}],
   "source": "datamine",
-  "gamePatch": "2.62.0.27",
+  "gamePatch": "2.62.0.35",
   "provenance": {
-    "datamineRef": "2.62.0.27",
-    "commit": "5359b9a676cdc6ac6b055a26423a4291d198210b",
+    "datamineRef": "2.62.0.35",
+    "commit": "d1bd9152c86a232aad6b5ed360757cccff8f5e63",
     "validated": false
   },
-  "notes": "Generated from the War Thunder datamine (2.62.0.27) by apps/pipeline; do not edit by hand. Lift and drag follow the polar reduction fitted to the Typhoon FGR.4 (the Gripen C makes about 22% more lift than it predicts); store drag is unvalidated. See docs/FINDINGS.md.",
+  "notes": "Generated from the War Thunder datamine (2.62.0.35) by apps/pipeline; do not edit by hand. Lift and drag follow the polar reduction fitted to the Typhoon FGR.4 (the Gripen C makes about 22% more lift than it predicts); store drag is unvalidated. See docs/FINDINGS.md.",
   "wingArea_m2": 24.96,
   "emptyMass_kg": 8194.9,
   "internalFuel_kg": 3407.0,
@@ -114,7 +114,7 @@
       "id": "mirage_f1c_gunpods",
       "name": "2× DEFA 553",
       "mass_kg": 252.6,
-      "cd0Delta": 8e-05,
+      "cd0Delta": 0.008012,
       "selection": {"3": "wing_left_middle_cc420", "5": "wing_right_middle_cc420"}
     },
     {
@@ -245,7 +245,7 @@
       "id": "mirage_f1c_gunpods_r550_r530e",
       "name": "2× Matra R550 Magic 1, 2× DEFA 553, 1× Matra R530E",
       "mass_kg": 624.1,
-      "cd0Delta": 0.001883,
+      "cd0Delta": 0.009815,
       "selection": {
         "1": "wing_left_rocket_r550_magic_1",
         "7": "wing_right_rocket_r550_magic_1",
@@ -271,7 +271,7 @@
       "id": "mirage_f1c_gunpods_r550_magic2_r530e",
       "name": "2× Matra R550 Magic 2, 2× DEFA 553, 1× Matra R530E",
       "mass_kg": 624.1,
-      "cd0Delta": 0.001883,
+      "cd0Delta": 0.009815,
       "selection": {
         "1": "wing_left_rocket_r550_magic_2",
         "7": "wing_right_rocket_r550_magic_2",
@@ -352,7 +352,7 @@
       "id": "mirage_f1c_fr_400_samp_r550_gunpod_sneb",
       "name": "2× Matra R550 Magic 1, 36× Type 23 SNEB, 2× DEFA 553, 1× SAMP 400 kg Type 21",
       "mass_kg": 1198.4,
-      "cd0Delta": 0.003365,
+      "cd0Delta": 0.011297,
       "selection": {
         "1": "wing_left_rocket_r550_magic_1",
         "7": "wing_right_rocket_r550_magic_1",
@@ -406,7 +406,7 @@
       "id": "mirage_f1c_fr_400_samp_r550_magic2_gunpod_sneb",
       "name": "2× Matra R550 Magic 2, 36× Type 23 SNEB, 2× DEFA 553, 1× SAMP 400 kg Type 21",
       "mass_kg": 1198.4,
-      "cd0Delta": 0.003365,
+      "cd0Delta": 0.011297,
       "selection": {
         "1": "wing_left_rocket_r550_magic_2",
         "7": "wing_right_rocket_r550_magic_2",
@@ -630,7 +630,7 @@
             "roles": ["pod"],
             "weapons": [{"id": "cannondefa553_gunpod", "name": "DEFA 553", "count": 1}],
             "mass_kg": 126.3,
-            "cd0Delta": 4e-05
+            "cd0Delta": 0.004006
           },
           {
             "id": "containers_matra_lr_f1",
@@ -855,7 +855,7 @@
             "roles": ["pod"],
             "weapons": [{"id": "cannondefa553_gunpod", "name": "DEFA 553", "count": 1}],
             "mass_kg": 126.3,
-            "cd0Delta": 4e-05
+            "cd0Delta": 0.004006
           },
           {
             "id": "containers_matra_lr_f1",

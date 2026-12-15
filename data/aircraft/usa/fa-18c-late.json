@@ -5,13 +5,13 @@
   "br": 14.0,
   "variants": [{"id": "fa_18c_late", "name": "F/A-18C (Late) Hornet", "nation": "USA", "br": 14.0}],
   "source": "datamine",
-  "gamePatch": "2.62.0.27",
+  "gamePatch": "2.62.0.35",
   "provenance": {
-    "datamineRef": "2.62.0.27",
-    "commit": "5359b9a676cdc6ac6b055a26423a4291d198210b",
+    "datamineRef": "2.62.0.35",
+    "commit": "d1bd9152c86a232aad6b5ed360757cccff8f5e63",
     "validated": false
   },
-  "notes": "Generated from the War Thunder datamine (2.62.0.27) by apps/pipeline; do not edit by hand. Lift and drag follow the polar reduction fitted to the Typhoon FGR.4 (the Gripen C makes about 22% more lift than it predicts); store drag is unvalidated. See docs/FINDINGS.md.",
+  "notes": "Generated from the War Thunder datamine (2.62.0.35) by apps/pipeline; do not edit by hand. Lift and drag follow the polar reduction fitted to the Typhoon FGR.4 (the Gripen C makes about 22% more lift than it predicts); store drag is unvalidated. See docs/FINDINGS.md.",
   "wingArea_m2": 37.98,
   "emptyMass_kg": 11528.5,
   "internalFuel_kg": 4685.0,
@@ -181,6 +181,19 @@
         "5": "us_mk82_x2_snakeye_slot5",
         "7": "us_mk82_x2_snakeye_slot7",
         "8": "us_mk82_x2_snakeye_slot8"
+      }
+    },
+    {
+      "id": "fa_18c_late_mk20_rockeye",
+      "name": "10× Mk 20 Rockeye",
+      "mass_kg": 2222.5,
+      "cd0Delta": 0.02554,
+      "selection": {
+        "2": "us_mk20_rockeye_x2_slot2",
+        "3": "us_mk20_rockeye_x2_slot3",
+        "5": "us_mk20_rockeye_x2_slot5",
+        "7": "us_mk20_rockeye_x2_slot7",
+        "8": "us_mk20_rockeye_x2_slot8"
       }
     },
     {
@@ -595,6 +608,22 @@
             "cd0Delta": 0.001353
           },
           {
+            "id": "us_mk20_rockeye_x1_slot2",
+            "name": "Mk 20 Rockeye",
+            "roles": ["bomb"],
+            "weapons": [{"id": "us_mk20_rockeye", "name": "Mk 20 Rockeye", "count": 1}],
+            "mass_kg": 222.3,
+            "cd0Delta": 0.002554
+          },
+          {
+            "id": "us_mk20_rockeye_x2_slot2",
+            "name": "2× Mk 20 Rockeye",
+            "roles": ["bomb"],
+            "weapons": [{"id": "us_mk20_rockeye", "name": "Mk 20 Rockeye", "count": 2}],
+            "mass_kg": 444.5,
+            "cd0Delta": 0.005108
+          },
+          {
             "id": "us_mk83_air_x1_slot2",
             "name": "Mk 83 AIR",
             "roles": ["bomb"],
@@ -958,6 +987,22 @@
             "cd0Delta": 0.001353
           },
           {
+            "id": "us_mk20_rockeye_x1_slot3",
+            "name": "Mk 20 Rockeye",
+            "roles": ["bomb"],
+            "weapons": [{"id": "us_mk20_rockeye", "name": "Mk 20 Rockeye", "count": 1}],
+            "mass_kg": 222.3,
+            "cd0Delta": 0.002554
+          },
+          {
+            "id": "us_mk20_rockeye_x2_slot3",
+            "name": "2× Mk 20 Rockeye",
+            "roles": ["bomb"],
+            "weapons": [{"id": "us_mk20_rockeye", "name": "Mk 20 Rockeye", "count": 2}],
+            "mass_kg": 444.5,
+            "cd0Delta": 0.005108
+          },
+          {
             "id": "us_mk83_air_x1_slot3",
             "name": "Mk 83 AIR",
             "roles": ["bomb"],
@@ -1297,6 +1342,22 @@
             "cd0Delta": 0.001353
           },
           {
+            "id": "us_mk20_rockeye_x1_slot5",
+            "name": "Mk 20 Rockeye",
+            "roles": ["bomb"],
+            "weapons": [{"id": "us_mk20_rockeye", "name": "Mk 20 Rockeye", "count": 1}],
+            "mass_kg": 222.3,
+            "cd0Delta": 0.002554
+          },
+          {
+            "id": "us_mk20_rockeye_x2_slot5",
+            "name": "2× Mk 20 Rockeye",
+            "roles": ["bomb"],
+            "weapons": [{"id": "us_mk20_rockeye", "name": "Mk 20 Rockeye", "count": 2}],
+            "mass_kg": 444.5,
+            "cd0Delta": 0.005108
+          },
+          {
             "id": "us_mk83_air_x1_slot5",
             "name": "Mk 83 AIR",
             "roles": ["bomb"],
@@ -1462,6 +1523,22 @@
             "weapons": [{"id": "us_500lb_mk_82_ldgp_snakeye", "name": "Mk 82 Snakeye", "count": 2}],
             "mass_kg": 508.0,
             "cd0Delta": 0.001353
+          },
+          {
+            "id": "us_mk20_rockeye_x1_slot7",
+            "name": "Mk 20 Rockeye",
+            "roles": ["bomb"],
+            "weapons": [{"id": "us_mk20_rockeye", "name": "Mk 20 Rockeye", "count": 1}],
+            "mass_kg": 222.3,
+            "cd0Delta": 0.002554
+          },
+          {
+            "id": "us_mk20_rockeye_x2_slot7",
+            "name": "2× Mk 20 Rockeye",
+            "roles": ["bomb"],
+            "weapons": [{"id": "us_mk20_rockeye", "name": "Mk 20 Rockeye", "count": 2}],
+            "mass_kg": 444.5,
+            "cd0Delta": 0.005108
           },
           {
             "id": "us_mk83_air_x1_slot7",
@@ -1842,6 +1919,22 @@
             "weapons": [{"id": "us_500lb_mk_82_ldgp_snakeye", "name": "Mk 82 Snakeye", "count": 2}],
             "mass_kg": 508.0,
             "cd0Delta": 0.001353
+          },
+          {
+            "id": "us_mk20_rockeye_x1_slot8",
+            "name": "Mk 20 Rockeye",
+            "roles": ["bomb"],
+            "weapons": [{"id": "us_mk20_rockeye", "name": "Mk 20 Rockeye", "count": 1}],
+            "mass_kg": 222.3,
+            "cd0Delta": 0.002554
+          },
+          {
+            "id": "us_mk20_rockeye_x2_slot8",
+            "name": "2× Mk 20 Rockeye",
+            "roles": ["bomb"],
+            "weapons": [{"id": "us_mk20_rockeye", "name": "Mk 20 Rockeye", "count": 2}],
+            "mass_kg": 444.5,
+            "cd0Delta": 0.005108
           },
           {
             "id": "us_mk83_air_x1_slot8",

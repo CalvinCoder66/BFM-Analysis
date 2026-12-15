@@ -1,7 +1,7 @@
 {
-  "id": "il_pyton_3",
+  "id": "il_python_3",
   "name": "Python 3",
-  "aliases": ["il_pyton_3_default"],
+  "aliases": ["il_python_3_default"],
   "mass_kg": 121.0,
   "caliber_m": 0.16,
   "length_m": 2.999,
@@ -25,11 +25,11 @@
   },
   "launchTables": [],
   "source": "datamine",
-  "gamePatch": "2.62.0.27",
+  "gamePatch": "2.62.0.35",
   "provenance": {
-    "datamineRef": "2.62.0.27",
-    "commit": "5359b9a676cdc6ac6b055a26423a4291d198210b",
+    "datamineRef": "2.62.0.35",
+    "commit": "d1bd9152c86a232aad6b5ed360757cccff8f5e63",
     "validated": false
   },
-  "notes": "Generated from the War Thunder datamine (2.62.0.27) by apps/pipeline; do not edit by hand. Launch tables are the game's own; the shared flyout model (data/missile-model.json) is fitted to them. See docs/MISSILES.md."
+  "notes": "Generated from the War Thunder datamine (2.62.0.35) by apps/pipeline; do not edit by hand. Launch tables are the game's own; the shared flyout model (data/missile-model.json) is fitted to them. See docs/MISSILES.md."
 }

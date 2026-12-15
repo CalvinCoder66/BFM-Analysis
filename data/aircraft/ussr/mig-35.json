@@ -5,13 +5,13 @@
   "br": 14.3,
   "variants": [{"id": "mig_35", "name": "MiG-35", "nation": "USSR", "br": 14.3}],
   "source": "datamine",
-  "gamePatch": "2.62.0.27",
+  "gamePatch": "2.62.0.35",
   "provenance": {
-    "datamineRef": "2.62.0.27",
-    "commit": "5359b9a676cdc6ac6b055a26423a4291d198210b",
+    "datamineRef": "2.62.0.35",
+    "commit": "d1bd9152c86a232aad6b5ed360757cccff8f5e63",
     "validated": false
   },
-  "notes": "Generated from the War Thunder datamine (2.62.0.27) by apps/pipeline; do not edit by hand. Lift and drag follow the polar reduction fitted to the Typhoon FGR.4 (the Gripen C makes about 22% more lift than it predicts); store drag is unvalidated. See docs/FINDINGS.md.",
+  "notes": "Generated from the War Thunder datamine (2.62.0.35) by apps/pipeline; do not edit by hand. Lift and drag follow the polar reduction fitted to the Typhoon FGR.4 (the Gripen C makes about 22% more lift than it predicts); store drag is unvalidated. See docs/FINDINGS.md.",
   "wingArea_m2": 45.0,
   "emptyMass_kg": 11523.5,
   "internalFuel_kg": 5435.0,
@@ -350,6 +350,39 @@
       "mass_kg": 2392.0,
       "cd0Delta": 0.002284,
       "selection": {"3": "grom2", "4": "grom2", "8": "grom2", "9": "grom2"}
+    },
+    {
+      "id": "mig_35_kh_69",
+      "name": "4× Kh-69",
+      "mass_kg": 3080.0,
+      "cd0Delta": 0.002224,
+      "selection": {"3": "kh_69", "4": "kh_69", "8": "kh_69", "9": "kh_69"}
+    },
+    {
+      "id": "mig_35_kh_69_cluster",
+      "name": "4× Kh-69 cluster",
+      "mass_kg": 3080.0,
+      "cd0Delta": 0.002224,
+      "selection": {"3": "kh_69_cluster", "4": "kh_69_cluster", "8": "kh_69_cluster", "9": "kh_69_cluster"}
+    },
+    {
+      "id": "mig_35_kh_59mk2",
+      "name": "4× Kh-59MK2",
+      "mass_kg": 3080.0,
+      "cd0Delta": 0.002224,
+      "selection": {"3": "kh_59mk2", "4": "kh_59mk2", "8": "kh_59mk2", "9": "kh_59mk2"}
+    },
+    {
+      "id": "mig_35_kh_59mk2_cluster",
+      "name": "4× Kh-59MK2 cluster",
+      "mass_kg": 3080.0,
+      "cd0Delta": 0.002224,
+      "selection": {
+        "3": "kh_59mk2_cluster",
+        "4": "kh_59mk2_cluster",
+        "8": "kh_59mk2_cluster",
+        "9": "kh_59mk2_cluster"
+      }
     },
     {
       "id": "mig_35_rbk_500_ao_2_5rtm",
@@ -716,6 +749,38 @@
             "roles": ["agm"],
             "weapons": [{"id": "su_kh_29td", "name": "Kh-29TD", "count": 1}],
             "mass_kg": 686.0,
+            "cd0Delta": 0.000556
+          },
+          {
+            "id": "kh_69",
+            "name": "Kh-69",
+            "roles": ["agm"],
+            "weapons": [{"id": "su_kh_69", "name": "Kh-69", "count": 1}],
+            "mass_kg": 770.0,
+            "cd0Delta": 0.000556
+          },
+          {
+            "id": "kh_69_cluster",
+            "name": "Kh-69 cluster",
+            "roles": ["agm"],
+            "weapons": [{"id": "su_kh_69_cluster", "name": "Kh-69 cluster", "count": 1}],
+            "mass_kg": 770.0,
+            "cd0Delta": 0.000556
+          },
+          {
+            "id": "kh_59mk2",
+            "name": "Kh-59MK2",
+            "roles": ["agm"],
+            "weapons": [{"id": "su_kh_59mk2", "name": "Kh-59MK2", "count": 1}],
+            "mass_kg": 770.0,
+            "cd0Delta": 0.000556
+          },
+          {
+            "id": "kh_59mk2_cluster",
+            "name": "Kh-59MK2 cluster",
+            "roles": ["agm"],
+            "weapons": [{"id": "su_kh_59mk2_cluster", "name": "Kh-59MK2 cluster", "count": 1}],
+            "mass_kg": 770.0,
             "cd0Delta": 0.000556
           },
           {
@@ -1120,6 +1185,38 @@
             "roles": ["agm"],
             "weapons": [{"id": "su_kh_29td", "name": "Kh-29TD", "count": 1}],
             "mass_kg": 686.0,
+            "cd0Delta": 0.000556
+          },
+          {
+            "id": "kh_69",
+            "name": "Kh-69",
+            "roles": ["agm"],
+            "weapons": [{"id": "su_kh_69", "name": "Kh-69", "count": 1}],
+            "mass_kg": 770.0,
+            "cd0Delta": 0.000556
+          },
+          {
+            "id": "kh_69_cluster",
+            "name": "Kh-69 cluster",
+            "roles": ["agm"],
+            "weapons": [{"id": "su_kh_69_cluster", "name": "Kh-69 cluster", "count": 1}],
+            "mass_kg": 770.0,
+            "cd0Delta": 0.000556
+          },
+          {
+            "id": "kh_59mk2",
+            "name": "Kh-59MK2",
+            "roles": ["agm"],
+            "weapons": [{"id": "su_kh_59mk2", "name": "Kh-59MK2", "count": 1}],
+            "mass_kg": 770.0,
+            "cd0Delta": 0.000556
+          },
+          {
+            "id": "kh_59mk2_cluster",
+            "name": "Kh-59MK2 cluster",
+            "roles": ["agm"],
+            "weapons": [{"id": "su_kh_59mk2_cluster", "name": "Kh-59MK2 cluster", "count": 1}],
+            "mass_kg": 770.0,
             "cd0Delta": 0.000556
           },
           {
@@ -1565,6 +1662,38 @@
             "cd0Delta": 0.000556
           },
           {
+            "id": "kh_69",
+            "name": "Kh-69",
+            "roles": ["agm"],
+            "weapons": [{"id": "su_kh_69", "name": "Kh-69", "count": 1}],
+            "mass_kg": 770.0,
+            "cd0Delta": 0.000556
+          },
+          {
+            "id": "kh_69_cluster",
+            "name": "Kh-69 cluster",
+            "roles": ["agm"],
+            "weapons": [{"id": "su_kh_69_cluster", "name": "Kh-69 cluster", "count": 1}],
+            "mass_kg": 770.0,
+            "cd0Delta": 0.000556
+          },
+          {
+            "id": "kh_59mk2",
+            "name": "Kh-59MK2",
+            "roles": ["agm"],
+            "weapons": [{"id": "su_kh_59mk2", "name": "Kh-59MK2", "count": 1}],
+            "mass_kg": 770.0,
+            "cd0Delta": 0.000556
+          },
+          {
+            "id": "kh_59mk2_cluster",
+            "name": "Kh-59MK2 cluster",
+            "roles": ["agm"],
+            "weapons": [{"id": "su_kh_59mk2_cluster", "name": "Kh-59MK2 cluster", "count": 1}],
+            "mass_kg": 770.0,
+            "cd0Delta": 0.000556
+          },
+          {
             "id": "kh_38ml",
             "name": "Kh-38ML",
             "roles": ["agm"],
@@ -1901,6 +2030,38 @@
             "roles": ["agm"],
             "weapons": [{"id": "su_kh_29td", "name": "Kh-29TD", "count": 1}],
             "mass_kg": 686.0,
+            "cd0Delta": 0.000556
+          },
+          {
+            "id": "kh_69",
+            "name": "Kh-69",
+            "roles": ["agm"],
+            "weapons": [{"id": "su_kh_69", "name": "Kh-69", "count": 1}],
+            "mass_kg": 770.0,
+            "cd0Delta": 0.000556
+          },
+          {
+            "id": "kh_69_cluster",
+            "name": "Kh-69 cluster",
+            "roles": ["agm"],
+            "weapons": [{"id": "su_kh_69_cluster", "name": "Kh-69 cluster", "count": 1}],
+            "mass_kg": 770.0,
+            "cd0Delta": 0.000556
+          },
+          {
+            "id": "kh_59mk2",
+            "name": "Kh-59MK2",
+            "roles": ["agm"],
+            "weapons": [{"id": "su_kh_59mk2", "name": "Kh-59MK2", "count": 1}],
+            "mass_kg": 770.0,
+            "cd0Delta": 0.000556
+          },
+          {
+            "id": "kh_59mk2_cluster",
+            "name": "Kh-59MK2 cluster",
+            "roles": ["agm"],
+            "weapons": [{"id": "su_kh_59mk2_cluster", "name": "Kh-59MK2 cluster", "count": 1}],
+            "mass_kg": 770.0,
             "cd0Delta": 0.000556
           },
           {

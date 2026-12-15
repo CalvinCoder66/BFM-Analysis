@@ -1,7 +1,7 @@
 {
   "source": "datamine",
-  "gamePatch": "2.62.0.27",
-  "datamineRef": "2.62.0.27",
+  "gamePatch": "2.62.0.35",
+  "datamineRef": "2.62.0.35",
   "aircraft": [
     {
       "id": "av-8b-plus",
@@ -404,10 +404,17 @@
     },
     {
       "id": "f-16bm-indonesia",
-      "name": "f_16bm_indonesia",
+      "name": "F-16BM Block 20 eMLU Fighting Falcon",
       "nation": "Japan",
       "br": 13.7,
-      "variants": [{"id": "f_16bm_indonesia", "name": "f_16bm_indonesia", "nation": "Japan", "br": 13.7}],
+      "variants": [
+        {
+          "id": "f_16bm_indonesia",
+          "name": "F-16BM Block 20 eMLU Fighting Falcon",
+          "nation": "Japan",
+          "br": 13.7
+        }
+      ],
       "validated": false
     },
     {

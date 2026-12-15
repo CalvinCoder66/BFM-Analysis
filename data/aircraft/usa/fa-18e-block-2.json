@@ -5,13 +5,13 @@
   "br": 14.7,
   "variants": [{"id": "fa_18e_block_2", "name": "F/A-18E (Block 2) Super Hornet", "nation": "USA", "br": 14.7}],
   "source": "datamine",
-  "gamePatch": "2.62.0.27",
+  "gamePatch": "2.62.0.35",
   "provenance": {
-    "datamineRef": "2.62.0.27",
-    "commit": "5359b9a676cdc6ac6b055a26423a4291d198210b",
+    "datamineRef": "2.62.0.35",
+    "commit": "d1bd9152c86a232aad6b5ed360757cccff8f5e63",
     "validated": false
   },
-  "notes": "Generated from the War Thunder datamine (2.62.0.27) by apps/pipeline; do not edit by hand. Lift and drag follow the polar reduction fitted to the Typhoon FGR.4 (the Gripen C makes about 22% more lift than it predicts); store drag is unvalidated. See docs/FINDINGS.md.",
+  "notes": "Generated from the War Thunder datamine (2.62.0.35) by apps/pipeline; do not edit by hand. Lift and drag follow the polar reduction fitted to the Typhoon FGR.4 (the Gripen C makes about 22% more lift than it predicts); store drag is unvalidated. See docs/FINDINGS.md.",
   "wingArea_m2": 46.5,
   "emptyMass_kg": 14671.9,
   "internalFuel_kg": 6667.0,
@@ -100,6 +100,22 @@
       }
     },
     {
+      "id": "fa_18e_block_2_aim_9x_2",
+      "name": "12× AIM-9X-2",
+      "mass_kg": 1023.6,
+      "cd0Delta": 0.003872,
+      "selection": {
+        "1": "aim_9x_slot1",
+        "2": "aim_9x_slot2",
+        "3": "aim_9x_x2_slot3",
+        "4": "aim_9x_x2_slot4",
+        "8": "aim_9x_x2_slot8",
+        "9": "aim_9x_x2_slot9",
+        "10": "aim_9x_slot10",
+        "11": "aim_9x_slot11"
+      }
+    },
+    {
       "id": "fa_18e_block_2_aim_120c",
       "name": "12× AIM-120C-5",
       "mass_kg": 1938.0,
@@ -181,6 +197,21 @@
         "8": "us_mk82_x2_snakeye_slot8",
         "9": "us_mk82_x2_snakeye_slot9",
         "10": "us_mk82_snakeye_slot10"
+      }
+    },
+    {
+      "id": "fa_18e_block_2_mk20_rockeye",
+      "name": "11× Mk 20 Rockeye",
+      "mass_kg": 2444.9,
+      "cd0Delta": 0.022946,
+      "selection": {
+        "2": "us_mk20_rockeye_slot2",
+        "3": "us_mk20_rockeye_x2_slot3",
+        "4": "us_mk20_rockeye_x2_slot4",
+        "6": "us_mk20_rockeye_x1_slot6",
+        "8": "us_mk20_rockeye_x2_slot8",
+        "9": "us_mk20_rockeye_x2_slot9",
+        "10": "us_mk20_rockeye_slot10"
       }
     },
     {
@@ -540,6 +571,14 @@
             "weapons": [{"id": "us_aim9m_sidewinder_default", "name": "AIM-9M", "count": 1}],
             "mass_kg": 84.5,
             "cd0Delta": 0.000387
+          },
+          {
+            "id": "aim_9x_slot1",
+            "name": "AIM-9X-2",
+            "roles": ["aam"],
+            "weapons": [{"id": "us_aim9x_block_2_sidewinder", "name": "AIM-9X-2", "count": 1}],
+            "mass_kg": 85.3,
+            "cd0Delta": 0.000323
           }
         ]
       },
@@ -555,6 +594,14 @@
             "weapons": [{"id": "us_aim9m_sidewinder", "name": "AIM-9M", "count": 1}],
             "mass_kg": 84.5,
             "cd0Delta": 0.000387
+          },
+          {
+            "id": "aim_9x_slot2",
+            "name": "AIM-9X-2",
+            "roles": ["aam"],
+            "weapons": [{"id": "us_aim9x_block_2_sidewinder", "name": "AIM-9X-2", "count": 1}],
+            "mass_kg": 85.3,
+            "cd0Delta": 0.000323
           },
           {
             "id": "aim_7p_slot2",
@@ -627,6 +674,14 @@
             "weapons": [{"id": "us_500lb_mk_82_ldgp_snakeye", "name": "Mk 82 Snakeye", "count": 1}],
             "mass_kg": 254.0,
             "cd0Delta": 0.000553
+          },
+          {
+            "id": "us_mk20_rockeye_slot2",
+            "name": "Mk 20 Rockeye",
+            "roles": ["bomb"],
+            "weapons": [{"id": "us_mk20_rockeye", "name": "Mk 20 Rockeye", "count": 1}],
+            "mass_kg": 222.3,
+            "cd0Delta": 0.002086
           },
           {
             "id": "us_mk83_air_slot2",
@@ -779,6 +834,14 @@
             "cd0Delta": 0.000774
           },
           {
+            "id": "aim_9x_x2_slot3",
+            "name": "2× AIM-9X-2",
+            "roles": ["aam"],
+            "weapons": [{"id": "us_aim9x_block_2_sidewinder", "name": "AIM-9X-2", "count": 2}],
+            "mass_kg": 170.6,
+            "cd0Delta": 0.000645
+          },
+          {
             "id": "aim_7p_slot3",
             "name": "AIM-7P",
             "roles": ["aam"],
@@ -881,6 +944,22 @@
             "weapons": [{"id": "us_500lb_mk_82_ldgp_snakeye", "name": "Mk 82 Snakeye", "count": 2}],
             "mass_kg": 508.0,
             "cd0Delta": 0.001105
+          },
+          {
+            "id": "us_mk20_rockeye_x1_slot3",
+            "name": "Mk 20 Rockeye",
+            "roles": ["bomb"],
+            "weapons": [{"id": "us_mk20_rockeye", "name": "Mk 20 Rockeye", "count": 1}],
+            "mass_kg": 222.3,
+            "cd0Delta": 0.002086
+          },
+          {
+            "id": "us_mk20_rockeye_x2_slot3",
+            "name": "2× Mk 20 Rockeye",
+            "roles": ["bomb"],
+            "weapons": [{"id": "us_mk20_rockeye", "name": "Mk 20 Rockeye", "count": 2}],
+            "mass_kg": 444.5,
+            "cd0Delta": 0.004172
           },
           {
             "id": "us_mk83_air_x1_slot3",
@@ -1183,6 +1262,14 @@
             "cd0Delta": 0.000774
           },
           {
+            "id": "aim_9x_x2_slot4",
+            "name": "2× AIM-9X-2",
+            "roles": ["aam"],
+            "weapons": [{"id": "us_aim9x_block_2_sidewinder", "name": "AIM-9X-2", "count": 2}],
+            "mass_kg": 170.6,
+            "cd0Delta": 0.000645
+          },
+          {
             "id": "aim_7p_slot4",
             "name": "AIM-7P",
             "roles": ["aam"],
@@ -1285,6 +1372,22 @@
             "weapons": [{"id": "us_500lb_mk_82_ldgp_snakeye", "name": "Mk 82 Snakeye", "count": 2}],
             "mass_kg": 508.0,
             "cd0Delta": 0.001105
+          },
+          {
+            "id": "us_mk20_rockeye_x1_slot4",
+            "name": "Mk 20 Rockeye",
+            "roles": ["bomb"],
+            "weapons": [{"id": "us_mk20_rockeye", "name": "Mk 20 Rockeye", "count": 1}],
+            "mass_kg": 222.3,
+            "cd0Delta": 0.002086
+          },
+          {
+            "id": "us_mk20_rockeye_x2_slot4",
+            "name": "2× Mk 20 Rockeye",
+            "roles": ["bomb"],
+            "weapons": [{"id": "us_mk20_rockeye", "name": "Mk 20 Rockeye", "count": 2}],
+            "mass_kg": 444.5,
+            "cd0Delta": 0.004172
           },
           {
             "id": "us_mk83_air_x1_slot4",
@@ -1642,6 +1745,14 @@
             "cd0Delta": 0.000553
           },
           {
+            "id": "us_mk20_rockeye_x1_slot6",
+            "name": "Mk 20 Rockeye",
+            "roles": ["bomb"],
+            "weapons": [{"id": "us_mk20_rockeye", "name": "Mk 20 Rockeye", "count": 1}],
+            "mass_kg": 222.3,
+            "cd0Delta": 0.002086
+          },
+          {
             "id": "us_mk83_air_x1_slot6",
             "name": "Mk 83 AIR",
             "roles": ["bomb"],
@@ -1719,6 +1830,14 @@
             "weapons": [{"id": "us_aim9m_sidewinder", "name": "AIM-9M", "count": 2}],
             "mass_kg": 168.9,
             "cd0Delta": 0.000774
+          },
+          {
+            "id": "aim_9x_x2_slot8",
+            "name": "2× AIM-9X-2",
+            "roles": ["aam"],
+            "weapons": [{"id": "us_aim9x_block_2_sidewinder", "name": "AIM-9X-2", "count": 2}],
+            "mass_kg": 170.6,
+            "cd0Delta": 0.000645
           },
           {
             "id": "aim_7p_slot8",
@@ -1823,6 +1942,22 @@
             "weapons": [{"id": "us_500lb_mk_82_ldgp_snakeye", "name": "Mk 82 Snakeye", "count": 2}],
             "mass_kg": 508.0,
             "cd0Delta": 0.001105
+          },
+          {
+            "id": "us_mk20_rockeye_x1_slot8",
+            "name": "Mk 20 Rockeye",
+            "roles": ["bomb"],
+            "weapons": [{"id": "us_mk20_rockeye", "name": "Mk 20 Rockeye", "count": 1}],
+            "mass_kg": 222.3,
+            "cd0Delta": 0.002086
+          },
+          {
+            "id": "us_mk20_rockeye_x2_slot8",
+            "name": "2× Mk 20 Rockeye",
+            "roles": ["bomb"],
+            "weapons": [{"id": "us_mk20_rockeye", "name": "Mk 20 Rockeye", "count": 2}],
+            "mass_kg": 444.5,
+            "cd0Delta": 0.004172
           },
           {
             "id": "us_mk83_air_x1_slot8",
@@ -2117,6 +2252,14 @@
             "cd0Delta": 0.000774
           },
           {
+            "id": "aim_9x_x2_slot9",
+            "name": "2× AIM-9X-2",
+            "roles": ["aam"],
+            "weapons": [{"id": "us_aim9x_block_2_sidewinder", "name": "AIM-9X-2", "count": 2}],
+            "mass_kg": 170.6,
+            "cd0Delta": 0.000645
+          },
+          {
             "id": "aim_7p_slot9",
             "name": "AIM-7P",
             "roles": ["aam"],
@@ -2219,6 +2362,22 @@
             "weapons": [{"id": "us_500lb_mk_82_ldgp_snakeye", "name": "Mk 82 Snakeye", "count": 2}],
             "mass_kg": 508.0,
             "cd0Delta": 0.001105
+          },
+          {
+            "id": "us_mk20_rockeye_x1_slot9",
+            "name": "Mk 20 Rockeye",
+            "roles": ["bomb"],
+            "weapons": [{"id": "us_mk20_rockeye", "name": "Mk 20 Rockeye", "count": 1}],
+            "mass_kg": 222.3,
+            "cd0Delta": 0.002086
+          },
+          {
+            "id": "us_mk20_rockeye_x2_slot9",
+            "name": "2× Mk 20 Rockeye",
+            "roles": ["bomb"],
+            "weapons": [{"id": "us_mk20_rockeye", "name": "Mk 20 Rockeye", "count": 2}],
+            "mass_kg": 444.5,
+            "cd0Delta": 0.004172
           },
           {
             "id": "us_mk83_air_x1_slot9",
@@ -2521,6 +2680,14 @@
             "cd0Delta": 0.000387
           },
           {
+            "id": "aim_9x_slot10",
+            "name": "AIM-9X-2",
+            "roles": ["aam"],
+            "weapons": [{"id": "us_aim9x_block_2_sidewinder", "name": "AIM-9X-2", "count": 1}],
+            "mass_kg": 85.3,
+            "cd0Delta": 0.000323
+          },
+          {
             "id": "aim_7p_slot10",
             "name": "AIM-7P",
             "roles": ["aam"],
@@ -2591,6 +2758,14 @@
             "weapons": [{"id": "us_500lb_mk_82_ldgp_snakeye", "name": "Mk 82 Snakeye", "count": 1}],
             "mass_kg": 254.0,
             "cd0Delta": 0.000553
+          },
+          {
+            "id": "us_mk20_rockeye_slot10",
+            "name": "Mk 20 Rockeye",
+            "roles": ["bomb"],
+            "weapons": [{"id": "us_mk20_rockeye", "name": "Mk 20 Rockeye", "count": 1}],
+            "mass_kg": 222.3,
+            "cd0Delta": 0.002086
           },
           {
             "id": "us_mk83_air_slot10",
@@ -2741,6 +2916,14 @@
             "weapons": [{"id": "us_aim9m_sidewinder_default", "name": "AIM-9M", "count": 1}],
             "mass_kg": 84.5,
             "cd0Delta": 0.000387
+          },
+          {
+            "id": "aim_9x_slot11",
+            "name": "AIM-9X-2",
+            "roles": ["aam"],
+            "weapons": [{"id": "us_aim9x_block_2_sidewinder", "name": "AIM-9X-2", "count": 1}],
+            "mass_kg": 85.3,
+            "cd0Delta": 0.000323
           }
         ]
       }
