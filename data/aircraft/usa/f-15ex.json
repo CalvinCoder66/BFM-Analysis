@@ -2,16 +2,16 @@
   "id": "f-15ex",
   "name": "F-15EX Eagle II",
   "nation": "USA",
-  "br": 15.0,
-  "variants": [{"id": "f_15ex", "name": "F-15EX Eagle II", "nation": "USA", "br": 15.0}],
+  "br": 15.3,
+  "variants": [{"id": "f_15ex", "name": "F-15EX Eagle II", "nation": "USA", "br": 15.3}],
   "source": "datamine",
-  "gamePatch": "2.62.0.27",
+  "gamePatch": "2.63.0.26",
   "provenance": {
-    "datamineRef": "2.62.0.27",
-    "commit": "5359b9a676cdc6ac6b055a26423a4291d198210b",
+    "datamineRef": "2.63.0.26",
+    "commit": "54a48d77a52fca451b45a973c86d3944df53e996",
     "validated": false
   },
-  "notes": "Generated from the War Thunder datamine (2.62.0.27) by apps/pipeline; do not edit by hand. Lift and drag follow the polar reduction fitted to the Typhoon FGR.4 (the Gripen C makes about 22% more lift than it predicts); store drag is unvalidated. See docs/FINDINGS.md.",
+  "notes": "Generated from the War Thunder datamine (2.63.0.26) by apps/pipeline; do not edit by hand. Lift and drag follow the polar reduction fitted to the Typhoon FGR.4 (the Gripen C makes about 22% more lift than it predicts); store drag is unvalidated. See docs/FINDINGS.md.",
   "wingArea_m2": 56.46,
   "emptyMass_kg": 16431.9,
   "internalFuel_kg": 6363.0,
@@ -348,6 +348,19 @@
         "8": "agm_154a1_slot8",
         "10": "agm_154a1_slot10",
         "13": "agm_154a1_slot13"
+      }
+    },
+    {
+      "id": "f_15ex_agm_154c1",
+      "name": "5× AGM-154C1",
+      "mass_kg": 2485.0,
+      "cd0Delta": 0.002275,
+      "selection": {
+        "3": "agm_154c1_slot3",
+        "6": "agm_154c1_slot6",
+        "8": "agm_154c1_slot8",
+        "10": "agm_154c1_slot10",
+        "13": "agm_154c1_slot13"
       }
     },
     {
@@ -871,6 +884,14 @@
             "cd0Delta": 0.000455
           },
           {
+            "id": "agm_154c1_slot3",
+            "name": "AGM-154C1",
+            "roles": ["bomb"],
+            "weapons": [{"id": "us_agm_154c1_jsow", "name": "AGM-154C1", "count": 1}],
+            "mass_kg": 497.0,
+            "cd0Delta": 0.000455
+          },
+          {
             "id": "agm_154a_slot3",
             "name": "AGM-154A",
             "roles": ["bomb"],
@@ -1025,7 +1046,7 @@
             "id": "aim_120b_slot5",
             "name": "2× AIM-120B",
             "roles": ["aam"],
-            "weapons": [{"id": "us_aim_120b", "name": "AIM-120B", "count": 2}],
+            "weapons": [{"id": "us_aim_120b_ejection", "name": "AIM-120B", "count": 2}],
             "mass_kg": 313.0,
             "cd0Delta": 0.000638
           },
@@ -1033,7 +1054,7 @@
             "id": "aim_120b_tank_slot5",
             "name": "2× AIM-120B",
             "roles": ["aam"],
-            "weapons": [{"id": "us_aim_120b", "name": "AIM-120B", "count": 2}],
+            "weapons": [{"id": "us_aim_120b_ejection", "name": "AIM-120B", "count": 2}],
             "mass_kg": 313.0,
             "cd0Delta": 0.000638,
             "bans": [
@@ -1046,7 +1067,7 @@
             "id": "aim_120c_slot5",
             "name": "2× AIM-120C-5",
             "roles": ["aam"],
-            "weapons": [{"id": "us_aim_120c_5", "name": "AIM-120C-5", "count": 2}],
+            "weapons": [{"id": "us_aim_120c_5_ejection", "name": "AIM-120C-5", "count": 2}],
             "mass_kg": 323.0,
             "cd0Delta": 0.000638
           },
@@ -1054,7 +1075,7 @@
             "id": "aim_120c_tank_slot5",
             "name": "2× AIM-120C-5",
             "roles": ["aam"],
-            "weapons": [{"id": "us_aim_120c_5", "name": "AIM-120C-5", "count": 2}],
+            "weapons": [{"id": "us_aim_120c_5_ejection", "name": "AIM-120C-5", "count": 2}],
             "mass_kg": 323.0,
             "cd0Delta": 0.000638,
             "bans": [
@@ -1067,7 +1088,7 @@
             "id": "aim_120d_slot5",
             "name": "2× AIM-120D",
             "roles": ["aam"],
-            "weapons": [{"id": "us_aim_120d", "name": "AIM-120D", "count": 2}],
+            "weapons": [{"id": "us_aim_120d_ejection", "name": "AIM-120D", "count": 2}],
             "mass_kg": 324.8,
             "cd0Delta": 0.000638
           },
@@ -1075,7 +1096,7 @@
             "id": "aim_120d_tank_slot5",
             "name": "2× AIM-120D",
             "roles": ["aam"],
-            "weapons": [{"id": "us_aim_120d", "name": "AIM-120D", "count": 2}],
+            "weapons": [{"id": "us_aim_120d_ejection", "name": "AIM-120D", "count": 2}],
             "mass_kg": 324.8,
             "cd0Delta": 0.000638,
             "bans": [
@@ -1770,6 +1791,29 @@
             ]
           },
           {
+            "id": "agm_154c1_slot6_fuel_tank",
+            "name": "CFT + AGM-154C1",
+            "roles": ["bomb", "fuel"],
+            "weapons": [
+              {"id": "us_750_gal_fastpack_f_15c_left", "name": "CFT", "count": 1},
+              {"id": "us_agm_154c1_jsow", "name": "AGM-154C1", "count": 1}
+            ],
+            "mass_kg": 3218.0,
+            "fuel_kg": 2157.0,
+            "cd0Delta": 0.000951,
+            "bans": [
+              {"slot": 5, "preset": "aim_120d_slot5"},
+              {"slot": 5, "preset": "aim_120d_tank_slot5"},
+              {"slot": 5, "preset": "aim_120b_slot5"},
+              {"slot": 5, "preset": "aim_120c_slot5"},
+              {"slot": 5, "preset": "aim_120b_tank_slot5"},
+              {"slot": 5, "preset": "aim_120c_tank_slot5"},
+              {"slot": 11, "preset": "aim_120d_slot11"},
+              {"slot": 11, "preset": "aim_120b_slot11"},
+              {"slot": 11, "preset": "aim_120c_slot11"}
+            ]
+          },
+          {
             "id": "agm_154a_slot6_fuel_tank",
             "name": "CFT + AGM-154A",
             "roles": ["bomb", "fuel"],
@@ -2046,6 +2090,25 @@
             ]
           },
           {
+            "id": "agm_154c1_slot6",
+            "name": "AGM-154C1",
+            "roles": ["bomb"],
+            "weapons": [{"id": "us_agm_154c1_jsow", "name": "AGM-154C1", "count": 1}],
+            "mass_kg": 497.0,
+            "cd0Delta": 0.000455,
+            "bans": [
+              {"slot": 5, "preset": "aim_120d_slot5"},
+              {"slot": 5, "preset": "aim_120d_tank_slot5"},
+              {"slot": 5, "preset": "aim_120b_slot5"},
+              {"slot": 5, "preset": "aim_120c_slot5"},
+              {"slot": 5, "preset": "aim_120b_tank_slot5"},
+              {"slot": 5, "preset": "aim_120c_tank_slot5"},
+              {"slot": 11, "preset": "aim_120d_slot11"},
+              {"slot": 11, "preset": "aim_120b_slot11"},
+              {"slot": 11, "preset": "aim_120c_slot11"}
+            ]
+          },
+          {
             "id": "agm_154a_slot6",
             "name": "AGM-154A",
             "roles": ["bomb"],
@@ -2260,6 +2323,14 @@
             "name": "AGM-154A1",
             "roles": ["bomb"],
             "weapons": [{"id": "us_agm_154a1_jsow", "name": "AGM-154A1", "count": 1}],
+            "mass_kg": 497.0,
+            "cd0Delta": 0.000455
+          },
+          {
+            "id": "agm_154c1_slot8",
+            "name": "AGM-154C1",
+            "roles": ["bomb"],
+            "weapons": [{"id": "us_agm_154c1_jsow", "name": "AGM-154C1", "count": 1}],
             "mass_kg": 497.0,
             "cd0Delta": 0.000455
           },
@@ -2944,6 +3015,29 @@
             ]
           },
           {
+            "id": "agm_154c1_slot10_fuel_tank",
+            "name": "CFT + AGM-154C1",
+            "roles": ["bomb", "fuel"],
+            "weapons": [
+              {"id": "us_750_gal_fastpack_f_15c_right", "name": "CFT", "count": 1},
+              {"id": "us_agm_154c1_jsow", "name": "AGM-154C1", "count": 1}
+            ],
+            "mass_kg": 3218.0,
+            "fuel_kg": 2157.0,
+            "cd0Delta": 0.000951,
+            "bans": [
+              {"slot": 5, "preset": "aim_120d_slot5"},
+              {"slot": 5, "preset": "aim_120b_slot5"},
+              {"slot": 5, "preset": "aim_120c_slot5"},
+              {"slot": 11, "preset": "aim_120d_slot11"},
+              {"slot": 11, "preset": "aim_120b_slot11"},
+              {"slot": 11, "preset": "aim_120c_slot11"},
+              {"slot": 11, "preset": "aim_120d_tank_slot11"},
+              {"slot": 11, "preset": "aim_120b_tank_slot11"},
+              {"slot": 11, "preset": "aim_120c_tank_slot11"}
+            ]
+          },
+          {
             "id": "agm_154a_slot10_fuel_tank",
             "name": "CFT + AGM-154A",
             "roles": ["bomb", "fuel"],
@@ -3266,6 +3360,25 @@
             ]
           },
           {
+            "id": "agm_154c1_slot10",
+            "name": "AGM-154C1",
+            "roles": ["bomb"],
+            "weapons": [{"id": "us_agm_154c1_jsow", "name": "AGM-154C1", "count": 1}],
+            "mass_kg": 497.0,
+            "cd0Delta": 0.000455,
+            "bans": [
+              {"slot": 5, "preset": "aim_120d_slot5"},
+              {"slot": 5, "preset": "aim_120b_slot5"},
+              {"slot": 5, "preset": "aim_120c_slot5"},
+              {"slot": 11, "preset": "aim_120d_slot11"},
+              {"slot": 11, "preset": "aim_120b_slot11"},
+              {"slot": 11, "preset": "aim_120c_slot11"},
+              {"slot": 11, "preset": "aim_120d_tank_slot11"},
+              {"slot": 11, "preset": "aim_120b_tank_slot11"},
+              {"slot": 11, "preset": "aim_120c_tank_slot11"}
+            ]
+          },
+          {
             "id": "agm_154a_slot10",
             "name": "AGM-154A",
             "roles": ["bomb"],
@@ -3333,7 +3446,7 @@
             "id": "aim_120b_slot11",
             "name": "2× AIM-120B",
             "roles": ["aam"],
-            "weapons": [{"id": "us_aim_120b", "name": "AIM-120B", "count": 2}],
+            "weapons": [{"id": "us_aim_120b_ejection", "name": "AIM-120B", "count": 2}],
             "mass_kg": 313.0,
             "cd0Delta": 0.000638
           },
@@ -3341,7 +3454,7 @@
             "id": "aim_120b_tank_slot11",
             "name": "2× AIM-120B",
             "roles": ["aam"],
-            "weapons": [{"id": "us_aim_120b", "name": "AIM-120B", "count": 2}],
+            "weapons": [{"id": "us_aim_120b_ejection", "name": "AIM-120B", "count": 2}],
             "mass_kg": 313.0,
             "cd0Delta": 0.000638,
             "bans": [
@@ -3354,7 +3467,7 @@
             "id": "aim_120c_slot11",
             "name": "2× AIM-120C-5",
             "roles": ["aam"],
-            "weapons": [{"id": "us_aim_120c_5", "name": "AIM-120C-5", "count": 2}],
+            "weapons": [{"id": "us_aim_120c_5_ejection", "name": "AIM-120C-5", "count": 2}],
             "mass_kg": 323.0,
             "cd0Delta": 0.000638
           },
@@ -3362,7 +3475,7 @@
             "id": "aim_120c_tank_slot11",
             "name": "2× AIM-120C-5",
             "roles": ["aam"],
-            "weapons": [{"id": "us_aim_120c_5", "name": "AIM-120C-5", "count": 2}],
+            "weapons": [{"id": "us_aim_120c_5_ejection", "name": "AIM-120C-5", "count": 2}],
             "mass_kg": 323.0,
             "cd0Delta": 0.000638,
             "bans": [
@@ -3375,7 +3488,7 @@
             "id": "aim_120d_slot11",
             "name": "2× AIM-120D",
             "roles": ["aam"],
-            "weapons": [{"id": "us_aim_120d", "name": "AIM-120D", "count": 2}],
+            "weapons": [{"id": "us_aim_120d_ejection", "name": "AIM-120D", "count": 2}],
             "mass_kg": 324.8,
             "cd0Delta": 0.000638
           },
@@ -3383,7 +3496,7 @@
             "id": "aim_120d_tank_slot11",
             "name": "2× AIM-120D",
             "roles": ["aam"],
-            "weapons": [{"id": "us_aim_120d", "name": "AIM-120D", "count": 2}],
+            "weapons": [{"id": "us_aim_120d_ejection", "name": "AIM-120D", "count": 2}],
             "mass_kg": 324.8,
             "cd0Delta": 0.000638,
             "bans": [
@@ -3698,6 +3811,14 @@
             "name": "AGM-154A1",
             "roles": ["bomb"],
             "weapons": [{"id": "us_agm_154a1_jsow", "name": "AGM-154A1", "count": 1}],
+            "mass_kg": 497.0,
+            "cd0Delta": 0.000455
+          },
+          {
+            "id": "agm_154c1_slot13",
+            "name": "AGM-154C1",
+            "roles": ["bomb"],
+            "weapons": [{"id": "us_agm_154c1_jsow", "name": "AGM-154C1", "count": 1}],
             "mass_kg": 497.0,
             "cd0Delta": 0.000455
           },
