@@ -5,13 +5,13 @@
   "br": 14.0,
   "variants": [{"id": "f_16i_sufa", "name": "F-16I Sufa", "nation": "Israel", "br": 14.0}],
   "source": "datamine",
-  "gamePatch": "2.62.0.27",
+  "gamePatch": "2.63.0.26",
   "provenance": {
-    "datamineRef": "2.62.0.27",
-    "commit": "5359b9a676cdc6ac6b055a26423a4291d198210b",
+    "datamineRef": "2.63.0.26",
+    "commit": "54a48d77a52fca451b45a973c86d3944df53e996",
     "validated": false
   },
-  "notes": "Generated from the War Thunder datamine (2.62.0.27) by apps/pipeline; do not edit by hand. Lift and drag follow the polar reduction fitted to the Typhoon FGR.4 (the Gripen C makes about 22% more lift than it predicts); store drag is unvalidated. See docs/FINDINGS.md.",
+  "notes": "Generated from the War Thunder datamine (2.63.0.26) by apps/pipeline; do not edit by hand. Lift and drag follow the polar reduction fitted to the Typhoon FGR.4 (the Gripen C makes about 22% more lift than it predicts); store drag is unvalidated. See docs/FINDINGS.md.",
   "wingArea_m2": 27.9,
   "emptyMass_kg": 9249.6,
   "internalFuel_kg": 2629.0,
@@ -113,6 +113,20 @@
         "10": "aim_9m",
         "11": "aim_9m",
         "12": "aim_9m_wingtip_default"
+      }
+    },
+    {
+      "id": "f_16i_sufa_python_4",
+      "name": "6× Python 4",
+      "mass_kg": 621.6,
+      "cd0Delta": 0.00387,
+      "selection": {
+        "1": "python_4_slot1",
+        "2": "python_4_slot2",
+        "3": "python_4_slot3",
+        "10": "python_4_slot10",
+        "11": "python_4_slot11",
+        "12": "python_4_slot12"
       }
     },
     {
@@ -416,6 +430,14 @@
             "cd0Delta": 0.000645
           },
           {
+            "id": "python_4_slot1",
+            "name": "Python 4",
+            "roles": ["aam"],
+            "weapons": [{"id": "il_python_4", "name": "Python 4", "count": 1}],
+            "mass_kg": 103.6,
+            "cd0Delta": 0.000645
+          },
+          {
             "id": "aim_120b_slot1",
             "name": "AIM-120B",
             "roles": ["aam"],
@@ -455,6 +477,14 @@
             "cd0Delta": 0.000645
           },
           {
+            "id": "python_4_slot2",
+            "name": "Python 4",
+            "roles": ["aam"],
+            "weapons": [{"id": "il_python_4", "name": "Python 4", "count": 1}],
+            "mass_kg": 103.6,
+            "cd0Delta": 0.000645
+          },
+          {
             "id": "aim_120b_slot2",
             "name": "AIM-120B",
             "roles": ["aam"],
@@ -491,6 +521,14 @@
             "roles": ["aam"],
             "weapons": [{"id": "us_aim9m_sidewinder", "name": "AIM-9M", "count": 1}],
             "mass_kg": 84.5,
+            "cd0Delta": 0.000645
+          },
+          {
+            "id": "python_4_slot3",
+            "name": "Python 4",
+            "roles": ["aam"],
+            "weapons": [{"id": "il_python_4", "name": "Python 4", "count": 1}],
+            "mass_kg": 103.6,
             "cd0Delta": 0.000645
           },
           {
@@ -1088,6 +1126,14 @@
             "cd0Delta": 0.000645
           },
           {
+            "id": "python_4_slot10",
+            "name": "Python 4",
+            "roles": ["aam"],
+            "weapons": [{"id": "il_python_4", "name": "Python 4", "count": 1}],
+            "mass_kg": 103.6,
+            "cd0Delta": 0.000645
+          },
+          {
             "id": "aim_120b_slot10",
             "name": "AIM-120B",
             "roles": ["aam"],
@@ -1293,6 +1339,14 @@
             "cd0Delta": 0.000645
           },
           {
+            "id": "python_4_slot11",
+            "name": "Python 4",
+            "roles": ["aam"],
+            "weapons": [{"id": "il_python_4", "name": "Python 4", "count": 1}],
+            "mass_kg": 103.6,
+            "cd0Delta": 0.000645
+          },
+          {
             "id": "aim_120b_slot11",
             "name": "AIM-120B",
             "roles": ["aam"],
@@ -1329,6 +1383,14 @@
             "roles": ["aam"],
             "weapons": [{"id": "us_aim9m_sidewinder_default", "name": "AIM-9M", "count": 1}],
             "mass_kg": 84.5,
+            "cd0Delta": 0.000645
+          },
+          {
+            "id": "python_4_slot12",
+            "name": "Python 4",
+            "roles": ["aam"],
+            "weapons": [{"id": "il_python_4", "name": "Python 4", "count": 1}],
+            "mass_kg": 103.6,
             "cd0Delta": 0.000645
           },
           {

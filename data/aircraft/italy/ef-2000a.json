@@ -2,16 +2,16 @@
   "id": "ef-2000a",
   "name": "F-2000A Typhoon",
   "nation": "Italy",
-  "br": 14.7,
-  "variants": [{"id": "ef_2000a", "name": "F-2000A Typhoon", "nation": "Italy", "br": 14.7}],
+  "br": 15.0,
+  "variants": [{"id": "ef_2000a", "name": "F-2000A Typhoon", "nation": "Italy", "br": 15.0}],
   "source": "datamine",
-  "gamePatch": "2.62.0.27",
+  "gamePatch": "2.63.0.26",
   "provenance": {
-    "datamineRef": "2.62.0.27",
-    "commit": "5359b9a676cdc6ac6b055a26423a4291d198210b",
+    "datamineRef": "2.63.0.26",
+    "commit": "54a48d77a52fca451b45a973c86d3944df53e996",
     "validated": false
   },
-  "notes": "Generated from the War Thunder datamine (2.62.0.27) by apps/pipeline; do not edit by hand. Lift and drag follow the polar reduction fitted to the Typhoon FGR.4 (the Gripen C makes about 22% more lift than it predicts); store drag is unvalidated. See docs/FINDINGS.md.",
+  "notes": "Generated from the War Thunder datamine (2.63.0.26) by apps/pipeline; do not edit by hand. Lift and drag follow the polar reduction fitted to the Typhoon FGR.4 (the Gripen C makes about 22% more lift than it predicts); store drag is unvalidated. See docs/FINDINGS.md.",
   "wingArea_m2": 51.4,
   "emptyMass_kg": 11411.0,
   "internalFuel_kg": 4650.0,
@@ -105,6 +105,18 @@
         "10": "bl755_slot10_x2",
         "11": "bl755_slot11",
         "12": "bl755_slot12"
+      }
+    },
+    {
+      "id": "f_2000a_de_aim2000_iris_t_x2",
+      "name": "6× IRIS-T",
+      "mass_kg": 524.4,
+      "cd0Delta": 0.001752,
+      "selection": {
+        "1": "de_aim2000_iris_t_slot1",
+        "2": "de_aim2000_iris_t_slot2_x2",
+        "12": "de_aim2000_iris_t_slot12_x2",
+        "13": "de_aim2000_iris_t_slot13"
       }
     },
     {
@@ -258,6 +270,14 @@
             "weapons": [{"id": "us_aim9m_sidewinder_default", "name": "AIM-9M", "count": 1}],
             "mass_kg": 84.5,
             "cd0Delta": 0.00035
+          },
+          {
+            "id": "de_aim2000_iris_t_slot1",
+            "name": "IRIS-T",
+            "roles": ["aam"],
+            "weapons": [{"id": "de_aim2000_iris_t", "name": "IRIS-T", "count": 1}],
+            "mass_kg": 87.4,
+            "cd0Delta": 0.000292
           }
         ]
       },
@@ -275,12 +295,29 @@
             "cd0Delta": 0.00035
           },
           {
+            "id": "de_aim2000_iris_t_slot2",
+            "name": "IRIS-T",
+            "roles": ["aam"],
+            "weapons": [{"id": "de_aim2000_iris_t", "name": "IRIS-T", "count": 1}],
+            "mass_kg": 87.4,
+            "cd0Delta": 0.000292
+          },
+          {
             "id": "aim_9m_slot2_x2",
             "name": "2× AIM-9M",
             "roles": ["aam"],
             "weapons": [{"id": "us_aim9m_sidewinder", "name": "AIM-9M", "count": 2}],
             "mass_kg": 168.9,
             "cd0Delta": 0.0007,
+            "bans": [{"slot": 3, "preset": "paveway_iv_slot3_x2"}]
+          },
+          {
+            "id": "de_aim2000_iris_t_slot2_x2",
+            "name": "2× IRIS-T",
+            "roles": ["aam"],
+            "weapons": [{"id": "de_aim2000_iris_t", "name": "IRIS-T", "count": 2}],
+            "mass_kg": 174.8,
+            "cd0Delta": 0.000584,
             "bans": [{"slot": 3, "preset": "paveway_iv_slot3_x2"}]
           },
           {
@@ -862,12 +899,29 @@
             "cd0Delta": 0.00035
           },
           {
+            "id": "de_aim2000_iris_t_slot12",
+            "name": "IRIS-T",
+            "roles": ["aam"],
+            "weapons": [{"id": "de_aim2000_iris_t", "name": "IRIS-T", "count": 1}],
+            "mass_kg": 87.4,
+            "cd0Delta": 0.000292
+          },
+          {
             "id": "aim_9m_slot12_x2",
             "name": "2× AIM-9M",
             "roles": ["aam"],
             "weapons": [{"id": "us_aim9m_sidewinder", "name": "AIM-9M", "count": 2}],
             "mass_kg": 168.9,
             "cd0Delta": 0.0007,
+            "bans": [{"slot": 11, "preset": "paveway_iv_slot11_x2"}]
+          },
+          {
+            "id": "de_aim2000_iris_t_slot12_x2",
+            "name": "2× IRIS-T",
+            "roles": ["aam"],
+            "weapons": [{"id": "de_aim2000_iris_t", "name": "IRIS-T", "count": 2}],
+            "mass_kg": 174.8,
+            "cd0Delta": 0.000584,
             "bans": [{"slot": 11, "preset": "paveway_iv_slot11_x2"}]
           },
           {
@@ -987,6 +1041,14 @@
             "weapons": [{"id": "us_aim9m_sidewinder_default", "name": "AIM-9M", "count": 1}],
             "mass_kg": 84.5,
             "cd0Delta": 0.00035
+          },
+          {
+            "id": "de_aim2000_iris_t_slot13",
+            "name": "IRIS-T",
+            "roles": ["aam"],
+            "weapons": [{"id": "de_aim2000_iris_t", "name": "IRIS-T", "count": 1}],
+            "mass_kg": 87.4,
+            "cd0Delta": 0.000292
           }
         ]
       }

@@ -1,9 +1,9 @@
 {
   "provenance": {
     "repo": "https://github.com/gszabi99/War-Thunder-Datamine.git",
-    "ref": "2.62.0.27",
-    "commit": "5359b9a676cdc6ac6b055a26423a4291d198210b",
-    "game_version": "2.62.0.27"
+    "ref": "2.63.0.26",
+    "commit": "54a48d77a52fca451b45a973c86d3944df53e996",
+    "game_version": "2.63.0.26"
   },
   "rules": {
     "br_min": 12.0,
@@ -1319,6 +1319,24 @@
       ]
     },
     {
+      "id": "f-16bm-indonesia",
+      "name": "F-16BM Block 20 eMLU Fighting Falcon",
+      "short_name": "F-16BM",
+      "representative": "f_16bm_indonesia",
+      "fm_file": "fm/f_16bm_indonesia",
+      "fingerprint": "f46f81f62468",
+      "variants": [
+        {
+          "unit_id": "f_16bm_indonesia",
+          "name": "F-16BM Block 20 eMLU Fighting Falcon",
+          "short_name": "F-16BM",
+          "nation": "japan",
+          "br": 13.7,
+          "unit_class": "exp_fighter"
+        }
+      ]
+    },
+    {
       "id": "f-16d-block-40-barak-2",
       "name": "F-16D Block 40 Barak II",
       "short_name": "F-16D Barak II",
@@ -1357,24 +1375,6 @@
           "name": "F/A-18D Hornet",
           "short_name": "F/A-18D",
           "nation": "usa",
-          "br": 13.7,
-          "unit_class": "exp_fighter"
-        }
-      ]
-    },
-    {
-      "id": "f-16bm-indonesia",
-      "name": "f_16bm_indonesia",
-      "short_name": "f_16bm_indonesia",
-      "representative": "f_16bm_indonesia",
-      "fm_file": "fm/f_16bm_indonesia",
-      "fingerprint": "f46f81f62468",
-      "variants": [
-        {
-          "unit_id": "f_16bm_indonesia",
-          "name": "f_16bm_indonesia",
-          "short_name": "f_16bm_indonesia",
-          "nation": "japan",
           "br": 13.7,
           "unit_class": "exp_fighter"
         }
@@ -2035,7 +2035,7 @@
           "name": "EF-2000 Typhoon (Block 10 T2)",
           "short_name": "EF-2000",
           "nation": "germany",
-          "br": 14.7,
+          "br": 15.0,
           "unit_class": "exp_fighter"
         }
       ]
@@ -2053,7 +2053,7 @@
           "name": "EF-2000 Typhoon FGR.4",
           "short_name": "Typhoon FGR.4",
           "nation": "britain",
-          "br": 14.7,
+          "br": 15.0,
           "unit_class": "exp_fighter"
         }
       ]
@@ -2071,7 +2071,7 @@
           "name": "F-2000A Typhoon",
           "short_name": "F-2000A",
           "nation": "italy",
-          "br": 14.7,
+          "br": 15.0,
           "unit_class": "exp_fighter"
         }
       ]
@@ -2089,7 +2089,7 @@
           "name": "F/A-18E (Block 2) Super Hornet",
           "short_name": "F/A-18E",
           "nation": "usa",
-          "br": 14.7,
+          "br": 15.0,
           "unit_class": "exp_fighter"
         }
       ]
@@ -2107,7 +2107,7 @@
           "name": "F/A-18F (Block 2) Super Hornet",
           "short_name": "F/A-18F",
           "nation": "britain",
-          "br": 14.7,
+          "br": 15.0,
           "unit_class": "exp_fighter"
         }
       ]
@@ -2125,7 +2125,7 @@
           "name": "J-10C Vigorous Dragon",
           "short_name": "J-10C",
           "nation": "china",
-          "br": 14.7,
+          "br": 15.0,
           "unit_class": "exp_fighter"
         }
       ]
@@ -2143,7 +2143,7 @@
           "name": "Su-30MKM",
           "short_name": "Su-30MKM",
           "nation": "japan",
-          "br": 14.7,
+          "br": 15.0,
           "unit_class": "exp_fighter"
         }
       ]
@@ -2161,7 +2161,7 @@
           "name": "Su-30SM",
           "short_name": "Su-30SM",
           "nation": "ussr",
-          "br": 14.7,
+          "br": 15.0,
           "unit_class": "exp_fighter"
         }
       ]
@@ -2179,7 +2179,7 @@
           "name": "EF-2000 (AESA)",
           "short_name": "EF-2000 (AESA)",
           "nation": "germany",
-          "br": 15.0,
+          "br": 15.3,
           "unit_class": "exp_fighter"
         }
       ]
@@ -2197,7 +2197,7 @@
           "name": "EF-2000 Typhoon (AESA)",
           "short_name": "Typhoon (AESA)",
           "nation": "britain",
-          "br": 15.0,
+          "br": 15.3,
           "unit_class": "exp_fighter"
         }
       ]
@@ -2215,7 +2215,7 @@
           "name": "F-15C Golden Eagle",
           "short_name": "F-15C Golden Eagle",
           "nation": "usa",
-          "br": 15.0,
+          "br": 15.3,
           "unit_class": "exp_fighter"
         }
       ]
@@ -2233,7 +2233,7 @@
           "name": "F-15EX Eagle II",
           "short_name": "F-15EX",
           "nation": "usa",
-          "br": 15.0,
+          "br": 15.3,
           "unit_class": "exp_assault"
         }
       ]
@@ -2251,7 +2251,7 @@
           "name": "F-15IA Ra’am II",
           "short_name": "F-15IA Ra’am II",
           "nation": "israel",
-          "br": 15.0,
+          "br": 15.3,
           "unit_class": "exp_assault"
         }
       ]
@@ -2269,7 +2269,7 @@
           "name": "F-2000A (AESA) Typhoon",
           "short_name": "F-2000A (AESA)",
           "nation": "italy",
-          "br": 15.0,
+          "br": 15.3,
           "unit_class": "exp_fighter"
         }
       ]
@@ -2287,7 +2287,7 @@
           "name": "F-35A",
           "short_name": "F-35A",
           "nation": "usa",
-          "br": 15.0,
+          "br": 15.3,
           "unit_class": "exp_fighter"
         },
         {
@@ -2295,7 +2295,7 @@
           "name": "F-35A",
           "short_name": "F-35A",
           "nation": "sweden",
-          "br": 15.0,
+          "br": 15.3,
           "unit_class": "exp_fighter"
         },
         {
@@ -2303,7 +2303,7 @@
           "name": "F-35A",
           "short_name": "F-35A",
           "nation": "germany",
-          "br": 15.0,
+          "br": 15.3,
           "unit_class": "exp_fighter"
         },
         {
@@ -2311,7 +2311,7 @@
           "name": "F-35A",
           "short_name": "F-35A",
           "nation": "italy",
-          "br": 15.0,
+          "br": 15.3,
           "unit_class": "exp_fighter"
         },
         {
@@ -2319,7 +2319,7 @@
           "name": "F-35A",
           "short_name": "F-35A",
           "nation": "japan",
-          "br": 15.0,
+          "br": 15.3,
           "unit_class": "exp_fighter"
         },
         {
@@ -2327,7 +2327,7 @@
           "name": "F-35A",
           "short_name": "F-35A",
           "nation": "france",
-          "br": 15.0,
+          "br": 15.3,
           "unit_class": "exp_fighter"
         },
         {
@@ -2335,7 +2335,7 @@
           "name": "F-35A",
           "short_name": "F-35A",
           "nation": "britain",
-          "br": 15.0,
+          "br": 15.3,
           "unit_class": "exp_fighter"
         },
         {
@@ -2343,7 +2343,7 @@
           "name": "F-35I Adir",
           "short_name": "F-35I",
           "nation": "israel",
-          "br": 15.0,
+          "br": 15.3,
           "unit_class": "exp_fighter"
         }
       ]
@@ -2361,7 +2361,7 @@
           "name": "J-15T Flying Shark",
           "short_name": "J-15T",
           "nation": "china",
-          "br": 15.0,
+          "br": 15.3,
           "unit_class": "exp_fighter"
         }
       ]
@@ -2379,7 +2379,7 @@
           "name": "J-16 Hidden Dragon",
           "short_name": "J-16",
           "nation": "china",
-          "br": 15.0,
+          "br": 15.3,
           "unit_class": "exp_fighter"
         }
       ]
@@ -2397,7 +2397,7 @@
           "name": "J-35 Blue Shark",
           "short_name": "J-35",
           "nation": "china",
-          "br": 15.0,
+          "br": 15.3,
           "unit_class": "exp_fighter"
         }
       ]
@@ -2415,7 +2415,7 @@
           "name": "JAS39E Gripen",
           "short_name": "JAS39E",
           "nation": "sweden",
-          "br": 15.0,
+          "br": 15.3,
           "unit_class": "exp_fighter"
         }
       ]
@@ -2433,7 +2433,7 @@
           "name": "Rafale C F3-R",
           "short_name": "Rafale C F3",
           "nation": "france",
-          "br": 15.0,
+          "br": 15.3,
           "unit_class": "exp_fighter"
         },
         {
@@ -2441,7 +2441,7 @@
           "name": "Rafale EG",
           "short_name": "Rafale EG",
           "nation": "israel",
-          "br": 15.0,
+          "br": 15.3,
           "unit_class": "exp_fighter"
         }
       ]
@@ -2459,7 +2459,7 @@
           "name": "Rafale M F3-R",
           "short_name": "Rafale M F3-R",
           "nation": "france",
-          "br": 15.0,
+          "br": 15.3,
           "unit_class": "exp_fighter"
         }
       ]
@@ -2477,7 +2477,7 @@
           "name": "Su-30SM2",
           "short_name": "Su-30SM2",
           "nation": "ussr",
-          "br": 15.0,
+          "br": 15.3,
           "unit_class": "exp_fighter"
         }
       ]
@@ -2495,7 +2495,7 @@
           "name": "Su-35S",
           "short_name": "Su-35S",
           "nation": "ussr",
-          "br": 15.0,
+          "br": 15.3,
           "unit_class": "exp_fighter"
         }
       ]

@@ -12,13 +12,13 @@
     }
   ],
   "source": "datamine",
-  "gamePatch": "2.62.0.27",
+  "gamePatch": "2.63.0.26",
   "provenance": {
-    "datamineRef": "2.62.0.27",
-    "commit": "5359b9a676cdc6ac6b055a26423a4291d198210b",
+    "datamineRef": "2.63.0.26",
+    "commit": "54a48d77a52fca451b45a973c86d3944df53e996",
     "validated": false
   },
-  "notes": "Generated from the War Thunder datamine (2.62.0.27) by apps/pipeline; do not edit by hand. Lift and drag follow the polar reduction fitted to the Typhoon FGR.4 (the Gripen C makes about 22% more lift than it predicts); store drag is unvalidated. See docs/FINDINGS.md.",
+  "notes": "Generated from the War Thunder datamine (2.63.0.26) by apps/pipeline; do not edit by hand. Lift and drag follow the polar reduction fitted to the Typhoon FGR.4 (the Gripen C makes about 22% more lift than it predicts); store drag is unvalidated. See docs/FINDINGS.md.",
   "wingArea_m2": 27.9,
   "emptyMass_kg": 8156.5,
   "internalFuel_kg": 3305.0,
@@ -481,6 +481,13 @@
       "selection": {"3": "agm_154a1_x2_slot3", "9": "agm_154a1_x2_slot8"}
     },
     {
+      "id": "f_16a_block_72v_china_agm154c1",
+      "name": "4× AGM-154C1",
+      "mass_kg": 1988.0,
+      "cd0Delta": 0.003684,
+      "selection": {"3": "agm_154c1_x2_slot3", "9": "agm_154c1_x2_slot8"}
+    },
+    {
       "id": "f_16a_block_72v_china_agm154a",
       "name": "4× AGM-154A",
       "mass_kg": 1932.0,
@@ -493,6 +500,13 @@
       "mass_kg": 2004.2,
       "cd0Delta": 0.003688,
       "selection": {"3": "agm_154a1_x2_pids_slot3", "9": "agm_154a1_x2_pids_slot8"}
+    },
+    {
+      "id": "f_16a_block_72v_china_agm154c1_pids",
+      "name": "4× AGM-154C1, 2× Flares/Chaff",
+      "mass_kg": 2004.2,
+      "cd0Delta": 0.003688,
+      "selection": {"3": "agm_154c1_x2_pids_slot3", "9": "agm_154c1_x2_pids_slot8"}
     },
     {
       "id": "f_16a_block_72v_china_agm154a_pids",
@@ -1107,6 +1121,14 @@
             "cd0Delta": 0.000921
           },
           {
+            "id": "agm_154c1",
+            "name": "AGM-154C1",
+            "roles": ["bomb"],
+            "weapons": [{"id": "us_agm_154c1_jsow", "name": "AGM-154C1", "count": 1}],
+            "mass_kg": 497.0,
+            "cd0Delta": 0.000921
+          },
+          {
             "id": "agm_154a",
             "name": "AGM-154A",
             "roles": ["bomb"],
@@ -1119,6 +1141,14 @@
             "name": "2× AGM-154A1",
             "roles": ["bomb"],
             "weapons": [{"id": "us_agm_154a1_jsow", "name": "AGM-154A1", "count": 2}],
+            "mass_kg": 994.0,
+            "cd0Delta": 0.001842
+          },
+          {
+            "id": "agm_154c1_x2_slot3",
+            "name": "2× AGM-154C1",
+            "roles": ["bomb"],
+            "weapons": [{"id": "us_agm_154c1_jsow", "name": "AGM-154C1", "count": 2}],
             "mass_kg": 994.0,
             "cd0Delta": 0.001842
           },
@@ -1136,6 +1166,21 @@
             "roles": ["bomb", "pod"],
             "weapons": [
               {"id": "us_agm_154a1_jsow", "name": "AGM-154A1", "count": 2},
+              {
+                "id": "countermeasure_split_launcher_jet_add_pod",
+                "name": "Flares/Chaff",
+                "count": 1
+              }
+            ],
+            "mass_kg": 1002.1,
+            "cd0Delta": 0.001844
+          },
+          {
+            "id": "agm_154c1_x2_pids_slot3",
+            "name": "2× AGM-154C1 + Flares/Chaff",
+            "roles": ["bomb", "pod"],
+            "weapons": [
+              {"id": "us_agm_154c1_jsow", "name": "AGM-154C1", "count": 2},
               {
                 "id": "countermeasure_split_launcher_jet_add_pod",
                 "name": "Flares/Chaff",
@@ -2092,6 +2137,14 @@
             "cd0Delta": 0.000921
           },
           {
+            "id": "agm_154c1",
+            "name": "AGM-154C1",
+            "roles": ["bomb"],
+            "weapons": [{"id": "us_agm_154c1_jsow", "name": "AGM-154C1", "count": 1}],
+            "mass_kg": 497.0,
+            "cd0Delta": 0.000921
+          },
+          {
             "id": "agm_154a",
             "name": "AGM-154A",
             "roles": ["bomb"],
@@ -2104,6 +2157,14 @@
             "name": "2× AGM-154A1",
             "roles": ["bomb"],
             "weapons": [{"id": "us_agm_154a1_jsow", "name": "AGM-154A1", "count": 2}],
+            "mass_kg": 994.0,
+            "cd0Delta": 0.001842
+          },
+          {
+            "id": "agm_154c1_x2_slot8",
+            "name": "2× AGM-154C1",
+            "roles": ["bomb"],
+            "weapons": [{"id": "us_agm_154c1_jsow", "name": "AGM-154C1", "count": 2}],
             "mass_kg": 994.0,
             "cd0Delta": 0.001842
           },
@@ -2121,6 +2182,21 @@
             "roles": ["bomb", "pod"],
             "weapons": [
               {"id": "us_agm_154a1_jsow", "name": "AGM-154A1", "count": 2},
+              {
+                "id": "countermeasure_split_launcher_jet_add_pod",
+                "name": "Flares/Chaff",
+                "count": 1
+              }
+            ],
+            "mass_kg": 1002.1,
+            "cd0Delta": 0.001844
+          },
+          {
+            "id": "agm_154c1_x2_pids_slot8",
+            "name": "2× AGM-154C1 + Flares/Chaff",
+            "roles": ["bomb", "pod"],
+            "weapons": [
+              {"id": "us_agm_154c1_jsow", "name": "AGM-154C1", "count": 2},
               {
                 "id": "countermeasure_split_launcher_jet_add_pod",
                 "name": "Flares/Chaff",

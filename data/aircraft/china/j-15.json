@@ -5,13 +5,13 @@
   "br": 14.0,
   "variants": [{"id": "j_15", "name": "J-15 Flying Shark", "nation": "China", "br": 14.0}],
   "source": "datamine",
-  "gamePatch": "2.62.0.27",
+  "gamePatch": "2.63.0.26",
   "provenance": {
-    "datamineRef": "2.62.0.27",
-    "commit": "5359b9a676cdc6ac6b055a26423a4291d198210b",
+    "datamineRef": "2.63.0.26",
+    "commit": "54a48d77a52fca451b45a973c86d3944df53e996",
     "validated": false
   },
-  "notes": "Generated from the War Thunder datamine (2.62.0.27) by apps/pipeline; do not edit by hand. Lift and drag follow the polar reduction fitted to the Typhoon FGR.4 (the Gripen C makes about 22% more lift than it predicts); store drag is unvalidated. See docs/FINDINGS.md.",
+  "notes": "Generated from the War Thunder datamine (2.63.0.26) by apps/pipeline; do not edit by hand. Lift and drag follow the polar reduction fitted to the Typhoon FGR.4 (the Gripen C makes about 22% more lift than it predicts); store drag is unvalidated. See docs/FINDINGS.md.",
   "wingArea_m2": 65.98,
   "emptyMass_kg": 18127.2,
   "internalFuel_kg": 9390.0,
@@ -480,7 +480,7 @@
             "id": "pl12_slot3",
             "name": "PL-12",
             "roles": ["aam"],
-            "weapons": [{"id": "cn_pl12", "name": "PL-12", "count": 1}],
+            "weapons": [{"id": "cn_pl12_ejection", "name": "PL-12", "count": 1}],
             "mass_kg": 198.0,
             "cd0Delta": 0.000273
           },
@@ -670,7 +670,7 @@
             "id": "pl12_slot5",
             "name": "PL-12",
             "roles": ["aam"],
-            "weapons": [{"id": "cn_pl12", "name": "PL-12", "count": 1}],
+            "weapons": [{"id": "cn_pl12_ejection", "name": "PL-12", "count": 1}],
             "mass_kg": 198.0,
             "cd0Delta": 0.000273
           },
@@ -748,7 +748,7 @@
             "id": "pl12_slot6",
             "name": "PL-12",
             "roles": ["aam"],
-            "weapons": [{"id": "cn_pl12", "name": "PL-12", "count": 1}],
+            "weapons": [{"id": "cn_pl12_ejection", "name": "PL-12", "count": 1}],
             "mass_kg": 198.0,
             "cd0Delta": 0.000273
           },
@@ -810,7 +810,7 @@
             "id": "pl12_slot7",
             "name": "PL-12",
             "roles": ["aam"],
-            "weapons": [{"id": "cn_pl12", "name": "PL-12", "count": 1}],
+            "weapons": [{"id": "cn_pl12_ejection", "name": "PL-12", "count": 1}],
             "mass_kg": 198.0,
             "cd0Delta": 0.000273
           },
@@ -872,7 +872,7 @@
             "id": "pl12_slot8",
             "name": "PL-12",
             "roles": ["aam"],
-            "weapons": [{"id": "cn_pl12", "name": "PL-12", "count": 1}],
+            "weapons": [{"id": "cn_pl12_ejection", "name": "PL-12", "count": 1}],
             "mass_kg": 198.0,
             "cd0Delta": 0.000273
           },
@@ -1046,7 +1046,7 @@
             "id": "pl12_slot10",
             "name": "PL-12",
             "roles": ["aam"],
-            "weapons": [{"id": "cn_pl12", "name": "PL-12", "count": 1}],
+            "weapons": [{"id": "cn_pl12_ejection", "name": "PL-12", "count": 1}],
             "mass_kg": 198.0,
             "cd0Delta": 0.000273
           },

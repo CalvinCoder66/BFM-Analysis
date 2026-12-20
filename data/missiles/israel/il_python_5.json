@@ -2,76 +2,71 @@
   "id": "il_python_5",
   "name": "Python 5",
   "aliases": ["il_python_5_default"],
-  "mass_kg": 85.27537,
-  "caliber_m": 0.127,
-  "length_m": 3.0226,
-  "motor": [{"start_s": 0.0, "duration_s": 5.23, "thrust_N": 11885.0, "massLost_kg": 27.397}],
-  "aero": {
-    "cxK": 2.0,
-    "wingAreaMult": 1.45,
-    "finsAoa_rad": 0.523599,
-    "finsLatAccel": 50.0,
-    "liftEstimated": true,
-    "cyMaxAoa": 1.35,
-    "thrustVectoringAngle": 0.045
-  },
+  "mass_kg": 105.0,
+  "caliber_m": 0.16,
+  "length_m": 3.096,
+  "motor": [
+    {"start_s": 0.0, "duration_s": 3.5, "thrust_N": 16800.0, "massLost_kg": 24.0},
+    {"start_s": 3.5, "duration_s": 6.0, "thrust_N": 7350.0, "massLost_kg": 18.0}
+  ],
+  "aero": {"cxK": 2.3, "wingAreaMult": 1.9, "finsAoa_rad": 0.523599, "finsLatAccel": 63.6357},
   "maxSpeed_ms": 2000.0,
-  "timeLife_s": 40.0,
-  "maxDistance_m": 40000.0,
+  "timeLife_s": 45.0,
+  "maxDistance_m": 20000.0,
   "guidance": {
     "seeker": "ir",
     "inertial": true,
     "datalink": false,
-    "straightFlight_s": 0.0,
+    "straightFlight_s": 0.2,
     "workTime_s": 20.0,
     "navigationGain": 6.0,
     "maxG": 50.0,
-    "lockRange_m": 20000.0
+    "lockRange_m": 50000.0
   },
   "launchTables": [
     {
       "altitude_m": 1000.0,
       "cases": [
-        {"launchMach": 0.9, "targetMach": 0.9, "range_m": 6149.29, "time_s": 18.0932},
-        {"launchMach": 0.9, "targetMach": -0.9, "range_m": 30151.4, "time_s": 40.0},
-        {"launchMach": 1.2, "targetMach": 0.9, "range_m": 7168.58, "time_s": 19.0625},
-        {"launchMach": 1.2, "targetMach": -0.9, "range_m": 31216.4, "time_s": 40.0}
+        {"launchMach": 0.9, "targetMach": 0.9, "range_m": 5654.91, "time_s": 15.6874},
+        {"launchMach": 0.9, "targetMach": -0.9, "range_m": 24923.7, "time_s": 32.7271},
+        {"launchMach": 1.2, "targetMach": 0.9, "range_m": 6323.24, "time_s": 15.9166},
+        {"launchMach": 1.2, "targetMach": -0.9, "range_m": 25720.2, "time_s": 32.917}
       ]
     },
     {
       "altitude_m": 5000.0,
       "cases": [
-        {"launchMach": 0.9, "targetMach": 0.9, "range_m": 9469.6, "time_s": 24.6256},
-        {"launchMach": 0.9, "targetMach": -0.9, "range_m": 33404.5, "time_s": 40.0},
-        {"launchMach": 1.2, "targetMach": 0.9, "range_m": 11047.4, "time_s": 26.9901},
-        {"launchMach": 1.2, "targetMach": -0.9, "range_m": 34838.9, "time_s": 40.0}
+        {"launchMach": 0.9, "targetMach": 0.9, "range_m": 8871.46, "time_s": 21.6787},
+        {"launchMach": 0.9, "targetMach": -0.9, "range_m": 34350.6, "time_s": 45.0},
+        {"launchMach": 1.2, "targetMach": 0.9, "range_m": 9774.78, "time_s": 22.0687},
+        {"launchMach": 1.2, "targetMach": -0.9, "range_m": 35284.4, "time_s": 45.0}
       ]
     },
     {
       "altitude_m": 10000.0,
       "cases": [
-        {"launchMach": 0.9, "targetMach": 0.9, "range_m": 16827.4, "time_s": 37.9585},
-        {"launchMach": 0.9, "targetMach": -0.9, "range_m": 38861.1, "time_s": 40.0},
-        {"launchMach": 1.2, "targetMach": 0.9, "range_m": 18978.9, "time_s": 39.0818},
-        {"launchMach": 1.2, "targetMach": -0.9, "range_m": 40808.1, "time_s": 40.0}
+        {"launchMach": 0.9, "targetMach": 0.9, "range_m": 16314.7, "time_s": 35.6668},
+        {"launchMach": 0.9, "targetMach": -0.9, "range_m": 41232.3, "time_s": 45.0},
+        {"launchMach": 1.2, "targetMach": 0.9, "range_m": 17779.5, "time_s": 36.8984},
+        {"launchMach": 1.2, "targetMach": -0.9, "range_m": 42630.0, "time_s": 45.0}
       ]
     },
     {
       "altitude_m": 15000.0,
       "cases": [
-        {"launchMach": 0.9, "targetMach": 0.9, "range_m": 23522.9, "time_s": 40.0},
-        {"launchMach": 0.9, "targetMach": -0.9, "range_m": 44296.3, "time_s": 40.0},
-        {"launchMach": 1.2, "targetMach": 0.9, "range_m": 25970.5, "time_s": 40.0},
-        {"launchMach": 1.2, "targetMach": -0.9, "range_m": 46746.8, "time_s": 40.0}
+        {"launchMach": 0.9, "targetMach": 0.9, "range_m": 27822.9, "time_s": 45.0},
+        {"launchMach": 0.9, "targetMach": -0.9, "range_m": 51215.4, "time_s": 45.0},
+        {"launchMach": 1.2, "targetMach": 0.9, "range_m": 29702.8, "time_s": 45.0},
+        {"launchMach": 1.2, "targetMach": -0.9, "range_m": 53096.8, "time_s": 45.0}
       ]
     }
   ],
   "source": "datamine",
-  "gamePatch": "2.62.0.27",
+  "gamePatch": "2.63.0.26",
   "provenance": {
-    "datamineRef": "2.62.0.27",
-    "commit": "5359b9a676cdc6ac6b055a26423a4291d198210b",
+    "datamineRef": "2.63.0.26",
+    "commit": "54a48d77a52fca451b45a973c86d3944df53e996",
     "validated": false
   },
-  "notes": "Generated from the War Thunder datamine (2.62.0.27) by apps/pipeline; do not edit by hand. Launch tables are the game's own; the shared flyout model (data/missile-model.json) is fitted to them. See docs/MISSILES.md."
+  "notes": "Generated from the War Thunder datamine (2.63.0.26) by apps/pipeline; do not edit by hand. Launch tables are the game's own; the shared flyout model (data/missile-model.json) is fitted to them. See docs/MISSILES.md."
 }

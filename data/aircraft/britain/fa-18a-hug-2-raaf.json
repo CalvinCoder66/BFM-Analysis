@@ -12,13 +12,13 @@
     }
   ],
   "source": "datamine",
-  "gamePatch": "2.62.0.27",
+  "gamePatch": "2.63.0.26",
   "provenance": {
-    "datamineRef": "2.62.0.27",
-    "commit": "5359b9a676cdc6ac6b055a26423a4291d198210b",
+    "datamineRef": "2.63.0.26",
+    "commit": "54a48d77a52fca451b45a973c86d3944df53e996",
     "validated": false
   },
-  "notes": "Generated from the War Thunder datamine (2.62.0.27) by apps/pipeline; do not edit by hand. Lift and drag follow the polar reduction fitted to the Typhoon FGR.4 (the Gripen C makes about 22% more lift than it predicts); store drag is unvalidated. See docs/FINDINGS.md.",
+  "notes": "Generated from the War Thunder datamine (2.63.0.26) by apps/pipeline; do not edit by hand. Lift and drag follow the polar reduction fitted to the Typhoon FGR.4 (the Gripen C makes about 22% more lift than it predicts); store drag is unvalidated. See docs/FINDINGS.md.",
   "wingArea_m2": 37.98,
   "emptyMass_kg": 11068.1,
   "internalFuel_kg": 4685.0,
@@ -174,6 +174,19 @@
         "5": "us_mk82_x2_snakeye_slot5",
         "7": "us_mk82_x2_snakeye_slot7",
         "8": "us_mk82_x2_snakeye_slot8"
+      }
+    },
+    {
+      "id": "fa_18a_hug_2_raaf_mk20_rockeye",
+      "name": "10× Mk 20 Rockeye",
+      "mass_kg": 2222.5,
+      "cd0Delta": 0.02554,
+      "selection": {
+        "2": "us_mk20_rockeye_x2_slot2",
+        "3": "us_mk20_rockeye_x2_slot3",
+        "5": "us_mk20_rockeye_x2_slot5",
+        "7": "us_mk20_rockeye_x2_slot7",
+        "8": "us_mk20_rockeye_x2_slot8"
       }
     },
     {
@@ -357,6 +370,18 @@
         "3": "agm_154a1_x2_slot3",
         "7": "agm_154a1_x2_slot7",
         "8": "agm_154a1_x2_slot8"
+      }
+    },
+    {
+      "id": "fa_18a_hug_2_raaf_agm_154c1",
+      "name": "8× AGM-154C1",
+      "mass_kg": 3976.0,
+      "cd0Delta": 0.005412,
+      "selection": {
+        "2": "agm_154c1_x2_slot2",
+        "3": "agm_154c1_x2_slot3",
+        "7": "agm_154c1_x2_slot7",
+        "8": "agm_154c1_x2_slot8"
       }
     },
     {
@@ -566,6 +591,22 @@
             "cd0Delta": 0.001353
           },
           {
+            "id": "us_mk20_rockeye_x1_slot2",
+            "name": "Mk 20 Rockeye",
+            "roles": ["bomb"],
+            "weapons": [{"id": "us_mk20_rockeye", "name": "Mk 20 Rockeye", "count": 1}],
+            "mass_kg": 222.3,
+            "cd0Delta": 0.002554
+          },
+          {
+            "id": "us_mk20_rockeye_x2_slot2",
+            "name": "2× Mk 20 Rockeye",
+            "roles": ["bomb"],
+            "weapons": [{"id": "us_mk20_rockeye", "name": "Mk 20 Rockeye", "count": 2}],
+            "mass_kg": 444.5,
+            "cd0Delta": 0.005108
+          },
+          {
             "id": "us_mk83_air_x1_slot2",
             "name": "Mk 83 AIR",
             "roles": ["bomb"],
@@ -735,6 +776,14 @@
             "cd0Delta": 0.000677
           },
           {
+            "id": "agm_154c1_slot2",
+            "name": "AGM-154C1",
+            "roles": ["bomb"],
+            "weapons": [{"id": "us_agm_154c1_jsow", "name": "AGM-154C1", "count": 1}],
+            "mass_kg": 497.0,
+            "cd0Delta": 0.000677
+          },
+          {
             "id": "agm_154a_slot2",
             "name": "AGM-154A",
             "roles": ["bomb"],
@@ -747,6 +796,14 @@
             "name": "2× AGM-154A1",
             "roles": ["bomb"],
             "weapons": [{"id": "us_agm_154a1_jsow", "name": "AGM-154A1", "count": 2}],
+            "mass_kg": 994.0,
+            "cd0Delta": 0.001353
+          },
+          {
+            "id": "agm_154c1_x2_slot2",
+            "name": "2× AGM-154C1",
+            "roles": ["bomb"],
+            "weapons": [{"id": "us_agm_154c1_jsow", "name": "AGM-154C1", "count": 2}],
             "mass_kg": 994.0,
             "cd0Delta": 0.001353
           },
@@ -903,6 +960,22 @@
             "weapons": [{"id": "us_500lb_mk_82_ldgp_snakeye", "name": "Mk 82 Snakeye", "count": 2}],
             "mass_kg": 508.0,
             "cd0Delta": 0.001353
+          },
+          {
+            "id": "us_mk20_rockeye_x1_slot3",
+            "name": "Mk 20 Rockeye",
+            "roles": ["bomb"],
+            "weapons": [{"id": "us_mk20_rockeye", "name": "Mk 20 Rockeye", "count": 1}],
+            "mass_kg": 222.3,
+            "cd0Delta": 0.002554
+          },
+          {
+            "id": "us_mk20_rockeye_x2_slot3",
+            "name": "2× Mk 20 Rockeye",
+            "roles": ["bomb"],
+            "weapons": [{"id": "us_mk20_rockeye", "name": "Mk 20 Rockeye", "count": 2}],
+            "mass_kg": 444.5,
+            "cd0Delta": 0.005108
           },
           {
             "id": "us_mk83_air_x1_slot3",
@@ -1074,6 +1147,14 @@
             "cd0Delta": 0.000677
           },
           {
+            "id": "agm_154c1_slot3",
+            "name": "AGM-154C1",
+            "roles": ["bomb"],
+            "weapons": [{"id": "us_agm_154c1_jsow", "name": "AGM-154C1", "count": 1}],
+            "mass_kg": 497.0,
+            "cd0Delta": 0.000677
+          },
+          {
             "id": "agm_154a_slot3",
             "name": "AGM-154A",
             "roles": ["bomb"],
@@ -1086,6 +1167,14 @@
             "name": "2× AGM-154A1",
             "roles": ["bomb"],
             "weapons": [{"id": "us_agm_154a1_jsow", "name": "AGM-154A1", "count": 2}],
+            "mass_kg": 994.0,
+            "cd0Delta": 0.001353
+          },
+          {
+            "id": "agm_154c1_x2_slot3",
+            "name": "2× AGM-154C1",
+            "roles": ["bomb"],
+            "weapons": [{"id": "us_agm_154c1_jsow", "name": "AGM-154C1", "count": 2}],
             "mass_kg": 994.0,
             "cd0Delta": 0.001353
           },
@@ -1168,7 +1257,7 @@
             "id": "aim_120_default_slot4",
             "name": "AIM-120B",
             "roles": ["aam"],
-            "weapons": [{"id": "us_aim_120b_default", "name": "AIM-120B", "count": 1}],
+            "weapons": [{"id": "us_aim_120b_ejection_default", "name": "AIM-120B", "count": 1}],
             "mass_kg": 156.5,
             "cd0Delta": 0.000474
           },
@@ -1176,7 +1265,7 @@
             "id": "aim_120c_default_slot4",
             "name": "AIM-120C-5",
             "roles": ["aam"],
-            "weapons": [{"id": "us_aim_120c_5_default", "name": "AIM-120C-5", "count": 1}],
+            "weapons": [{"id": "us_aim_120c_5_ejection_default", "name": "AIM-120C-5", "count": 1}],
             "mass_kg": 161.5,
             "cd0Delta": 0.000474
           }
@@ -1228,6 +1317,22 @@
             "cd0Delta": 0.001353
           },
           {
+            "id": "us_mk20_rockeye_x1_slot5",
+            "name": "Mk 20 Rockeye",
+            "roles": ["bomb"],
+            "weapons": [{"id": "us_mk20_rockeye", "name": "Mk 20 Rockeye", "count": 1}],
+            "mass_kg": 222.3,
+            "cd0Delta": 0.002554
+          },
+          {
+            "id": "us_mk20_rockeye_x2_slot5",
+            "name": "2× Mk 20 Rockeye",
+            "roles": ["bomb"],
+            "weapons": [{"id": "us_mk20_rockeye", "name": "Mk 20 Rockeye", "count": 2}],
+            "mass_kg": 444.5,
+            "cd0Delta": 0.005108
+          },
+          {
             "id": "us_mk83_air_x1_slot5",
             "name": "Mk 83 AIR",
             "roles": ["bomb"],
@@ -1271,7 +1376,7 @@
             "id": "aim_120_default_slot6",
             "name": "AIM-120B",
             "roles": ["aam"],
-            "weapons": [{"id": "us_aim_120b_default", "name": "AIM-120B", "count": 1}],
+            "weapons": [{"id": "us_aim_120b_ejection_default", "name": "AIM-120B", "count": 1}],
             "mass_kg": 156.5,
             "cd0Delta": 0.000474
           },
@@ -1279,7 +1384,7 @@
             "id": "aim_120c_default_slot6",
             "name": "AIM-120C-5",
             "roles": ["aam"],
-            "weapons": [{"id": "us_aim_120c_5_default", "name": "AIM-120C-5", "count": 1}],
+            "weapons": [{"id": "us_aim_120c_5_ejection_default", "name": "AIM-120C-5", "count": 1}],
             "mass_kg": 161.5,
             "cd0Delta": 0.000474
           }
@@ -1377,6 +1482,22 @@
             "weapons": [{"id": "us_500lb_mk_82_ldgp_snakeye", "name": "Mk 82 Snakeye", "count": 2}],
             "mass_kg": 508.0,
             "cd0Delta": 0.001353
+          },
+          {
+            "id": "us_mk20_rockeye_x1_slot7",
+            "name": "Mk 20 Rockeye",
+            "roles": ["bomb"],
+            "weapons": [{"id": "us_mk20_rockeye", "name": "Mk 20 Rockeye", "count": 1}],
+            "mass_kg": 222.3,
+            "cd0Delta": 0.002554
+          },
+          {
+            "id": "us_mk20_rockeye_x2_slot7",
+            "name": "2× Mk 20 Rockeye",
+            "roles": ["bomb"],
+            "weapons": [{"id": "us_mk20_rockeye", "name": "Mk 20 Rockeye", "count": 2}],
+            "mass_kg": 444.5,
+            "cd0Delta": 0.005108
           },
           {
             "id": "us_mk83_air_x1_slot7",
@@ -1548,6 +1669,14 @@
             "cd0Delta": 0.000677
           },
           {
+            "id": "agm_154c1_slot7",
+            "name": "AGM-154C1",
+            "roles": ["bomb"],
+            "weapons": [{"id": "us_agm_154c1_jsow", "name": "AGM-154C1", "count": 1}],
+            "mass_kg": 497.0,
+            "cd0Delta": 0.000677
+          },
+          {
             "id": "agm_154a_slot7",
             "name": "AGM-154A",
             "roles": ["bomb"],
@@ -1560,6 +1689,14 @@
             "name": "2× AGM-154A1",
             "roles": ["bomb"],
             "weapons": [{"id": "us_agm_154a1_jsow", "name": "AGM-154A1", "count": 2}],
+            "mass_kg": 994.0,
+            "cd0Delta": 0.001353
+          },
+          {
+            "id": "agm_154c1_x2_slot7",
+            "name": "2× AGM-154C1",
+            "roles": ["bomb"],
+            "weapons": [{"id": "us_agm_154c1_jsow", "name": "AGM-154C1", "count": 2}],
             "mass_kg": 994.0,
             "cd0Delta": 0.001353
           },
@@ -1743,6 +1880,22 @@
             "cd0Delta": 0.001353
           },
           {
+            "id": "us_mk20_rockeye_x1_slot8",
+            "name": "Mk 20 Rockeye",
+            "roles": ["bomb"],
+            "weapons": [{"id": "us_mk20_rockeye", "name": "Mk 20 Rockeye", "count": 1}],
+            "mass_kg": 222.3,
+            "cd0Delta": 0.002554
+          },
+          {
+            "id": "us_mk20_rockeye_x2_slot8",
+            "name": "2× Mk 20 Rockeye",
+            "roles": ["bomb"],
+            "weapons": [{"id": "us_mk20_rockeye", "name": "Mk 20 Rockeye", "count": 2}],
+            "mass_kg": 444.5,
+            "cd0Delta": 0.005108
+          },
+          {
             "id": "us_mk83_air_x1_slot8",
             "name": "Mk 83 AIR",
             "roles": ["bomb"],
@@ -1912,6 +2065,14 @@
             "cd0Delta": 0.000677
           },
           {
+            "id": "agm_154c1_slot8",
+            "name": "AGM-154C1",
+            "roles": ["bomb"],
+            "weapons": [{"id": "us_agm_154c1_jsow", "name": "AGM-154C1", "count": 1}],
+            "mass_kg": 497.0,
+            "cd0Delta": 0.000677
+          },
+          {
             "id": "agm_154a_slot8",
             "name": "AGM-154A",
             "roles": ["bomb"],
@@ -1924,6 +2085,14 @@
             "name": "2× AGM-154A1",
             "roles": ["bomb"],
             "weapons": [{"id": "us_agm_154a1_jsow", "name": "AGM-154A1", "count": 2}],
+            "mass_kg": 994.0,
+            "cd0Delta": 0.001353
+          },
+          {
+            "id": "agm_154c1_x2_slot8",
+            "name": "2× AGM-154C1",
+            "roles": ["bomb"],
+            "weapons": [{"id": "us_agm_154c1_jsow", "name": "AGM-154C1", "count": 2}],
             "mass_kg": 994.0,
             "cd0Delta": 0.001353
           },

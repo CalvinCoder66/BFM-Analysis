@@ -2,19 +2,19 @@
   "id": "rafale-c-f3",
   "name": "Rafale C F3-R",
   "nation": "France",
-  "br": 15.0,
+  "br": 15.3,
   "variants": [
-    {"id": "rafale_c_f3", "name": "Rafale C F3-R", "nation": "France", "br": 15.0},
-    {"id": "rafale_eg_greece", "name": "Rafale EG", "nation": "Israel", "br": 15.0}
+    {"id": "rafale_c_f3", "name": "Rafale C F3-R", "nation": "France", "br": 15.3},
+    {"id": "rafale_eg_greece", "name": "Rafale EG", "nation": "Israel", "br": 15.3}
   ],
   "source": "datamine",
-  "gamePatch": "2.62.0.27",
+  "gamePatch": "2.63.0.26",
   "provenance": {
-    "datamineRef": "2.62.0.27",
-    "commit": "5359b9a676cdc6ac6b055a26423a4291d198210b",
+    "datamineRef": "2.63.0.26",
+    "commit": "54a48d77a52fca451b45a973c86d3944df53e996",
     "validated": false
   },
-  "notes": "Generated from the War Thunder datamine (2.62.0.27) by apps/pipeline; do not edit by hand. Lift and drag follow the polar reduction fitted to the Typhoon FGR.4 (the Gripen C makes about 22% more lift than it predicts); store drag is unvalidated. See docs/FINDINGS.md. Variants share this flight model; loadouts are those of Rafale C F3-R.",
+  "notes": "Generated from the War Thunder datamine (2.63.0.26) by apps/pipeline; do not edit by hand. Lift and drag follow the polar reduction fitted to the Typhoon FGR.4 (the Gripen C makes about 22% more lift than it predicts); store drag is unvalidated. See docs/FINDINGS.md. Variants share this flight model; loadouts are those of Rafale C F3-R.",
   "wingArea_m2": 45.6,
   "emptyMass_kg": 9473.6,
   "internalFuel_kg": 4700.0,
@@ -408,7 +408,7 @@
             "id": "mica_em_slot5",
             "name": "MICA-EM",
             "roles": ["aam"],
-            "weapons": [{"id": "fr_mica_em", "name": "MICA-EM", "count": 1}],
+            "weapons": [{"id": "fr_mica_em_ejection", "name": "MICA-EM", "count": 1}],
             "mass_kg": 112.0,
             "cd0Delta": 0.000395
           },
@@ -416,7 +416,7 @@
             "id": "mica_ir_slot5",
             "name": "MICA-IR",
             "roles": ["aam"],
-            "weapons": [{"id": "fr_mica_ir", "name": "MICA-IR", "count": 1}],
+            "weapons": [{"id": "fr_mica_ir_ejection", "name": "MICA-IR", "count": 1}],
             "mass_kg": 112.0,
             "cd0Delta": 0.000395
           }
@@ -479,7 +479,7 @@
             "id": "mica_em_slot8",
             "name": "MICA-EM",
             "roles": ["aam"],
-            "weapons": [{"id": "fr_mica_em", "name": "MICA-EM", "count": 1}],
+            "weapons": [{"id": "fr_mica_em_ejection", "name": "MICA-EM", "count": 1}],
             "mass_kg": 112.0,
             "cd0Delta": 0.000395
           },
@@ -487,7 +487,7 @@
             "id": "mica_ir_slot8",
             "name": "MICA-IR",
             "roles": ["aam"],
-            "weapons": [{"id": "fr_mica_ir", "name": "MICA-IR", "count": 1}],
+            "weapons": [{"id": "fr_mica_ir_ejection", "name": "MICA-IR", "count": 1}],
             "mass_kg": 112.0,
             "cd0Delta": 0.000395
           }

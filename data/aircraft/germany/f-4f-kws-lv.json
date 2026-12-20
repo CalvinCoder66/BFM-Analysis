@@ -14,13 +14,13 @@
     }
   ],
   "source": "datamine",
-  "gamePatch": "2.62.0.27",
+  "gamePatch": "2.63.0.26",
   "provenance": {
-    "datamineRef": "2.62.0.27",
-    "commit": "5359b9a676cdc6ac6b055a26423a4291d198210b",
+    "datamineRef": "2.63.0.26",
+    "commit": "54a48d77a52fca451b45a973c86d3944df53e996",
     "validated": false
   },
-  "notes": "Generated from the War Thunder datamine (2.62.0.27) by apps/pipeline; do not edit by hand. Lift and drag follow the polar reduction fitted to the Typhoon FGR.4 (the Gripen C makes about 22% more lift than it predicts); store drag is unvalidated. See docs/FINDINGS.md. Variants share this flight model; loadouts are those of F-4F KWS LV (ICE) Phantom II.",
+  "notes": "Generated from the War Thunder datamine (2.63.0.26) by apps/pipeline; do not edit by hand. Lift and drag follow the polar reduction fitted to the Typhoon FGR.4 (the Gripen C makes about 22% more lift than it predicts); store drag is unvalidated. See docs/FINDINGS.md. Variants share this flight model; loadouts are those of F-4F KWS LV (ICE) Phantom II.",
   "wingArea_m2": 49.2,
   "emptyMass_kg": 14474.3,
   "internalFuel_kg": 5220.0,
@@ -568,7 +568,7 @@
             "id": "aim_120a_slot4_default",
             "name": "AIM-120A",
             "roles": ["aam"],
-            "weapons": [{"id": "us_aim_120a_default", "name": "AIM-120A", "count": 1}],
+            "weapons": [{"id": "us_aim_120a_ejection_default", "name": "AIM-120A", "count": 1}],
             "mass_kg": 156.5,
             "cd0Delta": 0.000366
           }
@@ -583,7 +583,7 @@
             "id": "aim_120a_slot5",
             "name": "AIM-120A",
             "roles": ["aam"],
-            "weapons": [{"id": "us_aim_120a", "name": "AIM-120A", "count": 1}],
+            "weapons": [{"id": "us_aim_120a_ejection", "name": "AIM-120A", "count": 1}],
             "mass_kg": 156.5,
             "cd0Delta": 0.000366
           }
@@ -726,7 +726,7 @@
             "id": "aim_120a_slot7",
             "name": "AIM-120A",
             "roles": ["aam"],
-            "weapons": [{"id": "us_aim_120a", "name": "AIM-120A", "count": 1}],
+            "weapons": [{"id": "us_aim_120a_ejection", "name": "AIM-120A", "count": 1}],
             "mass_kg": 156.5,
             "cd0Delta": 0.000366
           }
@@ -741,7 +741,7 @@
             "id": "aim_120a_slot8_default",
             "name": "AIM-120A",
             "roles": ["aam"],
-            "weapons": [{"id": "us_aim_120a_default", "name": "AIM-120A", "count": 1}],
+            "weapons": [{"id": "us_aim_120a_ejection_default", "name": "AIM-120A", "count": 1}],
             "mass_kg": 156.5,
             "cd0Delta": 0.000366
           }

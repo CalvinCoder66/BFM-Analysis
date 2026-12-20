@@ -2,16 +2,16 @@
   "id": "ef-2000a-aesa",
   "name": "F-2000A (AESA) Typhoon",
   "nation": "Italy",
-  "br": 15.0,
-  "variants": [{"id": "ef_2000a_aesa", "name": "F-2000A (AESA) Typhoon", "nation": "Italy", "br": 15.0}],
+  "br": 15.3,
+  "variants": [{"id": "ef_2000a_aesa", "name": "F-2000A (AESA) Typhoon", "nation": "Italy", "br": 15.3}],
   "source": "datamine",
-  "gamePatch": "2.62.0.27",
+  "gamePatch": "2.63.0.26",
   "provenance": {
-    "datamineRef": "2.62.0.27",
-    "commit": "5359b9a676cdc6ac6b055a26423a4291d198210b",
+    "datamineRef": "2.63.0.26",
+    "commit": "54a48d77a52fca451b45a973c86d3944df53e996",
     "validated": false
   },
-  "notes": "Generated from the War Thunder datamine (2.62.0.27) by apps/pipeline; do not edit by hand. Lift and drag follow the polar reduction fitted to the Typhoon FGR.4 (the Gripen C makes about 22% more lift than it predicts); store drag is unvalidated. See docs/FINDINGS.md.",
+  "notes": "Generated from the War Thunder datamine (2.63.0.26) by apps/pipeline; do not edit by hand. Lift and drag follow the polar reduction fitted to the Typhoon FGR.4 (the Gripen C makes about 22% more lift than it predicts); store drag is unvalidated. See docs/FINDINGS.md.",
   "wingArea_m2": 51.4,
   "emptyMass_kg": 11411.0,
   "internalFuel_kg": 4650.0,
@@ -80,7 +80,7 @@
     {"id": "clean", "name": "Clean", "mass_kg": 0.0, "cd0Delta": 0.0, "selection": {}},
     {
       "id": "ef_2000_aesa_default",
-      "name": "2× AIM-2000, 3× Drop tank, 2× AIM-120B",
+      "name": "2× IRIS-T, 3× Drop tank, 2× AIM-120B",
       "mass_kg": 3295.8,
       "cd0Delta": 0.001341,
       "selection": {
@@ -121,7 +121,7 @@
     },
     {
       "id": "ef_2000_aesa_de_aim2000_iris_t_x2",
-      "name": "6× AIM-2000",
+      "name": "6× IRIS-T",
       "mass_kg": 524.4,
       "cd0Delta": 0.001752,
       "selection": {
@@ -300,9 +300,9 @@
           },
           {
             "id": "de_aim2000_iris_t_slot1",
-            "name": "AIM-2000",
+            "name": "IRIS-T",
             "roles": ["aam"],
-            "weapons": [{"id": "de_aim2000_iris_t_default", "name": "AIM-2000", "count": 1}],
+            "weapons": [{"id": "de_aim2000_iris_t_default", "name": "IRIS-T", "count": 1}],
             "mass_kg": 87.4,
             "cd0Delta": 0.000292
           }
@@ -340,9 +340,9 @@
           },
           {
             "id": "de_aim2000_iris_t_slot2",
-            "name": "AIM-2000",
+            "name": "IRIS-T",
             "roles": ["aam"],
-            "weapons": [{"id": "de_aim2000_iris_t", "name": "AIM-2000", "count": 1}],
+            "weapons": [{"id": "de_aim2000_iris_t", "name": "IRIS-T", "count": 1}],
             "mass_kg": 87.4,
             "cd0Delta": 0.000292
           },
@@ -357,9 +357,9 @@
           },
           {
             "id": "de_aim2000_iris_t_slot2_x2",
-            "name": "2× AIM-2000",
+            "name": "2× IRIS-T",
             "roles": ["aam"],
-            "weapons": [{"id": "de_aim2000_iris_t", "name": "AIM-2000", "count": 2}],
+            "weapons": [{"id": "de_aim2000_iris_t", "name": "IRIS-T", "count": 2}],
             "mass_kg": 174.8,
             "cd0Delta": 0.000584,
             "bans": [{"slot": 3, "preset": "paveway_iv_slot3_x2"}]
@@ -658,7 +658,7 @@
             "id": "aim_120_slot5",
             "name": "AIM-120B",
             "roles": ["aam"],
-            "weapons": [{"id": "us_aim_120b", "name": "AIM-120B", "count": 1}],
+            "weapons": [{"id": "us_aim_120b_ejection", "name": "AIM-120B", "count": 1}],
             "mass_kg": 156.5,
             "cd0Delta": 0.00035
           },
@@ -666,7 +666,7 @@
             "id": "aim_120c_slot5",
             "name": "AIM-120C-5",
             "roles": ["aam"],
-            "weapons": [{"id": "us_aim_120c_5", "name": "AIM-120C-5", "count": 1}],
+            "weapons": [{"id": "us_aim_120c_5_ejection", "name": "AIM-120C-5", "count": 1}],
             "mass_kg": 161.5,
             "cd0Delta": 0.00035
           }
@@ -681,7 +681,7 @@
             "id": "aim_120_default_slot6",
             "name": "AIM-120B",
             "roles": ["aam"],
-            "weapons": [{"id": "us_aim_120b_default", "name": "AIM-120B", "count": 1}],
+            "weapons": [{"id": "us_aim_120b_ejection_default", "name": "AIM-120B", "count": 1}],
             "mass_kg": 156.5,
             "cd0Delta": 0.00035
           },
@@ -689,7 +689,7 @@
             "id": "aim_120c_default_slot6",
             "name": "AIM-120C-5",
             "roles": ["aam"],
-            "weapons": [{"id": "us_aim_120c_5_default", "name": "AIM-120C-5", "count": 1}],
+            "weapons": [{"id": "us_aim_120c_5_ejection_default", "name": "AIM-120C-5", "count": 1}],
             "mass_kg": 161.5,
             "cd0Delta": 0.00035
           }
@@ -728,7 +728,7 @@
             "id": "aim_120_default_slot8",
             "name": "AIM-120B",
             "roles": ["aam"],
-            "weapons": [{"id": "us_aim_120b_default", "name": "AIM-120B", "count": 1}],
+            "weapons": [{"id": "us_aim_120b_ejection_default", "name": "AIM-120B", "count": 1}],
             "mass_kg": 156.5,
             "cd0Delta": 0.00035
           },
@@ -736,7 +736,7 @@
             "id": "aim_120c_default_slot8",
             "name": "AIM-120C-5",
             "roles": ["aam"],
-            "weapons": [{"id": "us_aim_120c_5_default", "name": "AIM-120C-5", "count": 1}],
+            "weapons": [{"id": "us_aim_120c_5_ejection_default", "name": "AIM-120C-5", "count": 1}],
             "mass_kg": 161.5,
             "cd0Delta": 0.00035
           }
@@ -751,7 +751,7 @@
             "id": "aim_120_slot9",
             "name": "AIM-120B",
             "roles": ["aam"],
-            "weapons": [{"id": "us_aim_120b", "name": "AIM-120B", "count": 1}],
+            "weapons": [{"id": "us_aim_120b_ejection", "name": "AIM-120B", "count": 1}],
             "mass_kg": 156.5,
             "cd0Delta": 0.00035
           },
@@ -759,7 +759,7 @@
             "id": "aim_120c_slot9",
             "name": "AIM-120C-5",
             "roles": ["aam"],
-            "weapons": [{"id": "us_aim_120c_5", "name": "AIM-120C-5", "count": 1}],
+            "weapons": [{"id": "us_aim_120c_5_ejection", "name": "AIM-120C-5", "count": 1}],
             "mass_kg": 161.5,
             "cd0Delta": 0.00035
           }
@@ -977,9 +977,9 @@
           },
           {
             "id": "de_aim2000_iris_t_slot12",
-            "name": "AIM-2000",
+            "name": "IRIS-T",
             "roles": ["aam"],
-            "weapons": [{"id": "de_aim2000_iris_t", "name": "AIM-2000", "count": 1}],
+            "weapons": [{"id": "de_aim2000_iris_t", "name": "IRIS-T", "count": 1}],
             "mass_kg": 87.4,
             "cd0Delta": 0.000292
           },
@@ -994,9 +994,9 @@
           },
           {
             "id": "de_aim2000_iris_t_slot12_x2",
-            "name": "2× AIM-2000",
+            "name": "2× IRIS-T",
             "roles": ["aam"],
-            "weapons": [{"id": "de_aim2000_iris_t", "name": "AIM-2000", "count": 2}],
+            "weapons": [{"id": "de_aim2000_iris_t", "name": "IRIS-T", "count": 2}],
             "mass_kg": 174.8,
             "cd0Delta": 0.000584,
             "bans": [{"slot": 11, "preset": "paveway_iv_slot11_x2"}]
@@ -1129,9 +1129,9 @@
           },
           {
             "id": "de_aim2000_iris_t_slot13",
-            "name": "AIM-2000",
+            "name": "IRIS-T",
             "roles": ["aam"],
-            "weapons": [{"id": "de_aim2000_iris_t_default", "name": "AIM-2000", "count": 1}],
+            "weapons": [{"id": "de_aim2000_iris_t_default", "name": "IRIS-T", "count": 1}],
             "mass_kg": 87.4,
             "cd0Delta": 0.000292
           }
