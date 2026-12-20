@@ -109,7 +109,7 @@ describe('missile data files', () => {
       ['us_aim9m_sidewinder', [5000, 5000], 250, 10_000, 'head-on', 9.44, 711],
       ['us_aim9m_sidewinder', [5000, 5000], 250, 4000, 'going-away', 7.04, 875],
       ['us_aim9m_sidewinder', [5000, 5000], 250, 8000, 'going-away', 23.33, 290],
-      // rangeBand0 is 5.5 km, rangeMax 11 km: it guides from 9 km.
+      // rangeBand0 is 5.5 km (rangeMax was 11 km in 2.62, 50 km from 2.63): it guides from 9 km.
       ['us_aim9p_sidewinder', [5000, 5000], 250, 9000, 'head-on', 9.13, 556],
       // rangeMax 100 km: guided from 30 and 45 km.
       ['su_r_27et', [5000, 5000], 250, 30_000, 'head-on', 28.69, 411],
@@ -124,15 +124,29 @@ describe('missile data files', () => {
       },
     );
 
-    it('flies an AIM-9M unguided from beyond its 11 km lock range', () => {
-      // Head-on from 12 km the tool's missile falls and passes the target at 11.65 s, at
-      // (9,031 m, 4,340 m); ours ends where it passes too.
-      const flyout = fly('us_aim9m_sidewinder', [5000, 5000], 250, 12_000);
-      expect(flyout.outcome).toMatchObject({ kind: 'miss', reason: 'noLock' });
-      const at = flyout.missile.at(-1);
+    it('flies an AIM-9M unguided from beyond its seeker lock range', () => {
+      // Head-on from 12 km on 2.62 (when opticalSeeker.rangeMax was 11 km), the tool's missile
+      // fell unguided and passed the target at 11.65 s, at (9,031 m, 4,340 m). Patch 2.63 raised
+      // rangeMax to 50 km on short/medium-range IR missiles, so check the 2.62 unguided drag with
+      // the 11 km cap and check that the shipped data still goes unguided past its own lock range.
+      const aim9m = index.get('us_aim9m_sidewinder');
+      if (aim9m === undefined) throw new Error('missing us_aim9m_sidewinder');
+      const unguided262 = simulateFlyout(
+        { ...aim9m, guidance: { ...aim9m.guidance, lockRange_m: 11_000 } },
+        { altitude_m: 5000, speed_ms: 510 },
+        { range_m: 12_000, speed_ms: 250, altitudeDelta_m: 0, aspect: 'head-on' },
+        { model: MISSILE_MODEL },
+      );
+      expect(unguided262.outcome).toMatchObject({ kind: 'miss', reason: 'noLock' });
+      const at = unguided262.missile.at(-1);
       expect(at?.t_s).toBeCloseTo(11.65, 0);
       expect(at?.x_m).toBeCloseTo(9031, -2);
       expect(at?.h_m).toBeCloseTo(4340, -2);
+
+      const lockRange = aim9m.guidance.lockRange_m;
+      expect(lockRange).toBeGreaterThan(0);
+      const beyond = fly('us_aim9m_sidewinder', [5000, 5000], 250, (lockRange ?? 0) + 1000);
+      expect(beyond.outcome).toMatchObject({ kind: 'miss', reason: 'noLock' });
     });
 
     it.each([
