@@ -1,9 +1,9 @@
 {
   "provenance": {
     "repo": "https://github.com/gszabi99/War-Thunder-Datamine.git",
-    "ref": "2.63.0.26",
-    "commit": "54a48d77a52fca451b45a973c86d3944df53e996",
-    "game_version": "2.63.0.26"
+    "ref": "2.63.0.28",
+    "commit": "84d239c7fd61a2a0fd6cfdb142899fd69c9f7d49",
+    "game_version": "2.63.0.28"
   },
   "rules": {
     "br_min": 12.0,
