@@ -1,7 +1,7 @@
 {
   "source": "datamine",
-  "gamePatch": "2.63.0.26",
-  "datamineRef": "2.63.0.26",
+  "gamePatch": "2.63.0.28",
+  "datamineRef": "2.63.0.28",
   "aircraft": [
     {
       "id": "av-8b-plus",

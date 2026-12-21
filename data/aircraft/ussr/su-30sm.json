@@ -5,13 +5,13 @@
   "br": 15.0,
   "variants": [{"id": "su_30sm", "name": "Su-30SM", "nation": "USSR", "br": 15.0}],
   "source": "datamine",
-  "gamePatch": "2.63.0.26",
+  "gamePatch": "2.63.0.28",
   "provenance": {
-    "datamineRef": "2.63.0.26",
-    "commit": "54a48d77a52fca451b45a973c86d3944df53e996",
+    "datamineRef": "2.63.0.28",
+    "commit": "84d239c7fd61a2a0fd6cfdb142899fd69c9f7d49",
     "validated": false
   },
-  "notes": "Generated from the War Thunder datamine (2.63.0.26) by apps/pipeline; do not edit by hand. Lift and drag follow the polar reduction fitted to the Typhoon FGR.4 (the Gripen C makes about 22% more lift than it predicts); store drag is unvalidated. See docs/FINDINGS.md.",
+  "notes": "Generated from the War Thunder datamine (2.63.0.28) by apps/pipeline; do not edit by hand. Lift and drag follow the polar reduction fitted to the Typhoon FGR.4 (the Gripen C makes about 22% more lift than it predicts); store drag is unvalidated. See docs/FINDINGS.md.",
   "wingArea_m2": 65.98,
   "emptyMass_kg": 19197.2,
   "internalFuel_kg": 9400.0,

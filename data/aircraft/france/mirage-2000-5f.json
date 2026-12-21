@@ -9,13 +9,13 @@
     {"id": "mirage_2000_9ead_uae", "name": "Mirage 2000-9EAD", "nation": "France", "br": 14.3}
   ],
   "source": "datamine",
-  "gamePatch": "2.63.0.26",
+  "gamePatch": "2.63.0.28",
   "provenance": {
-    "datamineRef": "2.63.0.26",
-    "commit": "54a48d77a52fca451b45a973c86d3944df53e996",
+    "datamineRef": "2.63.0.28",
+    "commit": "84d239c7fd61a2a0fd6cfdb142899fd69c9f7d49",
     "validated": false
   },
-  "notes": "Generated from the War Thunder datamine (2.63.0.26) by apps/pipeline; do not edit by hand. Lift and drag follow the polar reduction fitted to the Typhoon FGR.4 (the Gripen C makes about 22% more lift than it predicts); store drag is unvalidated. See docs/FINDINGS.md. Variants share this flight model; loadouts are those of Mirage 2000-5F.",
+  "notes": "Generated from the War Thunder datamine (2.63.0.28) by apps/pipeline; do not edit by hand. Lift and drag follow the polar reduction fitted to the Typhoon FGR.4 (the Gripen C makes about 22% more lift than it predicts); store drag is unvalidated. See docs/FINDINGS.md. Variants share this flight model; loadouts are those of Mirage 2000-5F.",
   "wingArea_m2": 40.8,
   "emptyMass_kg": 7628.9,
   "internalFuel_kg": 3165.0,
