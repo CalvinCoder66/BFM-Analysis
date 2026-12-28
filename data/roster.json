@@ -1,9 +1,9 @@
 {
   "provenance": {
     "repo": "https://github.com/gszabi99/War-Thunder-Datamine.git",
-    "ref": "2.63.0.26",
-    "commit": "54a48d77a52fca451b45a973c86d3944df53e996",
-    "game_version": "2.63.0.26"
+    "ref": "2.63.0.49",
+    "commit": "ee1dc2fe04efea896746fd970d90b57677e7802b",
+    "game_version": "2.63.0.49"
   },
   "rules": {
     "br_min": 12.0,
@@ -2035,7 +2035,7 @@
           "name": "EF-2000 Typhoon (Block 10 T2)",
           "short_name": "EF-2000",
           "nation": "germany",
-          "br": 15.0,
+          "br": 14.7,
           "unit_class": "exp_fighter"
         }
       ]
@@ -2053,7 +2053,7 @@
           "name": "EF-2000 Typhoon FGR.4",
           "short_name": "Typhoon FGR.4",
           "nation": "britain",
-          "br": 15.0,
+          "br": 14.7,
           "unit_class": "exp_fighter"
         }
       ]
@@ -2071,7 +2071,7 @@
           "name": "F-2000A Typhoon",
           "short_name": "F-2000A",
           "nation": "italy",
-          "br": 15.0,
+          "br": 14.7,
           "unit_class": "exp_fighter"
         }
       ]
@@ -2089,7 +2089,7 @@
           "name": "F/A-18E (Block 2) Super Hornet",
           "short_name": "F/A-18E",
           "nation": "usa",
-          "br": 15.0,
+          "br": 14.7,
           "unit_class": "exp_fighter"
         }
       ]
@@ -2107,7 +2107,7 @@
           "name": "F/A-18F (Block 2) Super Hornet",
           "short_name": "F/A-18F",
           "nation": "britain",
-          "br": 15.0,
+          "br": 14.7,
           "unit_class": "exp_fighter"
         }
       ]
@@ -2125,7 +2125,7 @@
           "name": "J-10C Vigorous Dragon",
           "short_name": "J-10C",
           "nation": "china",
-          "br": 15.0,
+          "br": 14.7,
           "unit_class": "exp_fighter"
         }
       ]
@@ -2143,7 +2143,7 @@
           "name": "Su-30MKM",
           "short_name": "Su-30MKM",
           "nation": "japan",
-          "br": 15.0,
+          "br": 14.7,
           "unit_class": "exp_fighter"
         }
       ]
@@ -2161,7 +2161,7 @@
           "name": "Su-30SM",
           "short_name": "Su-30SM",
           "nation": "ussr",
-          "br": 15.0,
+          "br": 14.7,
           "unit_class": "exp_fighter"
         }
       ]
@@ -2617,9 +2617,45 @@
       "reason": "not sold in the shop (killstreak or missile-test copy)"
     },
     {
+      "unit_id": "f_16c_block_50_britain_killstreak",
+      "name": "F-16CM Block 50 Fighting Falcon",
+      "br": 14.0,
+      "reason": "not sold in the shop (killstreak or missile-test copy)"
+    },
+    {
+      "unit_id": "f_16c_block_50_france_killstreak",
+      "name": "F-16CM Block 50 Fighting Falcon",
+      "br": 14.0,
+      "reason": "not sold in the shop (killstreak or missile-test copy)"
+    },
+    {
+      "unit_id": "f_16c_block_50_germany_killstreak",
+      "name": "F-16CM Block 50 Fighting Falcon",
+      "br": 14.0,
+      "reason": "not sold in the shop (killstreak or missile-test copy)"
+    },
+    {
+      "unit_id": "f_16c_block_50_italy_killstreak",
+      "name": "F-16CM Block 50 Fighting Falcon",
+      "br": 14.0,
+      "reason": "not sold in the shop (killstreak or missile-test copy)"
+    },
+    {
+      "unit_id": "f_16c_block_50_killstreak",
+      "name": "F-16CM Block 50 Fighting Falcon",
+      "br": 14.0,
+      "reason": "not sold in the shop (killstreak or missile-test copy)"
+    },
+    {
       "unit_id": "f_16c_block_50_missile_test",
       "name": "F-16CM Block 50 Fighting Falcon",
       "br": 12.7,
+      "reason": "not sold in the shop (killstreak or missile-test copy)"
+    },
+    {
+      "unit_id": "f_16c_block_50_sweden_killstreak",
+      "name": "F-16CM Block 50 Fighting Falcon",
+      "br": 14.0,
       "reason": "not sold in the shop (killstreak or missile-test copy)"
     },
     {
