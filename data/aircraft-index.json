@@ -1,7 +1,7 @@
 {
   "source": "datamine",
-  "gamePatch": "2.63.0.26",
-  "datamineRef": "2.63.0.26",
+  "gamePatch": "2.63.0.49",
+  "datamineRef": "2.63.0.49",
   "aircraft": [
     {
       "id": "av-8b-plus",
@@ -26,13 +26,13 @@
       "id": "ef-2000-block-10",
       "name": "EF-2000 Typhoon (Block 10 T2)",
       "nation": "Germany",
-      "br": 15.0,
+      "br": 14.7,
       "variants": [
         {
           "id": "ef_2000_block_10",
           "name": "EF-2000 Typhoon (Block 10 T2)",
           "nation": "Germany",
-          "br": 15.0
+          "br": 14.7
         }
       ],
       "validated": false
@@ -41,8 +41,8 @@
       "id": "ef-2000-fgr4",
       "name": "EF-2000 Typhoon FGR.4",
       "nation": "Britain",
-      "br": 15.0,
-      "variants": [{"id": "ef_2000_fgr4", "name": "EF-2000 Typhoon FGR.4", "nation": "Britain", "br": 15.0}],
+      "br": 14.7,
+      "variants": [{"id": "ef_2000_fgr4", "name": "EF-2000 Typhoon FGR.4", "nation": "Britain", "br": 14.7}],
       "validated": true
     },
     {
@@ -64,8 +64,8 @@
       "id": "ef-2000a",
       "name": "F-2000A Typhoon",
       "nation": "Italy",
-      "br": 15.0,
-      "variants": [{"id": "ef_2000a", "name": "F-2000A Typhoon", "nation": "Italy", "br": 15.0}],
+      "br": 14.7,
+      "variants": [{"id": "ef_2000a", "name": "F-2000A Typhoon", "nation": "Italy", "br": 14.7}],
       "validated": false
     },
     {
@@ -717,13 +717,13 @@
       "id": "fa-18e-block-2",
       "name": "F/A-18E (Block 2) Super Hornet",
       "nation": "USA",
-      "br": 15.0,
+      "br": 14.7,
       "variants": [
         {
           "id": "fa_18e_block_2",
           "name": "F/A-18E (Block 2) Super Hornet",
           "nation": "USA",
-          "br": 15.0
+          "br": 14.7
         }
       ],
       "validated": false
@@ -732,13 +732,13 @@
       "id": "fa-18f-block-2-raaf",
       "name": "F/A-18F (Block 2) Super Hornet",
       "nation": "Britain",
-      "br": 15.0,
+      "br": 14.7,
       "variants": [
         {
           "id": "fa_18f_block_2_raaf",
           "name": "F/A-18F (Block 2) Super Hornet",
           "nation": "Britain",
-          "br": 15.0
+          "br": 14.7
         }
       ],
       "validated": false
@@ -763,8 +763,8 @@
       "id": "j-10c",
       "name": "J-10C Vigorous Dragon",
       "nation": "China",
-      "br": 15.0,
-      "variants": [{"id": "j_10c", "name": "J-10C Vigorous Dragon", "nation": "China", "br": 15.0}],
+      "br": 14.7,
+      "variants": [{"id": "j_10c", "name": "J-10C Vigorous Dragon", "nation": "China", "br": 14.7}],
       "validated": false
     },
     {
@@ -1176,16 +1176,16 @@
       "id": "su-30mkm",
       "name": "Su-30MKM",
       "nation": "Japan",
-      "br": 15.0,
-      "variants": [{"id": "su_30mkm", "name": "Su-30MKM", "nation": "Japan", "br": 15.0}],
+      "br": 14.7,
+      "variants": [{"id": "su_30mkm", "name": "Su-30MKM", "nation": "Japan", "br": 14.7}],
       "validated": false
     },
     {
       "id": "su-30sm",
       "name": "Su-30SM",
       "nation": "USSR",
-      "br": 15.0,
-      "variants": [{"id": "su_30sm", "name": "Su-30SM", "nation": "USSR", "br": 15.0}],
+      "br": 14.7,
+      "variants": [{"id": "su_30sm", "name": "Su-30SM", "nation": "USSR", "br": 14.7}],
       "validated": false
     },
     {
